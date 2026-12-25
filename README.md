@@ -23,6 +23,21 @@ Totals across IS2–IS7: **296 events**, **1,611 collectibles**, **429 stage ent
 
 Additional theme-specific datasets included per theme: IS2 plays/tactical items/hallucinations/Castle Notes/Backstage, IS3 symbols (`启示`/`排异`/`回响`) and deep exploration, IS4 47 foldartal and 20 collapse paradigms, IS5 54 thoughts and 9 eras, IS6 106 coins (`通宝`) and 12 presences (`岁时`), IS7 44 parts (`零件`).
 
+## English data
+
+Official English text is extracted from the installed **Arknights EN** game client (`roguelike_topic_table`, hot-update snapshot `26-12-23-17-57-16_8d47b8`) and stored per theme in `themes/isN/data/json/en.json`. No machine translation is used; anything present only in the Chinese source keeps its original Chinese text, has blank English fields, and is marked `zh-only`.
+
+| Theme | Collectibles (EN/total) | Stages (EN/total) | Endings (EN/total) | EN scenes / choices | English doc |
+|---|---:|---:|---:|---:|---|
+| IS2 | 245/245 | 54/54 | 4/4 | 172 / 152 | [`docs/en/is2.md`](docs/en/is2.md) |
+| IS3 | 262/262 | 60/60 | 4/4 | 227 / 271 | [`docs/en/is3.md`](docs/en/is3.md) |
+| IS4 | 263/263 | 63/63 | 4/4 | 381 / 923 | [`docs/en/is4.md`](docs/en/is4.md) |
+| IS5 | 296/296 | 77/78* | 5/6* | 328 / 357 | [`docs/en/is5.md`](docs/en/is5.md) |
+| IS6 | 294/294 | 97/97 | 5/5 | 1387 / 1788 | [`docs/en/is6.md`](docs/en/is6.md) |
+| IS7 | 239/251 | 64/77 | 3/4 | 338 / 396 | [`docs/en/is7.md`](docs/en/is7.md) |
+
+The difference for IS7 is content already in the CN version but not yet in the EN game client; those rows remain in Chinese and are flagged `zh-only`. English overview: [`docs/en/README.md`](docs/en/README.md).
+
 ## Where to find things
 
 ### Unified data (repo root)
@@ -30,12 +45,13 @@ Additional theme-specific datasets included per theme: IS2 plays/tactical items/
 | Path | What it is |
 |---|---|
 | `data/integrated_strategies.db` | SQLite database for all themes — every table has a `theme` column (`is2`…`is7`) |
-| `data/json/*.json` | Unified JSON exports: themes, events, collectibles, stages, endings, enemies, images |
+| `data/json/*.json` | Unified JSON exports: themes, events, events_en, collectibles, stages, endings, enemies, images |
 | `data/csv/*.csv` | Unified CSV exports (spreadsheet-friendly) |
-| `docs/gallery.html` | **Searchable visual gallery** — filter by theme and type (collectibles, stages, endings, other images) |
+| `docs/gallery.html` | **Searchable visual gallery** — filter by theme and type; searches Chinese + official English |
 | `docs/themes_overview.md` | Counts, per-theme folders, footnotes |
-| `_tools/query.py` | CLI query helper for the unified SQLite DB |
-| `_tools/build_unified.py` | Rebuilds the unified DB / exports / gallery from `themes/*/data` |
+| `docs/en/README.md` | English layer overview, coverage table and links to per-theme English docs |
+| `_tools/query.py` | CLI query helper for the unified SQLite DB (Chinese + English search) |
+| `_tools/build_unified.py` | Rebuilds the unified DB / exports / gallery / English docs from `themes/*/data` |
 
 ### Per-theme folders
 
@@ -59,10 +75,13 @@ python3 _tools/query.py themes
 # search across all themes (or filter with --theme is2..is7)
 python3 _tools/query.py search 沙盘
 python3 _tools/query.py search 罐头 --theme is2
+python3 _tools/query.py search "Hot Water Kettle" --theme is2
 python3 _tools/query.py event 线人 --theme is7
-python3 _tools/query.py event 解惑 --theme is5
+python3 _tools/query.py event "Uncharted Tree" --theme is7
 python3 _tools/query.py collectible 图腾 --theme is6
+python3 _tools/query.py collectible "Originium Iris" --theme is2
 python3 _tools/query.py stage 蓄水池 --theme is3
+python3 _tools/query.py stage "Cistern" --theme is3
 python3 _tools/query.py endings --theme is4
 python3 _tools/query.py part 小八界
 
@@ -75,13 +94,15 @@ sqlite3 data/integrated_strategies.db
 
 | Table | Contents |
 |---|---|
-| `themes` | Theme metadata and counts |
+| `themes` | Theme metadata and counts (incl. English coverage) |
 | `events` | Event entries (full options/outcomes/scenes as JSON) |
 | `event_options` | Flattened options; `scope='initial'` or the outcome scene name |
-| `collectibles` | All collectibles (ID, rarity, effect, description, condition, acquisition, image path/URL) |
-| `stages` | Stage metadata, devices, emergency info, image path/URL |
+| `event_scenes_en` | Official English event scenes (scene ID, title, description) from the EN game client |
+| `event_choices_en` | Official English event choices (choice ID, title, description, next scene) from the EN game client |
+| `collectibles` | All collectibles (ID, names/effects/descriptions in CN + official EN, rarity, acquisition, `en_status`, image path/URL) |
+| `stages` | Stage metadata, CN + official EN name/description, `en_status`, devices, emergency info, image path/URL |
 | `stage_enemies` | Per-stage enemy rows |
-| `endings` | Ending conditions, unlock steps, boss, key collectibles, image path/URL |
+| `endings` | Ending conditions, unlock steps, boss, CN + official EN name/description, `en_status`, image path/URL |
 | `images` | Every local image with theme, entity type/id, path and source URL |
 | `theme_data` | Full JSON for theme-specific datasets (parts, thoughts, coins, foldartal, etc.) by `kind` |
 

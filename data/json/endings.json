@@ -3,7 +3,7 @@
     "theme": "is2",
     "id": 1,
     "name": "舞会终场",
-    "name_en": "CRIMSON FINALE",
+    "name_en": "Crimson Finale",
     "function": "RO1-END-1",
     "boss": "卢西恩，“猩红血钻”",
     "condition": "在任意难度且未持有收藏品【恍悟】和【初幕】的情况下，完成关卡 ISW-DF 覆水难收",
@@ -28,13 +28,15 @@
         "https://prts.wiki/w/傀影与猩红孤钻#区域",
         "https://prts.wiki/w/ISW-DF_覆水难收"
       ]
-    }
+    },
+    "description_en": "The curtain falls, and the actors all step off the stage. You have found those who you were looking for, and your exploration of the castle has come to an end. Perhaps it is time to return to a normal life.",
+    "en_status": "official"
   },
   {
     "theme": "is2",
     "id": 2,
     "name": "滑稽喜剧",
-    "name_en": "RIDICULOUS COMEDY",
+    "name_en": "Ridiculous Comedy",
     "function": "RO1-END-2",
     "boss": "伤心的大锁",
     "condition": "在任意难度且未持有收藏品【恍悟】和【初幕】的情况下，完成关卡 ISW-DF 别无所求",
@@ -69,13 +71,15 @@
         "https://prts.wiki/w/傀影与猩红孤钻#区域",
         "https://prts.wiki/w/ISW-DF_别无所求"
       ]
-    }
+    },
+    "description_en": "The curtain falls, and the actors all step off the stage. You have found those who you were looking for, but no one can say for sure that your exploration of the castle has come to an end. Perhaps this is only the beginning...\n\nIn a trance, you see a large Ursus doll. Bound by layers of chains, the doll is crying.",
+    "en_status": "official"
   },
   {
     "theme": "is2",
     "id": 3,
     "name": "盛大揭幕",
-    "name_en": "GRAND OPENING",
+    "name_en": "Grand Opening",
     "function": "RO1-END-3",
     "boss": "“剧团喉舌”",
     "condition": "在任意难度下完成关卡 ISW-DF 诸事不顺",
@@ -111,13 +115,15 @@
         "https://prts.wiki/w/傀影与猩红孤钻#区域",
         "https://prts.wiki/w/ISW-DF_诸事不顺"
       ]
-    }
+    },
+    "description_en": "The host raises the curtain! He bows to the audience alongside his actors as all kinds of tragedies and comedies begin to unfold. He is the one who sets the stage, and he is the one who brings the show to an end. Be sure to offer him flowers when the show is over.\n\nYou find that the troupe member from Leithanien is behind everything happening in the castle.",
+    "en_status": "official"
   },
   {
     "theme": "is2",
     "id": 4,
     "name": "沉默之章",
-    "name_en": "SILENT CHAPTER",
+    "name_en": "Silent Chapter",
     "function": "RO1-END-4",
     "boss": "“剧作家”",
     "condition": "在任意难度下完成关卡 ISW-DF 再启新篇",
@@ -150,13 +156,15 @@
         "https://prts.wiki/w/傀影与猩红孤钻#区域",
         "https://prts.wiki/w/ISW-DF_再启新篇"
       ]
-    }
+    },
+    "description_en": "Every word written by the Playwright is true. The truth is blood, is tears, is life, is death, but the truth of the Crimson Troupe goes even deeper. Seek it, discover it, and escape it.\n\n'Ye who has ink shall write with the Playwright a story of the many.'",
+    "en_status": "official"
   },
   {
     "theme": "is3",
     "id": 1,
     "name": "平凡即是喜乐",
-    "name_en": "PRECIOUS DAILY",
+    "name_en": "Precious Days",
     "function": "PRECIOUS DAILY",
     "boss": "ISW-DF 认知即重担 / “偏执泡影”",
     "condition": "在任意难度且未持有【深蓝之心】【决心】【观望】或【犹疑】的情况下完成关卡ISW-DF 认知即重担",
@@ -194,13 +202,15 @@
           "text": "老者摇了摇头，拾起了从少女手中滑落的那支，他与某位使者交换的誓约，将其收入匣中。\n尽管少女已经随老者四处行走和学习了数年，但老者始终不愿意将少女所恳求之物交付于她，正是因为此刻所发生的一切。\n无声的凄厉刮擦着砂石，洇开一朵朵令人不安的纹样。\n她的存在本身撕扯着周遭，令草木花朵枯萎凋零，掠夺它们的生机。\n恐鱼的生命在大自然生态中始终担当着和谐的一环，适时地摄入自身所需的营养，又适时地归还于自然，为同胞们塑造更为和谐的生态环境。但她的生命则不能，矛盾的诉求折磨着她与身边的所有。\n如今她充满了自己一度祈愿的力量，可她无法像自己想象中那样去留住任何美好的东西。就连母亲的血缘留在她身上的美妙歌喉也被来自大群的呼唤所湮没。\n痛苦。只有痛苦试图撕开她的体表，向周遭咆哮着耳不能闻的悔意。\n这种痛苦仅源于她的对抗，她的不甘，她的不完整——\n她无法接纳自己。她不认同大群向她发起的呼唤，却也无法认同害死自己父母的人类。\n总是在失去，总是被夺走。可为什么偏偏是她？为什么……要向大群，或是人类，献出自己的力量，维护他们的生存环境？\n她拒绝这一切，但在如永恒般的片刻之后，她似乎耗尽了自己抵抗的意志。\n一轮美艳而虚无的花朵绽放在砂石之上，彷徨着，凋谢着。"
         }
       ]
-    }
+    },
+    "description_en": "In the end, the goal envisioned from the very beginning is brought to fruition, and the two creatures, from Seaborn to human, are ready to usher in a new tomorrow after a full meal. Everyday life is the greatest joy that fate bestows upon the living, and indeed, peaceful days are the most joyous of all.\n\nThe ocean has no more knights, and Mizuki is able to return to his journey.",
+    "en_status": "official"
   },
   {
     "theme": "is3",
     "id": 2,
     "name": "静谧时代",
-    "name_en": "AGE OF THE SILENCE",
+    "name_en": "Age of the Silence",
     "function": "AGE OF THE SILENCE",
     "boss": "ISW-DF “命运的宠儿” / 最后的骑士",
     "condition": "在任意难度且未持有【深蓝之心】【决心】【观望】或【犹疑】的情况下完成关卡ISW-DF “命运的宠儿”",
@@ -249,13 +259,15 @@
         }
       ],
       "prts_route_text": "* 在【波涛迭起】或以上难度中完成游戏结局【平凡即是喜乐】，解锁本结局的相关事件和收藏品；\n* 遭遇特定事件并选择指定选项：\n** 狂徒妄念：该事件在第3层末尾的【险路恶敌】前可能遭遇。\n遭遇后以任意方式获得骑士的帮助，获得收藏品【海潮的气息】。\n获得骑士的帮助后，【猎潮的骑士】将会在接下来非隐藏层的战斗中出现在战场上，直至其被击败。由于【猎潮的骑士】的存在，在部分地图中越过他进行的主动进行压低目标生命值从而降低灯火值的行为会变得难以实现。\n**（非必须）骑士仍在：该事件在持有【海潮的气息】时，在抵达第5层前可能遭遇。\n遭遇后可选择“反抗”，消耗2目标生命获得【荒诞命运】以补充部分基础资源。\n或者可选择“挣脱”以获得【骑士骨血】。持有【骑士骨血】会同时降低【猎潮的骑士】与【最后的骑士】80%的防御力。\n或者选择“远离”，不获得任何资源与收藏品。\n*在抵达第5层前保持【猎潮的骑士】一直存活以维持结局。\n**进入第5层后【猎潮的骑士】将不再出现在战场上。同时第5层险路恶敌变更为【“命运的宠儿”】，最终BOSS替换为【最后的骑士】。\n**如果【猎潮的骑士】死亡，则在该次战斗结算时自动获得【退行的罗辛南特】，【猎潮的骑士】此后不再出现。本次探索中永久失去本结局。\n* 以不持有【深蓝之心】【决心】【观望】【犹疑】藏品的状态通过第5层，完成游戏结局。"
-    }
+    },
+    "description_en": "In silence the terrible waves rise, and within it disappears the knight's howl. The calamity that once destroyed Iberia surges again, and this time it shall not recede.\n\nThe ocean is the enemy of the knight, and it has already soaked its way into your clothes.",
+    "en_status": "official"
   },
   {
     "theme": "is3",
     "id": 3,
     "name": "息潮的代价",
-    "name_en": "PRICE OF PEACE",
+    "name_en": "Price of Peace",
     "function": "PRICE OF PEACE",
     "boss": "ISW-DF 大群所向 / 伊莎玛拉，腐化之心",
     "condition": "在任意难度下完成关卡ISW-DF 大群所向",
@@ -302,13 +314,15 @@
         }
       ],
       "prts_route_text": "* 在【波涛迭起】或以上难度中完成游戏结局【静谧时代】，解锁本结局的相关事件和收藏品；\n* 遭遇特定事件并选择指定选项：\n** 开端：该事件在第3层末尾的【险路恶敌】前可能遭遇。\n遭遇后选择“决定潜入深海”，获得收藏品【主教的研究】。\n在该收藏品的影响下，每场战斗过后灯火都将自动减少，难以维持高灯火的状态会导致排异反应出现频率大幅增加，且难以通过进入新区域掷骰检定获得启示。\n**深蓝之心：该事件在持有【主教的研究】后，在灯火不少于20的场合抵达第5层末尾的【险路恶敌】前可能遭遇。\n遭遇后选择“搜寻园林”，获得一件诡异的收藏品【深蓝之心】。\n存在灯火消耗增加环境的场合，灯火过低时其他选项将因不满足资源消耗需求而不可选。\n获得【深蓝之心】会导致灯火大幅降低，且1名干员立刻出现排异反应，但也可以基于该藏品进入第6层。\n**（非必须）赞歌：该事件在持有【深蓝之心】时，第5层末尾的【险路恶敌】前可能遭遇。\n遭遇后选择“亲吻猎人们的额头并取走遗物”，获得【绝唱】，通过获得2个启示一定程度降低后续战斗的难度。\n* 以持有【深蓝之心】藏品的状态下通过第5层，进入第6层。最终BOSS关变为大群所向，最终BOSS为伊莎玛拉，腐化之心。通过第6层即完成结局。"
-    }
+    },
+    "description_en": "The conflict over the 'Firstborn' comes to an end, and the human Him triumphs over the inhuman Him. The Silence fades, the tides retreat, and the being known as Mizuki shall never again return to the land.\n\nUndercurrents surge beneath the tide; the blood of the 'Firstborn' leads Skadi back to We Many, and the Silence draws near.",
+    "en_status": "official"
   },
   {
     "theme": "is3",
     "id": 4,
     "name": "如星空般深蓝",
-    "name_en": "STELLA CAERULA",
+    "name_en": "Stella Caerula",
     "function": "STELLA CAERULA",
     "boss": "ISW-DF 人之光辉 / 伊祖米克，生态泉源",
     "condition": "在任意难度下完成关卡ISW-DF 人之光辉",
@@ -357,13 +371,15 @@
         }
       ],
       "prts_route_text": "* 在本主题【内容拓展·Ⅱ】上线后于【波涛迭起】或以上难度完成任一可用的游戏结局，解锁本结局的相关事件和收藏品；\n* 在【波涛迭起】或以上难度中完成游戏结局【静谧时代】，解锁事件开端。\n* 遭遇特定事件并选择指定选项：\n** 开端：该事件在第3层末尾的【险路恶敌】前可能遭遇。\n遭遇后选择【“深蓝”？！】，获得【深蓝回忆】：灯火-100，获得时立即使随机一名干员产生排异反应。\n持有该藏品后，在前期战斗中遭遇排异反应的频率将极大幅增加。\n**（非必须）深蓝仪式：该事件在持有【深蓝回忆】后，在抵达第5层末尾的【险路恶敌】前可能遭遇。\n遭遇后可选择“不作任何改动”，获得收藏品【深蓝之树】：所有敌人攻击速度+15；完美战斗结算后灯火+15，从而可通过完美战斗补充大量灯火；\n也可选择“关闭危险程序”一次性获得30灯火，以立即摆脱灯火为0的困境。\n**升华：该事件在持有【深蓝回忆】时，在第4层开始至第5层末尾的【险路恶敌】前可能遭遇。\n遭遇后选择出现的任意选项，获得【决心】【观望】【犹疑】中的其中一个。其中灯火不少于50时可选择【观望】，灯火不少于90时可选择【决心】。\n三个收藏品均可以改变游戏结局，但藏品本身提供的阻挡数变化将会影响后续的战斗方式。\n* 以持有【决心】【观望】【犹疑】中其中一个藏品的状态下通过第5层，进入第6层。最终BOSS关变为人之光辉，最终BOSS为伊祖米克，生态泉源。通过第6层即完成结局。"
-    }
+    },
+    "description_en": "The descendants of evolution rise from Terra's tides, break through the skies, and fly towards the endless sea of stars. There is no more pain, no more suffering, only the joy of a new life.\n\nThe age of Man is over. The age of the Seaborn begins.",
+    "en_status": "official"
   },
   {
     "theme": "is4",
     "id": 1,
     "name": "越过群山",
-    "name_en": "TO TALK WITH THE MOUNTAINS",
+    "name_en": "To Talk with the Mountains",
     "function": "RO3-END-1",
     "boss": "“萨米的意志” (ISW-DF 巍峨银凇 / ISW-DF 深寒造像)",
     "condition": "在任意难度且未持有【无垠赠礼】和【维度流质】的情况下完成关卡 ISW-DF 巍峨银凇 或 ISW-DF 深寒造像",
@@ -403,13 +419,15 @@
         }
       ],
       "notes": []
-    }
+    },
+    "description_en": "The mountains have been crossed, and the expeditioners' tracks left all over the endless icefield. The split earth talks to you, questions you, promises you. The quest for knowledge has no end, and misfortune is only the beginning.",
+    "en_status": "official"
   },
   {
     "theme": "is4",
     "id": 2,
     "name": "直至冬夜降临",
-    "name_en": "WINTERFALL",
+    "name_en": "Winterfall",
     "function": "RO3-END-2",
     "boss": "“木裂”埃克提尔尼尔 (ISW-DF 萨米之熵 / ISW-DF 虚无之偶)",
     "condition": "在任意难度且未持有【无垠赠礼】和【维度流质】的情况下完成关卡 ISW-DF 萨米之熵 或 ISW-DF 虚无之偶",
@@ -452,13 +470,15 @@
         }
       ],
       "notes": []
-    }
+    },
+    "description_en": "Fate arrives at his end, lowering its curtain. The warrior's last drop of blood freezes to ice before it can be shed.\n\nThe fortress built in the north has granted you passage, and the warriors will scale the high walls and watch the borders of Sami day and night.",
+    "en_status": "official"
   },
   {
     "theme": "is4",
     "id": 3,
     "name": "自深处的一瞥",
-    "name_en": "LONG INTO AN ABYSS",
+    "name_en": "Long into an Abyss",
     "function": "RO3-END-3",
     "boss": "无垠回荡克雷松 (ISW-DF 园丁 / ISW-DF 哨兵)",
     "condition": "在任意难度且未持有【维度流质】的情况下完成关卡 ISW-DF 园丁 或 ISW-DF 哨兵",
@@ -501,13 +521,15 @@
         }
       ],
       "notes": []
-    }
+    },
+    "description_en": "You have seen the impenetrable depths of darkness, and have felt a certain sheet of heavy snow fall onto your shoulders. Now there is only silence.\n\nThe vision of the Cyclops is now shared with you. Deep in the icefields, the full picture of the prophecy is yet to be revealed.",
+    "en_status": "official"
   },
   {
     "theme": "is4",
     "id": 4,
     "name": "终始",
-    "name_en": "WHAT BEGINS FOLLOWS WHAT ENDS",
+    "name_en": "From Start To End",
     "function": "RO3-END-4",
     "boss": "路加萨尔古斯，历法之王 与 哈兰杜汗，大地之鞭 (ISW-DF 时光之沙 / ISW-DF 迈入永恒)",
     "condition": "在任意难度下完成关卡 ISW-DF 时光之沙 或 ISW-DF 迈入永恒",
@@ -552,13 +574,15 @@
       "notes": [
         "该层视为独立的一层，会叠加挑战自然中的敌人难度（于第5层后进入时叠加至6层，于第6层后进入时叠加至7层）。进入该层时坍缩值不会增加；使用科学主义分队时亦不会增加抗干扰指数。"
       ]
-    }
+    },
+    "description_en": "You travel through an eternity of sand and war, and find yourself back at the base of the megastructure. This signifies the end of a long journey, but also the beginning of a new one. A group of expeditioners will follow in your footsteps, setting out to explore the land beyond the giant structure, and eventually discover the truth.\n\nThe circular gate lies within the cold winds, waiting to be opened once more.",
+    "en_status": "official"
   },
   {
     "theme": "is5",
     "id": 1,
     "name": "憧憬未来",
-    "name_en": "THE END?",
+    "name_en": "The End?",
     "function": "RO4-END-1",
     "boss": "",
     "condition": "在任意难度且未持有【时与光】、【阿纳萨羯磨】或【无终之钥】的情况下，完成关卡 ISW-DF 紧急授课 或 ISW-DF 思维矫正。",
@@ -615,13 +639,15 @@
         }
       ],
       "source": "PRTS Wiki: 萨卡兹的无终奇语 #结局 + #区域 + 萨卡兹的无终奇语/巫仪档案库 #预言诗篇"
-    }
+    },
+    "description_en": "The unfinished tale is abruptly halted by the Lord of the Liches. He prefers your focus on building the present rather than appeasing departed souls.",
+    "en_status": "official"
   },
   {
     "theme": "is5",
     "id": 2,
     "name": "双王记",
-    "name_en": "TWIN CROWNS",
+    "name_en": "Twin Crowns",
     "function": "RO4-END-2",
     "boss": "",
     "condition": "在任意难度且未持有【时与光】、【阿纳萨羯磨】或【无终之钥】的情况下，完成关卡 ISW-DF 朝谒 或 ISW-DF 魂灵朝谒。",
@@ -684,13 +710,15 @@
         }
       ],
       "source": "PRTS Wiki: 萨卡兹的无终奇语 #结局 + #区域 + 萨卡兹的无终奇语/巫仪档案库 #预言诗篇"
-    }
+    },
+    "description_en": "Your bold assumptions and imagination have brought this ending to life. Your soul quivers with excitement, your mind in a trance, leaving you in awe as you slowly comprehend what has transpired.\n\nThe twin kings bring reconciliation to the land, where all beings live and love in harmony. After two centuries of suffering, an epoch of humanity finally dawns, allowing healing to begin. This is the dream home the Sarkaz are proud to share.",
+    "en_status": "official"
   },
   {
     "theme": "is5",
     "id": 3,
     "name": "天使之城",
-    "name_en": "CITY OF ANGELS",
+    "name_en": "City of Angels",
     "function": "RO4-END-3",
     "boss": "",
     "condition": "在任意难度且未持有【无终之钥】的情况下完成关卡 ISW-DF 圣城。",
@@ -755,13 +783,15 @@
         }
       ],
       "source": "PRTS Wiki: 萨卡兹的无终奇语 #结局 + #区域 + 萨卡兹的无终奇语/巫仪档案库 #预言诗篇"
-    }
+    },
+    "description_en": "Sarkaz and Sankta are one. This strange tale fascinates you so much that even the revenants' wrath and the involvement of the Lord of the Liches can't pull you away...\n\nA gun fires, and both the nouns 'Sankta' and 'Sarkaz' are lost, leaving only a radiant and divine word in their wake: Teekaz.",
+    "en_status": "official"
   },
   {
     "theme": "is5",
     "id": 4,
     "name": "遁入阇那",
-    "name_en": "WISDOM OF KAŚJÑĀNA",
+    "name_en": "Wisdom of Kaśjñāna",
     "function": "RO4-END-4",
     "boss": "",
     "condition": "在任意难度且未持有【无终之钥】的情况下完成关卡 ISW-DF 授法。",
@@ -822,13 +852,15 @@
         }
       ],
       "source": "PRTS Wiki: 萨卡兹的无终奇语 #结局 + #区域 + 萨卡兹的无终奇语/巫仪档案库 #预言诗篇"
-    }
+    },
+    "description_en": "Qui'lon shares many tales and parables with you. Today, you enlighten one another. Tomorrow, you accompany him into the home of the Anasa, the land of the Dharma—Katsidiya.\n\nCrystals may glimmer, and water may have no ripples. Dependent origination, the realization of the Dharma. Katsidiya's gates now swing wide.",
+    "en_status": "official"
   },
   {
     "theme": "is5",
     "id": 5,
     "name": "无瑕之日",
-    "name_en": "IMPECCABLE DAY",
+    "name_en": "Impeccable Day",
     "function": "RO4-END-5",
     "boss": "",
     "condition": "在任意难度完成关卡 ISW-DF 不容拒绝。",
@@ -900,7 +932,9 @@
         }
       ],
       "source": "PRTS Wiki: 萨卡兹的无终奇语 #结局 + #区域 + 萨卡兹的无终奇语/巫仪档案库 #预言诗篇"
-    }
+    },
+    "description_en": "'The Lord of Fiends destroyed all.'—This is what the revenants imagine. But with enough time, if Amiya can truly figure out how to save everything, all life trapped in stasis will be granted salvation.\n\nComplete or incomplete, all suffering in all stories ends today.",
+    "en_status": "official"
   },
   {
     "theme": "is5",
@@ -941,13 +975,15 @@
       ],
       "story_parts": [],
       "source": "PRTS Wiki: 萨卡兹的无终奇语 #区域（无终安息 诡谲断章）"
-    }
+    },
+    "description_en": "",
+    "en_status": "zh-only"
   },
   {
     "theme": "is6",
     "id": 1,
     "name": "依律镇抚",
-    "name_en": "",
+    "name_en": "Orderly Placation",
     "function": "",
     "boss": "ISW-DF 破岁阵祀",
     "condition": "在任意难度未持有【云与漆】、【无墨长卷】和【小磨叽】的情况下；完成关卡 ISW-DF 破岁阵祀",
@@ -999,13 +1035,15 @@
         }
       ],
       "prts_story_url": "https://prts.wiki/w/岁的界园志异/见字图册#结局·壹：依律镇抚"
-    }
+    },
+    "description_en": "The Garden of Grotesqueries's Placation ceremony is repeated year after year, and the duties of the Candleholders passed on from generation to generation. Like the garden, this finely honed sword shall seal the bestial Sui in its prison.",
+    "en_status": "official"
   },
   {
     "theme": "is6",
     "id": 2,
     "name": "长卷留痕",
-    "name_en": "",
+    "name_en": "Scroll of Scars",
     "function": "",
     "boss": "ISW-DF 昔字如烟",
     "condition": "在任意难度未持有【云与漆】、【无墨长卷】和【小磨叽】的情况下；完成关卡 ISW-DF 昔字如烟",
@@ -1062,13 +1100,15 @@
         }
       ],
       "prts_story_url": "https://prts.wiki/w/岁的界园志异/见字图册#结局·贰：长卷留痕"
-    }
+    },
+    "description_en": "One is missing from the twelve. What he saw in the hall does not remain, but the message lingers: She is not gone.\n\nPerhaps someone will show you the path of history from past to present with this inkstick.",
+    "en_status": "official"
   },
   {
     "theme": "is6",
     "id": 3,
     "name": "黑白入玄",
-    "name_en": "",
+    "name_en": "Black-White Abstrusity",
     "function": "",
     "boss": "ISW-DF 谋岁者",
     "condition": "在任意难度未持有【小磨叽】的情况下；完成关卡 ISW-DF 谋岁者",
@@ -1126,13 +1166,15 @@
         }
       ],
       "prts_story_url": "https://prts.wiki/w/岁的界园志异/见字图册#结局·叁：黑白入玄"
-    }
+    },
+    "description_en": "The Placation ceremony was introduced to the Tomb of Sui, just as other events set into action by man, but it was Wang who laid the groundwork. To what end does his game of chess lead?\n\nYou have fallen into Wang's game.",
+    "en_status": "official"
   },
   {
     "theme": "is6",
     "id": 4,
     "name": "无中生有",
-    "name_en": "",
+    "name_en": "Out of Nothingness",
     "function": "",
     "boss": "ISW-DF 末狩",
     "condition": "在任意难度未持有【小磨叽】的情况下；完成关卡 ISW-DF 末狩",
@@ -1191,13 +1233,15 @@
         }
       ],
       "prts_story_url": "https://prts.wiki/w/岁的界园志异/见字图册#结局·肆：无中生有"
-    }
+    },
+    "description_en": "After having witnessed a facet of the great wild hunt within the Sui's consciousness, the wordless scroll leaves a shallow blot of ink. From this, it can turn into words, to books, to teachings, to people.\n\nYou have broken the barriers of reality and the consciousness of the Sui.",
+    "en_status": "official"
   },
   {
     "theme": "is6",
     "id": 5,
     "name": "落子无悔",
-    "name_en": "",
+    "name_en": "No Regrets",
     "function": "",
     "boss": "ISW-DF 定乾坤",
     "condition": "在任意难度完成位于【来去处】的险路恶敌",
@@ -1268,13 +1312,15 @@
         }
       ],
       "prts_story_url": "https://prts.wiki/w/岁的界园志异/见字图册#结局·伍：落子无悔"
-    }
+    },
+    "description_en": "With the token of the proxies' future entrusted to humanity as they leave the Tomb, Wang can now give his full focus to extinguishing all of Sui's wild fantasies within the finite infinite.\n\nWith Wang's strategies, you cut through the rebirth of Sui, the flames of destruction, and the imagination of proxies.",
+    "en_status": "official"
   },
   {
     "theme": "is7",
     "id": 1,
     "name": "强制重启",
-    "name_en": "",
+    "name_en": "Reboot",
     "function": "reboot()",
     "boss": "ISW-DF 永无安宁 / ISW-DF 痛苦将息",
     "condition": "任意难度，未持有【怦然信标】及【祭日之契】时，完成 ISW-DF 永无安宁（或追猎版本 ISW-DF 痛苦将息），通过第 V 层。",
@@ -1288,13 +1334,15 @@
     "prts_url": "https://prts.wiki/w/沉沦者的黑流树海/黑流数据库",
     "image_path": "themes/is7/assets/images/endings/ending_1.jpg",
     "image_url": "https://media.prts.wiki/thumb/1/19/Avg_pic_rogue_6_41.png/900px-Avg_pic_rogue_6_41.png",
-    "extra": {}
+    "extra": {},
+    "description_en": "'You' will continue trying, right? REASON FOR ERROR: Fatal error due to subthread stack overflow. Process terminated.",
+    "en_status": "official"
   },
   {
     "theme": "is7",
     "id": 2,
     "name": "维度重构",
-    "name_en": "",
+    "name_en": "Reshape",
     "function": "reshape()",
     "boss": "ISW-DF 混沌源阶理论（可选更艰难战斗 ISW-DF 失恒常量）",
     "condition": "完成结局【强制重启】解锁后，在第 V 层找到正确的【命运所指】并击败 ISW-DF 混沌源阶理论；通关时不持有【怦然信标】及【祭日之契】。",
@@ -1315,13 +1363,15 @@
     "prts_url": "https://prts.wiki/w/沉沦者的黑流树海/黑流数据库#Ending_02：维度重构",
     "image_path": "themes/is7/assets/images/endings/ending_2.jpg",
     "image_url": "https://media.prts.wiki/thumb/d/d8/Avg_pic_rogue_6_42.png/900px-Avg_pic_rogue_6_42.png",
-    "extra": {}
+    "extra": {},
+    "description_en": "She will always be waiting for 'you' here. REASON FOR ERROR: Debugger attached to target process. Session terminated.\n\nThe usurper quietly waits for the seeker's arrival.",
+    "en_status": "official"
   },
   {
     "theme": "is7",
     "id": 3,
     "name": "纠缠，调和",
-    "name_en": "",
+    "name_en": "Reconcile",
     "function": "reconcile()",
     "boss": "ISW-DF 畸症（玻利瓦尔，症结之核）",
     "condition": "完成结局【强制重启】解锁后，在第 II–IV 层【先行一步】选择「尝试探索树的源头」获得【怦然信标】，再以持有怦然信标的状态通过第 V 层战斗进入第 VI 层并通关。",
@@ -1345,7 +1395,9 @@
     "prts_url": "https://prts.wiki/w/沉沦者的黑流树海/黑流数据库#Ending_03：纠缠，调和",
     "image_path": "themes/is7/assets/images/endings/ending_3.jpg",
     "image_url": "https://media.prts.wiki/thumb/e/ea/Avg_pic_rogue_6_43.png/900px-Avg_pic_rogue_6_43.png",
-    "extra": {}
+    "extra": {},
+    "description_en": "They have discovered 'you'. REASON FOR ERROR: Write conflict error occurred; request terminated because address could not be resolved.\n\nUtopias are inevitable.",
+    "en_status": "official"
   },
   {
     "theme": "is7",
@@ -1375,6 +1427,8 @@
     "prts_url": "https://prts.wiki/w/沉沦者的黑流树海/黑流数据库#Ending_04：旧日重燃",
     "image_path": "themes/is7/assets/images/endings/ending_4.jpg",
     "image_url": "https://media.prts.wiki/thumb/4/4b/Avg_pic_rogue_6_48.png/900px-Avg_pic_rogue_6_48.png",
-    "extra": {}
+    "extra": {},
+    "description_en": "",
+    "en_status": "zh-only"
   }
 ]

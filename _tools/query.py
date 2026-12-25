@@ -43,8 +43,9 @@ def cmd_themes(theme=None):
         c = json.loads(r["counts_json"])
         print(f"[{r['abbrev']}] {r['name_cn']} / {r['name_en']}")
         print(f"  release: {r['cn_release']} (CN, {r['cn_release_source']})" + (f"; global {r['global_release']} ({r['global_release_source']})" if r["global_release"] else ""))
-        print(f"  events {c.get('events')} (options {c.get('event_options')}) | collectibles {c.get('collectibles')} | stages {c.get('stages')} | endings {c.get('endings')} | images {c.get('images')}")
-        print(f"  data: {r['data_dir']} | docs: {r['docs_dir']}")
+        print(f"  events {c.get('events')} (options {c.get('event_options')}) | collectibles {c.get('collectibles')} (EN {c.get('collectibles_en')}) | stages {c.get('stages')} (EN {c.get('stages_en')}) | endings {c.get('endings')} (EN {c.get('endings_en')}) | images {c.get('images')}")
+        print(f"  EN event scenes/choices: {c.get('event_scenes_en')}/{c.get('event_choices_en')}")
+        print(f"  data: {r['data_dir']} | docs: {r['docs_dir']} | EN doc: docs/en/{r['id']}.md")
         if r["prts_url"]:
             print(f"  PRTS: {r['prts_url']}")
         print()
@@ -59,11 +60,19 @@ def cmd_search(term, theme=None):
         for o in json.loads(r["options_json"]):
             print("  -", o["label"], "=>", o["result"], ("[" + o["extra"] + "]") if o.get("extra") else "")
     print(f"\n=== Collectibles matching {term!r} ===")
-    for r in con.execute(f"SELECT * FROM collectibles WHERE (name LIKE ? OR effect LIKE ? OR description LIKE ? OR acquisition LIKE ?){cond} LIMIT 30", (like(term),) * 4 + extra_args):
-        print(f"[{r['theme']}] {r['collectible_id']} | {r['name']} | rarity={r['rarity']} | {r['effect']} | {r['acquisition']}")
+    for r in con.execute(f"SELECT * FROM collectibles WHERE (name LIKE ? OR name_en LIKE ? OR effect LIKE ? OR effect_en LIKE ? OR description LIKE ? OR description_en LIKE ? OR acquisition LIKE ? OR acquisition_en LIKE ?){cond} LIMIT 30", (like(term),) * 8 + extra_args):
+        en_name = f" / {r['name_en']}" if r["name_en"] else f" (zh-only)"
+        print(f"[{r['theme']}] {r['collectible_id']} | {r['name']}{en_name} | rarity={r['rarity']} | {r['effect_en'] or r['effect'] or r['description_en'] or r['description']} | {r['acquisition_en'] or r['acquisition']}")
     print(f"\n=== Stages matching {term!r} ===")
-    for r in con.execute(f"SELECT * FROM stages WHERE (title LIKE ? OR desc LIKE ? OR stage_id LIKE ?){cond} LIMIT 20", (like(term),) * 3 + extra_args):
-        print(f"[{r['theme']}] {r['title']} | floor={r['floor']} | {r['category']} | enemies={r['enemy_count']}")
+    for r in con.execute(f"SELECT * FROM stages WHERE (title LIKE ? OR name LIKE ? OR name_en LIKE ? OR desc LIKE ? OR desc_en LIKE ? OR stage_id LIKE ?){cond} LIMIT 20", (like(term),) * 6 + extra_args):
+        print(f"[{r['theme']}] {r['title']}" + (f" / {r['name_en']}" if r["name_en"] else "") + f" | floor={r['floor']} | {r['category']} | enemies={r['enemy_count']}")
+    print(f"\n=== English event scenes matching {term!r} ===")
+    cond2, extra_args2 = theme_clause(theme)
+    for r in con.execute(f"SELECT * FROM event_scenes_en WHERE (scene_id LIKE ? OR title LIKE ? OR description LIKE ?){cond2} LIMIT 20", (like(term),) * 3 + extra_args2):
+        print(f"[{r['theme']}] {r['scene_id']} | {r['title']}\n  {r['description'][:300]}")
+    print(f"\n=== English event choices matching {term!r} ===")
+    for r in con.execute(f"SELECT * FROM event_choices_en WHERE (choice_id LIKE ? OR title LIKE ? OR description LIKE ?){cond2} LIMIT 20", (like(term),) * 3 + extra_args2):
+        print(f"[{r['theme']}] {r['choice_id']} | {r['title']} | {r['description']}")
     print(f"\n=== Theme datasets matching {term!r} ===")
     cond2, extra_args2 = theme_clause(theme)
     for r in con.execute(f"SELECT theme,kind,data_json FROM theme_data WHERE data_json LIKE ?{cond2} LIMIT 20", (like(term),) + extra_args2):
@@ -93,6 +102,18 @@ def cmd_event(term, theme=None):
                 for oo in sc.get("options", []) or []:
                     print(f"      - {oo.get('label') or '·'}: {oo.get('result') or oo.get('desc') or ''}")
         print()
+    # Official English event scenes/choices from the EN game client
+    cond2, extra_args2 = theme_clause(theme)
+    sc_rows = con.execute(f"SELECT * FROM event_scenes_en WHERE (title LIKE ? OR description LIKE ? OR scene_id LIKE ?){cond2} LIMIT 20", (like(term),) * 3 + extra_args2).fetchall()
+    ch_rows = con.execute(f"SELECT * FROM event_choices_en WHERE (title LIKE ? OR description LIKE ? OR choice_id LIKE ?){cond2} LIMIT 30", (like(term),) * 3 + extra_args2).fetchall()
+    for r in sc_rows:
+        print(f"## [EN {r['theme']}] {r['title']} (scene `{r['scene_id']}`)")
+        print(r["description"])
+        print()
+    for r in ch_rows:
+        print(f"  - [EN {r['theme']}] `{r['choice_id']}` {r['title']} => {r['description']}" + (f" -> {r['next_scene_id']}" if r["next_scene_id"] else ""))
+    if ch_rows:
+        print()
 
 
 def cmd_simple(theme, table, term, extra_cols):
@@ -100,7 +121,13 @@ def cmd_simple(theme, table, term, extra_cols):
     cond, extra_args = theme_clause(theme)
     cols = ", ".join(extra_cols)
     idcol = "collectible_id AS id" if table == "collectibles" else "stage_id AS id"
-    rows = con.execute(f"SELECT theme, {idcol}, {cols} FROM {table} WHERE name LIKE ?{cond}", (like(term),) + extra_args).fetchall()
+    if table == "collectibles":
+        where = "(name LIKE ? OR name_en LIKE ? OR effect LIKE ? OR effect_en LIKE ? OR description LIKE ? OR description_en LIKE ?)"
+        params = (like(term),) * 6 + extra_args
+    else:
+        where = "(name LIKE ? OR name_en LIKE ?)"
+        params = (like(term),) * 2 + extra_args
+    rows = con.execute(f"SELECT theme, {idcol}, {cols} FROM {table} WHERE {where}{cond}", params).fetchall()
     for r in rows:
         print(" | ".join(str(r[c]) for c in r.keys()))
 
@@ -108,11 +135,13 @@ def cmd_simple(theme, table, term, extra_cols):
 def cmd_stage(term, theme=None):
     con = conn()
     cond, extra_args = theme_clause(theme)
-    rows = con.execute(f"SELECT * FROM stages WHERE (title LIKE ? OR stage_id LIKE ?){cond}", (like(term), like(term)) + extra_args).fetchall()
+    rows = con.execute(f"SELECT * FROM stages WHERE (title LIKE ? OR name_en LIKE ? OR desc_en LIKE ? OR stage_id LIKE ? OR name LIKE ?){cond}", (like(term),) * 5 + extra_args).fetchall()
     for r in rows:
-        print(f"## [{r['theme']}] {r['title']}  ({r['code']}, floor {r['floor']}, {r['category']}{', DLC ' + r['dlc'] if r['dlc'] else ''})")
-        print(f"Stage id: {r['stage_id']} | Image: {r['image_path']}")
+        print(f"## [{r['theme']}] {r['title']}" + (f" / {r['code']} {r['name_en']}" if r["name_en"] else " (zh-only)") + f"  (floor {r['floor']}, {r['category']}{', DLC ' + r['dlc'] if r['dlc'] else ''})")
+        print(f"Stage id: {r['stage_id']} | Image: {r['image_path']} | EN: {r['en_status']}")
         print(f"Deploy limit {r['deploy_limit']} | initial COST {r['initial_cost']} | life {r['life_points']} | enemy count {r['enemy_count']} | map {r['map_size']} | min time {r['min_time']}")
+        if r["desc_en"]:
+            print(r["desc_en"])
         if r["desc"]:
             print(r["desc"])
         if r["intel"]:
@@ -131,7 +160,9 @@ def cmd_endings(theme=None):
     con = conn()
     cond, extra_args = theme_clause(theme)
     for r in con.execute(f"SELECT * FROM endings WHERE 1=1{cond} ORDER BY theme, CAST(ending_id AS INTEGER), ending_id", extra_args):
-        print(f"[{r['theme']}] Ending {r['ending_id']}: {r['name']} {r['name_en'] or ''} ({r['function']})")
+        print(f"[{r['theme']}] Ending {r['ending_id']}: {r['name']} / {r['name_en'] or '—'} ({r['function']}) [{r['en_status']}]")
+        if r["description_en"]:
+            print(f"  EN description: {r['description_en']}")
         print(f"  Boss: {r['boss']}")
         print(f"  Condition: {r['condition']}")
         for i, s in enumerate(json.loads(r["unlock_steps_json"]), 1):
@@ -172,7 +203,7 @@ def main():
     elif cmd == "event":
         cmd_event(args[1], theme)
     elif cmd == "collectible":
-        cmd_simple(theme, "collectibles", args[1], ["name", "rarity", "category", "effect", "description", "acquisition", "condition", "image_path"])
+        cmd_simple(theme, "collectibles", args[1], ["name", "name_en", "rarity", "category", "effect", "effect_en", "description", "description_en", "acquisition", "acquisition_en", "condition", "en_status", "image_path"])
     elif cmd == "part":
         cmd_part(args[1])
     elif cmd == "stage":

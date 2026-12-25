@@ -5,10 +5,11 @@ Identity: offline reference database for Arknights Integrated Strategies (IS2–
 ## Where am I / where to go
 
 - Human overview: `README.md`, `docs/themes_overview.md`, per-theme `themes/isN/docs/`
-- Unified query: `data/integrated_strategies.db` via `python3 _tools/query.py ...` or `sqlite3`
-- Unified exports: `data/json/`, `data/csv/`
+- English layer overview: `docs/en/README.md`, per-theme `docs/en/isN.md` (official EN game-client text; `zh-only` marks missing official English)
+- Unified query: `data/integrated_strategies.db` via `python3 _tools/query.py ...` or `sqlite3` (search covers Chinese + English)
+- Unified exports: `data/json/`, `data/csv/` (incl. `events_en.json`, `event_scenes_en.csv`, `event_choices_en.csv`)
 - Searchable gallery (all themes): `docs/gallery.html`
-- Per-theme data/docs/images/sources: `themes/is2/` … `themes/is7/`
+- Per-theme data/docs/images/sources: `themes/is2/` … `themes/is7/` (`themes/isN/data/json/en.json` = official English mapping)
 - Rebuild unified DB/exports/gallery: `python3 _tools/build_unified.py`
 - Rebuild IS7 only: `python3 themes/is7/_tools/build_database.py`
 

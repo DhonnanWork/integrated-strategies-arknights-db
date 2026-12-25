@@ -18,9 +18,10 @@ import ast
 import csv
 import html
 import json
+import re
 import sqlite3
 import sys
-from collections import Counter
+from collections import Counter, OrderedDict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -400,6 +401,67 @@ def normalize_endings(tid: str, rows: list, img_lookup: dict):
     return out
 
 
+def apply_en(meta, collectibles, stages, endings, en):
+    """Merge official EN game-client text (themes/isN/data/json/en.json)."""
+    en_theme = en.get("theme", {}) or {}
+    if en_theme.get("name_en"):
+        meta["name_en"] = en_theme["name_en"]
+    en_cols = en.get("collectibles", {}) or {}
+    for c in collectibles:
+        ec = en_cols.get(str(c["id"]))
+        if ec and (ec.get("name") or ec.get("effect") or ec.get("description")):
+            c["name_en"] = ec.get("name", "") or ""
+            c["effect_en"] = ec.get("effect", "") or ""
+            c["description_en"] = ec.get("description", "") or ""
+            c["acquisition_en"] = ec.get("obtain_approach", "") or ""
+            c["en_status"] = "official"
+        else:
+            c["name_en"] = ""
+            c["effect_en"] = ""
+            c["description_en"] = ""
+            c["acquisition_en"] = ""
+            c["en_status"] = "zh-only"
+    en_stages = en.get("stages", {}) or {}
+    for s in stages:
+        es = en_stages.get(str(s.get("id", ""))) if s.get("id") else None
+        if es and (es.get("name") or es.get("description")):
+            s["name_en"] = es.get("name", "") or ""
+            s["desc_en"] = es.get("description", "") or ""
+            s["en_status"] = "official"
+        else:
+            s["name_en"] = ""
+            s["desc_en"] = ""
+            s["en_status"] = "zh-only"
+    en_ends = en.get("endings", {}) or {}
+    for e in endings:
+        ee = en_ends.get(str(e.get("id")))
+        if ee and (ee.get("name") or ee.get("description")):
+            e["name_en"] = ee.get("name", "") or e.get("name_en", "")
+            parts = [x for x in (ee.get("description"), ee.get("change_description")) if x]
+            e["description_en"] = "\n\n".join(parts)
+            e["en_status"] = "official"
+        else:
+            e["description_en"] = ""
+            e["en_status"] = "zh-only"
+    scenes = []
+    for sid, sc in (en.get("event_scenes", {}) or {}).items():
+        scenes.append({
+            "theme": meta["id"], "scene_id": sid, "title": sc.get("title", "") or "",
+            "description": sc.get("description", "") or "", "background": sc.get("background", "") or "",
+            "sub_type_id": sc.get("sub_type_id"),
+        })
+    choices = []
+    for cid, ch in (en.get("event_choices", {}) or {}).items():
+        choices.append({
+            "theme": meta["id"], "choice_id": cid, "title": ch.get("title", "") or "",
+            "description": ch.get("description", "") or "", "next_scene_id": ch.get("next_scene_id", "") or "",
+            "sort_id": ch.get("sort_id"), "type": ch.get("type"),
+            "locked_cover_desc": ch.get("locked_cover_desc", "") or "",
+            "is_hidden_choice": 1 if ch.get("is_hidden_choice") else 0,
+        })
+    return scenes, choices
+
+
 def write_json(name, obj):
     (JSOND / name).write_text(json.dumps(obj, ensure_ascii=False, indent=2), encoding="utf-8")
 
@@ -412,10 +474,168 @@ def write_csv(name, rows, fieldnames):
             w.writerow(r)
 
 
+def md_cell(value):
+    return str(value or "").replace("|", "\\|").replace("\n", "<br>")
+
+
+def natural_key(s):
+    return [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", str(s))]
+
+
+def generate_en_docs(themes, all_cols, all_stages, all_endings, all_event_scenes_en, all_event_choices_en):
+    endir = DOCS / "en"
+    endir.mkdir(parents=True, exist_ok=True)
+    theme_by_id = {t["id"]: t for t in themes}
+    # index event scenes/choices per theme
+    scenes_by_theme = {}
+    choices_by_theme = {}
+    for sc in all_event_scenes_en:
+        scenes_by_theme.setdefault(sc["theme"], []).append(sc)
+    for ch in all_event_choices_en:
+        choices_by_theme.setdefault(ch["theme"], []).append(ch)
+
+    index_lines = [
+        "# English layer — Arknights Integrated Strategies (IS2–IS7)\n",
+        "Official English text extracted from the installed **Arknights EN** game client (`Arknights_Data/PersistentData/Bundles/anon/7f46068f01e3b847be114c9e59e210d5.bin`, TextAsset `roguelike_topic_tabled06993`, hot-update snapshot `26-12-23-17-57-16_8d47b8`). The bundle was decoded with UnityPy + Ark-Unpacker's LZ4AK decompressor and OpenArknightsFBS FlatBuffers schemas.",
+        "No machine translation is used. Entries present only in the Chinese source remain Chinese and are marked **zh-only**.\n",
+        "| Theme | Official English title | Collectibles (EN/total) | Stages (EN/total) | Endings (EN/total) | EN scenes / choices | English doc |",
+        "|---|---|---:|---:|---:|---:|---|",
+    ]
+
+    for t in themes:
+        tid = t["id"]
+        c = t["counts"]
+        cols = [x for x in all_cols if x["theme"] == tid]
+        stages = [x for x in all_stages if x["theme"] == tid]
+        endings = [x for x in all_endings if x["theme"] == tid]
+        scenes = scenes_by_theme.get(tid, [])
+        choices = choices_by_theme.get(tid, [])
+        index_lines.append(
+            f"| {t['abbrev']} | {t['name_en']} | {c['collectibles_en']}/{c['collectibles']} | "
+            f"{c['stages_en']}/{c['stages']} | {c['endings_en']}/{c['endings']} | "
+            f"{c['event_scenes_en']} / {c['event_choices_en']} | [is{tid[2:]}.md](is{tid[2:]}.md) |"
+        )
+
+        lines = [
+            f"# {t['abbrev']} — {t['name_en']} (English layer)\n",
+            f"Chinese title: {t['name_cn']}  ",
+            f"CN release: {t.get('cn_release','') or '—'} (PRTS Wiki)  ",
+            f"Source: official English text from the local Arknights EN game client (`roguelike_topic_table`, snapshot `26-12-23-17-57-16_8d47b8`). No machine translation.\n",
+            f"- Collectibles: **{c['collectibles_en']}/{c['collectibles']}** with official English text",
+            f"- Stages: **{c['stages_en']}/{c['stages']}** with official English text",
+            f"- Endings: **{c['endings_en']}/{c['endings']}** with official English text",
+            f"- Event scenes / choices (official EN graph): **{c['event_scenes_en']} / {c['event_choices_en']}**",
+            "",
+            f"Chinese docs: [`themes/{tid}/docs/`](../../themes/{tid}/docs/) · Gallery: [`docs/gallery.html`](../gallery.html) · Unified overview: [`docs/themes_overview.md`](../themes_overview.md)\n",
+        ]
+
+        # Collectibles
+        lines.append("## Collectibles\n")
+        official = [x for x in cols if x["en_status"] == "official"]
+        zh_only = [x for x in cols if x["en_status"] != "official"]
+        lines.append("| ID | Name | Effect | Description |")
+        lines.append("|---|---|---|---|")
+        for x in official:
+            lines.append(f"| {x['id']} | {md_cell(x['name_en'])} | {md_cell(x['effect_en'])} | {md_cell(x['description_en'])} |")
+        if zh_only:
+            lines.append(f"\n### Chinese-only collectibles ({len(zh_only)}) — no official English text\n")
+            lines.append("| ID | 中文名 (original) | 效果 (original) | 说明 (original) | Status |")
+            lines.append("|---|---|---|---|---|")
+            for x in zh_only:
+                lines.append(f"| {x['id']} | {md_cell(x['name'])} | {md_cell(x['effect'])} | {md_cell(x['description'])} | zh-only |")
+        lines.append("")
+
+        # Stages
+        lines.append("## Stages\n")
+        official = [x for x in stages if x["en_status"] == "official"]
+        zh_only = [x for x in stages if x["en_status"] != "official"]
+        lines.append("| Code | Name | Description | ID | Floor | Category |")
+        lines.append("|---|---|---|---|---|---|")
+        for x in official:
+            lines.append(f"| {md_cell(x['code'])} | {md_cell(x['name_en'])} | {md_cell(x['desc_en'])} | `{x['id']}` | {md_cell(x['floor'])} | {md_cell(x['category'])} |")
+        if zh_only:
+            lines.append(f"\n### Chinese-only stages ({len(zh_only)}) — no official English text\n")
+            lines.append("| ID | 关卡标题 (original) | 描述 (original) | Status |")
+            lines.append("|---|---|---|---|")
+            for x in zh_only:
+                lines.append(f"| `{x['id']}` | {md_cell(x['title'])} | {md_cell(x['desc'])} | zh-only |")
+        lines.append("")
+
+        # Endings
+        lines.append("## Endings\n")
+        official = [x for x in endings if x["en_status"] == "official"]
+        zh_only = [x for x in endings if x["en_status"] != "official"]
+        lines.append("| # | Name | Description | Function |")
+        lines.append("|---|---|---|---|")
+        for x in official:
+            lines.append(f"| {x['id']} | {md_cell(x['name_en'])} | {md_cell(x['description_en'])} | {md_cell(x['function'])} |")
+        if zh_only:
+            lines.append(f"\n### Chinese-only endings ({len(zh_only)}) — no official English text\n")
+            lines.append("| ID | 结局 (original) | 条件 (original) | Status |")
+            lines.append("|---|---|---|---|")
+            for x in zh_only:
+                lines.append(f"| {x['id']} | {md_cell(x['name'])} | {md_cell(x['condition'])} | zh-only |")
+        lines.append("")
+
+        # Events: official graph grouped by scene title
+        lines.append("## Event scenes & choices (official English)\n")
+        lines.append("These are the official English event scenes and choices from the game table, keyed by their game scene/choice IDs. They are not forced onto the Chinese PRTS event keys.\n")
+        groups = OrderedDict()
+        for sc in scenes:
+            title = sc["title"] or "(untitled)"
+            groups.setdefault(title, {"scenes": [], "prefixes": set(), "choices": []})
+            g = groups[title]
+            g["scenes"].append(sc)
+            m = re.match(r"^scene_(.+?)(?:_enter|_\d+)$", sc["scene_id"])
+            if m:
+                g["prefixes"].add(m.group(1))
+        for ch in choices:
+            for title, g in groups.items():
+                if any(ch["choice_id"].startswith(f"choice_{p}_") or ch["choice_id"] == f"choice_{p}" for p in g["prefixes"]):
+                    if ch not in g["choices"]:
+                        g["choices"].append(ch)
+        seen_choice = set()
+        for title, g in groups.items():
+            lines.append(f"### {title}\n")
+            for sc in g["scenes"]:
+                lines.append(f"**Scene `{sc['scene_id']}`**  ")
+                if sc["description"]:
+                    lines.append(sc["description"] + "  ")
+                lines.append("")
+            gchoices = [ch for ch in choices if ch["choice_id"] not in seen_choice and (ch in g["choices"])]
+            if gchoices:
+                lines.append("**Choices:**\n")
+                for ch in sorted(gchoices, key=lambda x: natural_key(x["choice_id"])):
+                    seen_choice.add(ch["choice_id"])
+                    text = f"- **`{ch['choice_id']}` — {ch['title'] or '·'}**"
+                    if ch["description"]:
+                        text += f": {ch['description']}"
+                    if ch["next_scene_id"]:
+                        text += f" → `{ch['next_scene_id']}`"
+                    lines.append(text)
+                lines.append("")
+        # any remaining choices not matched to a group
+        remaining = [ch for ch in choices if ch["choice_id"] not in seen_choice]
+        if remaining:
+            lines.append("### Other choices\n")
+            for ch in sorted(remaining, key=lambda x: natural_key(x["choice_id"])):
+                text = f"- **`{ch['choice_id']}` — {ch['title'] or '·'}**"
+                if ch["description"]:
+                    text += f": {ch['description']}"
+                if ch["next_scene_id"]:
+                    text += f" → `{ch['next_scene_id']}`"
+                lines.append(text)
+            lines.append("")
+        (endir / f"{tid}.md").write_text("\n".join(lines), encoding="utf-8")
+
+    (endir / "README.md").write_text("\n".join(index_lines) + "\n", encoding="utf-8")
+
+
 def main():
     themes = []
     all_events, all_options, all_cols, all_stages, all_stage_enemies = [], [], [], [], []
     all_endings, all_images, all_enemies, theme_data = [], [], [], []
+    all_event_scenes_en, all_event_choices_en = [], []
 
     for tid in THEME_IDS:
         base = THEMES_DIR / tid
@@ -434,10 +654,14 @@ def main():
         collectibles = normalize_collectibles(tid, load_json(base / "data/json/collectibles.json", []), img_lookup)
         stages, stage_enemies, enemies = normalize_stages(tid, load_json(base / "data/json/stages.json", []), img_lookup)
         endings = normalize_endings(tid, load_json(base / "data/json/endings.json", []), img_lookup)
+        en = load_json(base / "data/json/en.json", {}) or {}
+        en_scenes, en_choices = apply_en(meta, collectibles, stages, endings, en)
+        all_event_scenes_en.extend(en_scenes)
+        all_event_choices_en.extend(en_choices)
 
         # theme-specific extra datasets
         for f in sorted((base / "data/json").glob("*.json")):
-            if f.stem in CORE_FILES:
+            if f.stem in CORE_FILES or f.stem == "en":
                 continue
             theme_data.append({"theme": tid, "kind": f.stem, "data": load_json(f, [])})
 
@@ -445,10 +669,15 @@ def main():
             "events": len(events),
             "event_options": sum(len(e["options"]) + len(e["outcome_options"]) for e in events),
             "collectibles": len(collectibles),
+            "collectibles_en": sum(1 for c in collectibles if c["en_status"] == "official"),
             "stages": len(stages),
+            "stages_en": sum(1 for s in stages if s["en_status"] == "official"),
             "stage_enemies": len(stage_enemies),
             "unique_enemies": len(enemies),
             "endings": len(endings),
+            "endings_en": sum(1 for e in endings if e["en_status"] == "official"),
+            "event_scenes_en": len(en_scenes),
+            "event_choices_en": len(en_choices),
             "images": len([m for m in manifest if m.get("path")]),
             "images_ok": len([m for m in manifest if m.get("ok")]),
             "extra_datasets": sorted({d["kind"] for d in theme_data if d["theme"] == tid}),
@@ -478,6 +707,7 @@ def main():
     write_json("endings.json", all_endings)
     write_json("images.json", all_images)
     write_json("enemies.json", all_enemies)
+    write_json("events_en.json", {"scenes": all_event_scenes_en, "choices": all_event_choices_en})
 
     # CSV exports
     write_csv("themes.csv", [{
@@ -486,10 +716,13 @@ def main():
         "global_release": t.get("global_release", ""), "global_release_source": t.get("global_release_source", ""),
         "cn_end": t.get("cn_end", ""), "unlock": t.get("unlock", ""), "prts_url": t.get("prts_url", ""),
         "events": t["counts"]["events"], "collectibles": t["counts"]["collectibles"],
-        "stages": t["counts"]["stages"], "endings": t["counts"]["endings"], "images": t["counts"]["images"],
+        "collectibles_en": t["counts"]["collectibles_en"], "stages": t["counts"]["stages"],
+        "stages_en": t["counts"]["stages_en"], "endings": t["counts"]["endings"],
+        "endings_en": t["counts"]["endings_en"], "images": t["counts"]["images"],
     } for t in themes], ["theme", "abbrev", "name_cn", "name_en", "cn_release", "cn_release_source",
                          "global_release", "global_release_source", "cn_end", "unlock", "prts_url",
-                         "events", "collectibles", "stages", "endings", "images"])
+                         "events", "collectibles", "collectibles_en", "stages", "stages_en",
+                         "endings", "endings_en", "images"])
     write_csv("events.csv", [{
         "theme": e["theme"], "event_key": e["event_key"], "title": e["title"], "type": e["type"],
         "floors": e["floors"], "description": e["description"], "notes": " / ".join(map(str, e["notes"])),
@@ -498,33 +731,43 @@ def main():
     write_csv("event_options.csv", all_options, ["theme", "event_key", "event_title", "idx", "scope", "label",
                                                  "result", "extra", "dest", "mode", "icon", "requirement"])
     write_csv("collectibles.csv", [{
-        "theme": c["theme"], "id": c["id"], "name": c["name"], "rarity": c["rarity"], "price": c["price"],
-        "category": c["category"], "effect": c["effect"], "description": c["description"],
-        "condition": c["condition"], "acquisition": c["acquisition"], "badges": ", ".join(map(str, c["badges"])),
+        "theme": c["theme"], "id": c["id"], "name": c["name"], "name_en": c["name_en"],
+        "rarity": c["rarity"], "price": c["price"], "category": c["category"], "effect": c["effect"],
+        "effect_en": c["effect_en"], "description": c["description"], "description_en": c["description_en"],
+        "condition": c["condition"], "acquisition": c["acquisition"], "acquisition_en": c["acquisition_en"],
+        "badges": ", ".join(map(str, c["badges"])), "en_status": c["en_status"],
         "image_path": c["image_path"], "image_url": c["image_url"],
-    } for c in all_cols], ["theme", "id", "name", "rarity", "price", "category", "effect", "description",
-                            "condition", "acquisition", "badges", "image_path", "image_url"])
+    } for c in all_cols], ["theme", "id", "name", "name_en", "rarity", "price", "category", "effect",
+                            "effect_en", "description", "description_en", "condition", "acquisition",
+                            "acquisition_en", "badges", "en_status", "image_path", "image_url"])
     write_csv("stages.csv", [{
-        "theme": s["theme"], "title": s["title"], "id": s["id"], "name": s["name"], "code": s["code"],
-        "category": s["category"], "floor": s["floor"], "dlc": s["dlc"], "difficulty": s["difficulty"],
-        "deploy_limit": s["deploy_limit"], "initial_cost": s["initial_cost"], "cost_limit": s["cost_limit"],
-        "life_points": s["life_points"], "enemy_count": s["enemy_count"], "map_size": s["map_size"],
-        "min_time": s["min_time"], "desc": s["desc"], "intel": s["intel"],
+        "theme": s["theme"], "title": s["title"], "id": s["id"], "name": s["name"], "name_en": s["name_en"],
+        "code": s["code"], "category": s["category"], "floor": s["floor"], "dlc": s["dlc"],
+        "difficulty": s["difficulty"], "deploy_limit": s["deploy_limit"], "initial_cost": s["initial_cost"],
+        "cost_limit": s["cost_limit"], "life_points": s["life_points"], "enemy_count": s["enemy_count"],
+        "map_size": s["map_size"], "min_time": s["min_time"], "desc": s["desc"], "desc_en": s["desc_en"],
+        "intel": s["intel"], "en_status": s["en_status"],
         "forbidden": "1" if s["extra"].get("missing_source_page") else "",
         "image_path": s["image_path"], "image_url": s["image_url"],
-    } for s in all_stages], ["theme", "title", "id", "name", "code", "category", "floor", "dlc",
+    } for s in all_stages], ["theme", "title", "id", "name", "name_en", "code", "category", "floor", "dlc",
                               "difficulty", "deploy_limit", "initial_cost", "cost_limit", "life_points",
-                              "enemy_count", "map_size", "min_time", "desc", "intel", "forbidden",
-                              "image_path", "image_url"])
+                              "enemy_count", "map_size", "min_time", "desc", "desc_en", "intel",
+                              "en_status", "forbidden", "image_path", "image_url"])
     write_csv("stage_enemies.csv", all_stage_enemies, ["theme", "stage", "enemy", "display_name", "count",
                                                        "min_count", "level"])
     write_csv("endings.csv", [{
         "theme": e["theme"], "id": e["id"], "name": e["name"], "name_en": e["name_en"],
+        "description_en": e["description_en"], "en_status": e["en_status"],
         "function": e["function"], "boss": e["boss"], "condition": e["condition"],
         "key_collectibles": ", ".join(map(str, e["key_collectibles"])), "prts_url": e["prts_url"],
         "image_path": e["image_path"], "image_url": e["image_url"],
-    } for e in all_endings], ["theme", "id", "name", "name_en", "function", "boss", "condition",
-                               "key_collectibles", "prts_url", "image_path", "image_url"])
+    } for e in all_endings], ["theme", "id", "name", "name_en", "description_en", "en_status", "function",
+                               "boss", "condition", "key_collectibles", "prts_url", "image_path", "image_url"])
+    write_csv("event_scenes_en.csv", all_event_scenes_en, ["theme", "scene_id", "title", "description",
+                                                           "background", "sub_type_id"])
+    write_csv("event_choices_en.csv", all_event_choices_en, ["theme", "choice_id", "title", "description",
+                                                               "next_scene_id", "sort_id", "type",
+                                                               "locked_cover_desc", "is_hidden_choice"])
     write_csv("images.csv", all_images, ["theme", "type", "id", "name", "path", "source_url", "ok", "message"])
 
     # ------------------------------------------------------------------
@@ -552,15 +795,17 @@ CREATE TABLE event_options (
   scope TEXT, label TEXT, result TEXT, extra TEXT, dest TEXT, mode TEXT, icon TEXT, requirement TEXT
 );
 CREATE TABLE collectibles (
-  id INTEGER PRIMARY KEY AUTOINCREMENT, theme TEXT, collectible_id TEXT, name TEXT, rarity TEXT,
-  price TEXT, category TEXT, effect TEXT, description TEXT, condition TEXT, acquisition TEXT,
-  badges_json TEXT, image_path TEXT, image_url TEXT, extra_json TEXT
+  id INTEGER PRIMARY KEY AUTOINCREMENT, theme TEXT, collectible_id TEXT, name TEXT, name_en TEXT,
+  rarity TEXT, price TEXT, category TEXT, effect TEXT, effect_en TEXT, description TEXT,
+  description_en TEXT, condition TEXT, acquisition TEXT, acquisition_en TEXT, badges_json TEXT,
+  en_status TEXT, image_path TEXT, image_url TEXT, extra_json TEXT
 );
 CREATE TABLE stages (
-  id INTEGER PRIMARY KEY AUTOINCREMENT, theme TEXT, title TEXT, stage_id TEXT, name TEXT, code TEXT,
-  category TEXT, floor TEXT, dlc TEXT, difficulty TEXT, deploy_limit TEXT, initial_cost TEXT,
+  id INTEGER PRIMARY KEY AUTOINCREMENT, theme TEXT, title TEXT, stage_id TEXT, name TEXT, name_en TEXT,
+  code TEXT, category TEXT, floor TEXT, dlc TEXT, difficulty TEXT, deploy_limit TEXT, initial_cost TEXT,
   cost_limit TEXT, life_points TEXT, enemy_count TEXT, map_size TEXT, min_time TEXT, desc TEXT,
-  intel TEXT, devices_json TEXT, emergency_json TEXT, image_path TEXT, image_url TEXT, extra_json TEXT
+  desc_en TEXT, intel TEXT, devices_json TEXT, emergency_json TEXT, image_path TEXT, image_url TEXT,
+  en_status TEXT, extra_json TEXT
 );
 CREATE TABLE stage_enemies (
   id INTEGER PRIMARY KEY AUTOINCREMENT, theme TEXT, stage TEXT, enemy TEXT, display_name TEXT,
@@ -568,8 +813,17 @@ CREATE TABLE stage_enemies (
 );
 CREATE TABLE endings (
   id INTEGER PRIMARY KEY AUTOINCREMENT, theme TEXT, ending_id TEXT, name TEXT, name_en TEXT,
-  function TEXT, boss TEXT, condition TEXT, unlock_steps_json TEXT, terminal_text TEXT,
-  key_collectibles_json TEXT, prts_url TEXT, image_path TEXT, image_url TEXT, extra_json TEXT
+  description_en TEXT, en_status TEXT, function TEXT, boss TEXT, condition TEXT,
+  unlock_steps_json TEXT, terminal_text TEXT, key_collectibles_json TEXT, prts_url TEXT,
+  image_path TEXT, image_url TEXT, extra_json TEXT
+);
+CREATE TABLE event_scenes_en (
+  id INTEGER PRIMARY KEY AUTOINCREMENT, theme TEXT, scene_id TEXT, title TEXT, description TEXT,
+  background TEXT, sub_type_id INTEGER
+);
+CREATE TABLE event_choices_en (
+  id INTEGER PRIMARY KEY AUTOINCREMENT, theme TEXT, choice_id TEXT, title TEXT, description TEXT,
+  next_scene_id TEXT, sort_id INTEGER, type INTEGER, locked_cover_desc TEXT, is_hidden_choice INTEGER
 );
 CREATE TABLE images (
   id INTEGER PRIMARY KEY AUTOINCREMENT, theme TEXT, entity_type TEXT, entity_id TEXT, name TEXT,
@@ -587,6 +841,8 @@ CREATE INDEX idx_stage_enemies_theme ON stage_enemies(theme);
 CREATE INDEX idx_endings_theme ON endings(theme);
 CREATE INDEX idx_images_theme_type ON images(theme, entity_type);
 CREATE INDEX idx_theme_data_theme ON theme_data(theme, kind);
+CREATE INDEX idx_event_scenes_en_theme ON event_scenes_en(theme);
+CREATE INDEX idx_event_choices_en_theme ON event_choices_en(theme);
 """)
     for t in themes:
         cur.execute("INSERT INTO themes VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
@@ -612,21 +868,24 @@ CREATE INDEX idx_theme_data_theme ON theme_data(theme, kind);
                 o["dest"], o["mode"], o["icon"], o["requirement"],
             ))
     for c in all_cols:
-        cur.execute("""INSERT INTO collectibles (theme,collectible_id,name,rarity,price,category,effect,description,
-                       condition,acquisition,badges_json,image_path,image_url,extra_json) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)""", (
-            c["theme"], c["id"], c["name"], c["rarity"], c["price"], c["category"], c["effect"],
-            c["description"], c["condition"], c["acquisition"], json.dumps(c["badges"], ensure_ascii=False),
+        cur.execute("""INSERT INTO collectibles (theme,collectible_id,name,name_en,rarity,price,category,effect,
+                       effect_en,description,description_en,condition,acquisition,acquisition_en,badges_json,
+                       en_status,image_path,image_url,extra_json) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""", (
+            c["theme"], c["id"], c["name"], c["name_en"], c["rarity"], c["price"], c["category"], c["effect"],
+            c["effect_en"], c["description"], c["description_en"], c["condition"], c["acquisition"],
+            c["acquisition_en"], json.dumps(c["badges"], ensure_ascii=False), c["en_status"],
             c["image_path"], c["image_url"], json.dumps(c["extra"], ensure_ascii=False),
         ))
     for s in all_stages:
-        cur.execute("""INSERT INTO stages (theme,title,stage_id,name,code,category,floor,dlc,difficulty,deploy_limit,
-                       initial_cost,cost_limit,life_points,enemy_count,map_size,min_time,desc,intel,devices_json,
-                       emergency_json,image_path,image_url,extra_json) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""", (
-            s["theme"], s["title"], s["id"], s["name"], s["code"], s["category"], s["floor"], s["dlc"],
-            s["difficulty"], s["deploy_limit"], s["initial_cost"], s["cost_limit"], s["life_points"],
-            s["enemy_count"], s["map_size"], s["min_time"], s["desc"], s["intel"],
+        cur.execute("""INSERT INTO stages (theme,title,stage_id,name,name_en,code,category,floor,dlc,difficulty,
+                       deploy_limit,initial_cost,cost_limit,life_points,enemy_count,map_size,min_time,desc,desc_en,
+                       intel,devices_json,emergency_json,image_path,image_url,en_status,extra_json)
+                       VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""", (
+            s["theme"], s["title"], s["id"], s["name"], s["name_en"], s["code"], s["category"], s["floor"],
+            s["dlc"], s["difficulty"], s["deploy_limit"], s["initial_cost"], s["cost_limit"], s["life_points"],
+            s["enemy_count"], s["map_size"], s["min_time"], s["desc"], s["desc_en"], s["intel"],
             json.dumps(s["devices"], ensure_ascii=False), json.dumps(s["emergency"], ensure_ascii=False),
-            s["image_path"], s["image_url"], json.dumps(s["extra"], ensure_ascii=False),
+            s["image_path"], s["image_url"], s["en_status"], json.dumps(s["extra"], ensure_ascii=False),
         ))
     for e in all_stage_enemies:
         cur.execute("""INSERT INTO stage_enemies (theme,stage,enemy,display_name,count,min_count,level,extra_json)
@@ -635,13 +894,24 @@ CREATE INDEX idx_theme_data_theme ON theme_data(theme, kind);
             e["level"], json.dumps(e["extra"], ensure_ascii=False),
         ))
     for e in all_endings:
-        cur.execute("""INSERT INTO endings (theme,ending_id,name,name_en,function,boss,condition,unlock_steps_json,
-                       terminal_text,key_collectibles_json,prts_url,image_path,image_url,extra_json)
-                       VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)""", (
-            e["theme"], str_or_empty(e["id"]), e["name"], e["name_en"], e["function"], e["boss"],
-            e["condition"], json.dumps(e["unlock_steps"], ensure_ascii=False), e["terminal_text"],
-            json.dumps(e["key_collectibles"], ensure_ascii=False), e["prts_url"], e["image_path"],
-            e["image_url"], json.dumps(e["extra"], ensure_ascii=False),
+        cur.execute("""INSERT INTO endings (theme,ending_id,name,name_en,description_en,en_status,function,boss,
+                       condition,unlock_steps_json,terminal_text,key_collectibles_json,prts_url,image_path,
+                       image_url,extra_json) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""", (
+            e["theme"], str_or_empty(e["id"]), e["name"], e["name_en"], e["description_en"], e["en_status"],
+            e["function"], e["boss"], e["condition"], json.dumps(e["unlock_steps"], ensure_ascii=False),
+            e["terminal_text"], json.dumps(e["key_collectibles"], ensure_ascii=False), e["prts_url"],
+            e["image_path"], e["image_url"], json.dumps(e["extra"], ensure_ascii=False),
+        ))
+    for sc in all_event_scenes_en:
+        cur.execute("""INSERT INTO event_scenes_en (theme,scene_id,title,description,background,sub_type_id)
+                       VALUES (?,?,?,?,?,?)""", (
+            sc["theme"], sc["scene_id"], sc["title"], sc["description"], sc["background"], sc["sub_type_id"],
+        ))
+    for ch in all_event_choices_en:
+        cur.execute("""INSERT INTO event_choices_en (theme,choice_id,title,description,next_scene_id,sort_id,type,
+                       locked_cover_desc,is_hidden_choice) VALUES (?,?,?,?,?,?,?,?,?)""", (
+            ch["theme"], ch["choice_id"], ch["title"], ch["description"], ch["next_scene_id"],
+            ch["sort_id"], ch["type"], ch["locked_cover_desc"], ch["is_hidden_choice"],
         ))
     for m in all_images:
         cur.execute("""INSERT INTO images (theme,entity_type,entity_id,name,path,source_url,ok,message)
@@ -667,28 +937,35 @@ CREATE INDEX idx_theme_data_theme ON theme_data(theme, kind);
             continue
         represented.add((c["theme"], "collectible", c["id"]))
         represented_paths.add(c["image_path"])
+        en = c["en_status"] == "official"
         cards.append({
             "type": "collectible", "type_label": "Collectible", "theme": c["theme"],
-            "name": c["name"], "id": f"IS{c['theme'][2:]} · {c['id']}", "img": "../" + c["image_path"],
-            "meta": f"{theme_by_id[c['theme']]['name_cn']} · Rarity {c['rarity']} · {c['category'] or '—'}",
-            "body": c["effect"],
-            "extra": " / ".join(x for x in [c["acquisition"], ("条件: " + c["condition"]) if c["condition"] else ""] if x),
-            "note": c["description"],
-            "search": " ".join([theme_by_id[c["theme"]]["name_cn"], c["name"], c["effect"], c["description"], c["acquisition"], c["category"], c["id"]]),
+            "name": c["name_en"] or c["name"], "id": f"IS{c['theme'][2:]} · {c['id']} · {c['en_status']}", "img": "../" + c["image_path"],
+            "meta": f"{theme_by_id[c['theme']]['name_en'] or theme_by_id[c['theme']]['name_cn']} · {c['name'] if en else (c['category'] or '—')} · Rarity {c['rarity']}" + ("" if en else " · zh-only"),
+            "body": c["effect_en"] if en else c["effect"],
+            "extra": " / ".join(x for x in [
+                (c["acquisition_en"] if en else c["acquisition"]),
+                ("Condition: " + c["condition"]) if c["condition"] and not en else "",
+                ("条件: " + c["condition"]) if c["condition"] and en else "",
+            ] if x),
+            "note": c["description_en"] if en else c["description"],
+            "search": " ".join([theme_by_id[c['theme']]["name_cn"], theme_by_id[c['theme']]["name_en"], c["name"], c["name_en"], c["effect"], c["effect_en"], c["description"], c["description_en"], c["acquisition"], c["acquisition_en"], c["category"], c["id"], c["en_status"]]),
         })
     for s in all_stages:
         if not s["image_path"]:
             continue
         represented.add((s["theme"], "stage", s["id"]))
         represented_paths.add(s["image_path"])
+        en = s["en_status"] == "official"
+        disp_title = f"{s['code']} {s['name_en']}".strip() if en and s["name_en"] else s["title"]
         cards.append({
             "type": "stage", "type_label": "Stage", "theme": s["theme"],
-            "name": s["title"], "id": f"IS{s['theme'][2:]} · {s['id']}", "img": "../" + s["image_path"],
-            "meta": f"{theme_by_id[s['theme']]['name_cn']} · Floor {s['floor'] or '—'} · {s['category']} · enemies {s['enemy_count']} · deploy {s['deploy_limit']}",
-            "body": s["desc"],
+            "name": disp_title, "id": f"IS{s['theme'][2:]} · {s['name_en'] or s['id']} · {s['en_status']}", "img": "../" + s["image_path"],
+            "meta": f"{theme_by_id[s['theme']]['name_en'] or theme_by_id[s['theme']]['name_cn']} · {s['title'] if en else s['category']} · Floor {s['floor'] or '—'} · enemies {s['enemy_count']} · deploy {s['deploy_limit']}" + ("" if en else " · zh-only"),
+            "body": s["desc_en"] if en else s["desc"],
             "extra": f"{s['map_size']} · min time {s['min_time']}",
             "note": "",
-            "search": " ".join([theme_by_id[s["theme"]]["name_cn"], s["title"], s["id"], s["category"], s["floor"], s["desc"]]),
+            "search": " ".join([theme_by_id[s["theme"]]["name_cn"], theme_by_id[s["theme"]]["name_en"], s["title"], s["name"], s["name_en"], s["desc"], s["desc_en"], s["id"], s["category"], s["floor"], s["en_status"]]),
         })
     for e in all_endings:
         if not e["image_path"]:
@@ -696,12 +973,14 @@ CREATE INDEX idx_theme_data_theme ON theme_data(theme, kind);
         represented.add((e["theme"], "ending", str(e["id"])))
         represented_paths.add(e["image_path"])
         steps_html = "<br>".join(f"{i}. {html.escape(st)}" for i, st in enumerate(e["unlock_steps"], 1))
+        en = e["en_status"] == "official"
         cards.append({
             "type": "ending", "type_label": "Ending", "theme": e["theme"],
-            "name": f"Ending {e['id']}: {e['name']}", "id": f"IS{e['theme'][2:]} · {e['function']}", "img": "../" + e["image_path"],
-            "meta": f"{theme_by_id[e['theme']]['name_cn']} · {e['name_en'] or e['function']} · Boss: {e['boss']}",
-            "body": e["condition"], "extra": steps_html, "note": e["terminal_text"],
-            "search": " ".join([theme_by_id[e["theme"]]["name_cn"], str(e["name"]), e["name_en"], e["function"], e["boss"], e["condition"]]),
+            "name": f"Ending {e['id']}: {e['name_en'] or e['name']}",
+            "id": f"IS{e['theme'][2:]} · {e['function']} · {e['en_status']}", "img": "../" + e["image_path"],
+            "meta": f"{theme_by_id[e['theme']]['name_en'] or theme_by_id[e['theme']]['name_cn']} · {e['name']} · Boss: {e['boss']}" + ("" if en else " · zh-only"),
+            "body": e["description_en"] if en else e["terminal_text"], "extra": steps_html, "note": e["terminal_text"] if en else e["condition"],
+            "search": " ".join([theme_by_id[e["theme"]]["name_cn"], theme_by_id[e["theme"]]["name_en"], str(e["name"]), e["name_en"], e["description_en"], e["function"], e["boss"], e["condition"], e["en_status"]]),
         })
     for m in all_images:
         if not m["path"] or not m["ok"]:
@@ -820,12 +1099,12 @@ apply();
         "# Integrated Strategies Arknights DB — themes overview\n",
         "Fan-made offline reference for Arknights Integrated Strategies **IS2–IS7**. "
         "Arknights assets and text belong to Hypergryph / Yostar.\n",
-        "| Theme | Name (CN / EN) | CN release (PRTS Wiki) | Events | Collectibles | Stages | Endings | Images |",
+        "| Theme | Name (CN / EN) | CN release (PRTS Wiki) | Events | Collectibles (EN) | Stages (EN) | Endings (EN) | Images |",
         "|---|---|---:|---:|---:|---:|---:|---:|",
     ]
     for t in themes:
         c = t["counts"]
-        lines.append(f"| {t['abbrev']} | {t['name_cn']} / {t['name_en']} | {t.get('cn_release','') or '—'} | {c['events']} | {c['collectibles']} | {c['stages']} | {c['endings']} | {c['images']} |")
+        lines.append(f"| {t['abbrev']} | {t['name_cn']} / {t['name_en']} | {t.get('cn_release','') or '—'} | {c['events']} | {c['collectibles']} ({c['collectibles_en']}) | {c['stages']} ({c['stages_en']}) | {c['endings']} ({c['endings_en']}) | {c['images']} |")
     lines += [
         "",
         "Release dates: CN dates are from PRTS Wiki. IS7 global release is from Gamermir. "
@@ -838,6 +1117,14 @@ apply();
         "- IS6 has 106 coins (`通宝`) and 12 presences (`岁时`) as extra datasets.",
         "- IS7 also includes 44 parts (`零件`: 16 加工品, 19 自然物, 9 概念体) in `themes/is7/data/json/parts.json`.",
         "- Event option totals include both initial options and options inside outcome scenes (the `scope` column distinguishes them).",
+        "",
+        "## English layer",
+        "",
+        "Official English text from the installed **Arknights EN** game client (`roguelike_topic_table`, snapshot `26-12-23-17-57-16_8d47b8`) is stored in `themes/isN/data/json/en.json` and merged into the unified database/JSON/CSV as `name_en`, `effect_en`, `description_en`, `acquisition_en`, `desc_en`, `en_status` plus the `event_scenes_en` / `event_choices_en` tables. No machine translation is used. Entries missing from the EN client keep their original Chinese text, have blank English fields, and are marked `zh-only`.",
+        "",
+        "- English overview and coverage: `docs/en/README.md`",
+        "- Per-theme English docs: `docs/en/is2.md` … `docs/en/is7.md`",
+        "- Gallery supports English search/display and shows `zh-only` status where official English text is missing.",
         "",
         "## Per-theme folders",
         "",
@@ -861,6 +1148,8 @@ apply();
         "",
     ]
     (DOCS / "themes_overview.md").write_text("\n".join(lines), encoding="utf-8")
+
+    generate_en_docs(themes, all_cols, all_stages, all_endings, all_event_scenes_en, all_event_choices_en)
 
     print("Built unified database:", db_path)
     for t in themes:
