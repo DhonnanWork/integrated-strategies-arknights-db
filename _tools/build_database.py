@@ -193,7 +193,7 @@ meta = {
     "theme_en": "The Black Flow of the Drowning Seekers",
     "abbrev": "IS7 / IS#7",
     "cn_release": "2026-07-17",
-    "global_release": "2026-12-23 (per Gamermir; verify in-game)",
+    "global_release": "2026-12-23 (community sources)",
     "cn_end": "2027-03-10 16:00:00",
     "unlock": "通关主题曲 3-8",
     "developer_sources": ["PRTS Wiki (中文, primary)", "Arknights Terra Wiki", "Bilibili Wiki 调查记录", "moegirl", "yituliu endings guide"],
