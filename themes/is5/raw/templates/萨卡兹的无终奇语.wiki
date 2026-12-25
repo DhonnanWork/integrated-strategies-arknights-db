@@ -1,0 +1,3158 @@
+{{活动信息
+|类型=集成战略
+|隐藏=是
+|直链官网=
+|名称=集成战略「萨卡兹的无终奇语」
+|名称缩短=萨卡兹的无终奇语
+|副标题=SARKAZ'S FURNACE SIDE FABLES
+|活动开始时间=2024-07-16 16:00:00
+|活动结束时间=2025-03-07 16:00:00
+|兑换结束时间=2025-03-07 16:00:00
+|标题图文件名=主题图 萨卡兹的无终奇语.png
+|官网链接=
+}}
+{{#vardefine:prts-info|<span style="color: #090809; background: #FFB425; padding: 4px 8px; width: fit-content; border-radius: 2px; box-shadow: 0 2px 6px 0px black;">{{fa|info-circle}} 在PRTS中查看</span>}}{{#vardefine:prts-info-red|<span style="color: white; background: #ff2525; padding: 4px 8px; width: fit-content; border-radius: 2px; box-shadow: 0 2px 6px 0px black;">{{fa|times}} 暂无信息</span>}}
+<center>{{集成战略导航}}</center><div style="text-align: center; white-space: pre;">
+[[File:主题图 萨卡兹的无终奇语.png|800px|link=]]
+</div>
+{{Cquote|<poem>死魂灵的声音将你引离现实。
+一场仪式，一场沟通。
+超脱大地的畅想即将开始。</poem>}}
+<center>[https://www.bilibili.com/video/BV1hS421R74X 主题宣传PV]<br>[https://ak.hypergryph.com/is/furnacesidefables 官方主题专题页] {{popup|内容=在官方主题专题页'''缔铃记事'''或'''探明去路'''处登录账号以解锁和使用此两项功能：
+* '''旧乡晶尘：'''查询本主题的数据统计，包括全服“概览”和“个人”数据
+* '''笞心钥索：'''游玩本主题的特别小游戏《笞心钥索》
+此外无需登录即可体验：
+* '''空思白念：'''查看本主题相关的影像信息
+* '''仇人腥血：'''查阅本主题的部分敌方单位信息
+* '''无名图腾：'''查阅本主题的收藏品信息
+* '''箱底祭器：'''查阅本主题的区域信息
+}}</center>
+{{Cbox2|lv=1|mdi=true|icon=checkbox-marked|iconcolor=#c39864|bgleft=#375364|bg=#89140c|title={{color|white|本主题已完结。}}|text={{color|white|已完结的主题依旧能够游玩，您可以在此查阅本主题的相关资料，但一部分内容已下线。}}}}
+{{Cbox2|mdi=true|icon=lock-open-variant|title=解锁条件：通关[[3-8|主线关卡3-8]]}}
+
+==本主题下的独特机制与机制调整==
+{{#widget:AKCollapse}}{{#widget:style|style=.AKCollapse.is5 .AKCollapse-title {background:linear-gradient(90deg, #375364,#6f4512, #75292d, #5f2c29);}
+
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+/* 折叠按钮白字：white-ct 的定义只写在 巫仪档案库 等子页面里，本页的表格用了这个类却没加载到，
+   深色表头上是皮肤链接色（浅色 1.3:1） */
+.white-ct .mw-collapsible-text {
+  color: #fff !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#c38d37;" i] {
+  background: #764f02 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#a37903;" i] {
+  background: #705305 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output tr[style^="background:#ffc8c5;" i],
+html.skin-theme-clientpref-night .mw-parser-output tr[style*="background: rgb(255, 200, 197)"] {
+  background: #4e2a29 !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style^="background: red;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: red"] {
+  background: #93342a !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style^="background: #FFCDD2;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(255, 205, 210)"] {
+  background: #49292d !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output table[style*="background:white;" i] {
+  background: #1a1b1c !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style$="background:#c36262" i],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#c36262;" i] {
+  background: #893c3d !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style$="background:#e9aa19" i],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#e9aa19;" i] {
+  background: #5a3f00 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style$="background:#a3a74d" i],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#a3a74d;" i] {
+  background: #4f5103 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#e1a9aa;" i] {
+  background: #5d3638 !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style*="background: linear-gradient(90deg, transparent, #00ffc4 50%);" i] {
+  background: linear-gradient(90deg, transparent, #033f2e 50%) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#bdbdbd;" i] {
+  background: #414141 !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style$="background:#bdbdbd" i],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#bdbdbd;" i] {
+  background: #414141 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#e9d102;" i] {
+  background: #423a02 !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:linear-gradient(90deg,#f9e002,#f9a700);" i] {
+  background: linear-gradient(90deg,#3a3400,#5c3b02) !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: linear-gradient(90deg,#b2f7ff,#bfb0f9);" i] {
+  background: linear-gradient(90deg,#003439,#44376c) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: #747577;" i] {
+  background: #57585a !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: radial-gradient(#f7ed67de, transparent 60%);" i] {
+  background: radial-gradient(#332f01de, transparent 60%) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: radial-gradient(#ffed0078, transparent 60%);" i] {
+  background: radial-gradient(#332f0178, transparent 60%) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: radial-gradient(#f7ed67a8, transparent 60%);" i] {
+  background: radial-gradient(#332f01a8, transparent 60%) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background:#8fa9c1;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(143, 169, 193)"],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#8fa9c1;" i] {
+  background: #3a4d5f !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output tr[style^="background:#ffdfdf;" i],
+html.skin-theme-clientpref-night .mw-parser-output tr[style*="background: rgb(255, 223, 223)"] {
+  background: #3c2828 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background:#ad7d57;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(173, 125, 87)"],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#ad7d57;" i] {
+  background: #744e30 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background:#de914b;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(222, 145, 75)"],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#de914b;" i] {
+  background: #6f3d01 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style^="background: white;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: white"],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: #fff;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(255, 255, 255)"] {
+  background: #1a1b1c !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:linear-gradient(90deg,#fff,#cbcbcb,#fff);" i] {
+  background: linear-gradient(90deg,#1a1b1c,#3b3b3b,#1a1b1c) !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: #ba8f27;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(186, 143, 39)"] {
+  background: #705300 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: #fbfbfb;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(251, 251, 251)"] {
+  background: #232425 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#f2c90b;" i] {
+  background: #473a02 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background:#19a99d;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(25, 169, 157)"],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#19a99d;" i] {
+  background: #05665e !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background:#e251ad;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(226, 81, 173)"],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#e251ad;" i] {
+  background: #883468 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background:#da3780;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(218, 55, 128)"],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#da3780;" i] {
+  background: #8e3257 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style*=";color:#be6d61;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color:#be6d61;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*="; color:#be6d61;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output sup[style="color:#be6d61" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output sup[style="color:#be6d61;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#be6d61;" i] {
+  color: #ca8479 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #bb2f22;" i]:not([style*="background" i]) {
+  color: #ec7362 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*=";color: black;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style*=" color: black;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style*="; color: black;" i]:not([style*="background" i]) {
+  color: var(--prts-page-text) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style*=";color:red;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color:red;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*="; color:red;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output tr[style^="color:red;" i]:not([style*="background" i]) {
+  color: var(--prts-alert-text) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style*=";color:#c36262;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color:#c36262;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*="; color:#c36262;" i]:not([style*="background" i]) {
+  color: #d27d7c !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color:brown;" i]:not([style*="background" i]) {
+  color: #e3776f !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color:#ef6263;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#ef6263;" i] {
+  color: #eb7371 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*=";color: #384950;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*=" color: #384950;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="; color: #384950;" i]:not([style*="background" i]) {
+  color: #8999a0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style*=";color:#731e19;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color:#731e19;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*="; color:#731e19;" i]:not([style*="background" i]) {
+  color: #d18076 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style$=";color:#f3586c" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style$=" color:#f3586c" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style$="; color:#f3586c" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style*=";color:#f3586c;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style*=" color:#f3586c;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style*="; color:#f3586c;" i]:not([style*="background" i]) {
+  color: #ee6c79 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#b91514;" i] {
+  color: #ee6f61 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#a37903;" i] {
+  color: #b49043 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#006d82;" i] {
+  color: #5a9fb1 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#a72c20;" i] {
+  color: #e27666 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#6e2b27;" i] {
+  color: #c7867f !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#938fae;" i] {
+  color: #9693ad !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#9a41e5;" i] {
+  color: #b17de9 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#85342d;" i] {
+  color: #cf8379 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#6148a3;" i] {
+  color: #9d8bdd !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#b7301e;" i] {
+  color: #e77360 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#1d7767;" i] {
+  color: #5fa293 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#0c493d;" i] {
+  color: #719f92 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:grey;" i] {
+  color: #959595 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#383637;" i],
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#3e3e3e;" i] {
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#E66B7B;" i] {
+  color: #df7782 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#a53900;" i] {
+  color: #dc7c58 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#9a290e;" i] {
+  color: #df7a63 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#85171a;" i] {
+  color: #da7971 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#575554;" i] {
+  color: #979594 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #008bff;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #008bff;" i]:not([style*="background" i]) {
+  color: #4397f4 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #002a4e;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #002a4e;" i]:not([style*="background" i]) {
+  color: #7699be !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #281c58;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #281c58;" i]:not([style*="background" i]) {
+  color: #9490cc !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #B52711;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #B52711;" i]:not([style*="background" i]) {
+  color: #ed745e !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #72a;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #72a;" i]:not([style*="background" i]) {
+  color: #b67ce5 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #2f6f4e;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #2f6f4e;" i]:not([style*="background" i]) {
+  color: #6ba082 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #8a6f00;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #8a6f00;" i]:not([style*="background" i]) {
+  color: #ab944c !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#7d0022;" i] {
+  color: #dd777d !important;
+}
+html.skin-theme-clientpref-night .end_text.lose {
+  background: #3b2728;
+}
+html.skin-theme-clientpref-night .end_text.end1 {
+  background: #342816;
+}
+html.skin-theme-clientpref-night .end_text.end2 {
+  background: #422929;
+}
+html.skin-theme-clientpref-night .end_text.end3 {
+  background: #3b2c02;
+}
+html.skin-theme-clientpref-night .end_text.end4 {
+  background: #3b3c03;
+}
+html.skin-theme-clientpref-night .end_text.end5 {
+  background: #263143;
+}
+html.skin-theme-clientpref-night .end_text.end_death {
+  background: #61292e;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#c38d37;" i] {
+    background: #764f02 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#a37903;" i] {
+    background: #705305 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output tr[style^="background:#ffc8c5;" i],
+  html.skin-theme-clientpref-os .mw-parser-output tr[style*="background: rgb(255, 200, 197)"] {
+    background: #4e2a29 !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style^="background: red;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: red"] {
+    background: #93342a !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style^="background: #FFCDD2;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(255, 205, 210)"] {
+    background: #49292d !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output table[style*="background:white;" i] {
+    background: #1a1b1c !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style$="background:#c36262" i],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#c36262;" i] {
+    background: #893c3d !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style$="background:#e9aa19" i],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#e9aa19;" i] {
+    background: #5a3f00 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style$="background:#a3a74d" i],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#a3a74d;" i] {
+    background: #4f5103 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#e1a9aa;" i] {
+    background: #5d3638 !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style*="background: linear-gradient(90deg, transparent, #00ffc4 50%);" i] {
+    background: linear-gradient(90deg, transparent, #033f2e 50%) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#bdbdbd;" i] {
+    background: #414141 !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style$="background:#bdbdbd" i],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#bdbdbd;" i] {
+    background: #414141 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#e9d102;" i] {
+    background: #423a02 !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:linear-gradient(90deg,#f9e002,#f9a700);" i] {
+    background: linear-gradient(90deg,#3a3400,#5c3b02) !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: linear-gradient(90deg,#b2f7ff,#bfb0f9);" i] {
+    background: linear-gradient(90deg,#003439,#44376c) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: #747577;" i] {
+    background: #57585a !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: radial-gradient(#f7ed67de, transparent 60%);" i] {
+    background: radial-gradient(#332f01de, transparent 60%) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: radial-gradient(#ffed0078, transparent 60%);" i] {
+    background: radial-gradient(#332f0178, transparent 60%) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: radial-gradient(#f7ed67a8, transparent 60%);" i] {
+    background: radial-gradient(#332f01a8, transparent 60%) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background:#8fa9c1;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(143, 169, 193)"],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#8fa9c1;" i] {
+    background: #3a4d5f !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output tr[style^="background:#ffdfdf;" i],
+  html.skin-theme-clientpref-os .mw-parser-output tr[style*="background: rgb(255, 223, 223)"] {
+    background: #3c2828 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background:#ad7d57;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(173, 125, 87)"],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#ad7d57;" i] {
+    background: #744e30 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background:#de914b;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(222, 145, 75)"],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#de914b;" i] {
+    background: #6f3d01 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style^="background: white;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: white"],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: #fff;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(255, 255, 255)"] {
+    background: #1a1b1c !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:linear-gradient(90deg,#fff,#cbcbcb,#fff);" i] {
+    background: linear-gradient(90deg,#1a1b1c,#3b3b3b,#1a1b1c) !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: #ba8f27;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(186, 143, 39)"] {
+    background: #705300 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: #fbfbfb;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(251, 251, 251)"] {
+    background: #232425 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#f2c90b;" i] {
+    background: #473a02 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background:#19a99d;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(25, 169, 157)"],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#19a99d;" i] {
+    background: #05665e !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background:#e251ad;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(226, 81, 173)"],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#e251ad;" i] {
+    background: #883468 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background:#da3780;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(218, 55, 128)"],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#da3780;" i] {
+    background: #8e3257 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=";color:#be6d61;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color:#be6d61;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*="; color:#be6d61;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output sup[style="color:#be6d61" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output sup[style="color:#be6d61;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#be6d61;" i] {
+    color: #ca8479 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #bb2f22;" i]:not([style*="background" i]) {
+    color: #ec7362 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*=";color: black;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style*=" color: black;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="; color: black;" i]:not([style*="background" i]) {
+    color: var(--prts-page-text) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=";color:red;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color:red;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*="; color:red;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output tr[style^="color:red;" i]:not([style*="background" i]) {
+    color: var(--prts-alert-text) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=";color:#c36262;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color:#c36262;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*="; color:#c36262;" i]:not([style*="background" i]) {
+    color: #d27d7c !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color:brown;" i]:not([style*="background" i]) {
+    color: #e3776f !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color:#ef6263;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#ef6263;" i] {
+    color: #eb7371 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*=";color: #384950;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*=" color: #384950;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="; color: #384950;" i]:not([style*="background" i]) {
+    color: #8999a0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=";color:#731e19;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color:#731e19;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*="; color:#731e19;" i]:not([style*="background" i]) {
+    color: #d18076 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style$=";color:#f3586c" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style$=" color:#f3586c" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style$="; color:#f3586c" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style*=";color:#f3586c;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style*=" color:#f3586c;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="; color:#f3586c;" i]:not([style*="background" i]) {
+    color: #ee6c79 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#b91514;" i] {
+    color: #ee6f61 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#a37903;" i] {
+    color: #b49043 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#006d82;" i] {
+    color: #5a9fb1 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#a72c20;" i] {
+    color: #e27666 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#6e2b27;" i] {
+    color: #c7867f !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#938fae;" i] {
+    color: #9693ad !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#9a41e5;" i] {
+    color: #b17de9 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#85342d;" i] {
+    color: #cf8379 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#6148a3;" i] {
+    color: #9d8bdd !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#b7301e;" i] {
+    color: #e77360 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#1d7767;" i] {
+    color: #5fa293 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#0c493d;" i] {
+    color: #719f92 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:grey;" i] {
+    color: #959595 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#383637;" i],
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#3e3e3e;" i] {
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#E66B7B;" i] {
+    color: #df7782 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#a53900;" i] {
+    color: #dc7c58 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#9a290e;" i] {
+    color: #df7a63 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#85171a;" i] {
+    color: #da7971 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#575554;" i] {
+    color: #979594 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #008bff;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #008bff;" i]:not([style*="background" i]) {
+    color: #4397f4 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #002a4e;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #002a4e;" i]:not([style*="background" i]) {
+    color: #7699be !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #281c58;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #281c58;" i]:not([style*="background" i]) {
+    color: #9490cc !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #B52711;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #B52711;" i]:not([style*="background" i]) {
+    color: #ed745e !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #72a;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #72a;" i]:not([style*="background" i]) {
+    color: #b67ce5 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #2f6f4e;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #2f6f4e;" i]:not([style*="background" i]) {
+    color: #6ba082 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #8a6f00;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #8a6f00;" i]:not([style*="background" i]) {
+    color: #ab944c !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#7d0022;" i] {
+    color: #dd777d !important;
+  }
+
+  html.skin-theme-clientpref-os .end_text.lose {
+    background: #3b2728;
+  }
+
+  html.skin-theme-clientpref-os .end_text.end1 {
+    background: #342816;
+  }
+
+  html.skin-theme-clientpref-os .end_text.end2 {
+    background: #422929;
+  }
+
+  html.skin-theme-clientpref-os .end_text.end3 {
+    background: #3b2c02;
+  }
+
+  html.skin-theme-clientpref-os .end_text.end4 {
+    background: #3b3c03;
+  }
+
+  html.skin-theme-clientpref-os .end_text.end5 {
+    background: #263143;
+  }
+
+  html.skin-theme-clientpref-os .end_text.end_death {
+    background: #61292e;
+  }
+}
+/* theme-os:end */
+}}
+{{AKCollapse|showall=yes|class=is5|css=max-width:750px;}}
+{{AKCollapse/title|{{mdi|stairs}} 扩展难度}}
+<div class="AKCollapse-content">
+本次主题依旧继承了进阶式难度等级，每增加1个难度等级都会叠加难度附加条件，同时增加得分倍率，但有以下调整：
+* 初始的0级难度得分改为无负面的±0%，依旧去除辅助增强收藏品；
+* 存在与挑战难度相关的“讲述者增益”，通过强化收藏品、分队等助力探索。
+※关于难度等级的详细信息参见[[#开始探索|开始探索]]一节。
+</div>
+{{AKCollapse/title|{{mdi|thought-bubble}} 思绪与思维负荷}}
+<div class="AKCollapse-content">
+随着编纂的故事在魂灵熔炉中穿梭，将会获得萨卡兹在不同历史中的只言片语，这些碎片将会成为“思绪”在思维中漂流。
+
+思绪具有三种不同的类型，每种类型具有不同的'''独立用途'''：
+* '''灵感：'''可以在探索中直接使用以获取临时的战斗增益。<br>※同时仅生效一个【灵感】战斗增益；生效的增益无法手动取消，仅可通过战斗被消耗
+* '''遗愿：'''一般拥有根据条件触发的被动效果，绝大多数遗愿不会对探索产生直接影响。
+* '''构想：'''可用于拓展路线（消耗2缕）、刷新节点（消耗1缕）、执行印象重建（后述）。<br>是可以灵活使用的重要思绪。
+每缕思绪拥有“稀有度”与“负荷”两种属性。
+* {{mdi|star-four-points}} '''稀有度'''代表思绪的珍贵程度，同时作为在<去伪存真>节点解读（后述）时的判断指标。
+* {{mdi|weight}} '''负荷'''代表该思绪在思维中的占用空间。
+探索中，队伍将拥有一定的'''思维负荷{{color|#c38d37|临界点}}'''，代表探索中可安全承受的思维负荷量。
+
+当前'''{{color|#c38d37|临界点}}'''1.5倍的负荷量（向下取整），即为'''思维负荷{{color|#b91514|阻滞点}}'''。
+
+当前持有的思绪总负荷会影响探索的可行状态。'''总负荷超过{{color|#c38d37|临界点}}与{{color|#b91514|阻滞点}}将会带来不利影响，'''且会随难度等级而提升效果。
+{| class="wikitable" style="white-space:normal;display:table;"
+!style="width:4em;"|思维状态
+!行动效果
+|-
+!style="background:#276d48;color:white;"|'''清晰'''
+|无特殊效果<br>''思维清晰，一切正常。''
+|-
+|colspan=2 style="background:#c38d37;color:white;text-align:center;"|{{mdi|chevron-up}} 思维负荷'''临界点''' {{mdi|chevron-up}}
+|-
+!style="background:#a37903;color:white;"|'''混乱'''
+|{{color|#a37903|每前进一步，失去1点目标生命（不会使目标生命低于1）}}<br>{{color|#a37903|且在5层及以后的险路恶敌作战时，领袖敌人将会执行特殊战斗手段}}<br>思维负担'''标准'''时追加：{{color|#a37903|进入战斗时，所有单位部署费用+2}}<br>思维负担'''沉重'''时追加：{{color|#a37903|进入战斗时，所有单位部署费用额外+1}}<br>思维负担'''崩溃'''时追加：{{color|#a37903|进入战斗时，所有单位攻击力-20%，技力自然回复速度-20%}}<br>''思维混乱，产生负担。''
+|-
+|colspan=2 style="background:#b91514;color:white;text-align:center;"|{{mdi|chevron-up}} 思维负荷'''阻滞点''' {{mdi|chevron-up}}
+|-
+!style="background:#881f19;color:white;"|'''阻滞'''
+|{{color|red|无法进入下一个节点}}<br>※仅作用于路径意义上的“下一个”节点，当前节点产生的战斗不会被阻止<br>''思维已阻滞，无法进入下个节点。''
+|}
+玩家可通过底栏“思绪”按钮随时查看思维负荷和思绪，其中：
+* 思绪左侧的思绪图标代表生效中的【灵感】（临时战斗增益）；
+* 思维负荷上方的数字为 当前思绪总负荷/'''{{color|#c38d37|临界点}}'''；
+* 思绪右侧的“门钥匙”图标代表持有的【构想】数量。
+玩家在节点地图或战斗结算时可以整理思绪，包括以下几种方式：
+* '''{{color|#006d82|使用}}'''【灵感】类思绪，或'''{{color|#a72c20|舍弃}}'''任意思绪，或使用【构想】刷新节点来降低总负荷。<br>'''注意：'''思绪舍弃后将无法找回。
+* 选择至多3名本次探索中已招募的干员来提升'''{{color|#c38d37|临界点}}'''，以承受更多的思绪。<br>※被指定的干员可以正常出战，进入“先行一步”状态时依旧可以提供负荷，但仅在节点地图界面可调整负荷干员。<br>※具体提升量与干员稀有度和当前精英化等级（受进阶限制影响）相关。<br>※'''注意：'''卸除承受干员会降低'''{{color|#c38d37|临界点}}'''
+: {| class="wikitable" style="text-align:center;display:table;white-space:normal;width:min(400px, 100%);"
+!colspan=3|干员负荷提供量表
+|- style="background:#2f2f2f;color:white;"
+|{{mdi|star}}
+|[[文件:精英_1.png|x20px|link=]]
+|[[文件:精英_2.png|x20px|link=]]
+|-
+|1~3★||+2||{{mdi|cancel}}
+|-
+|4★||+2||+4
+|-
+|5★||+3||+5
+|-
+|6★||+4||+6
+|-
+|colspan=3|※特别地，5★干员[[锡人#天赋|锡人]]可以因天赋效果提供更多的负荷
+|}
+一些收藏品也可以提升'''{{color|#c38d37|临界点}}'''或者降低思绪的负荷。
+
+其中提升'''{{color|#c38d37|临界点}}'''的效果视为给予资源，失去对应的收藏品'''不会降低{{color|#c38d37|临界点}}'''。
+
+而降低思绪的负荷效果与收藏品绑定，失去对应的收藏品'''会重新增加负荷'''。
+<hr style="width:50%;">
+此外，作为本主题的核心系统，思绪还能用于各种特殊用途：
+*在<去伪存真>节点中解读，可以获得收藏品、护盾和希望，参见[[#去伪存真|节点：去伪存真]]。
+*在特定节点中，消耗【构想】进行印象重建（后述），获取永久节点增强效果和临时探索效果。
+*在<诡意行商>节点中，可以出售给坎诺特，换取源石锭，参见[[#诡意行商|节点：诡意行商]]。
+※所有获得过的思绪会收入巫仪档案库的“[[萨卡兹的无终奇语/佚散思维辑录|佚散思维辑录]]”。
+</div>
+{{AKCollapse/title|{{mdi|shape-rectangle-plus}} 印象重建}}
+<div class="AKCollapse-content">
+本主题的特殊能力提升系统。
+
+当玩家进入特定节点时，可以消耗【构想】对特定节点执行永久强化，完全强化后还可继续强化以获取本次探索的临时效果。
+
+参见[[#印象重建|印象重建]]一节了解详情。
+</div>
+{{AKCollapse/title|{{mdi|minus|rotate=135|style=margin-left: -0.1em;}}{{mdi|minus|rotate=135|style=margin-left: -0.7em;}}{{mdi|minus|rotate=135|style=margin-left: -0.7em;}} 年代}}
+<div class="AKCollapse-content">
+随着编纂的故事在魂灵熔炉中穿梭，还将会进入萨卡兹历史中不同的年代，从而面临不同的挑战。
+
+与以往的层级效果不同，年代'''会持续一定的步数'''，且'''没有生效中的年代时，每一步（每次离开节点时）都会有概率进入年代'''。
+
+年代只会同时存在一种。从节点退出时，年代的持续步数-1，耗尽时将自动离开年代。
+* '''离开年代时一定不会同时进入新的年代'''，所以下1步之内不会受年代影响。
+随着难度等级提升，年代效果也将增强。
+
+※所有遭遇过的年代会收入巫仪档案库的“[[萨卡兹的无终奇语/巫仪档案库#年代追忆|年代追忆]]”。
+</div>
+{{锚点|宝箱与宝箱机器}}{{AKCollapse/title|{{mdi|treasure-chest}} 宝箱与宝箱机器}}
+<div class="AKCollapse-content">
+在作战节点的战场上会随机出现各种宝箱和宝箱机器，'''击破或治疗'''它们将会带来额外的奖励，分为三类：
+* '''宝箱'''：普通的宝箱，击破后将额外带来2源石锭的奖励。
+* '''垂死羽兽'''：需要进行治疗，完全恢复后将额外带来5源石锭的奖励。
+* '''停滞巧械'''：通常拟态成[[停滞巧械|宝箱]]模样，受到攻击时将会[[迷珍巧械|移动]]。<br>击破后将额外带来10源石锭的奖励，但若是让其进入目标点则会'''偷走'''5源石锭。
+* '''迷珍飞械'''：会近地悬浮的“停滞巧械”。<br>击破后将额外带来5源石锭的奖励，但若是让其进入目标点则会'''偷走'''5源石锭。
+所有的额外源石锭奖励与偷取在合计后以“无主的财富”方式与通关奖励的源石锭分开结算。<br>为正数时显示并可获得额外源石锭，负数时不显示且自身损失源石锭。
+{{参阅|宝箱(萨卡兹);垂死羽兽;停滞巧械;迷珍巧械;迷珍飞械|各种宝箱与宝箱机器}}
+</div>
+{{AKCollapse/title|{{mdi|star-three-points}} 年代（饮泣）之刺、年代印痕}}
+<div class="AKCollapse-content">
+在作战节点的战场上会以固定规律出现[[年代之刺]]，这种如同源石结晶样子的装置会更容易受到我方攻击，但其高额的防御力和法术抗性使得干员需要足够的能力才能拆毁它。
+
+年代之刺会持续散发“年代印痕”，置于其中的单位会每秒受到一定的{{术语|ba.dt.apoptosis|凋亡损伤}}。
+
+如果成功拆除年代之刺，1缕构想将会成为“无主的财富”在关卡结算时掉落。
+
+而[[饮泣之刺]]通常由[[菈玛莲|一位特殊的敌人]]召唤，其相对于年代之刺有着更大的年代印痕范围，但拆除它将会得到3缕构想作为“无主的财富”。
+{{参阅|年代之刺;饮泣之刺;年代印痕|年代之刺、饮泣之刺与年代印痕}}
+</div>
+{{AKCollapse/title|{{mdi|door-sliding}} “门”}}
+<div class="AKCollapse-content">
+[[“门”|一个难以见到的特殊敌人]]，在特定条件下可被召唤，其具有较高的耐久和攻击力。
+
+如果击败了“门”，它会带走在场上最后部署的干员前往混沌的未来。
+
+'''被带走的干员会被迫进入先行一步状态。'''请在击倒它之前注意干员的部署顺序。
+</div>
+{{AKCollapse/title|{{mdi|ghost}} 恐卡兹}}
+<div class="AKCollapse-content">
+[[恐卡兹|一种不会自然出现的非人之物。]]出现时立即生成一定范围的年代印痕，并且这种印痕'''无法被提前消除'''。
+
+熔炉内的敌人出场时，其顶部可能带有红色波纹形状的特殊标记，这就是{{color|red|'''恐卡兹标记'''}}。
+
+带有{{color|red|'''恐卡兹标记'''}}的敌人在被击倒后会原地召唤一只恐卡兹。请务必注意敌人的击倒位置。
+</div>
+{{AKCollapse/title|{{mdi|window-closed-variant}} “窗”}}
+<div class="AKCollapse-content">
+[[“窗”|一个难以见到的特殊敌人]]，在特定条件下可被召唤。相对于“门”，其会使用'''远程攻击'''。
+
+如果击败了“窗”，当前年代将会结束，并进入繁荣年代。
+</div>
+{{AKCollapse/title|<span style{{=}}"background: linear-gradient(90deg, #997c38, #75292d, #5f2c29); color: white; padding: 0px 5px; border-radius: 2px;">MORE UPDATE</span> '''其他新增与调整'''}}
+<div class="AKCollapse-content">
+* 增加了新的探索分队，并调整了部分原有探索分队的效果。
+* 招募4★干员时不再消耗希望，招募和进阶5★干员时需求的希望变为2点/1点。
+* 新增新的节点，一些节点也存在调整，详见[[#事件节点|事件节点]]一节。
+* 几乎所有节点都可以[[#事件节点|刷新]]。
+* 前瞻性投资系统更新：不同主题中前瞻性投资系统的余额不互通，投资奖赏变化。
+* 在本主题中，目标生命值仍然存在上限，且不会超过上限；探索中能获得消耗性的“护盾值”避免目标生命值降低。指挥等级提升将额外提升目标生命上限。<br>提升/降低生命值上限会获得/扣除等量的目标生命值（扣除生命值上限时，目标生命值不会低于1），单纯获得目标生命值将会受到上限制约。
+* 即使奖励里程碑【假说辑录】等级达到当前上限，探索仍然能够获得能力提升道具【散佚迷思】。
+* 能力提升系统【历史重构】的加成对本主题的所有模式生效。
+</div>
+</div>
+
+==活动专属道具==
+* '''奖励道具：'''[[文件:道具 带框 魂灵书签.png|40px|link=魂灵书签]][[魂灵书签]]
+: 收集魂灵书签以提升【[[#假说辑录|假说辑录]]】等级，获取奖励。<br>※【假说辑录】等级达到最大值时，将无法获得魂灵书签。
+* '''能力提升道具：'''<div style="background: #2b2b2b; border-radius: 4px; display: inline-block;">[[文件:集成战略 5 道具 散佚迷思.png|40px|link=散佚迷思]]</div>[[散佚迷思]]
+: 在【[[#历史重构|历史重构]]】中消耗以获得永久性探索增益。<br>'''在【常规行动】中'''，'''每累计获得200点得分'''可获得1点散佚迷思，即使【假说辑录】等级达到最大值也依旧可获取。<br>※因此散佚迷思的获取效率仅受难度倍率影响。<br>※未获得散佚迷思的得分将被保留到后续探索累加。<br>※当获得的散佚迷思能够升级所有【历史重构】节点时，将不再可获得散佚迷思。
+
+==主题更新记录==
+{| class="wikitable mw-collapsible mw-collapsed" style="display:table;text-align:center;width:min(900px, 100%);white-space:normal;"
+! colspan=3 | 主题更新记录
+|-
+! style="width:6em;" |更新时间
+! style="width:12em;"| 大型更新内容
+!详细信息
+|-
+| 2025/3/7 || <span style="background: linear-gradient(90deg, #997c38, #75292d, #5f2c29); color: white; padding: 0px 5px; border-radius: 2px;">最终更新</span> <br>内容拓展Ⅲ：深入探索
+| 新增游戏模式：深入探索
+|-
+| 2025/3/1 || ——
+| 3:59停止讲述者列表、假说辑录、本月委托栏更新（每月更新内容完结）<br>4:00[[#假说辑录|假说辑录]]等级开放购买
+|-
+| 2025/2/1 || ——
+| 开放[[#假说辑录|假说辑录]]等级至Lv155，包含稀有奖励：主题头像“王冠”<br>开放讲述者列表“[[萨卡兹的无终奇语/讲述者列表#2025年2月_接触|接触]]”——[[阿米娅(医疗)]]
+|-
+| 2025/1/9 || 内容拓展Ⅱ：无瑕之日
+| 追加7个主题关卡：普通关卡5个，险路恶敌2个<br>追加1个游戏结局，3个游戏难度<br>新增1个分队，5个分队追加效果强化<br>新增31个收藏品，3个思绪，2个去伪存真新固定配方<br>新增15个历史重构节点<br>新增7个不期而遇事件<br>限时开放预设参数功能
+|-
+| 2025/1/1 || ——
+| 开放[[#假说辑录|假说辑录]]等级至Lv140，包含稀有奖励：首页主题场景“意塑”<br>开放讲述者列表“[[萨卡兹的无终奇语/讲述者列表#2025年1月_弯路的终点|弯路的终点]]”——[[史尔特尔]]
+|-
+| 2024/12/1 || ——
+| 开放[[#假说辑录|假说辑录]]等级至Lv125，包含稀有奖励：主题可交互家具“封闭的通路”、泥岩形象时装“砾瓦”<br>开放讲述者列表“[[萨卡兹的无终奇语/讲述者列表#2024年12月_往诞律|往诞律]]”——[[逻各斯]]
+|-
+| 2024/11/1 || ——
+| 开放[[#假说辑录|假说辑录]]等级至Lv110，包含稀有奖励：魂灵印象家具收藏包二、模组数据整合箱<br>开放讲述者列表“[[萨卡兹的无终奇语/讲述者列表#2024年11月_阿纳萨的路|阿纳萨的路]]”——[[截云]]
+|-
+| 2024/10/23 || 内容拓展Ⅰ：遁入阇那
+| 追加11个主题关卡：普通关卡7个，狭路相逢关卡1个<br>险路恶敌3个，2个险路恶敌获得增强版本<br>追加1个游戏结局<br>新增3个分队<br>新增3个不期而遇事件<br>新增5个收藏品，12个思绪，2个去伪存真新固定配方
+|-
+| 2024/10/1 || ——
+| 开放[[#假说辑录|假说辑录]]等级至Lv95，包含稀有奖励：锡人形象时装“相位面容”<br>开放讲述者列表“[[萨卡兹的无终奇语/讲述者列表#2024年10月_非调谐回响的诗|非调谐回响的诗]]”——[[魔王]]
+|-
+| 2024/9/1 || ——
+| 开放[[#假说辑录|假说辑录]]等级至Lv80，包含稀有奖励：魂灵印象家具收藏包一、界面主题“词祭”<br>开放讲述者列表“[[萨卡兹的无终奇语/讲述者列表#2024年9月_提前述职|提前述职]]”——[[锡人]]
+|-
+| 2024/8/1 || ——
+| 开放[[#假说辑录|假说辑录]]等级至Lv65，包含稀有奖励：高级资深干员技巧集<br>开放讲述者列表“[[萨卡兹的无终奇语/讲述者列表#2024年8月_带我进卡兹戴尔去|带我进卡兹戴尔去]]”——[[泥岩]]<br>新增可在集成战略中生效的特限模组
+|-
+| 2024/7/16 || 正式上线
+| 开放[[#假说辑录|假说辑录]]等级至Lv50，包含稀有奖励：干员锡人及其信物<br>开放讲述者列表“[[萨卡兹的无终奇语/讲述者列表#2024年7月_新生代的创想|新生代的创想]]”——[[妮芙]]<br>新增56个主题关卡：普通关卡31个，狭路相逢关卡3个<br>险路恶敌13个（含3个中层Boss关卡及其升级版、4个最终Boss关卡）<br>鸭爵与雇员5个，特殊挑战4个<br>共3个游戏结局<br>新增26个不期而遇事件<br>新增260个收藏品
+|}
+
+==开始探索==
+{{UnlockMobileImg|.is-init-values}}
+{| class="wikitable is-init-values prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| {{color|white|0}}
+|}
+开始探索前，你需要选择一个游戏模式，它将决定最最基础的游玩方式。
+{{cbox2|lv=3|text=无论使用何种游戏模式游玩，开始探索后都会有一分钟的“清理思绪时间”，在此期间内结束探索无法立刻开始下一次探索。}}
+
+=== 常规行动 ===
+标准的集成战略游戏模式。在此模式下，还需要选择一个'''游戏难度'''。
+
+本主题的难度为进阶式扩展难度。玩家将可在重重条件的制约下逐级挑战增加的难度，并以此获得追加的探索得分。
+
+从<直面魂灵>难度开始，通关一个难度等级即可解锁其下一级的难度等级。
+
+{| class="wikitable" style="text-align:center;"
+! colspan=8 | 游戏难度
+|-
+! 
+! 难度
+! 等级 {{popup|内容=按叠加方向叠加后的'''最终值'''<br>加粗等级为触发讲述者增益的等级阈值，详见后述}}
+! 追加条件 {{popup|内容=按叠加方向'''逐个应用生效'''；此类条件中，同类百分比效果叠加计算<br>此处移除了讲述者增益信息，详见后述}}
+! 得分效率 {{popup|内容=按叠加方向叠加后的'''最终值'''}}
+! 敌人难度 {{popup|内容=每进入一个新的区域时（含第1层，不含诡谲断章），敌方单位的'''攻击力'''和'''生命值{{color|red|提升至(1+敌人难度%）倍}}'''，与追加条件、收藏品、紧急难度加成等作叠乘计算。<br>【内容拓展·Ⅰ】追加：但下述敌人除外：[[诗画卷轴]]、[[红木瑞印]]、[[红木镇纸]]、[[黄铜镜]]、[[铁矛头]]、[[铁灯盘]]（但这些敌人仍然享受其他加成）}}
+! 年代进程 {{popup|内容=触发年代时的年代效果等级}}
+! 思维负担 {{popup|内容=思维混乱时，负面效果的加深程度<br>具体效果参见上文介绍}}
+|- style="background:#ffc8c5; color:#132229;"
+| style="vertical-align:top;"|{{mdi|rhombus}}
+| style="text-align:left;" | '''直面魂灵'''<br>''勇敢讲述自己的故事''
+| 0 
+| style="text-align:left;" | 初始目标生命上限较高，不容易进入年代<br>{{修正|所有敌方单位的生命值-20%（仅限该难度）|原因=7|name=注}}
+| ±0%
+| ——
+| 成型期
+| 轻松
+|- style="background:#ffc8c5; color:#132229;"
+| {{mdi|arrow-down}}
+| style="text-align:left;" | '''直面魂灵·1'''
+| 1
+| style="text-align:left;" | 初始目标生命上限-2<br>{{修正|所有敌方单位的生命值-15%（仅限该难度）|原因=7|name=注}}
+| +5%
+| ——
+| ~
+| ~
+|- style="background:#ffc8c5; color:#132229;"
+| 
+| style="text-align:left;" | '''直面魂灵·2'''
+| 2
+| style="text-align:left;" | 更容易进入年代<br>{{修正|所有敌方单位的生命值-10%（仅限该难度）|原因=7|name=注}}
+| +10%
+| ——
+| ~
+| ~
+|- style="background:linear-gradient(90deg, #ffc8c5, #db7271); color:#132229;"
+|
+| style="text-align:left;" | '''直面魂灵·3'''
+| <span style="color: #e8f6ff; text-shadow: -2px -2px 3px #db7271, 0 -2px 3px #db7271, 2px -2px 3px #db7271, -2px 0px 3px #db7271, 2px 0px 3px #db7271, -2px 2px 3px #db7271, 0px 2px 3px #db7271, 2px 2px 3px #db7271;
+">'''3'''</span>
+| style="text-align:left;" | <[[年代之刺]]>与<[[饮泣之刺]]>的最大生命值+20%
+| +15%
+| ——
+| ~
+| ~
+|- style="background:#ffc8c5; color:#132229;"
+| 
+| style="text-align:left;" | '''直面魂灵·4'''
+| 4
+| style="text-align:left;" | 精英和领袖敌人的生命值+20%
+| +20%
+| ——
+| ~
+| ~
+|- style="background:#ffc8c5; color:#132229;"
+|
+| style="text-align:left;" | '''直面魂灵·5'''
+| 5
+| style="text-align:left;" |<span style="opacity: 0.5;"><span style="user-select:none">（</span>思维负担变为标准<span style="user-select:none">）</span></span>
+| +25%
+| +1
+| ~
+| 标准
+|- style="background:linear-gradient(90deg, #ffc8c5, #db7271); color:#132229;"
+|
+| style="text-align:left;" | '''直面魂灵·6'''
+| <span style="color: #e8f6ff; text-shadow: -2px -2px 3px #db7271, 0 -2px 3px #db7271, 2px -2px 3px #db7271, -2px 0px 3px #db7271, 2px 0px 3px #db7271, -2px 2px 3px #db7271, 0px 2px 3px #db7271, 2px 2px 3px #db7271;
+">'''6'''</span>
+| style="text-align:left;" |<span style="opacity: 0.5;"><span style="user-select:none">（</span>年代进入扩张期<span style="user-select:none">）</span></span>
+| +30%
+| +2
+| 扩张期
+| ~
+|- style="background:#ffc8c5; color:#132229;"
+|
+| style="text-align:left;" | '''直面魂灵·7'''
+| 7
+| style="text-align:left;" |精英及领袖敌人的攻击力+10%
+| +35%
+| +3
+| ~
+| ~
+|- style="background:#ffc8c5; color:#132229;"
+|
+| style="text-align:left;" | '''直面魂灵·8'''
+| 8
+| style="text-align:left;" |初始目标生命上限-2
+| +40%
+| +5
+| ~
+| ~
+|- style="background:linear-gradient(90deg, #ffc8c5, #db7271); color:#132229;"
+|
+| style="text-align:left;" | '''直面魂灵·9'''
+| <span style="color: #e8f6ff; text-shadow: -2px -2px 3px #db7271, 0 -2px 3px #db7271, 2px -2px 3px #db7271, -2px 0px 3px #db7271, 2px 0px 3px #db7271, -2px 2px 3px #db7271, 0px 2px 3px #db7271, 2px 2px 3px #db7271;
+">'''9'''</span>
+| style="text-align:left;" |我方单位受到的凋亡损伤提升30%
+| +45%
+| +6
+| ~
+| ~
+|- style="background:#ffc8c5; color:#132229;"
+|
+| style="text-align:left;" | '''直面魂灵·10'''
+| 10
+| style="text-align:left;" |可同时部署人数-1<br>精英及领袖敌人受到的物理与法术伤害降低10%
+| +50%
+| +7
+| ~
+| ~
+|- style="background:linear-gradient(180deg, #ffc8c5, #6e2b27); color:white;"
+| {{mdi|alert}}
+| colspan=8 | {{mdi|chevron-down}} '''—— 以下难度较大，请谨慎选择 ——''' {{mdi|chevron-down}}
+|- style="background:#6e2b27; color:white;"
+|
+| style="text-align:left;" | '''直面魂灵·11'''
+| 11
+| style="text-align:left;" |<span style="opacity: 0.5;"><span style="user-select:none">（</span>思维负担变为沉重<span style="user-select:none">）</span></span>
+| +50%
+| +8
+| ~
+| 沉重
+|- style="background:#6e2b27; color:white;"
+|
+| style="text-align:left;" | '''直面魂灵·12'''
+| 12
+| style="text-align:left;" |<span style="opacity: 0.5;"><span style="user-select:none">（</span>年代进入鼎盛期<span style="user-select:none">）</span></span>
+| +50%
+| +10
+| 鼎盛期
+| ~
+|- style="background:#6e2b27; color:white;"
+|
+| style="text-align:left;vertical-align:middle;" | '''直面魂灵·13'''
+| 13
+| style="text-align:left;" |招募5星干员的希望消耗+1<br/>[[博卓卡斯替，圣卫铳骑|{{color|yellow|博卓卡斯替，圣卫铳骑}}]]的[[圣卫坚盾|{{color|yellow|圣卫坚盾}}]]持续时间减少{{color|yellow|至80s}}
+| +50%
+| +13
+| ~
+| ~
+|- style="background:#6e2b27; color:white;"
+|
+| style="text-align:left;vertical-align:middle;" | '''直面魂灵·14'''
+| 14
+| style="text-align:left;" |处于年代印痕中的敌人受到的物理与法术伤害降低50%<br/>[[特雷西斯，黑冠尊主|{{color|yellow|特雷西斯，黑冠尊主}}]]的最大生命值提升{{color|yellow|至150%}}
+| +50%
+| +16
+| ~
+| ~
+|- style="background:#6e2b27; color:white;"
+|
+| style="text-align:left;vertical-align:middle;" | '''直面魂灵·15'''
+| 15
+| style="text-align:left;" |招募6星干员的希望消耗+1<br/>[[“放逐的黑棺”|{{color|yellow|“放逐的黑棺”}}]]的最大生命值提升{{color|yellow|至200%}}
+| +50%
+| +20
+| ~
+| ~
+|- style="background:linear-gradient(#6e2b27, #0000),linear-gradient(#0005, #0005),linear-gradient(90deg, #67110c, #2b4875, #b8660a, #362d2d); color:white;"
+| {{mdi|alert|color=#ff9090}}
+| colspan=8 | '''{{mdi|chevron-down}} —— 【内容拓展·Ⅱ】新增 —— {{mdi|chevron-down}}<br>{{color|#ff9090|以下难度极大，请谨慎选择}}'''
+|- style="background:linear-gradient(#0005, #0005),linear-gradient(90deg, #67110c, #2b4875, #b8660a, #362d2d); color:white;"
+|
+| style="text-align:left;" | {{color|#ff6464|'''直面魂灵·16'''}}
+| 16
+| style="text-align:left;" |开通纵向通路消耗的构想+1
+| +50%
+| +21
+| ~
+| ~
+|- style="background:linear-gradient(#0005, #0005),linear-gradient(90deg, #67110c, #2b4875, #b8660a, #362d2d); color:white;"
+|
+| style="text-align:left;" | {{color|#ff6464|'''直面魂灵·17'''}}
+| 17
+| style="text-align:left;" |进入灰铸迷城时，随机获得一个遭诅古物
+| +50%
+| +22
+| ~
+| ~
+|- style="background:linear-gradient(#0005, #0005),linear-gradient(90deg, #67110c, #2b4875, #b8660a, #362d2d); color:white;"
+|
+| style="text-align:left;" | {{color|#ff6464|'''直面魂灵·18'''}}
+| 18
+| style="text-align:left;" |<span style="opacity: 0.5;"><span style="user-select:none">（</span>思维负担变为崩溃<span style="user-select:none">）</span></span>
+| +50%
+| +22
+| ~
+| 崩溃
+|}
+<references/>
+在本主题中，当玩家挑战特定难度时，还会获得不同的讲述者增益：
+* '''多元化展现'''
+: 当玩家挑战3~5、6~8、9~18难度等级时，【[[萨卡兹的无终奇语/想象实体图鉴#No.？？？ 多元奇物|多元奇物]]】类别收藏品的效果将会分别从实在的获得'''巧思的'''、'''幻想的'''和'''架空的'''强化。
+* '''讲述者的想象'''
+: 当玩家挑战3或以上难度等级时，若已在【历史重构】中点亮了对应节点，将会自动生效对应增益：
+:* 难度等级在3或以上时，<五百翻页的笔记>生效；
+:* 难度等级在6或以上时，<三千往返的构筑>生效；
+:* 难度等级在9或以上时，<一万循环的通视>生效。
+: 关于这些节点的信息请参阅“[[#历史重构|历史重构]]”一节。
+
+选择难度并开始后将位于'''某时，此时'''并开始探索准备阶段。此阶段放弃探索将无法结算和获取奖励。
+
+'''1. 选择分队'''
+
+选择具有全局效果的分队。
+
+※本次主题新增若干分队，之前的分队效果亦有所调整
+
+※部分分队可在【[[#历史重构|历史重构]]】中点亮节点以解锁和提升效果，在此处以{{color|#be6d61|'''浅红字'''}}表示，其中：
+* 序号表示任意难度均可生效的升级效果；升级效果按①→②的顺序叠加或提升。
+* {{color|#be6d61|'''<X+>'''}}表示需要至少X难度等级才会生效的升级效果，对应效果会以<span style="text-decoration:underline dotted #be6d61 2px;color:#be6d61;">点状下划线</span>提示。
+※{{color|#6e2b27|'''深红字'''}}表示该效果为【内容拓展 · Ⅱ】中新增的分队效果，需在历史重构中点亮相应节点。
+{{#vardefine:newbadge|<span style="background: linear-gradient(90deg, #997c38, #5f2c29); color: white; padding: 0px 5px; border-radius: 2px;">NEW</span>}}
+{| class="wikitable" style="text-align:center;white-space:normal"
+|-
+! 分队 !! 效果 !! 解锁条件
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 18.png|50px|link=]]<br>{{#var:newbadge}} 因地制宜分队
+|每进入新的一层，获得一个随机收藏品 ||  ''初始解锁''
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 19.png|50px|link=]]<br>{{#var:newbadge}} 魂灵护送分队
+|每进入新的一层，获得2缕灵感{{color|#be6d61|'''①且负荷临界点+1'''}}，<br>{{color|#6e2b27|'''②每使用一个灵感，负荷临界点+1，作战中如使用了灵感，干员再部署时间-12秒。'''}} || 历史重构中解锁【灵感潮增】
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 20.png|50px|link=]]<br>{{#var:newbadge}} 博闻广记分队
+|初始负荷临界点+5{{color|#be6d61|'''① {{mdi|arrow-right}} +10'''}}，初始希望+2，{{color|#6e2b27|'''②初始携带数个[[萨卡兹的无终奇语/佚散思维辑录#枯木新枝|{{color|orange|枯木新枝}}]]{{popup|内容=抵达 第I层 熔魂之始 时，枯木新枝的数量为6个}}。'''}} || 历史重构中解锁【归纳学识】
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 21.png|50px|link=]]<br>{{#var:newbadge}} 蓝图测绘分队
+|刷新节点次数+1，每个节点的首次刷新不消耗构想<br>{{color|#be6d61|'''①初始构想+1'''}} ，{{color|#6e2b27|'''②初始希望+1'''}} || 历史重构中解锁【勘探史迹】
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 1.png|50px|link=]]<br>指挥分队
+|目标生命上限+2<span style="text-decoration:underline dotted #be6d61 2px;color:#be6d61;">{{mdi|arrow-right}}+5</span><sup style="color:#be6d61">'''<3+>'''</sup>，每次战斗结束后额外回复1目标生命
+| ''初始解锁''
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 2.png|50px|link=]]<br>集群分队 
+|可携带干员+2，可同时部署人数+2，初始招募五名罗德岛预备干员 ||  ''初始解锁''
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 3.png|50px|link=]]<br>后勤分队
+|初始源石锭+20<span style="text-decoration:underline dotted #be6d61 2px;color:#be6d61;">{{mdi|arrow-right}}+30</span><sup style="color:#be6d61">'''<6+>'''</sup>，初始希望+2
+| ''初始解锁''
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 4.png|50px|link=]]<br>矛头分队
+|初始目标生命值变为1，<br>所有干员的攻击力+15%<span style="text-decoration:underline dotted #be6d61 2px;color:#be6d61;">{{mdi|arrow-right}}+20%</span><sup style="color:#be6d61">'''<9+>'''</sup>，生命值+15%<span style="text-decoration:underline dotted #be6d61 2px;color:#be6d61;">{{mdi|arrow-right}}+20%</span><sup style="color:#be6d61">'''<9+>'''</sup>
+|  ''初始解锁''
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 5.png|50px|link=]]<br>突击战术分队
+|招募和进阶4星以上的【近卫】【先锋】干员时希望降低2点和1点，<br>{{修正|招募的第一个该职业干员必定|原文=首次招募时|原因=8|name=注}}为直升状态{{popup|内容=执行初始招募和探索中通过招募券招募时，若招募列表中存在对应职业的干员，则触发【职业全员直升】：选择所有持有且满足条件的干员共99999名，其中每名干员独立判定，各有100%的概率直升。<br>在触发【职业全员直升】的状态下，招募（不包括进阶）非助战，且非临时招募的4★或更高稀有度的对应职业干员后，后续招募不再触发【职业全员直升】（即“完成首次招募”从而被消耗）。<br>'''※本质上仍然是随机直升判定，故直升对象不包括临时招募和助战招募的干员'''<br>※所有目标职业共享消耗状态<br>※若招募券自身存在直升效果，则这些效果将会互相叠加（例如【前线统合资深招募券】会在触发【近锋职业全员直升】的同时依旧判定重装与特种职业干员的随机直升）}}，并更容易购买到相应职业的招募券 || 拥有合计至少5名先锋或近卫干员完成游戏结局
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 6.png|50px|link=]]<br>堡垒战术分队
+|招募和进阶4星以上的【重装】【辅助】干员时希望降低2点和1点，<br>{{修正|招募的第一个该职业干员必定|原文=首次招募时|原因=8|name=注}}为直升状态，并更容易购买到相应职业的招募券 || 拥有合计至少5名重装或辅助干员完成游戏结局
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 7.png|50px|link=]]<br>远程战术分队
+|招募和进阶4星以上的【医疗】【狙击】干员时希望降低2点和1点，<br>{{修正|招募的第一个该职业干员必定|原文=首次招募时|原因=8|name=注}}为直升状态，并更容易购买到相应职业的招募券 || 拥有合计至少5名医疗或狙击干员完成游戏结局
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 8.png|50px|link=]]<br>破坏战术分队
+|招募和进阶4星以上的【术师】【特种】干员时希望降低2点和1点，<br>{{修正|招募的第一个该职业干员必定|原文=首次招募时|原因=8|name=注}}为直升状态，并更容易购买到相应职业的招募券 || 拥有合计至少5名术师或特种干员完成游戏结局
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 10.png|50px|link=]]<br>高规格分队
+|5星干员招募时都为直升状态 ||  ''初始解锁''
+|-
+|colspan=3 style="background: linear-gradient(270deg,#ff54d3,transparent 2em);"|'''【内容拓展·Ⅰ】追加分队'''
+|-
+|style="background: linear-gradient(135deg, #ff54d3, #212121 20%);color:white;"|[[文件:集成战略 分队 22.png|50px|link=]]<br>{{#var:newbadge}} 点刺成锭分队
+|每进入新的一层，源石锭+5<br>首次刷新不消耗构想并出现诡意行商，击败<年代之刺>额外获得2源石锭，<br>{{color|#6e2b27|'''①初始携带[[萨卡兹的无终奇语/想象实体图鉴#贪婪天平|{{color|orange|贪婪天平}}]]'''}}，{{color|#6e2b27|'''②进入诡意行商后获得1缕构想。'''}} ||  【内容拓展 · 一】后，<br>在多局游戏中累计在诡意行商消费20源石锭
+|-
+|style="background: linear-gradient(135deg, #ff54d3, #212121 20%);color:white;"|[[文件:集成战略 分队 23.png|50px|link=]]<br>{{#var:newbadge}} 拟态学者分队
+|初始希望+1，构想与遗愿{{color|#6e2b27|'''①或灵感'''}}解读时收藏品{{popup|内容=必定获得去伪存真“稀有奖励”（原投入★稀有和≥6）的收藏品，具体列表请查阅[[萨卡兹的无终奇语/想象实体图鉴]]}}概率大幅增加且总会获得更稀有的收藏品，<br>{{color|#6e2b27|'''②初始携带[[萨卡兹的无终奇语/想象实体图鉴#探灵伯爵|{{color|orange|探灵伯爵}}]]。'''}} ||  【内容拓展 · 一】后，<br>在多局游戏中累计获得收藏品10次
+|-
+|style="background: linear-gradient(135deg, #ff54d3, #212121 20%);color:white;"|[[文件:集成战略 分队 24.png|50px|link=]]<br>{{#var:newbadge}} 异想天开分队
+|随机获得其他2个分队的部分效果{{popup|内容=共有25种从集群分队、后勤分队、矛头分队、职业战术分队、心胜于物分队(水月主题)、以人为本分队(水月主题)、点刺成锭分队、魂灵护送分队、拟态学者分队、高规格分队(傀影主题与本主题)、特训分队(萨米主题)中生成的不同组合，详见下方表格}}
+| 【内容拓展 · 一】后，<br>完成一次游戏结局
+|-
+|colspan=3 style="background: linear-gradient(270deg,#B52711,transparent 2em);"|'''【内容拓展·Ⅱ】追加分队'''
+|-
+|style="background: linear-gradient(135deg, #ef6651, #212121 20%);color:white;"|[[文件:集成战略 分队 25.png|50px|link=]]<br>{{#var:newbadge}} 专业人士分队
+|初始招募时额外获得1张高级资深干员招募券，<br>可以购买到高级资深干员招募券。
+| 【内容拓展 · 二】后，<br>完成一次游戏结局
+|}
+<references/>
+{| class="wikitable mw-collapsible mw-collapsed" style="white-space:normal;"
+! 异想天开分队效果组合
+|-
+|style="padding:0"|
+<div class="mw-collapsible" id="mw-customcollapsible-bandcrazy-1">
+{| class="wikitable" style="white-space:normal;margin:0;width:100%"
+! #
+!style="position:relative;"| <span style="position:absolute;left: 5px;background: #622;color: #fff;padding-inline: 3px;border-radius: 2px;" class="mw-customtoggle-bandcrazy-1 mw-customtoggle-bandcrazy-2">{{mdi|format-text}}原文</span>效果
+|-
+|01||招募和进阶4星以上的【近卫】干员时希望降低2点和1点，首次招募时为直升状态，初始携带“生还者合约”
+|-
+|02||招募和进阶4星以上的【术师】干员时希望降低2点和1点，首次招募时为直升状态，初始携带“生还者合约”
+|-
+|03||招募和进阶4星以上的【特种】干员时希望降低2点和1点，首次招募时为直升状态，初始携带“生还者合约”
+|-
+|04||招募和进阶4星以上的【狙击】干员时希望降低2点和1点，首次招募时为直升状态，初始携带“生还者合约”
+|-
+|05||招募和进阶4星以上的【重装】【狙击】干员时希望降低2点和1点，首次招募时为直升状态，并更容易购买到相应职业的招募券
+|-
+|06||招募和进阶4星以上的【术师】【辅助】干员时希望降低2点和1点，首次招募时为直升状态，并更容易购买到相应职业的招募券
+|-
+|07||招募和进阶4星以上的【先锋】【特种】干员时希望降低2点和1点，首次招募时为直升状态，并更容易购买到相应职业的招募券
+|-
+|08||招募和进阶4星以上的【近卫】【医疗】干员时希望降低2点和1点，首次招募时为直升状态，并更容易购买到相应职业的招募券
+|-
+|09||招募和进阶4星以上的【近卫】干员时希望降低2点和1点，首次招募时为直升状态，所有我方单位的攻击力+15%，生命值+15%
+|-
+|10||招募和进阶4星以上的【术师】干员时希望降低2点和1点，首次招募时为直升状态，所有我方单位的攻击力+15%，生命值+15%
+|-
+|11||招募和进阶4星以上的【特种】干员时希望降低2点和1点，首次招募时为直升状态，初始源石锭+20
+|-
+|12||招募和进阶4星以上的【狙击】干员时希望降低2点和1点，首次招募时为直升状态，初始源石锭+20
+|-
+|13||招募和晋升所有干员的希望消耗-1，战斗有更高概率获得额外收藏品
+|-
+|14||招募和晋升所有干员的希望消耗-1，所有我方单位的攻击力+15%，生命值+15%
+|-
+|15||招募和晋升所有干员的希望消耗-1，初始携带“生还者合约”
+|-
+|16||初始源石锭+20，初始携带“生还者合约”
+|-
+|17||初始源石锭+20，每进入新的一层，源石锭+5，首次刷新不消耗构想并出现诡意行商
+|-
+|18||每进入新的一层，获得2缕灵感，初始源石锭+20
+|-
+|19||每进入新的一层，获得2缕灵感，战斗有更高概率获得额外收藏品
+|-
+|20||所有我方单位的攻击力+15%，生命值+15%，战斗有更高概率获得额外收藏品
+|-
+|21||可携带干员+2，可同时部署人数+2，招募和晋升所有干员的希望消耗-1
+|-
+|22||构想与遗愿解读时收藏品概率大幅增加且总会获得更稀有的收藏品，战斗有更高概率获得额外收藏品
+|-
+|23||初始招募时额外获得1张随机高级招募券，5星干员招募时都为直升状态
+|-
+|24||初始招募时额外获得1张随机高级招募券，招募和晋升所有干员的希望消耗-1
+|-
+|25||初始招募时额外获得1张随机高级招募券，进阶干员不消耗希望
+|}
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-bandcrazy-2">
+{| class="wikitable mw-collapsible mw-collapsed" style="white-space:normal;margin:0;width:100%" id="mw-customcollapsible-bandcrazy-2"
+! #
+!style="position:relative;"| <span style="position:absolute;left: 5px;background: #622;color: #fff;padding-inline: 3px;border-radius: 2px;" class="mw-customtoggle-bandcrazy-1 mw-customtoggle-bandcrazy-2">{{mdi|emoticon-cool-outline}}老手</span>效果
+|-
+|01||近卫战术分队（不提升职业招募券出售概率）+ 心胜于物分队-生还者合约
+|-
+|02||术师战术分队（不提升职业招募券出售概率）+ 心胜于物分队-生还者合约
+|-
+|03||特种战术分队（不提升职业招募券出售概率）+ 心胜于物分队-生还者合约
+|-
+|04||狙击战术分队（不提升职业招募券出售概率）+ 心胜于物分队-生还者合约
+|-
+|05||重狙战术分队
+|-
+|06||术辅战术分队
+|-
+|07||特锋战术分队
+|-
+|08||近医战术分队
+|-
+|09||近卫战术分队（不提升职业招募券出售概率）+ 矛头分队-攻血+15%
+|-
+|10||术师战术分队（不提升职业招募券出售概率）+ 矛头分队-攻血+15%
+|-
+|11||特种战术分队（不提升职业招募券出售概率）+ 后勤分队-初始源石锭+20
+|-
+|12||狙击战术分队（不提升职业招募券出售概率）+ 后勤分队-初始源石锭+20
+|-
+|13||以人为本分队-希望减轻 + 心胜于物分队-战利品中收藏品概率提升
+|-
+|14||以人为本分队-希望减轻 + 矛头分队-攻血+15%
+|-
+|15||以人为本分队-希望减轻 + 心胜于物分队-生还者合约
+|-
+|16||后勤分队-初始源石锭+20 + 心胜于物分队-生还者合约
+|-
+|17||后勤分队-初始源石锭+20 + 点刺成锭分队-新层+5锭&首次刷新不消耗构想并出现诡意行商
+|-
+|18||魂灵护送分队-新层2灵感 + 后勤分队-初始源石锭+20
+|-
+|19||魂灵护送分队-新层2灵感 + 心胜于物分队-战利品中收藏品概率提升
+|-
+|20||矛头分队-攻血+15% + 心胜于物分队-战利品中收藏品概率提升
+|-
+|21||以人为本分队-希望减轻 + 集群分队-携带位&部署位+2
+|-
+|22||拟态学者分队-构想&遗愿解读时收藏品概率大提升&总出稀有藏品 + 心胜于物分队-战利品中收藏品概率提升
+|-
+|23||高规格Plus（傀影高规格 + 萨卡兹高规格）
+|-
+|24||傀影高规格 + 以人为本分队-希望减轻
+|-
+|25||傀影高规格 + 特训分队-0希望进阶
+|}
+</div>
+|}
+
+当玩家使用某一分队通关后，在分队选择界面该分队的左上角会显示该次通关结局的“结局勋章”。
+
+同一结局勋章的标记图案样式相同，但会因通关过的最高难度显示不同的视觉效果：
+
+{|class="wikitable logo" style="display:table;white-space:normal;width:min(500px, 100%);"
+!0~3||4~9||10~11||12+||结局条件
+|-
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 1-1.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 1-2.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 1-3.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 1-4.png|25px|link=]]
+|玩家使用该分队达成了 '''憧憬未来''' 结局
+|-
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 2-1.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 2-2.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 2-3.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 2-4.png|25px|link=]]
+|玩家使用该分队达成了 '''双王记''' 结局
+|-
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 3-1.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 3-2.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 3-3.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 3-4.png|25px|link=]]
+|玩家使用该分队达成了 '''天使之城''' 结局
+|-
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 4-1.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 4-2.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 4-3.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 4-4.png|25px|link=]]
+|style="background: linear-gradient(270deg,#ff54d3,transparent 2em);"|<span style="font-size:0.7em;">【内容拓展·Ⅰ】</span><br>玩家使用该分队达成了 '''遁入阇那''' 结局
+|-
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 5-1.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 5-2.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 5-3.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 5 complete 5-4.png|25px|link=]]
+|style="background: linear-gradient(270deg,#B52711,transparent 2em);"|<span style="font-size:0.7em;">【内容拓展·Ⅱ】</span><br>玩家使用该分队达成了 '''无瑕之日''' 结局
+|}
+若玩家使用同一分队在<直面魂灵·10+>难度完成了至少三个结局，则还会附加特殊边框。
+
+'''2. 选择行动奖励'''
+
+若上一次行动至少通过两层，则会触发本阶段，玩家可选择一个行动奖励，否则跳过本阶段进入第三阶段。
+
+※以下7个选项中随机出现3个，再选择其一。
+{{#invoke:ISEvent|list
+|theme=萨卡兹的无终奇语
+|collectionLink=想象实体图鉴
+|eventId=choice_ro3_startbuff
+|scene1=;;你的上一次探索突破了至少两层困难，这一次可以获得更多支援。;;collapsed
+|item1=simple;;更多补给品;;shield;;获得{{color|#28bfe5|3}}护盾值;;
+simple;;出发前演讲;;population;;获得{{color|#28bfe5|2}}希望;;
+simple;;储备金支援;;gold;;获得{{color|#28bfe5|5}}源石锭;;
+simple;;购买收藏品;;relic;;消耗{{color|#ff6e6e|所有}}源石锭，获得一件随机收藏品;;
+simple;;回收战利品;;relic;;消耗{{color|#ff6e6e|1}}希望及等量上限，获得一件随机收藏品;;
+collection;;随手拿点啥;;035;;获得收藏品<br>[[萨卡兹的无终奇语/想象实体图鉴#热水壶|{{color|#59DDDC|热水壶}}]];;
+simple;;做思想准备;;fragment;;获得{{color|#28bfe5|2缕}}构想;;
+|scene2=;;
+|item2=home;;;;;;;;}}
+
+'''3. 选择招募组合'''
+
+选择一组三张招募券职业组合。包括：
+:* '''先手必胜'''：获得先锋、狙击、特种招募券各一张
+:* '''稳扎稳打'''：获得重装、术师、狙击招募券各一张
+:* '''取长补短'''：获得近卫、辅助、医疗招募券各一张
+:* '''随心所欲'''：获得随机三张招募券（不会出现三张相同职业），但其中必然有一张包含5星临时招募的高级招募券。<br>需使用其它招募组合进行一次探索后才能解锁。<br>※第一张为5星临时招募券，第二张仅可能出现先锋、近卫、重装、特种职业的招募券，第三张仅可能出现狙击、术师、医疗、辅助职业的招募券。
+
+'''4. 进行初始招募'''
+
+开始招募本次探索所需的初始干员。初始干员可以使用好友的助战干员。
+
+此时选择招募券进入干员选择页后，可点击右上角“选择助战”按钮招募助战干员（包括好友和系统助战），消耗的希望正常计算，被招募的助战干员将带有{{:集成战略/招募标签|助战招募|color=orange}}标志。需要对所有的初始招募券进行招募（或放弃招募）后方可进行下一步。
+
+完成以上步骤后，探索准备阶段结束，探索正式开始。
+
+=== 限时功能：预设模式 ===
+{{AKCollapse|css=max-width:750px;}}
+{{AKCollapse/title|<big>'''{{mdi|power}} 开放时间已结束。'''</big>|css=background:#89140c;color:#fff;}}
+<div class="AKCollapse-content">
+'''开放时间：'''2025年1月9日 16:00（【内容拓展·Ⅱ】上线）~2月14日15:59
+
+【内容拓展·Ⅱ】上线后，在【常规行动】模式下探索一次可解锁【常规行动】的限时“预设模式”。
+
+通过载入预设参数，玩家可以在【常规行动】中体验与以往所经历过的探索，或是体验其他玩家体验过的探索。<br>※注意，如果你需要完全复刻其他玩家的体验。你需要复刻对应的路线、节点、思绪合成顺序、收藏品（包括由隐藏敌人掉落的收藏品）等。
+
+* 在【常规行动】结算时，无论是否抵达结局，均可在结算界面右上角'''复制'''参数，自行保留或是分享给其他玩家。
+** 在【内容拓展·Ⅱ】上线前开启的探索，上线后结算时无法获得预设参数。
+** 若探索在处于<某时，此时>的探索准备阶段放弃，因无法结算，也不会获得预设参数。
+* 要启用预设模式，点击主题大厅底部模式切换“常规行动”上方的“启用参数”按钮输入参数。
+** 除了手动输入参数，还可以从'''参数列表'''快速载入系统记录的12个参数，包括：<br>6个最近常规行动探索“历史记录”（包括游玩时间、使用分队、难度及达成结局）<br>6个由系统提供的固定“特别预设”参数。
+* 参数设置后即启用预设模式（返回大厅时会显示“参数已启用”字样）。
+{| class="wikitable mw-collapsible mw-collapsed" style="display:table;white-space:normal"
+! 特别预设参数表
+|-
+| <code>auE5I11OU67772o8E6,rogue_4,0</code><br>@ 直面魂灵·0
+|-
+| <code>ui2au45II2u5O5o1AU,rogue_4,0</code><br>@ 直面魂灵·0
+|-
+| <code>o40A5481iU92au082e,rogue_4,0</code><br>@ 直面魂灵·0
+|-
+| <code>48UIu3ui9aAI1e0OeO,rogue_4,0</code><br>@ 直面魂灵·0
+|-
+| <code>06OaaIaiAIA1aEA1U4,rogue_4,5</code><br>@ 直面魂灵·5
+|-
+| <code>o98oI29a8uAEI51Ia3,rogue_4,10</code><br>@ 直面魂灵·10
+|}
+参数会决定本次生成的节点排布及获取收藏品等环节的随机抽取。使用相同的参数进行游戏时，游戏内容也'''基本'''一致。
+* 参数会包含难度信息。以不同的难度开始时，体验也可能有所差异。<br>玩家可在参数界面一键设置为该参数生成时的难度，也可以自行调整要游玩的难度。<br>※预设模式启用后不会自动调整难度，也无法通过一键设置功能体验自身尚未解锁的难度。
+* 当次探索结算后会自动退出预设模式，玩家需要再次输入预设参数以进入预设模式。
+{{cbox2|lv=3|title=注意！使用预设模式游玩时：|text=
+绝大多数探索记录与通常游玩一致，'''以下内容除外或有差异：'''
+* 能力提升系统（历史重构、印象重建、前瞻性投资系统）的具体加成状态、<行动奖励>触发状态以自身当前状态为准。
+* 【巫仪档案库】中'''【预言诗篇】外的收藏内容'''可正常解锁和点亮。<br>对于【预言诗篇】：
+** '''无法解锁'''未解锁的结局分页（这会导致该结局的剧情和附带文本均无法查看）
+** 结局附带文本可正常计算条件和解锁（无论结局分页是否已解锁）。
+<!--这是一个简化描述，首先藏品可以解锁，也可以点亮，由此可以类推到思绪，但是【结局相关】的藏品和思绪是否可以【解锁】待考证-->
+* 不更新光荣之路【萨卡兹的无终奇语蚀刻章套组】的完成情况计数。
+* '''无法解锁'''更高的难度等级，'''不会记录'''结局勋章状态。
+玩家可重新返回参数输入界面，点击“停用参数”按钮停止使用预设模式（探索中无法停用）。}}
+
+开放时间结束后，预设模式将停止使用，在此之前正在游玩中的已启用预设参数的探索将被强制结算失败，玩家将无法在本主题继续预设模式的游玩。
+</div>
+</div>
+
+=== 讲述者列表 ===
+需在【常规行动】模式下探索一次后解锁。
+
+在此模式下，玩家将自动携带一名奇遇讲述者，配合通过两张招募券所招募的初始阵容，以开局获得某个固定收藏品、初始拥有一定量的目标生命值上限、希望、源石锭和编队上限的状态开始探索。
+
+奇遇讲述者不受玩家的持有状态和养成情况所影响固定可用。为区分干员，编队内的奇遇讲述者将会带上{{:集成战略/招募标签|奇遇讲述者|color=#cf4242|icon=月度}}标记<!--（该标记的背景颜色会随小队主题色改变）-->。
+
+每名访谈对象拥有“遐想交织录”和“委托报酬”，其中：
+* '''遐想交织录'''记录了该名奇遇讲述者的遐想交织录，可通过游玩该奇遇讲述者并推进探索进程解锁。
+* '''委托报酬'''记录了该奇遇讲述者的委托任务，完成任务可获得一次性奖励，包括魂灵书签和各类材料。
+
+{{cbox2|lv=3|title=注意！使用此模式游玩时：|text=* 探索环境、讲述者增益等与常规行动'''<直面魂灵·0>'''相同。
+* '''委托报酬的任务进度可以跨局累计。'''即在此对象的可游玩期间可通过进行多次讲述者列表游玩累积任务进度直至完成任务。
+<!--* 在本模式的探索中，玩家会遇到与访谈对象相关的专属【命运所指】节点，其中的事件基于已有事件增加了一个特殊选项。-->
+* 不进行探索分数结算，也即'''无法通过结算获得魂灵书签'''。
+* 无法解锁新的收藏品（但能够获得在【常规行动】模式中已解锁的收藏品）和完成月度委托任务。
+* 一些在【常规行动】模式中解锁和使用的系统无法在此模式下生效（包含：前瞻性投资系统等）。
+* 【[[#历史重构|历史重构]]】的加成在本模式中依然有效。}}
+
+主题更新期间，奇遇讲述者将在每月初刷新变动，玩家在每月可以使用不同的奇遇讲述者进行探索并解锁不同奇遇讲述者的遐想交织录。
+
+主题每月更新内容完结后，所有奇遇讲述者将回归常驻并保留奖励领取状态。玩家可自选奇遇讲述者游玩以解锁遐想交织录和获得委托报酬，'''但无法再获得报酬中的魂灵书签或是领取过的奖励'''。
+
+{{参阅|萨卡兹的无终奇语/讲述者列表|本主题讲述者列表的更新记录，遐想交织录及委托报酬}}
+
+=== 深入探索 ===
+需在【常规行动】模式下'''完成一次游戏结局'''后解锁。
+
+在此模式下，玩家需要选择一个预设探索条目，以该条目提供的初始参数等探索条件开始探索。在探索条目的制约下，故事环境会有所变化，整体环境的倾向性也会出现差异。
+
+每个探索条目均附带一个或若干个“探索目标”，完成目标可获得一次性奖励。
+* 本主题的探索条目分为四类，共计12个探索条目，初始仅开放“不成熟的想法”分类，达成特定目标以解锁后续分类。
+: 已达成探索目标的条目，其图像上会带有<span style="background: linear-gradient(180deg, #c14a4a, #3a556f ); padding: 0px 5px; color: white; border-radius: 3px; font-variant: petite-caps;">Completed</span>（已完成）标志。
+图像下方的页面指示器会显示当前探索条目的状态：
+* 相连的指示器：表示同类条目；
+* 实心圆：该条目已完成探索目标；
+* 半空心圆：该条目暂未完成探索目标；
+* 空心圆：未解锁的探索条目，玩家需完成最近一个同类的、未完成探索目标的条目以解锁。
+* 若当前探索中的条目未完成探索目标，则位于非战斗界面（招募干员界面、战斗结算界面除外）时，可随时通过左侧按钮查看探索目标完成状态。
+
+{{cbox2|lv=3|title=注意！使用此模式游玩时：|text=* 一般情况下，探索环境、讲述者增益等与常规行动'''<直面魂灵·0>'''相同。
+* 不进行探索分数结算，也即'''无法通过结算获得魂灵书签'''。<!--月度委托已经祭天了-->
+* 无法解锁新的收藏品，也无法更新【巫仪档案库】中的收藏品获得状态。<br>同时该模式下可能出现的收藏品、事件等也不受当前【巫仪档案库】的解锁状态影响。
+* 不更新光荣之路【萨卡兹的无终奇语蚀刻章套组】的完成情况计数。
+* 一些在【常规行动】模式中解锁和使用的系统无法在此模式下生效（包含：前瞻性投资系统等）。
+* 【[[#历史重构|历史重构]]】的加成在本模式中依然有效。}}
+
+{{参阅|萨卡兹的无终奇语/深入探索|本主题深入探索的特殊规则及各个条目的详细信息}}
+
+==区域==
+本主题共有五个常规区域和若干个隐藏区域。
+{{#widget:style|style=
+.AKCollapse.is5_area > .AKCollapse-title {text-align:center;font-weight: bold;}
+.AKCollapse.is5_area .AKCollapse-title img {height:25px;width:auto;}
+.AKCollapse.is5_area > hr.area_divider {width: 70%;margin: 1em auto 0.8em;background: linear-gradient(90deg, #0000, #735490, #0000);height: 0.2em;}
+.AKCollapse.is5_area > div.area_divider {width: 70%;margin: 1.5em auto 1.3em;background: linear-gradient(90deg, #0000, #ff0000, #0000);text-align: center;color: #fff;font-size: 0.7em;height: 0.4em;display: flex;justify-content: center;align-items: center;text-shadow: 0 0 5px #000, 0 0 5px #8b0000, 0 0 5px #ff0000, 0 0 5px #000, 0 0 5px #8b0000, 0 0 5px #ff0000;letter-spacing: 1em;}
+.end_text.lose{background:#ffe0e0;--co-ti:#fff;--bg-ca:#2a0000;--bg-ti:#580808;}
+.end_text {text-align:center;}
+.end_text.end1{background: #ffebd1;--co-ti: #fff;--bg-ca: #9b6e36;--bg-ti: #cda26b;}
+.end_text.end2{background: #ffd7d7;--co-ti: #fff;--bg-ca: #994343;--bg-ti: #c36262;}
+.end_text.end3{background: #ffe4a5;--co-ti: #fff;--bg-ca: #e3a517;--bg-ti: #c79216;}
+.end_text.end4{background: #d4d795;--co-ti: #fff;--bg-ca: #797d28;--bg-ti: #a3a74d;}
+.end_text.end5{background: #d2e3ff;--co-ti: #fff;--bg-ca: #0a2149;--bg-ti: #173a77;}
+.end_text.end_death{background: #ffaeb1;--co-ti: #fff;--bg-ca: #b7151b;--bg-ti: #e71e25;}
+.end_caption{background:var(--bg-ca);color:var(--co-ti);font-size:0.8em;}
+.end_title{background:var(--bg-ti);color:var(--co-ti);font-family:serif;}
+.end_title .big {display:inline-block;}
+.end_btn {color: #fff;background: #89140c;padding-inline: 1em;border-radius: 50px;box-shadow: 0 2px 5px #89140c96;}
+.sub_area_title {text-align: center;background:var(--sb-bg);padding: 0.2em;font-weight: bold;color: #fff;}
+.sub_area_back {background: #ba2e21;float: left;padding-inline: 0.2em;box-shadow: 0 0 5px #ba2e21;}
+}}
+{{cbox2|lv=4|mdi=true|icon=eye-circle|title=以下内容可能包含剧透。|text=如果您希望完整地体验游戏的所有内容，请勿展开隐藏内容。}}
+{{参阅|集成战略/招募券掉落类型速查|各区域及事件掉落的招募券类型}}
+{{AKCollapse|class=is5_area|css=max-width:750px;}}
+{{AKCollapse/title|[[文件:集成战略_5_层级_未知.png|link=]] 诡谲断章|css=color:#fff;background:linear-gradient(90deg, #16009e, #b2b2b2);}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''脚注。记录的历史总是希冀故事的补充，像水面渴望被倒影充满。''
+
+节点长度：？  最大分支数：？<br/>可能的节点排布：<br/>①【安全的角落】→【诡意行商】→【2个战斗节点】→【不期而遇（温暖余韵）】<br/>②【狭路相逢】→【得偿所愿】→【紧急作战】<br/>③【2个普通作战】→【得偿所愿】→【紧急作战】<br/>④【普通作战】→【得偿所愿】→【紧急作战】
+</div>
+此层为额外隐藏层。开始前层级印象图显示为Ø，但在进入后顶部显示为Ω。
+
+通常可以通过进入“思维边界”节点时进入，也可以通过其他方式进入。
+* 在【思维边界】节点中，选择【消耗2缕构想】后可以进入该层，或者在其他节点的近似事件中选择【消耗2缕构想】的选项也可能会导向一个【诡谲断章】。
+* 也会因收藏品【[[萨卡兹的无终奇语/想象实体图鉴#“拱门”与“呼救”|“拱门”与“呼救”]]】的效果进入，此时固定进入结构①。
+
+该层具有多种固定的节点布局。
+* 出现战斗节点的场合生成的地图与进入该区域时的层级及其后1层的层级（位于第Ⅵ层时则为其前1层的层级）可能出现的地图一致。
+* 进入该层时随机获得一个未持有的“魂灵之谜”收藏品，其会同时提供有利和不利的，仅在诡谲断章中生效的战斗条件。
+** 血税之谜：所有单位生命值-35%
+** 结晶之谜：地面干员防御力+600，但部署后冻结15秒
+** 猜疑之谜：战斗获取源石锭翻倍，但失去目标生命值翻倍
+** 惧傲之谜：初始费用+50，但费用自然回复速度减半
+** 预示之谜：战斗经验获取+20%，但除[[恐卡兹]]/已获得{{color|red|'''恐卡兹标记'''}}的敌人以外的其他地面敌人出场时有10%的概率获得{{color|red|'''恐卡兹标记'''}}
+** 烙印之谜：初始技力+30，但技力自然回复速度减半
+** 宁静之谜：所有单位攻击力-25%
+** 丝契之谜：干员周围8格有友方干员时每秒受到150真实伤害（不会致命且最低保留1生命值），反之攻击速度+50
+** ※“魂灵之谜”可在【失与得】被交换；由于收藏品的性质，'''上述效果将会互相叠加生效'''
+通过该层后将会返回进入该层时所在节点的位置
+
+<div style="background: red;color: #fff;padding-left: 0.5em;">{{mdi|information}} '''注意：'''存在因特殊事件引发的、具有独特布局的特殊隐藏层。</div>
+<div style="background: #FFCDD2;padding: 0 0.5em;margin-bottom:1em;">
+* '''我在第Ⅳ层的变幻之城进入了【诡谲断章】。'''
+: 参阅第Ⅳ层 或然歧域。
+* '''我在使用先知长角后刷新后出现的命运所指进入了【诡谲断章】。'''
+: 参阅第Γ层 辉光天顶。
+* '''我在寻找“阿米娅”的路上跌入了一个【诡谲断章】！'''
+: 参阅第Ω层 无终安息。''祝你好运。''
+</div>
+
+{{ISArea/end|class=lose
+|联系中断
+|<span class{{=}}"big"><big><big>戛然而止</big></big><br>A Sudden Loss for Words</span>
+|<div style{{=}}"padding: 0.5em 0;">水面随着思绪融化产生的波纹摊开，边界再一次得到了扩展。</div>
+}}
+</div>
+<hr class="area_divider">
+{{AKCollapse/title|[[文件:集成战略_5_层级_1.png|link=]] 熔魂之始|css=color:white;background:#BB9C6A;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''第一句。熟悉的温度消失在黑暗中，现实在每个转角处受到削弱。''
+
+节点长度：4  最大分支数：3<br/>节点排布：<br/>【2个战斗节点】→【？个战斗节点/不期而遇】→【？个战斗节点/不期而遇】→【1个诡意行商】<br>本层中不会出现【失与得】【先行一步】【狭路相逢】【思维边界】
+</div>
+{{ISArea/end|class=lose
+|联系中断
+|<span class{{=}}"big"><big><big>戛然而止</big></big><br>A Sudden Loss for Words</span>
+|<div style{{=}}"padding: 0.5em 0;">看来，你与萨卡兹的先辈同样眷恋熔炉的温暖，你们远离了幻景，进入了梦乡。</div>
+}}
+</div>
+{{AKCollapse/title|[[文件:集成战略_5_层级_2.png|link=]] 锻铁根须|css=color:#fff;background:#5D7289;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''第二行。蜿蜒盘桓的过去连接着素未谋面的未来，想象的芽孢在每根管道中生长。''
+
+节点长度：5  最大分支数：3<br/>节点排布：<br/>【命运所指（戴冠式）】→【？个 {{mdi|help-box}}】→【？个 {{mdi|help-box}}】→【？个 {{mdi|help-box}}】→【1个去伪存真】<br>不会出现【狭路相逢】【思维边界】
+</div>
+{{ISArea/end|class=lose
+|联系中断
+|<span class{{=}}"big"><big><big>戛然而止</big></big><br>A Sudden Loss for Words</span>
+|<div style{{=}}"padding: 0.5em 0;">每一根管道都仿佛分叉成了三根，而后又首尾相连，你失去了描述它们的言语。</div>
+}}
+</div>
+{{AKCollapse/title|[[文件:集成战略_5_层级_3.png|link=]] 灰铸迷城|css=color:#fff;background:#1E006A;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''第三段。你认识这城市//残骸//宫殿//村庄吗？''
+
+节点长度：6  最大分支数：4<br/>节点排布：<br/>【3个战斗节点/不期而遇】→【？个 {{mdi|help-box}}】→【？个 {{mdi|help-box}}】→【？个 {{mdi|help-box}}】→【？个去伪存真】→【险路恶敌】<br>本层中至少出现一个【失与得】
+</div>
+{{ISArea/end|class=lose
+|联系中断
+|<span class{{=}}"big"><big><big>戛然而止</big></big><br>A Sudden Loss for Words</span>
+|<div style{{=}}"padding: 0.5em 0;">那城市//残骸//宫殿//村庄拒绝了你，不再因你的劝解而发生改变。</div>
+}}
+</div>
+{{AKCollapse/title|[[文件:集成战略_5_层级_4.png|link=]] 或然歧域|css=color:#C9C9C9;background:#931C22;}}
+<div class="AKCollapse-content">
+<!--normal-->
+<div class="mw-collapsible" id="mw-customcollapsible-rogueLayer4">
+<div style="text-align: center;">
+''第四节。想象至臻完美，卡兹戴尔丰满且虚无，它贪婪地想要更多，全然不顾界域将至。''
+
+节点长度：6  最大分支数：4<br/>节点排布：<br/>【3个战斗节点/不期而遇】→【？个 {{mdi|help-box}}】→【？个 {{mdi|help-box}}】→【？个 {{mdi|help-box}}】→【？个得偿所愿】→【1个去伪存真】<br>本层的前四列节点中，【战斗节点】有且仅有两列
+</div>
+{{ISArea/end|class=lose
+|联系中断
+|<span class{{=}}"big"><big><big>戛然而止</big></big><br>A Sudden Loss for Words</span>
+|<div style{{=}}"padding: 0.5em 0;">你跨越了一道又一道界线，选择了一座又一座卡兹戴尔，它们全都收留了你。</div>
+}}
+<div style="background: linear-gradient(135deg, #1f1a10, #584d3e, #ceb25f, #b6b3b2, #1b1211);color: #fff;text-shadow: 0 0 4px #000;padding: 0.5em;margin-top: 0.5em;">
+<div>该层有一个概率可遭遇的特殊不期而遇“[[萨卡兹的无终奇语/事件一览#变幻之城|<span style="color: #bb2f22;text-shadow: 0 0 5px white, 0 0 5px white;">'''变幻之城'''</span>]]”。</div>
+<div>在此处选择【消耗2缕构想】，便会将您带入一个独特的<span style="background: #ba2e21;padding-inline: 0.5em;" class="mw-customtoggle-rogueLayer4">诡谲断章 {{mdi|chevron-right}}</span></div>
+</div>
+</div>
+<!--extra-->
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-rogueLayer4">
+<div class="sub_area_title" style="--sb-bg:linear-gradient(90deg, #1f1a1000, #4b361a, #997d2a, #6b6969, #1b121100) 50% / 90% no-repeat;"><span class="sub_area_back mw-customtoggle-rogueLayer4">{{mdi|arrow-u-left-top-bold}}</span>我回去了？</div>
+{{AKCollapse/title|[[文件:集成战略_5_层级_4.png|x25px|link=]] 诡谲断章|css=color:#fff;background:linear-gradient(90deg, #16009e, #b2b2b2);text-align:center;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;text-shadow: none;color: black;">
+''第四节。想象至臻完美，卡兹戴尔丰满且虚无，它贪婪地想要更多，全然不顾界域将至。''
+</div>
+该层的标记为“Ⅳ 诡谲断章”，流程上作为第Ⅳ层使用，但同时'''本质上是诡谲断章'''：
+* 这意味着通过该层离开后不会回到进入的位置，而是'''进入第Ⅴ层'''；
+* 层级结构与第Ⅳ层相似，但'''不再有自然生成的纵向通路'''（安全的角落固化效果除外），'''【战斗节点】的分布也更加随机'''。
+* 进入该层时自动获得一个未获得的“魂灵之谜”收藏品；持有的仅在诡谲断章生效的“魂灵之谜”系列收藏品也会生效。
+* 离开事件进入该层前时若没有生效中的年代，则触发【年代：悖论】；在该层内触发年代时只会触发【年代：悖论】。
+</div>
+</div>
+<!--root-->
+</div>
+{{AKCollapse/title|[[文件:集成战略_5_层级_5.png|link=]] 虚实疆界|css=color:#E8E6E2;background:#831409;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''第五章。终结是撕裂，统一是撕裂，稳定是撕裂，颠覆常理是通往新章的必经之路。''
+
+节点长度：8  最大分支数：4<br/>节点排布：<br/>【3个战斗节点/不期而遇】→【？个 {{mdi|help-box}}】→【？个 {{mdi|help-box}}】→【？个 {{mdi|help-box}}】→【？个 {{mdi|help-box}}】→【？个去伪存真】→【？个命运所指】→【险路恶敌】<br>本层中至少出现一个【狭路相逢】
+</div>
+{{ISArea/end|class=lose
+|联系中断
+|<span class{{=}}"big"><big><big>戛然而止</big></big><br>A Sudden Loss for Words</span>
+|<div style{{=}}"padding: 0.5em 0;">回来。</div>
+}}
+<!--ED1+2--->
+<div style="max-width:750px;margin-top:0.5em;">
+{{AKCollapse/title|不好，老爷爷来了！|css=text-align:center;}}
+<div class="AKCollapse-content">
+{{ISArea/end|class=end1
+|从熔炉里出去
+|<span class{{=}}"big"><big><big>憧憬未来</big></big><br>THE END?</span>
+|<div style{{=}}"padding: 0.5em 0;">[[#结局|<span class{{=}}"end_btn">{{mdi|play-circle}} 告一段落</span>]]</div>
+}}
+'''进入方式'''
+* 第5层的倒数第2个节点固定为【命运所指】，事件固定为[[萨卡兹的无终奇语/事件一览#尾页|'''尾页''']]。
+* [[萨卡兹的无终奇语/事件一览#尾页|'''尾页''']]：在该事件中'''不报出魔王的名讳'''。
+* 以不持有【时与光】【阿纳萨羯磨】【无终之钥】的状态通过第5层【[[ISW-DF 紧急授课|紧急授课]]】或其滚动先祖升级版【[[ISW-DF 思维矫正|思维矫正]]】，即可完成游戏结局。
+</div>
+<!---ED2--->
+{{AKCollapse/title|如果是两位魔王呢？|css=text-align:center;}}
+<div class="AKCollapse-content">
+{{ISArea/end|class=end2
+|如此故事圆满
+|<span class{{=}}"big"><big><big>双王记</big></big><br>TWIN CROWNS</span>
+|<div style{{=}}"padding: 0.5em 0;">[[#结局|<span class{{=}}"end_btn">{{mdi|play-circle}} 告一段落</span>]]</div>
+}}
+'''进入方式'''
+* 完成游戏结局【憧憬未来】，解锁本结局的相关选项和收藏品。
+* [[萨卡兹的无终奇语/事件一览#戴冠式|'''戴冠式''']]：于第2层的【命运所指】中固定出现，在该事件中选择【两人为对方戴上冠冕】，获得遗愿【纯白花瓣】【无字地契】。
+* 在任意一个【去伪存真】节点进行一次【纯白花瓣】与【无字地契】的解读，获得收藏品【巴别塔誓言】。
+** 在您需要获得这个收藏品之前，【纯白花瓣】与【无字地契】将一直占用思维负荷；获得这个收藏品之后，在开启不同探索方向的同时，所有干员的部署费用+3。
+** （非必须）[[萨卡兹的无终奇语/事件一览#离去者的庭院|'''离去者的庭院''']]：在获得【巴别塔誓言】后可能在不期而遇遭遇。
+** 在上述事件中选择查看【阿米娅】的纪念碑，可以获得收藏品【十戒】，其可以将最终战斗中[[尊主的残影]]的生命值减半。
+* [[萨卡兹的无终奇语/事件一览#尾页|'''尾页''']]：在该事件中选择'''报出魔王的名讳'''，第5层险路恶敌变更为【[[ISW-DF 朝谒|朝谒]]】（持有滚动先祖时升级为【[[ISW-DF 魂灵朝谒|魂灵朝谒]]】），最终BOSS替换为【[[特雷西斯，黑冠尊主]]】及其深度相关装置【[[特蕾西娅，黑冠圣贤]]】。
+* 以不持有【时与光】【阿纳萨羯磨】【无终之钥】的状态通过第5层即可完成游戏结局。
+</div>
+</div>
+<!--ED1+2--->
+</div>
+{{AKCollapse/title|[[文件:集成战略_5_层级_6.png|link=]] 辉光天顶|css=color:#08008f;background:linear-gradient(90deg, #bfaa2a, #f9eec5);}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''第六篇。新生后的超然想象就在眼前，意料之外，情理之中。接受诅咒//祝福吧。''
+
+节点长度：5  最大分支数：2<br/>节点排布：<br/>【诡意行商】→【2个非战斗节点】→【2个战斗节点（[[ISW-NO 谋求共识|谋求共识]]/[[ISW-NO 神圣的渴求|神圣的渴求]]）】→【2个去伪存真】→【险路恶敌（[[ISW-DF 圣城|圣城]]）】<br>本层中不会出现【思维边界】
+</div>
+{{ISArea/end|class=lose
+|联系中断
+|<span class{{=}}"big"><big><big>戛然而止</big></big><br>A Sudden Loss for Words</span>
+|<div style{{=}}"padding: 0.5em 0;">你倒在了真相之前，真相的阻力是如此巨大，你只能逃回了真相。</div>
+}}
+<!--ED3--->
+<div style="max-width:750px;margin-top:0.5em;">
+{{AKCollapse/title|这真的可能吗？|css=text-align:center;}}
+<div class="AKCollapse-content">
+{{ISArea/end|class=end3
+|假说现在成立
+|<span class{{=}}"big"><big><big>天使之城</big></big><br>CITY OF ANGELS</span>
+|<div style{{=}}"padding: 0.5em 0;">[[#结局|<span class{{=}}"end_btn">{{mdi|play-circle}} 告一段落</span>]]</div>
+}}
+'''进入方式'''
+* 完成游戏结局【憧憬未来】，解锁本结局的相关事件和收藏品；并于【历史重构】中解锁【置换现实】，以便在探索中生成【失与得】。
+* 在【失与得】节点选择【一个方盒】，在随后的选项中获得收藏品【先知长角】。
+** 【内容拓展·Ⅰ】上线后，若选择过【一片莲瓣】，后续进入【失与得】时【一个方盒】的选项会消失。
+** 为满足接下来事件的需求，在进行后续步骤前，需要准备至少2缕构想与1次刷新节点的机会（大多数情况下合计为3缕构想）
+** 受【先知长角】的影响，您在非【诡谲断章】区域刷新节点需多加谨慎。
+* 刷新一次节点，受【先知长角】的影响，当次刷新将出现【命运所指】，该命运所指的事件固定为[[萨卡兹的无终奇语/事件一览#待诉说的真相|待诉说的真相]]。
+* [[萨卡兹的无终奇语/事件一览#待诉说的真相|'''待诉说的真相''']]：在该事件中选择消耗2缕构想的【用构想弥补缺陷】，进入【诡谲断章】。
+** 该【诡谲断章】的结构固定为：【2个紧急作战】→【2个命运所指（[[萨卡兹的无终奇语/事件一览#扣响异音|扣响异音]]）】→【险路恶敌（[[ISW-DF 时光凯旋|时光凯旋]]）】，其中的紧急作战为第4层所属的地图（刷新后可能出现第4、5层的作战地图）。
+* [[萨卡兹的无终奇语/事件一览#扣响异音|'''扣响异音''']]：在该事件中选择获得收藏品【时与光】。
+** 获得【时与光】后，年代会更频繁出现，所有思绪的负荷+1。
+** 在该【诡谲断章】末尾，您还将遭遇[[ISW-DF 时光凯旋|时光凯旋]]，与[[霜星，“冬痕”]]和[[爱国者]]对战，需要做好作战准备。
+* 以不持有【无终之钥】的状态通过第6层即完成结局。
+</div>
+<!--ED3--->
+</div>
+</div>
+{{AKCollapse/title|[[文件:集成战略_5_层级_6b.png|link=]] 逍遥兰若|css=color:#ffe7bb;background:linear-gradient(90deg, #0d523d, #9aab97);}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''第六篇。轨范已得述传，持之终达解脱。然真如可循可求耶？难循难求，又可持耶？''
+
+节点长度：5  最大分支数：2<br/>节点排布：<br/>【诡意行商】→【2个非战斗节点】→【2个战斗节点（[[ISW-NO “外道”|“外道”]]/[[ISW-NO 洞天福地|洞天福地]]）】→【2个去伪存真】→【险路恶敌（[[ISW-DF 授法|授法]]）】<br>本层中不会出现【思维边界】
+</div>
+{{ISArea/end|class=lose
+|联系中断
+|<span class{{=}}"big"><big><big>戛然而止</big></big><br>A Sudden Loss for Words</span>
+|<div style{{=}}"padding: 0.5em 0;">“莲瓣入水而不苦根茎，勿执着。”</div>
+}}
+<!--ED4--->
+<div style="max-width:750px;margin-top:0.5em;">
+{{AKCollapse/title|传说是真实的吗？|css=text-align:center;}}
+<div class="AKCollapse-content">
+{{ISArea/end|class=end4
+|一莲生浮若梦
+|<span class{{=}}"big"><big><big>遁入阇那</big></big><br>WISDOM OF KAŚJÑĀNA</span>
+|<div style{{=}}"padding: 0.5em 0;">[[#结局|<span class{{=}}"end_btn">{{mdi|play-circle}} 告一段落</span>]]</div>
+}}
+'''进入方式'''
+* 于【内容拓展·Ⅰ】上线后完成一次结局，解锁本结局的相关事件和收藏品；并于【历史重构】中解锁【置换现实】，以便在探索中生成【失与得】。
+* 在【失与得】节点选择【一片莲瓣】，在随后的选项中获得收藏品【片瓣】。
+** 若选择过【一个方盒】，后续进入【失与得】时【一片莲瓣】的选项会消失。
+** 获得该收藏品时会消耗所有源石锭，且后续战斗中指挥经验与源石锭的获取减半。
+** 为满足接下来事件的需求，在进行后续步骤前，需要在进入【狭路相逢】节点后拥有至少2缕构想。
+* 在【狭路相逢】节点选择消耗2构想，进入特殊的2V2狭路相逢战斗【[[ISW-NO 轻舟共渡|轻舟共渡]]】。该战斗仅有飞行单位。<br/>击败最难的阵容（固定为[[托生莲座]]×2），并选择获取收藏品【阿纳萨羯磨】。
+** 这会令领袖与精英的最大生命值+50%，且第5层最终Boss关难度增加（表现为额外的属性提升，战斗条件变化，与额外出现[[托生莲座]]）。
+** 如没能击败最难的阵容，可以在后续的【狭路相逢】中消耗2构想重复该步骤。
+* 以不持有【无终之钥】的状态通过第6层即完成结局。
+</div>
+<!--ED4--->
+</div>
+</div>
+<div class="area_divider">{{mdi|alert}}　''终点已至''　{{mdi|alert}}</div>
+{{AKCollapse/title|[[文件:集成战略_5_层级_7.png|link=]] 无终安息|css=color:#ffffff;background:linear-gradient(90deg, #5661dd, #cd282c, #2f45bf);}}
+<div class="AKCollapse-content">
+<!--normal-->
+<div class="mw-collapsible" id="mw-customcollapsible-rogueLayerDeath">
+<div style="text-align: center;">
+''最终篇。每个故事都在此处停滞。眼前光芒渐暗，耳旁熔炉声熄。''
+
+节点长度：1  最大分支数：1<br/>节点排布：<br/>【险路恶敌（[[ISW-DF 不容拒绝|不容拒绝]]）】
+</div>
+{{ISArea/end|class=lose
+|联系中断
+|<span class{{=}}"big"><big><big>戛然而止</big></big><br>A Sudden Loss for Words</span>
+|<div style{{=}}"padding: 0.5em 0;">“炉熄之声后，讲述者缄默不言。”</div>
+}}
+<!--ED5--->
+<div style="max-width:750px;margin-top:0.5em;">
+{{AKCollapse/title|“魔王”，降临在此处。|css=text-align:center;}}
+<div class="AKCollapse-content">
+{{ISArea/end|class=end5
+|故事终有尽时
+|<span class{{=}}"big"><big><big>无瑕之日</big></big><br>IMPECCABLE DAY</span>
+|<div style{{=}}"padding: 0.5em 0;">[[#结局|<span class{{=}}"end_btn">{{mdi|play-circle}} 终</span>]]</div>
+}}
+'''进入方式'''
+* 于【内容拓展·Ⅱ】上线后完成一次结局，解锁本结局的相关事件和收藏品。
+* 设法获取【绝望】/【拯救】/【停止】。
+** 通常情况下它需要经过下列流程获得：
+*** [[萨卡兹的无终奇语/事件一览#空无前兆|'''空无前兆''']]：在【不期而遇】中可能遭遇。<br>在此事件选择【试着接受它】，获得收藏品【预言显像】。
+*** 持有【预言显像】时，一名[[终曲合声]]将会在后续的各个普通作战和紧急作战中出现，其拥有高额生命值和极大的远程攻击范围，且无法被阻挡。<br>通常情况下该敌人将会因无法被击破而进入目标点，此时会给予1个收藏品，且其生命值会在本次探索中继承。<br>终曲合声被击败后，当次作战将会掉落遗愿【绝望】，【预言显像】也会从持有栏位中消失。
+*** （非必须）于【去伪存真】中，消耗【构想】解读【绝望】，获得遗愿【拯救】。<br>继续消耗【构想】解读【拯救】，获得遗愿【停止】。
+** 也可以尝试通过【无主的回忆】获取上次探索所遗留的【绝望】/【拯救】/【停止】。
+* [[萨卡兹的无终奇语/事件一览#孤注一掷|'''孤注一掷''']]：在【不期而遇】中可能遭遇。投入当前持有的【绝望】/【拯救】/【停止】铸造钥匙，获得收藏品【无终之钥】与一个【终结的】收藏品。
+** 投入【绝望】时，获得【终结的骨架】：所有干员的部署费用+2，所有敌人受到的物理与法术伤害降低20%；
+** 投入【拯救】时，获得【终结的躯壳】：在上述基础上，所有敌人攻击力+20%；
+** 投入【停止】时，获得【终结的实相】：在上述基础上，最终战场上出现额外敌人。
+** '''与此同时，'''{{模糊|{{color|red|'''【终结的实相】还会在大多数情况下封锁战败后的退路：'''}}<br>在持有该收藏品的情况下，在非区域最终战斗和领袖战中失败时不结束探索，且若当前不处于诡谲断章时进入一个绝望的<span style{{=}}"background: red;padding-inline: 0.5em; color:white;" class{{=}}"mw-customtoggle-rogueLayerDeath">诡谲断章 {{mdi|chevron-right}}</span>。<br>※同时持有[[萨卡兹的无终奇语/想象实体图鉴#265|【“拱门”与“呼救”】]]时，先获得的先触发；如果已在诡谲断章且处于非最终战斗节点中触发，不会进入新的诡谲断章：+1生命值并前进至下一节点。}}
+** 因上述效果持有多个遗愿时，每个遗愿均可触发一次该事件，使得本次探索可以获得两个及以上的【终结的】收藏品。此时重复获得的收藏品将改为【热水壶】。
+* 以持有【无终之钥】的状态通过最终层（取决于当前持有的结局藏品与当前层级）后进入该层，直面[[“阿米娅”，炉芯终曲]]。击败[[“阿米娅”，炉芯终曲]]并通过所在层即完成结局。
+** 该层仅存在险路恶敌[[ISW-DF 不容拒绝|不容拒绝]]'''1个'''节点，请在此之前做好万全准备以迎接挑战。
+** 您将在三处场地分别迎战以下领袖敌人：<br>①[[博卓卡斯替，圣卫铳骑]]（仅第一形态，不持有技能）<br>②[[特雷西斯，黑冠尊主]]（仅第一形态，受到的物理/法术伤害-50%，技能仅保留【挥砍】）<br>③[[凯尔希(敌方)|凯尔希]]&[[菈玛莲]]&[[歌利亚]]<br>这些领袖敌人在到达目标终点后扣除5目标生命，而前两处场地的领袖敌人在离场时会使阿米娅摧毁地板的技能获得足量充能，使其立即开始摧毁场地。
+** 持有【终结的实相】时，额外出现以下敌人并替换部分原本敌人：<br>①[[奎隆，摩诃萨埵权化]]（仅第二形态，技能仅保留【惩五戒】）&[[托生莲座]]<br>②[[曼弗雷德]]（仅第一形态）&[[帝国前锋百战精锐]]&[[乌萨斯平民]]，并激活[[伦蒂尼姆城防副炮]]（持续至本场地移出）。
+</div>
+</div>
+</div>
+<!--extra-->
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-rogueLayerDeath">
+<div class="sub_area_title" style="--sb-bg:linear-gradient(90deg, #1f1a1000, #6b1313, #a91116, #000000, #1b121100) 50% / 90% no-repeat;"><span class="sub_area_back mw-customtoggle-rogueLayerDeath">{{mdi|arrow-u-left-top-bold}}</span>虚 空 。</div>
+{{AKCollapse/title|[[文件:集成战略_5_层级_未知.png|x25px|link=]] 无终安息|css=color:#fff;background:linear-gradient(90deg, #16009e, #b2b2b2);text-align:center;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;text-shadow: none;color: black;">
+''脚注。记录的历史总是希冀故事的补充，像水面渴望被倒影充满。''
+</div>
+* 作为诡谲断章，进入该层时会自动获得一个未获得的“魂灵之谜”收藏品；持有的仅在诡谲断章生效的“魂灵之谜”系列收藏品也会生效。
+* 节点排布：{{模糊|【不期而遇（[[萨卡兹的无终奇语/事件一览#消失——|消失——]]）】→【不期而遇（消失……）】→【不期而遇（消失。）】→【命运所指（　）】}}
+* {{模糊|该区域的不期而遇节点均无法刷新，经过后会变为模糊状态。}}<br />{{模糊|在命运所指　（无名）事件中选择选项　（无名）后，您将面对该事件触发的险路恶敌<u>[[(ISW-DF ???)|　]]</u>（编号和名称均无），其中仅有[[“阿米娅”，炉芯终曲]]一名敌人。}}
+* {{模糊|{{color|red|'''但您无法阻止[[“阿米娅”，炉芯终曲]]进入目标点。'''}}}}
+* 在该层内若无生效中的年代，则触发年代：魔王年代
+{{ISArea/end|class=end_death
+|　
+|<span class{{=}}"big"><big><big>无迹可寻</big></big><br>No Trace Left</span>
+|<div style{{=}}"padding: 0.5em 0;">“炉熄之声后，讲述者缄默不言。”</div>
+}}
+</div>
+</div>
+<!--root-->
+</div>
+
+</div>
+
+'''本主题中指挥等级提升存在差异：'''
+* 因本主题中目标生命值存在上限，因此在指挥等级升至3、6级时将各自增加1目标生命值上限。
+* 本主题中指挥等级升至2、5、8、10级时将提升2点思维负荷临界点上限。
+* 本主题指挥等级升级所需的经验值有所提升。
+{| class="wikitable mw-collapsible mw-collapsed" style="text-align:center;white-space:normal"
+|-
+! 指挥等级 !! 升级需求经验值 !! 等级效果 !! 携带干员数量 !! 生命值上限 !! 思维临界点上限
+|-
+| 1 || 10 || —— || —— || —— || ——
+|-
+| 2 || 24 || 希望+4/+4 || —— || —— || +2
+|-
+| 3 || 36 || 希望+4/+4 || —— || +1 || ——
+|-
+| 4 || 40 || 希望+5/+5 || —— || —— || ——
+|-
+| 5 || 55 || 希望+5/+5 || —— || —— || +2
+|-
+| 6 || 65 || 希望+6/+6 || 数量+1 || +1 || ——
+|-
+| 7 || 75 || 希望+6/+6 || —— || —— || ——
+|-
+| 8 || 90 || 希望+6/+6 || —— || —— || +2
+|-
+| 9 || 95 || 希望+6/+6 || 数量+1 || —— || ——
+|-
+| 10|| —— || 希望+8/+8 || —— || —— || +2
+|-
+|}
+
+不同区域中作战获得的指挥经验和源石锭有所不同，具体如下：
+<!-- ■■■■■请后来的各位在填写数据时注意一下历史重构的指挥经验加成和完美的战术加成，倒推计算后填写■■■■■ -->
+{{#vardefine:upgrade|<span class="mc-tooltips"><span style="cursor:help;">{{mdi|share|rotate=270}}: </span><span style="display:none" data-size="350" data-trigger="mouseenter focus">满足给出条件时，掉落升级</span></span>}}{{#vardefine:flaglvl|<span class="mc-tooltips"><span style="cursor:help;color:#ce7bff;">{{mdi|flag}}</span><span style="display:none" data-size="350" data-trigger="mouseenter focus">随【内容扩展·Ⅰ】加入的“通过后可获得更多源石锭与指挥经验”的挑战关卡群适用此掉落</span></span>}}{{#vardefine:hardlvl|<span class="mc-tooltips"><span style="cursor:help;color:red;">{{mdi|sword-cross}}</span><span style="display:none" data-size="350" data-trigger="mouseenter focus">紧急作战版本适用此掉落</span></span>}}{{#vardefine:bossex|<span class="mc-tooltips"><span style="cursor:help;color:#ff9090;padding:0px 5px;border: 1px solid #ff9090;border-radius:2px;">{{mdi|skull-scan|size=1em}}</span><span style="display:none" data-size="350" data-trigger="mouseenter focus">特殊险路恶敌关卡群适用此掉落。包括：<br>①有概率自然发生的变体：[[ISW-NO 或然面纱]]、[[ISW-NO 奉献]]、[[ISW-NO 斩首]]<br>②通过事件【卫国前夜】改变既定历史产生的第二变体：[[ISW-NO 离歌的庭院]]、[[ISW-NO 赴敌者]]、[[ISW-NO 王冠之下]]</span></span>}}{{#vardefine:burdened|<span class="mc-tooltips"><span style="color:#c38d37;padding:0px 5px;border: 1px solid #c38d37;border-radius:2px;">{{mdi|weight-gram}}</span><span style="display:none" data-size="350" data-trigger="mouseenter focus">思维混乱时适用此掉落</span></span>}}{{#vardefine:ED2|<span class="mc-tooltips"><span style="cursor:help;color:#c36262;padding:0px 5px;border: 1px solid #c36262;border-radius:2px;">{{mdi|roman-numeral-2}}</span><span style="display:none" data-size="350" data-trigger="mouseenter focus">【双王记】结局险路恶敌适用此掉落。包括[[ISW-DF 朝谒]]及其滚动先祖升级版[[ISW-DF 魂灵朝谒]]</span></span>}}{{#vardefine:petal|<span class="mc-tooltips"><span style="cursor:help;color:deeppink;">{{mdi|leaf}}</span><span style="display:none" data-size="350" data-trigger="mouseenter focus">已计入【片瓣】减半效果</span></span>}}
+{{#widget:style|style=
+.is5-exp-toggle {
+  display:inline-flex;
+  align-items:center;
+  gap:0.35em;
+  margin-left:0.65em;
+  padding:0.18em 0.75em;
+  border:0;
+  border-radius:3px;
+  background:#36c;
+  color:#fff;
+  font-size:12px;
+  font-weight:normal;
+  line-height:1.45;
+  cursor:pointer;
+  user-select:none;
+}
+.is5-exp-toggle-full {
+  background:#54595d;
+  color:#fff;
+}
+.is5-exp.is-fulltech {
+  color:#36c;
+  font-weight:bold;
+}
+.is5-exp-table-title {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:0.35em;
+  flex-wrap:wrap;
+}
+}}
+{{#vardefine:exp5|<span class="mw-collapsible is5-exp" id="mw-customcollapsible-is5ExpFullTech">5</span><span class="mw-collapsible mw-collapsed is5-exp is-fulltech" id="mw-customcollapsible-is5ExpFullTech">6</span>}}{{#vardefine:exp10|<span class="mw-collapsible is5-exp" id="mw-customcollapsible-is5ExpFullTech">10</span><span class="mw-collapsible mw-collapsed is5-exp is-fulltech" id="mw-customcollapsible-is5ExpFullTech">13</span>}}{{#vardefine:exp12|<span class="mw-collapsible is5-exp" id="mw-customcollapsible-is5ExpFullTech">12</span><span class="mw-collapsible mw-collapsed is5-exp is-fulltech" id="mw-customcollapsible-is5ExpFullTech">15</span>}}{{#vardefine:exp13|<span class="mw-collapsible is5-exp" id="mw-customcollapsible-is5ExpFullTech">13</span><span class="mw-collapsible mw-collapsed is5-exp is-fulltech" id="mw-customcollapsible-is5ExpFullTech">17</span>}}{{#vardefine:exp15|<span class="mw-collapsible is5-exp" id="mw-customcollapsible-is5ExpFullTech">15</span><span class="mw-collapsible mw-collapsed is5-exp is-fulltech" id="mw-customcollapsible-is5ExpFullTech">19</span>}}{{#vardefine:exp16|<span class="mw-collapsible is5-exp" id="mw-customcollapsible-is5ExpFullTech">16</span><span class="mw-collapsible mw-collapsed is5-exp is-fulltech" id="mw-customcollapsible-is5ExpFullTech">21</span>}}{{#vardefine:exp18|<span class="mw-collapsible is5-exp" id="mw-customcollapsible-is5ExpFullTech">18</span><span class="mw-collapsible mw-collapsed is5-exp is-fulltech" id="mw-customcollapsible-is5ExpFullTech">23</span>}}{{#vardefine:exp20|<span class="mw-collapsible is5-exp" id="mw-customcollapsible-is5ExpFullTech">20</span><span class="mw-collapsible mw-collapsed is5-exp is-fulltech" id="mw-customcollapsible-is5ExpFullTech">26</span>}}{{#vardefine:exp22|<span class="mw-collapsible is5-exp" id="mw-customcollapsible-is5ExpFullTech">22</span><span class="mw-collapsible mw-collapsed is5-exp is-fulltech" id="mw-customcollapsible-is5ExpFullTech">29</span>}}{{#vardefine:exp25|<span class="mw-collapsible is5-exp" id="mw-customcollapsible-is5ExpFullTech">25</span><span class="mw-collapsible mw-collapsed is5-exp is-fulltech" id="mw-customcollapsible-is5ExpFullTech">33</span>}}{{#vardefine:exp28|<span class="mw-collapsible is5-exp" id="mw-customcollapsible-is5ExpFullTech">28</span><span class="mw-collapsible mw-collapsed is5-exp is-fulltech" id="mw-customcollapsible-is5ExpFullTech">37</span>}}{{#vardefine:exp30|<span class="mw-collapsible is5-exp" id="mw-customcollapsible-is5ExpFullTech">30</span><span class="mw-collapsible mw-collapsed is5-exp is-fulltech" id="mw-customcollapsible-is5ExpFullTech">39</span>}}{{#vardefine:exp32|<span class="mw-collapsible is5-exp" id="mw-customcollapsible-is5ExpFullTech">32</span><span class="mw-collapsible mw-collapsed is5-exp is-fulltech" id="mw-customcollapsible-is5ExpFullTech">42</span>}}{{#vardefine:exp33|<span class="mw-collapsible is5-exp" id="mw-customcollapsible-is5ExpFullTech">33</span><span class="mw-collapsible mw-collapsed is5-exp is-fulltech" id="mw-customcollapsible-is5ExpFullTech">43</span>}}{{#vardefine:exp36|<span class="mw-collapsible is5-exp" id="mw-customcollapsible-is5ExpFullTech">36</span><span class="mw-collapsible mw-collapsed is5-exp is-fulltech" id="mw-customcollapsible-is5ExpFullTech">47</span>}}{{#vardefine:exp39|<span class="mw-collapsible is5-exp" id="mw-customcollapsible-is5ExpFullTech">39</span><span class="mw-collapsible mw-collapsed is5-exp is-fulltech" id="mw-customcollapsible-is5ExpFullTech">51</span>}}{{#vardefine:exp50|<span class="mw-collapsible is5-exp" id="mw-customcollapsible-is5ExpFullTech">50</span><span class="mw-collapsible mw-collapsed is5-exp is-fulltech" id="mw-customcollapsible-is5ExpFullTech">66</span>}}{{#vardefine:exp70|<span class="mw-collapsible is5-exp" id="mw-customcollapsible-is5ExpFullTech">70</span><span class="mw-collapsible mw-collapsed is5-exp is-fulltech" id="mw-customcollapsible-is5ExpFullTech">93</span>}}
+{| class="wikitable mw-collapsible mw-collapsed logo" style="text-align:center;width:min(600px, 100%);#fff-space:normal"
+|-
+! colspan=7 | <span class="is5-exp-table-title"><span>作战指挥经验值及源石锭数量{{popup|内容=此处基础数值表示不受战斗经验加成（包括历史重构、收藏品）/源石锭加成影响时，能获取的基础指挥经验值和基础源石锭数量。多个指挥经验加成之间乘算叠加，最终结果向下取整<br>灵感与历史重构加算叠加}}</span><span class="mw-customtoggle-is5ExpFullTech mw-collapsible is5-exp-toggle" id="mw-customcollapsible-is5ExpFullTech">显示满级历史重构加成</span><span class="mw-customtoggle-is5ExpFullTech mw-collapsible mw-collapsed is5-exp-toggle is5-exp-toggle-full" id="mw-customcollapsible-is5ExpFullTech">显示基础数值</span></span>
+|-
+| colspan=7 style="text-align:left;"| ※由于本主题存在多种不同的关卡变体，下列记录中部分数值会以特殊方式书写作为提示。
+|-
+! rowspan=2 style="width:10em;" | 作战区域<br>关卡条件
+! colspan=2 | 普通作战 !! colspan=2 | 紧急作战 !! colspan=2 | 险路恶敌{{popup|内容=同种领袖敌人的关卡具有变体，相对更难的关卡获得的指挥经验更多}}
+|-
+! 指挥经验 !! 源石锭 !! 指挥经验 !! 源石锭 !! 指挥经验 !! 源石锭
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_5_层级_1.png|x25px|link=]]
+| {{#var:exp10}} || 1 || {{#var:exp12}} || 2 || —— || ——
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_5_层级_2.png|x25px|link=]]
+| {{#var:exp12}} || 2 || {{#var:exp18}} || 2 || —— || ——
+|-
+| style="background:#2f2f2f;color:#fff;" | {{#var:upgrade}}{{#var:flaglvl}}
+| {{#var:exp16}} || 3 || {{#var:exp20}} || 5 || —— || ——
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_5_层级_3.png|x25px|link=]]
+| {{#var:exp13}} || 2 || {{#var:exp25}} || 3 || {{#var:exp32}} || 5
+|-
+| style="background:#2f2f2f;color:#fff;" | {{#var:upgrade}}{{#var:flaglvl}}
+| {{#var:exp18}} || 3 || {{#var:exp28}} || 5 || —— || ——
+|-
+| style="background:#2f2f2f;color:#ff9090;" | {{#var:upgrade}}{{#var:bossex}}
+| colspan=4 style="background:#2f2f2f;color:#fff" | 特殊险路恶敌
+| {{#var:exp36}} || 5
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_5_层级_4.png|x25px|link=]]
+| {{#var:exp15}} || 3 || {{#var:exp30}} || 3 || —— || ——
+|-
+| style="background:#2f2f2f;color:#fff;" | {{#var:upgrade}}{{#var:flaglvl}}
+| {{#var:exp20}} || 5 || {{#var:exp33}} || 5 || —— || ——
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_5_层级_5.png|x25px|link=]]
+| {{#var:exp20}} || 3 || {{#var:exp36}} || 5 || {{#var:exp50}} || 6
+|-
+| style="background:#2f2f2f;color:#fff;" | {{#var:upgrade}}{{#var:flaglvl}}
+| {{#var:exp25}} || 5 || {{#var:exp39}} || 6 || —— || ——
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_5_层级_6.png|x25px|link=]][[文件:集成战略_5_层级_6b.png|x25px|link=]]
+| {{#var:exp20}} || 5 || {{#var:exp36}} || 5 || {{#var:exp70}} || 5
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_5_层级_7.png|x25px|link=]]
+| colspan=6 | ——{{mdi|egg}}——
+|-
+|colspan=7|
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_5_层级_未知.png|x25px|link=]]
+|colspan=4|与战斗节点所属层/特殊战斗一致 || —— || ——
+|-
+| colspan=5 style="background:#2f2f2f;" | [[ISW-DF 时光凯旋|{{color|#938fae|ISW-DF 时光凯旋}}]]
+| {{#var:exp33}} || 3
+|-
+! colspan=8 | 特殊作战指挥经验值及源石锭数量
+|-
+! colspan=3 | 作战关卡 !! colspan=2 | 指挥经验 !! colspan=2 | 源石锭
+|-
+| colspan=3 | 不期而遇 [[萨卡兹的无终奇语/事件一览#敬虔之人|敬虔之人]]<br>[[ISW-SP 战场侧面]] || colspan=2 | {{#var:exp25}} || colspan=2 | 2
+|-
+| colspan=3 rowspan=2 | 不期而遇 [[萨卡兹的无终奇语/事件一览#造物倒影|造物倒影]]<br>[[ISW-SP 继承]]
+| colspan=2 | {{#var:exp18}} || colspan=2 | 2
+|-style="color:red;"
+| colspan=2 | {{#var:hardlvl}} {{#var:exp25}} || colspan=2 | {{#var:hardlvl}} 3
+|-
+| colspan=3 | 不期而遇 [[萨卡兹的无终奇语/事件一览#阴魂不散|阴魂不散]]<br>[[ISW-SP 失败的试胆]] || colspan=2 | {{#var:exp5}} || colspan=2 | 3
+|-
+| colspan=3 rowspan=2 | 不期而遇 [[萨卡兹的无终奇语/事件一览#沉默拳王|沉默拳王]]<br>[[ISW-SP 劫虚济实]]
+| colspan=2 | {{#var:exp15}} || colspan=2 rowspan=2 | 2
+|-style="color:red;"
+| colspan=2 | {{#var:hardlvl}} {{#var:exp25}}
+|-
+| colspan=3 rowspan=2 | 不期而遇 [[萨卡兹的无终奇语/事件一览#气打鸭处来|气打鸭处来]]<br>[[ISW-SP 鸭速公路]]
+| colspan=2 | {{#var:exp25}} || colspan=2 rowspan=2 | 5<span style="color:brown;font-size:0.8em;">(+30)</span>
+|-style="color:red;"
+| colspan=2 | {{#var:hardlvl}} {{#var:exp36}}
+|-
+| colspan=3 rowspan=2 | 不期而遇 [[萨卡兹的无终奇语/事件一览#不请自来|不请自来]]<br>兴致盎然 [[萨卡兹的无终奇语/事件一览#价高者得|价高者得]]<br>[[ISW-SP 信号灯]]
+| colspan=2 | {{#var:exp10}} || colspan=2 rowspan=2 | 2
+|-style="color:red;"
+| colspan=2 | {{#var:hardlvl}} {{#var:exp25}}
+|-
+| colspan=3 | 兴致盎然 [[萨卡兹的无终奇语/事件一览#聚思成塔|聚思成塔]]<br>[[ISW-SP 玩具的报复]] || colspan=2 | {{#var:exp20}} || colspan=2 | 2<span style="color:brown;font-size:0.8em;">(+35)</span>
+|-
+| colspan=3 | 商店战斗<br>[[ISW-SP 物权纠纷]] || colspan=2 | {{#var:exp10}} || colspan=2 | 2<span style="color:brown;font-size:0.8em;">(+90)</span>
+|-
+| colspan=3 | 商店战斗<br>[[ISW-SP 叙事要约]] || colspan=2 | {{#var:exp15}} || colspan=2 | 2<span style="color:brown;font-size:0.8em;">(+110)</span>
+|-
+| colspan=3 | 狭路相逢<br>[[ISW-NO 以血还血]] || colspan=2 | {{#var:exp13}} || colspan=2 | 3
+|-
+| colspan=3 | 狭路相逢<br>[[ISW-NO 善恶同道]] || colspan=2 | {{#var:exp16}} || colspan=2 | 3
+|-
+| colspan=3 | 狭路相逢<br>[[ISW-NO 石心双子]] || colspan=2 | {{#var:exp22}} || colspan=2 | 3
+|-
+| colspan=3 | 狭路相逢<br>[[ISW-NO 轻舟共渡]] || colspan=2 | {{#var:petal}} {{color|deeppink|{{#var:exp5}}}} || colspan=2 | {{#var:petal}} {{color|deeppink|1}}
+|}
+
+==事件节点==
+{{#Widget:Math}}
+{{参阅|萨卡兹的无终奇语/事件一览|本主题的所有事件信息}}
+{{Cbox2|lv=1|mdi=true|icon=autorenew|moreclass=mdi-spin|title=在本主题中，几乎所有节点均可刷新。|text=可刷新的节点详情左侧会出现“刷新”按钮。<br>消耗1缕【构想】可刷新一次，每个节点可刷新1次。刷新后节点的类型必定不与刷新前相同<br>※在本节中，除特殊声明外的节点均可刷新，同时存在无法被刷出、只能自然生成的节点。}}
+* {{color|#9a41e5|COMBAT OPS.}}　作战
+: ''大家手里都拿着武器，肯定不是来谈判的。''
+: 遭遇一场随机战斗，不同区域的敌人作战方式会有所不同。战胜敌人可以'''获取随机奖励'''。
+: ※基于侧向道路机制，存在决定暂时避开，而又可以通过侧向道路进入某个作战节点的场合。已生成地图名的作战节点不会产生变动。
+* {{color|#85342d|EMERGENCY OPS.}}　紧急作战
+: ''有些暴力可能会超出你的预期，这很常见。''
+: 遭遇一场'''难度更高'''的战斗，相比于普通作战，敌人的强度会显著提升，战胜敌人'''可以获取的奖励也更多'''。
+: ※基于侧向道路机制，存在决定暂时避开，而又可以通过侧向道路进入某个作战节点的场合。已生成地图名的作战节点不会产生变动。
+* {{color|#6148a3|THE}} {{color|#b7301e|ROOT}}　险路恶敌
+: ''坏人，恶棍，诅咒之人......你有麻烦了。''
+: 遭遇一场有'''领袖级别敌人'''出没的极难战斗。
+: ※不可刷新；不会因刷新生成。
+* {{color|#14bec0|ENCOUNTER}}　不期而遇
+: ''新朋友、老对头......奇遇不会老去，陈旧的只有伤疤。''
+: 遭遇一次随机事件。不同区域的事件内容会有所不同。<br>※某些特殊事件只会在达成特定条件时出现。
+: ※通常情况下在第1层刷新出现非战斗节点时仅会出现此项。
+* {{color|#00a1e9|SAFE HOUSE}}　安全的角落
+: ''这里不会有人打扰，食物和水也很充足，别一直紧绷着神经了。''
+: 可以临时休息片刻的节点。在此获取可选的随机三个增益中的一个。
+* {{color|#14bec0|RECREATION}}　兴致盎然
+: ''靠着些微小的乐趣，对抗漫漫旅程中的琐碎与困苦。''
+: 遭遇一次随机娱乐事件。交换不同种类的资源，或者消耗资源换取随机奖励。
+:※不会因刷新生成
+* {{color|#14bec0|PROPHECY}}　命运所指
+: ''抉择就在眼前，结局早已注定。''
+: 在这里，你将来到重要的抉择时刻。
+: ※不可刷新；通常情况下不会因刷新生成。
+* {{color|#1d7767|WISH}}　得偿所愿
+: ''许愿的形式千奇百怪，而愿望本身却大同小异。''
+: 获得一个免费的收藏品。
+* {{#var:newbadge}} {{color|#e9aa19|IDEA FILTER}}　去伪存真 {{锚点|去伪存真}}
+: ''形式的转变惟妙惟肖，令你以为自己分清了真假。''
+: 将收集到的思绪带到这里，每次选择2缕思绪请求解读，解读的结果将会为您的探险提供增益。
+: ※每个节点解读次数无限。
+: ※此节点将在固定位置出现。
+: ※不可刷新；不会因刷新生成。
+<dd>{{Hide|标题=去伪存真 说明|内容=
+通过选择持有的任意2缕思绪解读，可以概率获得收藏品、护盾值和希望。
+
+被解读的思绪将被'''消耗'''，其中：
+* 投入'''【遗愿】'''类思绪可以提升收藏品的产出概率；
+* 投入'''【灵感】'''类思绪可以提升护盾值的产出概率；
+* 投入'''【构想】'''类思绪可以提升希望的产出概率；
+产出概率可通过左侧“解读预测”量表查看。
+
+此外：
+* 投入的思绪{{mdi|star-four-points}} '''稀有度'''越高，产物品质越高（表现为数量更多或品质更好）；
+* 部分组合会产出固定的产物（例如灵感拼合、灵感升级等）。
+: 此时解读预测将被替换为“前路已拼合”，本次解读固定产出给出的产物。
+
+解读时会产生不同的解读结果：
+* '''杂念横生：'''解读失败，未能获得预计内的结果；
+: 此时改为获得一个遗愿“[[萨卡兹的无终奇语/佚散思维辑录#妄语谵言|妄语谵言]]”。
+* '''若有所悟：'''解读成功，获得预计内的结果；
+* '''灵光乍现：'''解读成功且出现更加稀有的收藏品。若解读结果本应当是收藏品，还可以从2个中选择1个。}}
+</dd>
+: 解读结果概率比如下：
+: {| class="wikitable mw-collapsible mw-collapsed" style="display:table;white-space:normal;text-align:center;"
+! colspan=6|解读结果概率表
+|-
+! rowspan=2|思绪组合
+! rowspan=2|投入{{mdi|star-four-points}}稀有和
+! rowspan=2|奖励稀有度
+! colspan=3|奖励概率比
+|-
+! 收藏品 || 护盾<br>※1 || 希望<br>※2
+|-
+| rowspan=3 | 遗愿 + 遗愿
+| 2-3
+| 寻常奖励
+|rowspan=3|100%<br>(+2选1)
+|rowspan=3|—
+|rowspan=3|—
+|-
+| 4-5
+| 高级奖励
+|-
+| ≥6
+| 稀有奖励
+|-
+| rowspan=3 | 遗愿 + 灵感
+| 2-3
+| 寻常奖励
+|rowspan=2|30%
+|rowspan=2|60%
+|rowspan=2|10%
+|-
+| 4-5
+| 高级奖励
+|-
+| ≥6
+| 稀有奖励
+| 50% || 50% || —
+|-
+| rowspan=2 | 遗愿 + 构想
+| 4-5
+| 高级奖励
+| 30% || 10% || 60%
+|-
+| ≥6
+| 稀有奖励
+| 50% || — || 50%
+|-
+| rowspan=3 | 灵感 + 灵感
+| 2-3
+| 寻常奖励
+|rowspan=3|—
+|rowspan=3|100%
+|rowspan=3|—
+|-
+| 4-5
+| 高级奖励
+|-
+| ≥6
+| 稀有奖励
+|-
+| rowspan=2 | 灵感 + 构想
+| 4-5
+| 高级奖励
+|rowspan=2|—
+|rowspan=2|50%
+|rowspan=2|50%
+|-
+| ≥6
+| 稀有奖励
+|-
+| 构想 + 构想
+| 6
+| 稀有奖励
+| — || — || 100%
+|-
+|colspan=6|'''※1''' 产物为护盾时，寻常/高级/稀有奖励分别给予1/2/3护盾值<br>'''※2''' 产物为希望时，寻常/高级/稀有奖励分别给予1/2/3希望
+|}
+: 解读中存在固定产物的配方如下：
+: {| class="wikitable mw-collapsible mw-collapsed" style="display:table;white-space:normal;text-align:center;max-width:270px;"
+! colspan=3 | 配方
+! 产物
+|-
+|{{:萨卡兹的无终奇语/思绪图标|纯白花瓣|5}}
+!rowspan=10 style="padding: 0;"| +
+|{{:萨卡兹的无终奇语/思绪图标|无字地契|5}}
+|[[文件:收藏品 萨卡兹的无终奇语 247.png|50px|巴别塔誓言|link=萨卡兹的无终奇语/想象实体图鉴#247]]
+|-
+|{{:萨卡兹的无终奇语/思绪图标|取食|1}}
+|{{:萨卡兹的无终奇语/思绪图标|取食|1}}
+|{{:萨卡兹的无终奇语/思绪图标|垦荒|2}}
+|-
+|{{:萨卡兹的无终奇语/思绪图标|抢夺|1}}
+|{{:萨卡兹的无终奇语/思绪图标|抢夺|1}}
+|{{:萨卡兹的无终奇语/思绪图标|侵略|2}}
+|-
+|{{:萨卡兹的无终奇语/思绪图标|垦荒|2}}
+|{{:萨卡兹的无终奇语/思绪图标|侵略|2}}
+|{{:萨卡兹的无终奇语/思绪图标|兴亡|3}}
+|-
+|{{:萨卡兹的无终奇语/思绪图标|话语|3}}
+|{{:萨卡兹的无终奇语/思绪图标|话语|3}}
+|{{:萨卡兹的无终奇语/思绪图标|集会|3}}
+|-
+|{{:萨卡兹的无终奇语/思绪图标|天灾|4}}
+|{{:萨卡兹的无终奇语/思绪图标|天灾|4}}
+|{{:萨卡兹的无终奇语/思绪图标|熔炉|4}}
+|-
+|{{:萨卡兹的无终奇语/思绪图标|异族|2}}
+|{{:萨卡兹的无终奇语/思绪图标|异族|2}}
+|{{:萨卡兹的无终奇语/思绪图标|火海|3}}
+|-
+|{{:萨卡兹的无终奇语/思绪图标|佣兵|3}}
+|{{:萨卡兹的无终奇语/思绪图标|佣兵|3}}
+|{{:萨卡兹的无终奇语/思绪图标|内战|1}}
+|-
+|{{:萨卡兹的无终奇语/思绪图标|发掘|3}}
+|{{:萨卡兹的无终奇语/思绪图标|发掘|3}}
+|{{:萨卡兹的无终奇语/思绪图标|行军|5}}
+|-
+|{{:萨卡兹的无终奇语/思绪图标|筑墙|3}}
+|{{:萨卡兹的无终奇语/思绪图标|筑墙|3}}
+|{{:萨卡兹的无终奇语/思绪图标|离迁|5}}
+|- style="background:linear-gradient(270deg,#ff54d3,transparent 2em);"
+|colspan=4|【内容拓展·Ⅰ】追加
+|-
+|{{:萨卡兹的无终奇语/思绪图标|休息|1}}
+!rowspan=2 style="padding: 0;"| +
+|{{:萨卡兹的无终奇语/思绪图标|休息|1}}
+|{{:萨卡兹的无终奇语/思绪图标|安眠|2}}
+|-
+|{{:萨卡兹的无终奇语/思绪图标|机器|3}}
+|{{:萨卡兹的无终奇语/思绪图标|机器|3}}
+|{{:萨卡兹的无终奇语/思绪图标|工业|3}}
+|-
+|colspan=4|{{:萨卡兹的无终奇语/思绪图标|族长头冠|2}}可以代替除“巴别塔誓言”、“拯救”、“停止”配方外的所有配方中的任一思绪，强制“拼合前路”
+|- style="background:linear-gradient(270deg,#B52711,transparent 2em);"
+|colspan=4|【内容拓展·Ⅱ】追加
+|-
+|{{:萨卡兹的无终奇语/思绪图标|绝望|5}}
+!rowspan=2 style="padding: 0;"| +
+|{{:萨卡兹的无终奇语/思绪图标|构想|3}}
+|{{:萨卡兹的无终奇语/思绪图标|拯救|5}}
+|-
+|{{:萨卡兹的无终奇语/思绪图标|拯救|5}}
+|{{:萨卡兹的无终奇语/思绪图标|构想|3}}
+|{{:萨卡兹的无终奇语/思绪图标|停止|5}}
+|}
+* {{#var:newbadge}}　{{color|#1d7767|FACE OFF}}　狭路相逢
+: ''同样的事情曾无数次发生在萨卡兹身上。''
+: 可以选择进入一场特殊的“公平战斗”。
+: 在限定时间内击败更难的对手将会获得更好的奖励。
+: ※该战斗失败时不会扣除生命值或护盾值。
+: ※不会因刷新生成。
+: ※不会生成纵向通路。
+<dd>{{Hide|标题=狭路相逢 战斗流程|内容=
+战斗开始后将进入'''预备环节'''：给出三名（组）目标对手。
+
+对手模型顶部将显示代表其威胁程度的{{mdi|sword|flip=v}}图标，按 白<蓝<橙 的顺序递增。点击敌人会在右上角弹框显示其简略信息。
+
+将干员部署在某一组对手前方，即视为宣告“将使用该名（组）干员对阵该名（组）对手”。
+
+※此阶段玩家拥有1次刷新对手的机会。玩家手中的干员会临时处于0费用、无再部署冷却状态以供宣告和重新宣告。
+
+※对于可出战多名干员（即一组）的对决，不可多选/跨组。
+
+※干员的附属召唤物不计入出战单位数量。作战时可照常使用战术道具。
+<hr>
+当玩家完成宣告后，点击右下角“开始战斗”即开始对应的战斗。
+
+此时屏幕视野将移至右方的另一个作战场地，玩家所选目标敌人将被复制至该场地。玩家将仅可使用所宣告的同名干员{{popup|内容=如果宣告使用预备干员，入场时所携带的所有同名预备干员都会入场}}对阵目标敌人。
+
+战斗具有一定时间限制，不同条件下具有不同的判定与奖励：
+
+①敌人进入保护目标点或需要保护的目标死亡：战斗失败，无奖励
+
+②在时间耗尽前清除场上所有敌人：战斗胜利，获得战斗胜利的奖励
+
+③时间耗尽且不满足上述条件：平局，获得平局的奖励
+
+}}</dd>
+<dd>{{Hide|标题=狭路相逢 战斗奖励<ref name="sarkaz-quickref-3">[https://www.bilibili.com/video/BV1sxM1zrEaN/ 【萨卡兹肉鸽】速查表合订本3.0]，作者：哲三Philosophy_3。</ref>|内容=
+除“以血还血”胜利后奖励一张单职业招募券外，其他狭路相逢均出现两张单职业招募券，从中选取一张作为奖励
+
+“轻舟共渡”胜利后：
+* 最左敌人奖励4思绪
+* 中间敌人奖励3思绪+1件低/中稀有度藏品
+* 最右敌人奖励1思绪+结局藏品[[萨卡兹的无终奇语/想象实体图鉴#阿纳萨羯磨|阿纳萨羯磨]]
+
+其他狭路相逢胜利后：
+* 最左敌人奖励3思绪
+* 中间敌人奖励2思绪+1件低/中稀有度藏品
+* 最右敌人奖励2思绪+1件中/高稀有度藏品
+平局后均奖励2思绪
+}}</dd>
+* {{#var:newbadge}}　{{color|#0c493d|ROGUE TRADER}}　诡意行商 {{锚点|诡意行商}}
+: ''不是盟友也不是敌人，有些人喜欢站在中间。''
+: 可以消耗源石锭购买道具（包括招募券和战术道具）、收藏品和思绪的商店。
+: 相较于往期主题，于第1层出现的商店出现的职业招募券不再仅限先锋/术师/医疗三种。
+: '''※在【[[#印象重建|印象重建]]】中点亮“固化效果 § 1”后，每个诡意行商节点均可提供1次刷新商店的机会。'''
+: 点亮“固化效果 § 2”后，每个诡意行商节点还可售卖思绪
+:*每个节点最多5次，占用负荷小于4的思绪每个售价1源石锭，大于或等于4的思绪每个售价2源石锭。
+: ※通常情况下不会因刷新生成。
+: '''※前瞻性投资系统'''在本主题中仍然有效且不与其他主题互通，但存在以下更新：
+<div style="background: #227c6c; border-radius: 5px; padding: 10px; box-shadow: 0 4px 5px 0px #0000004f; color:white;" class="mw-collapsible" id="mw-customcollapsible-ro2shopinner">
+* 投资奖赏更新：
+: {| class="wikitable mw-collapsible mw-collapsed" style="text-align:center;white-space:normal;display:table;color:black;background:white;"
+! 历史最高投资额 !! 投资奖赏
+|-
+| 25 || 前瞻性投资系统解锁取款功能
+|-
+| 100 || <span style="border-bottom:1px solid black;" class="mw-customtoggle-ro2shopinner">坎诺特向你展示了货柜？{{mdi|chevron-right}}</span>
+|-
+| 200 || 诡意行商中会额外出售一个商品
+|-
+| 325 || 解锁收藏品【[[萨卡兹的无终奇语/想象实体图鉴#坎诺特印记|坎诺特印记]]】
+|-
+| 500 || 诡意行商中会额外出售一个商品
+|}
+* '''余额提取'''功能解锁后，无论是否投资受限，都可以消耗一定的系统余额提取1源石锭。
+: 通常情况下，每次提取消耗和当前节点取款次数相同的余额提取1源石锭（最高12源石锭/次），单个节点最多提取12次。
+: 在【[[#印象重建|{{color|yellow|印象重建}}]]】中点亮“固化效果 § 3”后，单个节点提取次数提升至20次；
+: 点亮“固化效果 § 5”后，提取消耗余额将限制至最高7源石锭/次。
+</div>
+<div style="background: linear-gradient(180deg, #227c6c, #481f20); border-radius: 5px; padding: 10px; box-shadow: 0 4px 5px 0px #0000004f; color:white;" class="mw-collapsible mw-collapsed" id="mw-customcollapsible-ro2shopinner">
+<span style="background: #ffffff40; padding: 1px 15px; border-radius: 2px;" class="mw-customtoggle-ro2shopinner">{{mdi|chevron-left}} 返回</span>
+
+当玩家在本主题的最高投资额达到100时，画面左下角将出现“试探性碰碰商品”按钮，连续点击可激怒坎诺特。
+
+此时玩家可以“听坎诺特的”，或者“请”坎诺特“降价”。
+* 选择“听坎诺特的”，则无事发生。
+* 选择“请”坎诺特“降价”，则会进入特殊的商店战斗（到达第4层前进入[[ISW-SP 物权纠纷|{{color|yellow|物权纠纷}}]]，第4层及之后进入[[ISW-SP 叙事要约|{{color|yellow|叙事要约}}]]）。<br>通关后即可洗劫坎诺特的商店（当前商店内所有商品免费购买），但坎诺特会离开，且在本次探索内之后的诡意行商节点将不再提供任何功能（空无一物）。<br>※本次探索中[[古德因纳夫先生|{{color|yellow|坎诺特}}]]将会召唤击破后获得额外源石锭，但进入保护目标点反而'''偷取'''源石锭的[[迷珍巧械|{{color|yellow|迷珍巧械}}]]，而坎诺特自身在进入保护目标点后也会狠狠'''抓走'''你手中的源石锭，请务必谨慎对待。<br>结算规则参见[[#宝箱与宝箱机器|{{color|yellow|机制调整：宝箱与宝箱机器}}]]
+</div>
+{{参阅|萨卡兹的无终奇语/诡意行商|坎诺特的互动记录}}
+<span style="background: linear-gradient(90deg, #997c38, #75292d, #5f2c29); color: white; padding: 0px 5px; border-radius: 2px;">MORE!</span> '''在历史重构中点亮相关加成后'''，还将可能'''自然出现'''以下新的事件节点：
+* {{color|#0c493d|LOST AND FOUND}}　失与得
+: ''失去的空洞与无措，会被获得的满足与喜悦填充。''
+: 可以选择自己持有但不需要的一个收藏品来交换。
+: ※交换后可获得的物品/提供的选项受给出的物品稀有度影响。
+: ※一部分收藏品（包括结局相关收藏品）不可用于交换，具体可交换情况参见[[萨卡兹的无终奇语/想象实体图鉴|想象实体图鉴（收藏品一览）]]页面。
+: ※可不选择物品并“确认交换”重新选择选项。
+* {{color|#1d7767|SCOUT}}　先行一步
+: ''总有人要走在前头，好为后来的人指明道路。''
+: 可以选择一名当前招募的干员暂时离队。该干员将在下一层开始时归来，受到进阶嘉奖，并获得思绪。
+: ※可不选择干员并“确认”重新选择选项；若不派遣干员则可选择获得2希望。
+* {{color|#f091f2|POSSIBILITY}}　思维边界
+: ''将梦想倾注于框架，细碎想法即可变作崭新规划。''
+: '''罕见出现的节点'''，玩家将会进入一整层的额外关卡。其中可能会出现影响结局的事件。
+: ※不可刷新；不会因刷新生成。
+: ※若不选择进入额外关卡则获得1个【构想】。
+
+==结局==
+本主题共有5个结局，其中4个结局需要达成特定条件才可解锁，其解锁方式参见本页面“[[#区域|区域]]”一节。
+{{#widget:style|style=#endding .mw-collapsible-text{color:#fff!important}
+#endding .mw-collapsible-title-center > tbody > tr:first-child > th {position:relative;}
+#endding .mw-collapsible-title-center > tbody > tr:first-child > th .mw-collapsible-toggle {position:absolute;right:.5em;top:.5em;}
+}}
+{{cbox2|lv=4|mdi=true|icon=eye-circle|title=以下内容可能包含剧透。|text=如果您希望完整地体验游戏的所有内容，请勿展开隐藏内容。<br>点击结局名称以观看相应剧情。}}
+{{cbox2|title=通过达成特定条件，还能了解这些结局的后续内容。|text=<span style="background: #ab0000; color: white; padding: 0px 5px; border-radius: 2px;">{{mdi|eye-circle}} 这些内容将不可避免地包含深层剧透</span>，前往[[萨卡兹的无终奇语/巫仪档案库#预言诗篇|巫仪档案库 - 预言诗篇]]了解更多信息。}}
+<div id="endding">
+{|class="wikitable logo" style="text-align:center;width:min(600px, 100%);display:table;white-space:normal"
+|style="padding:0"|
+{|class="wikitable mw-collapsible mw-collapsed mw-collapsible-title-center" style="width:100%;margin:0;display:table;font-size:14px;white-space:normal"
+!style="color:#fff;background:#705a2b"|[[RO4-END-1/NBT|{{color|#fff|THE END?<br>憧憬未来}}]]
+|-
+|style="color:#fff;background:#383838"|[[文件:Avg pic rogue 4 34.png|600px]]<br>''尚未完结的故事被[[弗莱蒙特，诸思之解答|'''<span style="color:#fff; text-decoration:underline;">巫妖之主</span>''']]粗暴地打断，比起安抚亡魂，他更希望你们将砖石垒在当下。''
+|-
+!达成条件
+|-
+|在任意难度且未持有【时与光】、【阿纳萨羯磨】或【无终之钥】的情况下<br>完成关卡 [[ISW-DF 紧急授课]] 或 [[ISW-DF 思维矫正]]
+|}
+|-
+|style="padding:0"|
+{|class="wikitable mw-collapsible mw-collapsed mw-collapsible-title-center" style="width:100%;margin:0;display:table;font-size:14px;white-space:normal"
+!style="color:#fff;background:#c36262"|[[RO4-END-2/NBT|{{color|#fff|TWIN CROWNS<br>双王记}}]]
+|-
+|style="color:#fff;background:#75292d;height:20px;"|<small>探索走向了不同的结局……</small><br>[[特雷西斯，黑冠尊主|'''<span style="color:#fff; text-decoration:underline;">双王</span>''']]带来大地的和解，生灵共享友爱与哺育。这是人的时代，是两个世纪终于疗愈的伤痕，是萨卡兹乐于分享的梦想家园。
+|-
+|style="color:#fff;background:#383838"|[[文件:Avg pic rogue 4 35.png|600px]]<br>''你大胆的假设与想象最终促成了这个结局。它震颤着你的灵魂，让你恍惚了许久都没能缓过神来。''
+|-
+!达成条件
+|-
+|在任意难度且未持有【时与光】、【阿纳萨羯磨】或【无终之钥】的情况下<br>完成关卡 [[ISW-DF 朝谒]] 或 [[ISW-DF 魂灵朝谒]]
+|}
+|-
+|style="padding:0"|
+{|class="wikitable mw-collapsible mw-collapsed mw-collapsible-title-center" style="width:100%;margin:0;display:table;font-size:14px;white-space:normal"
+!style="color:#fff;background:#e9aa19"|[[RO4-END-3/NBT|{{color|#fff|CITY OF ANGELS<br>天使之城}}]]
+|-
+|style="color:#fff;background:#75292d;height:20px;"|<small>探索走向了不同的结局……</small><br>一声铳响，“萨科塔”与“萨卡兹”这两个名词一并失佚，只余一个光明而神圣的词语流传于世：[[博卓卡斯替，圣卫铳骑|'''<span style="color:#fff; text-decoration:underline;">提卡兹</span>''']]。
+|-
+|style="color:#fff;background:#383838"|[[文件:Avg pic rogue 4 36.png|600px]]<br>''萨卡兹就是萨科塔，这怪异的故事深深吸引了你，以至于死魂灵的愤怒和巫妖之主的介入都无法将你从中拖离......''
+|-
+!达成条件
+|-
+|在任意难度且未持有【无终之钥】的情况下完成关卡 [[ISW-DF 圣城]]
+|}
+|-
+|style="padding:0"|
+{|class="wikitable mw-collapsible mw-collapsed mw-collapsible-title-center" style="width:100%;margin:0;display:table;font-size:14px;white-space:normal"
+!style="color:#fff;background:#a3a74d"|[[RO4-END-4/NBT|{{color|#fff|WISDOM OF KAŚJÑĀNA<br>遁入阇那}}]]
+|-
+|style="color:#fff;background:#75292d;height:20px;"|<small>探索走向了不同的结局……</small><br>结晶抑或闪烁，水面也许无波。缘起，法成。迦师坻耶之门，就此洞开。
+|-
+|style="color:#fff;background:#383838"|[[文件:Avg pic rogue 4 39.png|600px]]<br>''[[奎隆，摩诃萨埵权化|'''<span style="color:#fff; text-decoration:underline;">奎隆</span>''']]与你们分享了许多故事和寓言。今日，你们互相启示，明天，你们就将结伴进入阿纳萨的家园、如法的国土——迦师坻耶。''
+|-
+!达成条件
+|-
+|在任意难度且未持有【无终之钥】的情况下完成关卡 [[ISW-DF 授法]]
+|}
+|-
+|style="padding:0"|
+{|class="wikitable mw-collapsible mw-collapsed mw-collapsible-title-center" style="width:100%;margin:0;display:table;font-size:14px;white-space:normal"
+!style="color:#fff;background:#0a2149"|[[RO4-END-5/NBT|{{color|#fff|IMPECCABLE DAY<br>无瑕之日}}]]
+|-
+|style="color:#fff;background:#75292d;height:20px;"|<small>探索走向了不同的结局……</small><br>无论是已竟的，还是未竟的，诸般故事的苦难都将在这一日结束。
+|-
+|style="color:#fff;background:#383838"|[[文件:Avg pic rogue 4 47.png|600px]]<br>''“魔王毁灭了一切。”——死魂灵们如此想象着。可如果时间足够久远，如果[[“阿米娅”，炉芯终曲|'''<span style="color:#fff; text-decoration:underline;">“阿米娅”</span>''']]真能寻到那拯救一切的答案，那么，每个陷入静滞中的生灵都将得到救赎。''
+|-
+!达成条件
+|-
+|在任意难度完成关卡 [[ISW-DF 不容拒绝]]
+|}
+|}</div>
+
+==本月委托栏==
+<div class="mw-customtoggle-ro2task nomobile" style="width: fit-content;">
+{{Cbox2|lv=1|mdi=true|icon=power|iconcolor=#c39864|bgleft=#375364|bg=#89140c|title={{color|white|本小节内容已随主题的完结而过时。}}|text={{color|white|点击本区域展开/折叠详情。}}}}
+</div>
+<div class="mw-customtoggle-ro2task nodesktop">
+{{Cbox2|lv=1|mdi=true|icon=power|iconcolor=#c39864|bgleft=#375364|bg=#89140c|title={{color|white|本小节内容已随主题的完结而过时。}}|text={{color|white|点击本区域展开/折叠详情。}}}}
+</div>
+<div id="mw-customcollapsible-ro2task" class="mw-collapsible mw-collapsed">
+主题更新期间每月更新的当月任务。
+* 每月初会覆盖更新新一批委托（随机分配），并丢失上月进度。
+: 每次更新后将会获得4次刷新未完成委托的机会，可消耗1次机会对1个委托进行刷新。刷新出的委托会与被刷新的委托具有相同的等级，被刷新的委托会丢失进度。<br>委托等级分为A、B、C三级，分别奖励500、250、125魂灵书签。<br>每月必定且只会出现，也只能完成至多一个A级、一个B级和两个C级委托（即每月最多可通过此处委托获得'''1000'''魂灵书签）。
+* 当该次探索结束后获得的魂灵书签足以将假说辑录的等级提升至当前等级上限时，本月委托栏中的任务将自动结束并无法获取魂灵书签。
+* 主题更新结束后，本月委托栏也将一并停止更新，不会再在本主题出现。
+{| class="wikitable mw-collapsed mw-collapsible" style="text-align:center; width:min(600px, 100%);"
+! 委托等级 !! 委托名 !! 任务要求
+|-
+| rowspan="5" style="background: #682f3c; color: #e8e8e8; text-shadow: -2px -2px 10px #d2a49e, 0px -2px 10px #d2a49e, 2px -2px 10px #d2a49e, -2px 0 10px #d2a49e, 2px 0 10px #d2a49e, -2px 2px 10px #d2a49e, 0px 2px 10px #d2a49e, 2px 2px 10px #d2a49e; font-size:xx-large;" | '''A'''
+|止啼
+|累计击败了流泪小子3次
+|-
+|叮叮当当
+|前瞻性投资系统中累计投资30个源石锭
+|-
+|炉心回响
+|累计通关1次结局
+|-
+|高普尼克杀手
+|累计击败了高普尼克3次
+|-
+|啮齿克星
+|累计击败圆仔三次
+|-
+| rowspan="9" style="background: #682f3c; color: #e8e8e8; text-shadow: -2px -2px 10px #d2a49e, 0px -2px 10px #d2a49e, 2px -2px 10px #d2a49e, -2px 0 10px #d2a49e, 2px 0 10px #d2a49e, -2px 2px 10px #d2a49e, 0px 2px 10px #d2a49e, 2px 2px 10px #d2a49e; font-size:xx-large;"| '''B'''
+|惊喜连连
+|累计经过24次不期而遇节点
+|-
+|披荆斩棘
+|累计经过8次紧急作战节点
+|-
+|主动出击
+|累计获得了4次战术道具
+|-
+|呼朋唤友
+|累计助战招募了8次干员
+|-
+|天衣无缝
+|累计完美作战12次
+|-
+|纵情欢畅
+|累计经过8次兴致盎然节点
+|-
+|交易能手
+|累计经过1次失与得节点
+|-
+|幸存者
+|在险路恶敌中，累计击败过4次领袖
+|-
+|创想改造家
+|累计完成10次印象加深
+|-
+| rowspan="14" style="background: #682f3c; color: #e8e8e8; text-shadow: -2px -2px 10px #d2a49e, 0px -2px 10px #d2a49e, 2px -2px 10px #d2a49e, -2px 0 10px #d2a49e, 2px 0 10px #d2a49e, -2px 2px 10px #d2a49e, 0px 2px 10px #d2a49e, 2px 2px 10px #d2a49e; font-size:xx-large;"| '''C'''
+|珍品收藏
+|累计获得过收藏品35次
+|-
+|干员集训
+|累计招募了35次干员
+|-
+|久经战阵
+|累计歼灭了500个敌人
+|-
+|探索爱好者
+|累计经过了50个节点
+|-
+|甄选精英
+|累计进阶了10次干员
+|-
+|源石经销商
+|累计消耗了100源石锭
+|-
+|运筹帷幄
+|累计升级过15次指挥等级
+|-
+|拾级而上
+|累计通过15层区域
+|-
+|大买家
+|累计诡意行商处购买过10件商品
+|-
+|分发希望
+|累计招募时消耗过75希望
+|-
+|广袤人脉
+|累计临时招募过10次干员
+|-
+|实地考察
+|累计部署100次干员
+|-
+|真知捕手
+|累计完成10次解读
+|-
+|另辟蹊径
+|累计开拓10次纵向通路
+|}
+</div>
+
+==假说辑录==
+{{#vardefine:prts-info|<span style="color: white; background: #be4041; padding: 4px 8px; width: fit-content; border-radius: 2px; box-shadow: 0 2px 6px 0px black;">{{mdi|information-variant-circle}} 在PRTS中查看</span>}}
+{{#vardefine:prts-info-red|<span style="color: white; background: #ff2525; padding: 4px 8px; width: fit-content; border-radius: 2px; box-shadow: 0 2px 6px 0px black;">{{fa|times}} 暂无信息</span>}}
+{{活动里程碑2/style|bg=#2f2f2f|color=white}}
+{{cbox2|lv=0|mdi=true|icon=bookmark|title=本小节奖励常驻获取。|text=在本主题完结后，假说辑录进度将会保留，您依然可以通过游玩常规行动模式来提升等级、获取奖励。}}
+{{参阅|表象载体/套组一览#无终奇语主题套组{{!}}表象载体/套组一览#无终奇语主题套组|本集成战略奖励解锁的表象载体套组}}
+通过获取[[文件:道具 带框 魂灵书签.png|40px|link=魂灵书签]][[魂灵书签]]提升等级以逐步获得奖励：
+* '''常驻方式：'''游玩[[#常规行动|常规行动]]模式，根据探索分数获得魂灵书签：
+{|class="wikitable mw-collapsed mw-collapsible" style="white-space:normal"
+!colspan=2|计算方式
+|-
+|通过层数 '''※1'''||0/30/80/150/270/400/550/650
+|-
+|通过步数||通过步数×1
+|-
+|普通战斗次数||普通战斗次数×10
+|-
+|招募干员次数||招募干员次数×2
+|-
+|获得物品数 '''※2'''||获得物品数×5
+|-
+|领袖战斗次数||领袖战斗次数×30
+|-
+|精英战斗次数||精英战斗次数×20
+|-
+|colspan=2|'''※1''' 每通过1次【诡谲断章】，本次结算通过层数+1，超过7层按通过7层给予分数
+|-
+|colspan=2|'''※2''' 包括收藏品与战术道具，不包含思绪；通过【失与得】节点被交换掉的收藏品以及因事件要求失去的收藏品也会被计入
+|-
+|colspan=2|以上数值求和后乘以难度提供的倍率即为探索分数。<br>默认分数转换魂灵书签效率为1:1，通过[[#历史重构|历史重构]]可提升转换效率<br>（最大提升10%。难度等级3+/6+/9+时每个额外提升2%，即1:1.1/1.12/1.14/1.16）
+|}
+* '''仅限主题更新期间：'''
+** 完成每月的[[#本月委托栏|本月委托栏]]委托获得魂灵书签；
+** 完成每月的[[#讲述者列表|讲述者列表]]任务获得魂灵书签。
+* '''等级开放购买：'''主题完结后开放，使用1个[[至纯源石]]直接提升1级假说辑录等级。
+** 可提升任意多个等级，最高可提升至当前提供的最高等级，系统将自动计算经过的等级并实时调整支付价格和可获得的奖励。<br>每购买1级等级视为立刻补充等同于当前等级0经验时升级所需的魂灵书签。
+※每个奖励左侧的大号数字为等级，下方的数字为 累积经验'''(+升至此级所需经验)'''
+<tabber>
+24/7 ▶=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2024/07'''</big> <span style="background: #be4041; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 1 ~ 50'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''1.3万''' 魂灵书签'''（+1.3万）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=200|1|龙门币|20000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=200|2|高级作战记录|10|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=200|3|褐素纤维|10|{{道具图标|褐素纤维||48px}}|bg=linear-gradient(90deg, #2196F3, #2f2f2f 30%);}}
+{{活动里程碑2|exp=200|4|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=200|5|改量装置|3|{{道具图标|改量装置||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=200|6|龙门币|20000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=200|7|高级作战记录|10|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=200|8|半自然溶剂|10|{{道具图标|半自然溶剂||48px}}|bg=linear-gradient(90deg, #2196F3, #2f2f2f 30%);}}
+{{活动里程碑2|exp=200|9|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=200|10|五水研磨石|3|{{道具图标|五水研磨石||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=200|11|龙门币|20000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=200|12|高级作战记录|10|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=225|13|环烃聚质|10|{{道具图标|环烃聚质||48px}}|bg=linear-gradient(90deg, #2196F3, #2f2f2f 30%);}}
+{{活动里程碑2|exp=225|14|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=225|15|炽合金块|3|{{道具图标|炽合金块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=225|16|龙门币|20000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=225|17|高级作战记录|10|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=225|18|切削原液|3|{{道具图标|切削原液||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=225|19|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=225|20|D32钢|1|{{道具图标|D32钢||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=250|21|龙门币|30000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=250|22|糖聚块|3|{{道具图标|糖聚块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=250|23|高级作战记录|15|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=250|24|酮阵列|3|{{道具图标|酮阵列||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=250|25<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|锡人|1|{{招聘合同|锡人|48}}|bg=linear-gradient(90deg, #b98d27, #97393e, #8b332e);}}
+<!---->
+{{活动里程碑2|exp=250|26|龙门币|30000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=250|27|晶体电子单元|1|{{道具图标|晶体电子单元||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=250|28|高级作战记录|15|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=275|29|RMA70-24|3|{{道具图标|RMA70-24||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=275|30|锡人的信物|1|{{道具图标|锡人的信物||48px}}|bg=linear-gradient(90deg, #b98d27, #97393e, #8b332e);}}
+<!---->
+{{活动里程碑2|exp=275|31|龙门币|30000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=275|32|精炼溶剂|3|{{道具图标|精炼溶剂||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=275|33|高级作战记录|15|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=275|34|聚酸酯块|3|{{道具图标|聚酸酯块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=275|35|锡人的信物|1|{{道具图标|锡人的信物||48px}}|bg=linear-gradient(90deg, #b98d27, #97393e, #8b332e);}}
+<!---->
+{{活动里程碑2|exp=275|36|龙门币|30000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=300|37|聚合剂|1|{{道具图标|聚合剂||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=300|38|高级作战记录|15|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=300|39|三水锰矿|3|{{道具图标|三水锰矿||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=300|40|锡人的信物|1|{{道具图标|锡人的信物||48px}}|bg=linear-gradient(90deg, #b98d27, #97393e, #8b332e);}}
+<!---->
+{{活动里程碑2|exp=300|41|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=300|42|转质盐聚块|3|{{道具图标|转质盐聚块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=300|43|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=325|44|白马醇|3|{{道具图标|白马醇||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=325|45|锡人的信物|1|{{道具图标|锡人的信物||48px}}|bg=linear-gradient(90deg, #b98d27, #97393e, #8b332e);}}
+<!---->
+{{活动里程碑2|exp=325|46|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=325|47|双极纳米片|1|{{道具图标|双极纳米片||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|48|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|49|提纯源岩|3|{{道具图标|提纯源岩||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|50|锡人的信物|1|{{道具图标|锡人的信物||48px}}|bg=linear-gradient(90deg, #b98d27, #97393e, #8b332e);}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table;"
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 5 稀有奖励 1.png|256px|link=]]
+|-
+| 达到 <span style="color:#ef6263; font-size: x-large;">'''Lv25'''</span> 以获取<br>{{color|#ef6263|主题干员}} <span style="font-size: x-large;">'''锡人'''</span><br><span style="color:#ef6263; font-size: smaller;">累计 '''5450''' 魂灵书签获得</span><br><div style="margin: 15px 0px;">''刚刚度了一个短暂的长假。<br>他确信自己已经为过去找到了未来的航向。''<br><br>[[锡人|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 5 稀有奖励 1.png|256px|link=]]
+|}
+|-|
+24/8 ＋=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2024/08'''</big> <span style="background: #be4041; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 51 ~ 65'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''1.9万''' 魂灵书签'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|51|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|52|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|53|晶体电路|3|{{道具图标|晶体电路||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|54|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|55|烧结核凝晶|1|{{道具图标|烧结核凝晶||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|56|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|57|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|58|数据增补条|60|{{道具图标|数据增补条||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|59|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|60|异铁块|3|{{道具图标|异铁块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|61|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|62|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|63|D32钢|1|{{道具图标|D32钢||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|64|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|65<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|高级资深干员技巧集|1|{{道具图标|高级资深干员技巧集||48px}}|bg=linear-gradient(90deg, #b98d27, #97393e, #8b332e);}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table;"
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 5 稀有奖励 2.png|256px|link=]]
+|-
+| 达到 <span style="color:#ef6263; font-size: x-large;">'''Lv65'''</span> 以获取<br><span style="font-size: x-large;">'''高级资深干员技巧集'''</span><br><span style="color:#ef6263; font-size: smaller;">累计 '''1.9万''' 魂灵书签获得</span><br><div style="margin: 15px 0px;">''全面详实地记载了专家级技艺的集录，干员经过学习操练，<br>可以快速积累经验，达到专家级的认定标准。''<br><br>[[高级资深干员技巧集|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 5 稀有奖励 2.png|256px|link=]]
+|}
+|-|
+24/9 ＋=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2024/09'''</big> <span style="background: #be4041; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 66 ~ 80'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''2.5万''' 魂灵书签'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|66|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|67|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|68|聚合凝胶|3|{{道具图标|聚合凝胶||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|69|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|70|晶体电子单元|1|{{道具图标|晶体电子单元||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|71|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|72|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|73<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|魂灵印象家具收藏包一|1|{{道具图标|魂灵印象家具收藏包一||48px}}|bg=linear-gradient(90deg, #b98d27, #97393e, #8b332e);}}
+{{活动里程碑2|exp=400|74|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|75|改量装置|3|{{道具图标|改量装置||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|76|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|77|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|78|聚合剂|1|{{道具图标|聚合剂||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|79|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|80<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|词祭|1|[[文件:界面主题 词祭 道具.png|48px|link=界面主题一览#词祭]]|bg=linear-gradient(90deg, #b98d27, #97393e, #8b332e);}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table;"
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 5 稀有奖励 3.png|256px|link=]]
+|-
+| 达到 <span style="color:#ef6263; font-size: x-large;">'''Lv73'''</span> 以获取<br>{{color|#ef6263|主题家具包}}<br><span style="font-size: x-large;">'''魂灵印象家具收藏包一'''</span><br><span style="color:#ef6263; font-size: smaller;">累计 '''2.22万''' 魂灵书签获得</span><br><div style="margin: 15px 0px;">''讲述者们一旦从故事中脱身，<br>就再难清楚记起其中的器物纹饰。<br>他们曾造访的无数座卡兹戴尔只剩下空洞的印象，<br>被“如尘的愁绪”和“无端的异兆”填补。''<br><br>[[魂灵印象家具收藏包一|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 5 稀有奖励 3.png|256px|link=]]
+|-
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 5 稀有奖励 4.png|256px|link=]]
+|-
+| 达到 <span style="color:#ef6263; font-size: x-large;">'''Lv80'''</span> 以获取<br>{{color|#ef6263|界面主题}} <span style="font-size: x-large;">'''词祭'''</span><br><span style="color:#ef6263; font-size: smaller;">累计 '''2.5万''' 魂灵书签获得</span><br><div style="margin: 15px 0px;">''思维创造的祭品，必将由言语奉上。''<br><br>[[界面主题一览#词祭|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 5 稀有奖励 4.png|256px|link=]]
+|}
+|-|
+24/10 ＋=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2024/10'''</big> <span style="background: #be4041; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 81 ~ 95'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''3.1万''' 魂灵书签'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|81|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|82|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|83|五水研磨石|3|{{道具图标|五水研磨石||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|84|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|85|双极纳米片|1|{{道具图标|双极纳米片||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|86|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|87|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|88|炽合金块|3|{{道具图标|炽合金块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|89|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|90|切削原液|3|{{道具图标|切削原液||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|91|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|92|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|93|烧结核凝晶|1|{{道具图标|烧结核凝晶||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|94|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|95<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|相位面容|1|{{皮肤头像|锡人|48px|1}}|bg=linear-gradient(90deg, #b98d27, #97393e, #8b332e);}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table;"
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 5 稀有奖励 5.png|256px|link=]]
+|-
+| 达到 <span style="color:#ef6263; font-size: x-large;">'''Lv95'''</span> 以获取<br>{{color|#ef6263|锡人形象时装}} <span style="font-size: x-large;">'''相位面容'''</span><br><span style="color:#ef6263; font-size: smaller;">累计 '''3.1万''' 魂灵书签获得</span><br><div style="margin: 15px 0px;">''摒弃理性的形象。<br>才是灵魂真正的面貌。<br>尊崇内心吧。<br>以混沌感性诠释时尚。''<br><br>[[时装回廊/忒斯特收藏#相位面容|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 5 稀有奖励 5.png|256px|link=]]
+|}
+|-|
+24/11 ＋=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2024/11'''</big> <span style="background: #be4041; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 96 ~ 110'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''3.7万''' 魂灵书签'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|96|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|97|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|98|糖聚块|3|{{道具图标|糖聚块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|99|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|100|D32钢|1|{{道具图标|D32钢||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|101|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|102|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|103|酮阵列|3|{{道具图标|酮阵列||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|104|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|105<sub style{{=}}"font-size: x-small;vertical-align: baseline;">[{{mdi|star}}]</sub>|魂灵印象家具收藏包二|1|{{道具图标|魂灵印象家具收藏包二||48px}}|bg=linear-gradient(90deg, #b98d27, #97393e, #8b332e);}}
+<!---->
+{{活动里程碑2|exp=400|106|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|107|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|108|晶体电子单元|1|{{道具图标|晶体电子单元||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|109|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|110<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|模组数据整合箱|1|{{道具图标|模组数据整合箱||48px}}|bg=linear-gradient(90deg, #b98d27, #97393e, #8b332e);}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table;"
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 5 稀有奖励 6.png|256px|link=]]
+|-
+| 达到 <span style="color:#ef6263; font-size: x-large;">'''Lv105'''</span> 以获取<br>{{color|#ef6263|主题家具包}}<br><span style="font-size: x-large;">'''魂灵印象家具收藏包二'''</span><br><span style="color:#ef6263; font-size: smaller;">累计 '''3.5万''' 魂灵书签获得</span><br><div style="margin: 15px 0px;">''讲述者们一旦从故事中脱身，<br>就再难清楚记起其中的器物纹饰。<br>被他们逐渐遗忘的每一座卡兹戴尔都期待着，<br>期待着“于梦中再诞”，或是沉溺在“时序的洄流”。''<br><br>[[魂灵印象家具收藏包二|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 5 稀有奖励 6.png|256px|link=]]
+|-
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略_3_稀有奖励_6.png|256px|link=]]
+|-
+| 达到 <span style="color:#ef6263; font-size: x-large;">'''Lv110'''</span> 以获取<br><span style="font-size: x-large;">'''模组数据整合箱'''</span><br><span style="color:#ef6263; font-size: smaller;">累计 '''3.7万''' 魂灵书签获得</span><br><div style="margin: 15px 0px;">''数据内容的整合，系统工程的结晶。<br>能够增强干员能力，或是辅助调整他们的作战方式。<br>你会现在就思考如何使用它吗？<br>抑或是收入囊中，等待更合适的时机？''<br><br>[[模组数据整合箱|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略_3_稀有奖励_6.png|256px|link=]]
+|}
+|-|
+24/12 ＋=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2024/12'''</big> <span style="background: #be4041; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 111 ~ 125'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''4.3万''' 魂灵书签'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|111|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|112|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|113|RMA70-24|3|{{道具图标|RMA70-24||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|114|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|115|聚合剂|1|{{道具图标|聚合剂||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|116|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|117|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|118<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|封闭的通路|1|{{家具|封闭的通路|px=48}}|bg=linear-gradient(90deg, #b98d27, #97393e, #8b332e);}}
+{{活动里程碑2|exp=400|119|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|120|精炼溶剂|3|{{道具图标|精炼溶剂||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|121|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|122|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|123|双极纳米片|1|{{道具图标|双极纳米片||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|124|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|125<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|砾瓦|1|{{皮肤头像|泥岩|48px|3}}|bg=linear-gradient(90deg, #b98d27, #97393e, #8b332e);}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table;"
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 5 稀有奖励 8.png|256px|link=]]
+|-
+| 达到 <span style="color:#ef6263; font-size: x-large;">'''Lv118'''</span> 以获取<br>{{color|#ef6263|主题可交互家具}}<br><span style="font-size: x-large;">'''封闭的通路'''</span><br><span style="color:#ef6263; font-size: smaller;">累计 '''40200''' 魂灵书签获得</span><br><div style="margin: 15px 0px;">''浸染禁忌巫术的造物。<br>连接往日未来的通路。<br>魂灵窥探故事的诡术。<br>通向众我意识的坦途。''<br><br>[[封闭的通路|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 5 稀有奖励 8.png|256px|link=]]
+|-
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 5 稀有奖励 9.png|256px|link=]]
+|-
+| 达到 <span style="color:#ef6263; font-size: x-large;">'''Lv125'''</span> 以获取<br>{{color|#ef6263|泥岩形象时装}}<br><span style="font-size: x-large;">'''砾瓦'''</span><br><span style="color:#ef6263; font-size: smaller;">累计 '''4.3万''' 魂灵书签获得</span><br><div style="margin: 15px 0px;">''敲开拦路桎梏。<br>移走堆积障碍。<br>即使褪下厚重铠甲。<br>也没人能阻断土石之子的前路。''<br><br>[[时装回廊/生命之地#砾瓦|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 5 稀有奖励 9.png|256px|link=]]
+|}
+|-|
+25/1 ＋=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2025/01'''</big> <span style="background: #be4041; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 126 ~ 140'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''4.9万''' 魂灵书签'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|126|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|127|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|128|聚酸酯块|3|{{道具图标|聚酸酯块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|129|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|130|烧结核凝晶|1|{{道具图标|烧结核凝晶||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|131|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|132|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|133|三水锰矿|3|{{道具图标|三水锰矿||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|134|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|135|转质盐聚块|3|{{道具图标|转质盐聚块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|136|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|137|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|138|D32钢|1|{{道具图标|D32钢||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|139|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|140<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|意塑|1|[[文件:场景 意塑 道具.png|48px|link=首页场景一览#意塑]]|bg=linear-gradient(90deg, #b98d27, #97393e, #8b332e);}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table;"
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 5 稀有奖励 10.png|256px|link=]]
+|-
+| 达到 <span style="color:#ef6263; font-size: x-large;">'''Lv140'''</span> 以获取<br>{{color|#ef6263|主题场景}}<br><span style="font-size: x-large;">'''意塑'''</span><br><span style="color:#ef6263; font-size: smaller;">累计 '''4.9万''' 魂灵书签获得</span><br><div style="margin: 15px 0px;">''属于直觉、愿望、本能与臆想的无尽求索。''<br><br>[[首页场景一览#意塑|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 5 稀有奖励 10.png|256px|link=]]
+|}
+|-|
+25/2 ✔=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2025/02'''</big> <span style="background: #be4041; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 141 ~ 155'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''5.5万''' 魂灵书签'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|141|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|142|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|143|白马醇|3|{{道具图标|白马醇||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|144|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|145|晶体电子单元|1|{{道具图标|晶体电子单元||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|146|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|147|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|148|提纯源岩|3|{{道具图标|提纯源岩||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|149|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|150|晶体电路|3|{{道具图标|晶体电路||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|151|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|152|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|153|聚合剂|1|{{道具图标|聚合剂||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|154|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|155|“王冠”|1|{{名片头像|activity_RL4_3|48px|link=个人头像一览#“王冠”}}|bg=linear-gradient(90deg, #b98d27, #97393e, #8b332e);}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table;"
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 5 稀有奖励 11.png|256px|link=]]
+|-
+| 达到 <span style="color:#ef6263; font-size: x-large;">'''Lv155'''</span> 以获取<br>{{color|#ef6263|主题头像}}<br><span style="font-size: x-large;">'''“王冠”'''</span><br><span style="color:#ef6263; font-size: smaller;">累计 '''5.5万''' 魂灵书签获得</span><br><div style="margin: 15px 0px;">''萨卡兹历史上不可磨灭的符号。''<br><br>[[个人头像一览#王冠|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 5 稀有奖励 11.png|256px|link=]]
+|}
+</tabber>
+{| class="wikitable" style="text-align:center; display:table; white-space:normal; max-width:815px; width:100%;"
+! 报酬合计
+|-
+| {{名片头像|activity RL4 3|50px|link=个人头像一览#王冠}}{{皮肤头像|锡人|48px|1}}{{皮肤头像|泥岩|48px|3}}{{家具|封闭的通路|px=48}}{{道具图标|魂灵印象家具收藏包一||48px}}{{道具图标|魂灵印象家具收藏包二||48px}}[[文件:界面主题 词祭 道具.png|48px|link=界面主题一览#词祭]][[文件:场景 意塑 道具.png|48px|link=首页场景一览#意塑]]{{招聘合同|锡人|48}}{{道具图标|锡人的信物|5|48px}}{{道具图标|高级资深干员技巧集|1|48px}}{{道具图标|模组数据整合箱|1|48px}}{{道具图标|龙门币|135万|48px}}{{道具图标|高级作战记录|560|48px}}<br>
+{{道具图标|技巧概要·卷3|24|48px}}{{道具图标|技巧概要·卷2|80|48px}}{{道具图标|技巧概要·卷1|270|48px}}{{道具图标|烧结核凝晶|3|48px}}{{道具图标|晶体电子单元|4|48px}}{{道具图标|D32钢|4|48px}}{{道具图标|双极纳米片|3|48px}}{{道具图标|聚合剂|4|48px}}{{道具图标|转质盐聚块|6|48px}}{{道具图标|切削原液|6|48px}}{{道具图标|精炼溶剂|6|48px}}{{道具图标|晶体电路|6|48px}}{{道具图标|炽合金块|6|48px}}<br>{{道具图标|聚合凝胶|3|48px}}{{道具图标|白马醇|6|48px}}{{道具图标|三水锰矿|6|48px}}{{道具图标|五水研磨石|6|48px}}{{道具图标|RMA70-24|6|48px}}{{道具图标|提纯源岩|6|48px}}{{道具图标|改量装置|6|48px}}{{道具图标|聚酸酯块|6|48px}}{{道具图标|糖聚块|6|48px}}{{道具图标|异铁块|3|48px}}{{道具图标|酮阵列|6|48px}}{{道具图标|褐素纤维|10|48px}}{{道具图标|半自然溶剂|10|48px}}{{道具图标|环烃聚质|10|48px}}
+|}
+
+==历史重构==
+* 可在此处消耗[[散佚迷思]]为探索提供永久增益。
+: 除“讲述者的想象”类节点仅限“常规行动”模式生效外，所有加成在本主题的任何模式均生效，探索途中无法升级节点。
+* 不同的节点能够带来不同方向上的加成：
+:* 有的节点能拓展探索功能、带来多样化的探索经历；
+:* 有的节点能增强属性或提升转换魂灵书签的效率；
+:* 有的节点能解锁特殊的分队流派，让探索更加多样。
+:* 此外还有三个特殊的、不需要消耗散佚迷思升级的“讲述者的想象”类节点，其单个节点即拥有多种效果。<br>当玩家点亮其任意一个前置节点后，'''挑战对应难度时'''即自动生效。
+* 当所有节点都已点亮后，主界面入口处及该界面右上角将变为“重构完成”，且不再显示散佚迷思数量。同时在游戏结算页面相关信息会显示“MAX”，不再继续获得[[散佚迷思]]。
+<tabber>
+PHASE 1=
+[[文件:萨卡兹的无终奇语 历史重构 节点树 1.png|1000px]]
+{| class="wikitable prts-table-dark" style="text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px"
+|colspan=4 style="background:#e1a9aa;color:#2f2f2f;text-align:left;width:30%"|'''本节合计加成'''
+|-
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''属性'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''探索'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''分队'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''讲述者的想象'''
+|-
+|style="text-align:left;"|我方单位攻击力+2%<br>我方单位防御力+2%<br>我方单位生命值+1%<br><br>初始护盾+1<br>初始源石锭+1<br><br>转换魂灵书签效率+2%
+|style="text-align:left;"|探索中自然出现“思维边界”节点<br>探索中自然出现“先行一步”节点<br>探索中自然出现“失与得”节点
+|style="text-align:left;"|——
+|style="text-align:left;"|五百翻页的笔记：<br>{{mdi|circle-small}}指挥分队目标生命上限+5<br>{{mdi|circle-small}}转换魂灵书签效率+2%<br>{{mdi|circle-small}}初始源石锭+2<br>{{color|#e1a9aa|<直面魂灵·3+>难度自动生效}}
+|}
+|-|
+PHASE 2=
+[[文件:萨卡兹的无终奇语 历史重构 节点树 2.png|1000px]]
+{| class="wikitable prts-table-dark" style="text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px"
+|colspan=4 style="background:#e1a9aa;color:#2f2f2f;text-align:left;width:30%"|'''本节合计加成'''
+|-
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''属性'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''探索'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''分队'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''讲述者的想象'''
+|-
+|rowspan=3 style="text-align:left;"|我方单位攻击力+4%<br>我方单位防御力+4%<br>我方单位生命值+5%<br><br>初始构想+1<br><br>转换魂灵书签效率+2%
+|rowspan=3 style="text-align:left;"|先行一步节点派遣的干员可以带回1个构想
+|[[文件:集成战略 分队 20.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#e1a9aa}} 解锁博闻广记分队
+|rowspan=3 style="text-align:left;"|三千往返的构筑：<br>{{mdi|circle-small}}后勤分队初始源石锭+30%<br>{{mdi|circle-small}}转换魂灵书签效率+2%<br>{{mdi|circle-small}}诡意行商中会额外出售两个商品<br>{{color|#e1a9aa|<直面魂灵·6+>难度自动生效}}
+|-
+|[[文件:集成战略 分队 19.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#e1a9aa}} 解锁魂灵护送分队
+|-
+|[[文件:集成战略 分队 21.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#e1a9aa}} 解锁蓝图测绘分队
+|}
+|-|
+PHASE 3=
+[[文件:萨卡兹的无终奇语 历史重构 节点树 3.png|1000px]]
+{| class="wikitable prts-table-dark" style="text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px"
+|colspan=4 style="background:#e1a9aa;color:#2f2f2f;text-align:left;width:30%"|'''本节合计加成'''
+|-
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''属性'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''探索'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''分队'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''讲述者的想象'''
+|-
+|rowspan=3 style="text-align:left;"|我方单位攻击力+2%<br>我方单位防御力+2%<br>我方单位生命值+2%<br>战斗获取指挥经验+10%<br>战斗获取指挥经验+10%<br><br>初始源石锭+5<br>初始护盾+1<br>初始负荷临界点+1<br><br>转换魂灵书签效率+4%
+|rowspan=3 style="text-align:left;"|——
+|[[文件:集成战略 分队 20.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#e1a9aa}} 博闻广记分队初始负荷临界点额外+5
+|rowspan=3 style="text-align:left;"|一万循环的通视：<br>{{mdi|circle-small}}矛头分队所有我方单位的攻击力+20%，生命值+20%<br>{{mdi|circle-small}}转换魂灵书签效率+2%<br>{{mdi|circle-small}}4星、5星、6星负荷干员提升的临界值+1<br>{{color|#e1a9aa|<直面魂灵·9+>难度自动生效}}
+|-
+|[[文件:集成战略 分队 19.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#e1a9aa}} 魂灵护送分队每进入新的一层负荷临界点+1
+|-
+|[[文件:集成战略 分队 21.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#e1a9aa}} 蓝图测绘分队初始构想+1
+|}
+|-|
+PHASE 4=
+[[文件:萨卡兹的无终奇语 历史重构 节点树 4.png|1000px]]
+{| class="wikitable prts-table-dark" style="text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px"
+|colspan=4 style="background:#e1a9aa;color:#2f2f2f;text-align:left;width:30%"|'''本节合计加成'''
+|-
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''属性'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''探索'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''分队'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''讲述者的想象'''
+|-
+|rowspan=2 style="text-align:left;"|我方单位攻击力+12%<br>我方单位防御力+12%<br>我方单位生命值+12%<br>战斗获取指挥经验+10%<br>可携带干员数+1<br>可同时部署人数+1<br><br>初始源石锭+6<br>初始负荷临界点+1<br><br>转换魂灵书签效率+2%
+|style="text-align:left;"|完美作战时，额外掉落一缕思绪
+|rowspan=2 style="text-align:left;"|——
+|rowspan=2 style="text-align:left;"|——
+|-
+|style="text-align:left;"|4星、5星负荷干员提升的临界值+1
+|}
+|-|
+PHASE 5（内容拓展Ⅱ追加）=
+[[文件:萨卡兹的无终奇语 历史重构 节点树 5.png|1000px]]
+{| class="wikitable prts-table-dark" style="text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px"
+|colspan=4 style="background:#e1a9aa;color:#2f2f2f;text-align:left;width:30%"|'''本节合计加成'''
+|-
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''属性'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''探索'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''分队'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''讲述者的想象'''
+|-
+|rowspan=5 style="text-align:left;"|我方单位攻击力+10%<br>我方单位防御力+10%<br>我方单位生命值+10%
+|rowspan=2 style="text-align:left;"|进入先行一步节点获得1希望
+|[[文件:集成战略 分队 23.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#e1a9aa}} 拟态学者分队构想与灵感解读时收藏品概率大幅增加且总会获得更稀有的收藏品{{popup|内容=必定获得去伪存真“稀有奖励”（原投入★稀有和≥6）的收藏品，具体列表请查阅[[萨卡兹的无终奇语/想象实体图鉴]]}}<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#e1a9aa}} 拟态学者分队初始携带探灵伯爵
+|rowspan=5 style="text-align:left;"|——
+|-
+|[[文件:集成战略 分队 22.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#e1a9aa}} 点刺成锭分队初始携带贪婪天平<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#e1a9aa}} 点刺成锭分队进入诡意行商后和获得1缕构想
+|-
+|rowspan=3 style="text-align:left;"|进入狭路相逢节点获得1缕构想
+|[[文件:集成战略 分队 20.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#e1a9aa}} 博闻广记分队初始携带数个枯木新枝
+|-
+|[[文件:集成战略 分队 21.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#e1a9aa}} 蓝图测绘分队初始希望+1
+|-
+|[[文件:集成战略 分队 19.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#e1a9aa}} 魂灵护送分队每使用一个灵感，负荷临界点+1，作战中如使用了灵感，干员再部署时间-12秒
+|-
+|}
+</tabber>
+<hr>
+{| class="wikitable prts-table-dark" style="text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px"
+|colspan=4 style="background:#e1a9aa;color:#2f2f2f;text-align:left;width:30%"|<big>'''重构完成 TOTAL PREP.'''</big><br>'''合计加成效果''' {{mdi|checkbox-multiple-blank-circle|flip=h}} '''合计消耗：190 = 131 <span style="color: #ff54d3;background: #002a4e;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff54d3;">+59</span>'''
+|-
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''属性'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''探索'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''分队'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''讲述者的想象'''
+|-
+|rowspan=5 style="text-align:left;"|我方单位攻击力+30%(=+20%<span style="color: #ff54d3;background: #002a4e;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff54d3;">+10%</span>)<br>我方单位防御力+30%(=+20%<span style="color: #ff54d3;background: #002a4e;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff54d3;">+10%</span>)<br>我方单位生命值+30%(=+20%<span style="color: #ff54d3;background: #002a4e;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff54d3;">+10%</span>)<br>战斗获取指挥经验+33.1%（叠乘）<br>可携带干员数+1<br>可同时部署人数+1<br><br>初始源石锭+12<br>初始护盾+2<br>初始构想+1<br>初始负荷临界点+2<br><br>转换魂灵书签效率+10%
+|rowspan=2 style="text-align:left;"|探索中会出现“思维边界”节点<br>探索中会出现“先行一步”节点<br>{{mdi|share|flip=v|color=#e1a9aa}}先行一步节点派遣的干员可以带回1个构想<br><span style="color: #ff54d3;background: #002a4e;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff54d3;">{{mdi|share|flip=v}}进入先行一步节点获得1希望</span><br>探索中会出现“失与得”节点
+|[[文件:集成战略 分队 20.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#e1a9aa}} 解锁博闻广记分队<br>{{mdi|record-circle-outline|color=#e1a9aa}} 博闻广记分队初始负荷临界点额外+5<br><span style="color: #ff54d3;background: #002a4e;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff54d3;">{{mdi|record-circle-outline}} 博闻广记分队初始携带数个枯木新枝
+|rowspan=2 style="text-align:left;"|五百翻页的笔记：<br>{{mdi|circle-small}}指挥分队目标生命上限+5<br>{{mdi|circle-small}}转换魂灵书签效率+2%<br>{{mdi|circle-small}}初始源石锭+2<br>{{color|#e1a9aa|<直面魂灵·3+>难度自动生效}}
+|-
+|[[文件:集成战略 分队 19.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#e1a9aa}} 解锁魂灵护送分队<br>{{mdi|record-circle-outline|color=#e1a9aa}} 魂灵护送分队每进入新的一层负荷临界点+1<br><span style="color: #ff54d3;background: #002a4e;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff54d3;">{{mdi|record-circle-outline}} 魂灵护送分队每使用一个灵感，负荷临界点+1，作战中如使用了灵感，干员再部署时间-12秒
+|-
+|style="text-align:left;"|完美作战时，额外掉落一缕思绪
+|[[文件:集成战略 分队 21.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#e1a9aa}} 解锁蓝图测绘分队<br>{{mdi|record-circle-outline|color=#e1a9aa}} 蓝图测绘分队初始构想+1<br><span style="color: #ff54d3;background: #002a4e;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff54d3;">{{mdi|record-circle-outline|color=#ff54d3}} 蓝图测绘分队初始希望+1
+|rowspan=2 style="text-align:left;"|三千往返的构筑：<br>{{mdi|circle-small}}后勤分队初始源石锭+30<br>{{mdi|circle-small}}转换魂灵书签效率+2%<br>{{mdi|circle-small}}诡意行商中会额外出售两个商品<br>{{color|#e1a9aa|<直面魂灵·6+>难度自动生效}}
+|-
+|style="text-align:left;"|4星、5星负荷干员提升的临界值+1
+|[[文件:集成战略 分队 23.png|80px|link=]]<br><div style="text-align:left;"><span style="color: #ff54d3;background: #002a4e;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff54d3;">{{mdi|record-circle-outline}} 拟态学者分队构想与灵感解读时收藏品概率大幅增加且总会获得更稀有的收藏品</span>{{popup|内容=必定获得去伪存真“稀有奖励”（原投入★稀有和≥6）的收藏品，具体列表请查阅[[萨卡兹的无终奇语/想象实体图鉴]]}}<br><div style="text-align:left;"><span style="color: #ff54d3;background: #002a4e;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff54d3;">{{mdi|record-circle-outline}} 拟态学者分队初始携带探灵伯爵</span>
+|-
+|style="text-align:left;"|<span style="color: #ff54d3;background: #002a4e;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff54d3;">进入狭路相逢节点获得1缕构想</span>
+|[[文件:集成战略 分队 22.png|80px|link=]]<br><div style="text-align:left;"><span style="color: #ff54d3;background: #002a4e;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff54d3;">{{mdi|record-circle-outline}} 点刺成锭分队初始携带贪婪天平</span><br><div style="text-align:left;"><span style="color: #ff54d3;background: #002a4e;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff54d3;">{{mdi|record-circle-outline}} 点刺成锭分队进入诡意行商后和获得1缕构想</span>
+|rowspan=2 style="text-align:left;"|一万循环的通视：<br>{{mdi|circle-small}}矛头分队所有我方单位的攻击力+20%，生命值+20%<br>{{mdi|circle-small}}转换魂灵书签效率+2%<br>{{mdi|circle-small}}4星、5星、6星负荷干员提升的临界值+1<br>{{color|#e1a9aa|<直面魂灵·9+>难度自动生效}}
+|}
+
+==印象重建==
+本主题的特殊能力提升系统。'''仅在本主题的“常规行动”模式生效。'''
+
+当玩家在探索中的下一步节点为<去伪存真>、<诡意行商>与<安全的角落>节点时，这些节点详情右侧会出现“印象重建”按钮。
+
+点击进入后，可消耗当前持有的【构想】思绪对当前类型的节点进行'''印象固化'''。
+* 每次固化获得一个节点增益，最多固化5次。
+* 固化效果'''永久生效'''。
+* 【构想】足够时，该节点会显示“可重建”提示（仅在下一步为这些节点时）。
+* 已升级的节点，其名称后将会带有“§ X”后缀，其中X为固化次数。
+当该节点固化全部完成后，可继续消耗【构想】执行一次'''印象加深'''。加深后可获得额外的加深效果。
+* 加深效果'''仅在本次探索中有效'''，下次探索时需要重新消耗【构想】以点亮。
+: 点亮后，该节点顶部将出现黄星大脑图标作为已加深示意。
+* 该效果在探险开始时从一定范围中随机抽取一条。
+
+玩家可通过主题大厅的“印象重建”按钮随时确认印象重建进度、效果详情和要消耗的【构想】数量。
+
+'''注意：'''由于重建消耗的【构想】类思绪仅在探索中获得且不会在探索间继承，这意味着每次开始探索时都需要从零开始重新获得所需的【构想】。
+
+{| class="wikitable white-ct mw-collapsible mw-collapsed" style="display:table; width:min(600px, 100%);white-space:normal; text-align:center"
+! colspan=3 style="background-color:#295c71;color:#f8f9fb;"| 安全的角落
+|-
+! colspan=2|效果 !! 消耗构想数
+|-
+! colspan=3 style="background-color:#295c71;color:#f8f9fb;"| 固化效果
+|-
+| § 1 ||稍事休息升级为充足休息：消除年代影响 || 1
+|-
+| § 2 ||听个故事升级为听场史诗：获得3缕构想 || 2
+|-
+| § 3 ||分享见解升级为讨论观点：负荷临界点+3 || 2
+|-
+| § 4 ||重整编制升级为翻新编制：可携带干员+2 || 3
+|-
+| § 5 ||安全的角落节点上下通路变为可通行<br/>※刷新刷出时立刻生效，且不会因刷新而移除通路 || 3
+|-
+! colspan=3 style="background-color:#295c71;color:#f8f9fb;"| 加深效果
+|-
+| colspan=2|每次进入安全的角落护盾+3 
+| rowspan=3|2
+|-
+| colspan=2|安全的角落将提供更多选项（提供6个选项中的5个）
+|-
+| colspan=2|安全的角落将提供新选项 
+|} 
+
+{| class="wikitable white-ct mw-collapsible mw-collapsed" style="display:table; width:min(600px, 100%);white-space:normal; text-align:center"
+! colspan=3 style="background-color:#19553c;color:#f8f9fb;"| 诡意行商
+|-
+| colspan=3 | ※参见[[#诡意行商|节点：诡意行商]]
+|-
+! colspan=2|效果 !! 消耗构想数
+|-
+! colspan=3 style="background-color:#19553c;color:#f8f9fb;"| 固化效果
+|-
+| § 1 ||诡意行商将提供刷新商品列表的服务 || 1 
+|-
+| § 2 ||诡意行商将可以回购思绪 || 2
+|-
+| § 3 ||投资系统的余额提取上限提升 || 2
+|-
+| § 4 ||在探险中将可以获得收藏品“失落之钥” || 3
+|-
+| § 5 ||投资系统的手续费提升次数上限降低 || 3
+|-
+! colspan=3 style="background-color:#19553c;color:#f8f9fb;"| 加深效果
+|-
+| colspan=2|诡意行商刷新后更容易销售贵重收藏品{{popup|内容=某些收藏品仅在该印象加深后才可能于诡意行商出售，可于[[萨卡兹的无终奇语/想象实体图鉴|想象实体图鉴]]查阅详情}}
+| rowspan=3|2
+|-
+| colspan=2|诡意行商刷新后更容易出售打折商品
+|-
+| colspan=2|每次造访诡意行商源石锭+3
+|} 
+
+{| class="wikitable white-ct mw-collapsible mw-collapsed" style="display:table; width:min(600px, 100%);white-space:normal; text-align:center"
+! colspan=3 style="background-color:#705a2b;color:#f8f9fb;"| 去伪存真
+|-
+! colspan=2|效果 !! 消耗构想数
+|-
+! colspan=3 style="background-color:#705a2b;color:#f8f9fb;"| 固化效果
+|-
+| § 1 ||解读时会触发“灵光乍现”，获得贵重收藏品 || 1 
+|-
+| § 2 ||在探险中将可以获得收藏品“无名图腾” || 2
+|-
+| § 3 ||解读时“杂念横生”几率下降 || 2
+|-
+| § 4 ||在探险中将可以获得收藏品“思维捕手” || 3
+|-
+| § 5 ||解读时将会更频繁地触发“灵光乍现” || 3
+|-
+! colspan=3 style="background-color:#705a2b;color:#f8f9fb;"| 加深效果
+|-
+| colspan=2|每次进入去伪存真均获得1缕遗愿
+| rowspan=3|2
+|-
+| colspan=2|每次进入去伪存真均获得1缕灵感
+|-
+| colspan=2|每次进入去伪存真均获得1缕构想
+|}
+
+==巫仪档案库==
+收录了所有本主题相关的内容详情，包括：
+* '''灵视旋律：'''在本主题中所聆听过的音乐，可以设置心仪的音乐作为主界面背景音乐；
+* '''虚构展览：'''本主题探索中经历的精彩瞬间；
+* '''想象实体图鉴：'''在本主题中获得过的收藏品；
+* '''佚散思维辑录：'''在本主题中获得过的思绪；
+* '''年代追忆：'''在本主题中可能出现的年代；
+* '''遐想交织录：'''本主题中讲述者列表奇遇讲述者的遐想交织录；
+* '''预言诗篇：'''本主题中所有已经触发的结局；完成解锁条件后还可发掘更多的信息。
+另有由PRTS额外整理收录的：
+* '''探索情报板：'''和本主题相关的宣传资料和其它剧情信息。
+
+{{参阅|萨卡兹的无终奇语/巫仪档案库|巫仪档案库（想象实体图鉴、佚散思维辑录除外）的详细信息}}
+===想象实体图鉴（收藏品一览）===
+在本主题中每解锁一个收藏品可获得额外的25魂灵书签奖励。
+
+※获得的魂灵书签会因假说辑录等级限制而被丢弃。
+
+※战术道具亦收录于此处。
+{{参阅|萨卡兹的无终奇语/想象实体图鉴|想象实体图鉴（收藏品一览）的详细信息}}
+{{#lsth:萨卡兹的无终奇语/想象实体图鉴|收藏品导航}}
+
+===佚散思维辑录（思绪一览）===
+在本主题中每解锁一个思绪可获得额外的25魂灵书签奖励。
+
+※获得的魂灵书签会因假说辑录等级限制而被丢弃。
+{{参阅|萨卡兹的无终奇语/佚散思维辑录|佚散思维辑录（思绪一览）的详细信息}}
+{{#lsth:萨卡兹的无终奇语/佚散思维辑录|思绪导航}}
+
+==关卡一览==
+{{#lsth:关卡一览/活动关卡|萨卡兹的无终奇语}}
+{{参阅|萨卡兹的无终奇语/年代之刺速查|各关卡的年代之刺在不同情况下的数量}}
+{{参阅|萨卡兹的无终奇语/关卡敌人数量速查|当前关卡中是否随机刷新鸭爵/高普尼克/流泪小子/圆仔}}
+
+==蚀刻章套组==
+{{#widget:MedalShowcase}}
+{{蚀刻章展示|medalgroup=medalGroupRogue04}}
+
+==音乐鉴赏==
+{{#invoke:MusicTable|table|表格标题=[[文件:图标_萨卡兹的无终奇语.png|link=]]
+|标题1=Resolutely Burns the Fire of Lives
+|样式1=旧曲
+|资源1=https://torappu.prts.wiki/assets/audio/music/act17mini/m_sys_act17mini_loop.mp3
+
+|标题2=Steadly Unfolds the City of Souls
+|样式2=
+|资源2=https://music.163.com/song/media/outer/url?id=2689111576
+
+|标题3=Whitely Glimmers the Land of Laws
+|样式3=
+|资源3=https://music.163.com/song/media/outer/url?id=2689111577
+
+|标题4=Tested by Life
+|样式4=
+|资源4=https://music.163.com/song/media/outer/url?id=2689108025
+
+|标题5=Tried by Souls
+|样式5=
+|资源5=https://music.163.com/song/media/outer/url?id=2689111578
+
+|标题6=Judged by A Hero
+|样式6=Boss
+|资源6=https://music.163.com/song/media/outer/url?id=2689108026
+
+|标题7=正当交易<ref name="正当交易">该曲目实际为诡意行商商店BGM《商人坎诺特》，但需要在商店战斗中解锁，疑似误植。</ref>
+|样式7=旧曲
+|资源7=https://static.prts.wiki/music/music/rogue_1/m_sys_rglk1shop_combine.mp3
+
+|标题8=Nar'aejeph Saralteri<br>No Alternatives
+|样式8=Boss
+|资源8=https://music.163.com/song/media/outer/url?id=2689108027
+
+|标题9=Sura Saraǧul'tee<br>Arise My Friends
+|样式9=Boss
+|资源9=https://torappu.prts.wiki/assets/audio/music/rogue_4/m_bat_rouge4boss2_loop.mp3
+
+|标题10=Malihirmam Benevolentes
+|样式10=Boss
+|资源10=https://music.163.com/song/media/outer/url?id=2689108028
+
+|标题11=舍盘持难题纳婆罗为谛
+|样式11=Boss
+|资源11=https://music.163.com/song/media/outer/url?id=2689108029
+
+|标题12=终点——
+|样式12=
+|资源12=https://torappu.prts.wiki/assets/audio/music/rogue_4/m_sys_rouge4_theme4_loop.mp3
+
+|标题13=……已至。
+|样式13=Boss
+|资源13=https://music.163.com/song/media/outer/url?id=2689108030
+}}
+==注释与链接==
+<references/><noinclude>{{Navbox 集成战略}}</noinclude>

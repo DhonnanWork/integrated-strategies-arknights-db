@@ -1,0 +1,50 @@
+[
+ {
+  "name_cn": "作战",
+  "name_en": "COMBAT OPS.",
+  "code": "COMBAT",
+  "description": "遭遇一场随机战斗，不同区域的敌人作战方式会有所不同。战胜敌人可以获取随机奖励。"
+ },
+ {
+  "name_cn": "紧急作战",
+  "name_en": "EMERGENCY OPS.",
+  "code": "EMERGENCY",
+  "description": "遭遇一场难度更高的战斗，相比于普通作战，敌人的强度会显著提升，战胜敌人可以获取的奖励也更多。"
+ },
+ {
+  "name_cn": "险路恶敌",
+  "name_en": "DREADFUL FOE",
+  "code": "DREADFUL",
+  "description": "遭遇一场有领袖级别敌人出没的极难战斗。某些特殊领袖只会在达成特定条件时出现；领袖级别敌人进入目标点会扣除较多的目标生命值。"
+ },
+ {
+  "name_cn": "不期而遇",
+  "name_en": "ENCOUNTER",
+  "code": "ENCOUNTER",
+  "description": "遭遇一次随机事件。不同区域的事件内容会有所不同。某些特殊事件只会在达成特定条件时出现。"
+ },
+ {
+  "name_cn": "古堡馈赠",
+  "name_en": "WISH",
+  "code": "WISH",
+  "description": "随机获得一个已解锁的非限定收藏品。进入后概率变化为“命运馈赠”，从而有机会获得一个已解锁的高稀有度非限定收藏品。"
+ },
+ {
+  "name_cn": "安全的角落",
+  "name_en": "SAFE HOUSE",
+  "code": "SAFEHOUSE",
+  "description": "可以临时休息片刻的节点。在此获取可选的随机三个增益中的一个。"
+ },
+ {
+  "name_cn": "幕间余兴",
+  "name_en": "DOWNTIME RECREATION",
+  "code": "DOWNTIME",
+  "description": "遭遇一次随机娱乐事件。交换不同种类的资源，或者消耗资源换取随机奖励。"
+ },
+ {
+  "name_cn": "诡意行商",
+  "name_en": "ROGUE TRADER",
+  "code": "TRADER",
+  "description": "可以消耗源石锭购买道具（包括招募券和战术道具）和收藏品的商店。第一层<迷雾歧途>的商店必定出售1个支援道具，且仅会出现先锋/术师/医疗三种职业的招募券。"
+ }
+]

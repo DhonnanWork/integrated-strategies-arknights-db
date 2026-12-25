@@ -1,0 +1,549 @@
+{{Cbox2|lv=1|mdi=true|icon=checkbox-marked|iconcolor=white|bgleft=#0e192d|bg=#234374|title={{color|white|本主题已完结。}}|text={{color|white|所有映射对象已全部回归，您可以任意选择心仪的映射对象游玩。<br>但您将无法获得未获得的生机细胞，也无法再次获得已领取的奖励。}}}}
+{{Cbox2|lv=1|title=追忆映射的所有映射对象均为满属性。|text=若该干员拥有模组，还会自动装备模组。<br>※但所有干员依旧受到进阶限制。}}
+{{Cbox2|lv=1|text=以下所有的初始状态值均为在没有“认知塑造”的影响下的数值<br>即使未能在常规行动中解锁下方列出的分队，也能在本模式中选择使用。}}
+{{#vardefine:outdated|<div style="position:absolute;color: white;background: #000000a1;padding: 18% 20%;width: max-content;left: 50%;top: 50%;transform: translate(-50%, -50%);pointer-events: none;font-size: smaller;">'''已过期'''</div>}}
+==2022年9-10月 危险注药==
+''当静谧再次侵袭伊比利亚的土地，从海中而来的，记忆中的某个人出现在棘刺面前。阿戈尔人不断探寻，不断思考，最终将要验证自己的结论。''
+===映射对象===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 棘刺.png|100px|link=棘刺]]
+|style="text-align:left;"|[[文件:图标_职业_近卫_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[棘刺]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|3}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+====初始收藏品====
+{{收藏品
+|主题=水月与深蓝之树
+|ID=116
+|名称=遥乡之引
+|iconId=rogue_2_relic_fight_127
+|稀有度=1
+|效果=每次战斗会随机一个可部署位置，该位置上的我方单位{{修正|每1秒回复1点技力|原文=每2秒回复1点技力|原因=6}}，每秒回复自身3%的血量
+|描述=一枚古拙的戒指，实为特制的导航设备，凭借它可以找到阿戈尔曾在海洋各处秘密存储的应急物资。跟随洋流，跟随风，故乡将永远给予你馈赠。
+}}
+<references />
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;9,研究分队}}
+====初始干员招募券====
+在以下招募券中随机抽取两张（可能出现两张同一职业的招募券）：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|}
+
+===万象追忆录===
+{{#lsth:水月与深蓝之树/深蓝记录仪|2022年9-10月 危险注药}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|抵达<波涛略地>
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|生机细胞|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|先锋芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+==2022年11月 提灯之人==
+''只要海岸线上还有人在坚守，伊比利亚就不会轻易死去。''
+===映射对象===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 艾丽妮.png|100px|link=艾丽妮]]
+|style="text-align:left;"|[[文件:图标_职业_近卫_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[艾丽妮]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|3}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+====初始收藏品====
+{{收藏品
+|主题=水月与深蓝之树
+|ID=105
+|名称=黑色郁金香
+|iconId=rogue_2_relic_fight_107
+|稀有度=2
+|效果=所有我方干员技能未开启时60秒内攻击力逐渐提升至最高+60%，每次技能结束时失去该加成
+|描述=沉默压垮了伊比利亚人，所以她要发声，如果言语不够锐利，那就以剑代言。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;9,研究分队}}
+====初始干员招募券====
+在以下招募券中随机抽取两张（可能出现两张同一职业的招募券）：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|}
+===万象追忆录===
+{{#lsth:水月与深蓝之树/深蓝记录仪|2022年11月 提灯之人}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|抵达<波涛略地>
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|生机细胞|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|近卫芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+==2022年12月 守望者==
+''唯他炽热如白昼。''
+===映射对象===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 流明.png|100px|link=流明]]
+|style="text-align:left;"|[[文件:图标_职业_医疗_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[流明]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|5}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+====初始收藏品====
+{{收藏品
+|主题=水月与深蓝之树
+|ID=174
+|名称=净尘之手
+|iconId=rogue_2_relic_fight_130
+|稀有度=2
+|效果=【吟游者】【阵法术师】【疗养师】对攻击范围内敌人每秒造成50%攻击力的法术伤害
+|描述=所在，即为无尘之地。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;9,研究分队}}
+====初始干员招募券====
+在以下招募券中随机抽取两张（可能出现两张同一职业的招募券）：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|-
+|}
+===万象追忆录===
+{{#lsth:水月与深蓝之树/深蓝记录仪|2022年12月 守望者}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|抵达<波涛略地>
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|生机细胞|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|重装芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2023年1月 星辰泡沫==
+''或许总会有一种冲动，促使我们背叛那束缚着我们的重力与故土，将自己掷向大海与星空。''
+===映射对象===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 海沫.png|100px|link=海沫]]
+|style="text-align:left;"|[[文件:图标_职业_近卫_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 4.png|link=]]<br><big>'''[[海沫]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+====初始收藏品====
+{{收藏品
+|主题=水月与深蓝之树
+|ID=071
+|名称=涌动之餐
+|iconId=rogue_2_relic_fight_30
+|稀有度=2
+|效果=所有我方单位受到的治疗和生命回复效果+30%，且受到的元素损伤-30%
+|描述=我们生来便学会摄取。别违抗欲求，顺从它。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;9,研究分队}}
+====初始干员招募券====
+在以下招募券中随机抽取两张（可能出现两张同一职业的招募券）：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|}
+
+===万象追忆录===
+{{#lsth:水月与深蓝之树/深蓝记录仪|2023年1月 星辰泡沫}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|抵达<波涛略地>
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|生机细胞|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|狙击芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2023年2月 自虚无中==
+''记忆可被描述、可被记载、可被保存。那么，情感呢？''
+===映射对象===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 归溟幽灵鲨.png|100px|link=归溟幽灵鲨]]
+|style="text-align:left;"|[[文件:图标_职业_特种_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[归溟幽灵鲨]]'''</big>
+|}
+
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|3}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+====初始收藏品====
+{{收藏品
+|主题=水月与深蓝之树
+|ID=172
+|名称=极速之手
+|iconId=rogue_2_relic_fight_85
+|稀有度=2
+|效果=【处决者】、【伏击客】和【傀儡师】相邻四格内没有我方单位时，攻击速度+120
+|描述=振臂一挥，只留残影。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;9,研究分队}}
+====初始干员招募券====
+在以下招募券中随机抽取两张（可能出现两张同一职业的招募券）：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|}
+
+===万象追忆录===
+{{#lsth:水月与深蓝之树/深蓝记录仪|2023年2月 自虚无中}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|抵达<波涛略地>
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|生机细胞|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|术师芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2023年3月 海葬==
+''她试图回眸欣赏自己的人生。''
+===映射对象===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 歌蕾蒂娅.png|100px|link=歌蕾蒂娅]]
+|style="text-align:left;"|[[文件:图标_职业_特种_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[歌蕾蒂娅]]'''</big>
+|}
+
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|3}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+====初始收藏品====
+{{收藏品
+|主题=水月与深蓝之树
+|ID=167
+|名称=锈刃-神力
+|iconId=rogue_2_relic_fight_80
+|稀有度=2
+|效果=所有【特种】干员的力度+2
+|描述=地形是作战的一环......只能说这么多了。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;9,研究分队}}
+====初始干员招募券====
+在以下招募券中随机抽取两张（可能出现两张同一职业的招募券）：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|}
+===万象追忆录===
+{{#lsth:水月与深蓝之树/深蓝记录仪|2023年3月 海葬}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|抵达<波涛略地>
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|生机细胞|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|医疗芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2023年4月 碑文倒影==
+''不规则石块的每一个切面，都显现出一个异位同形的自我。''
+===映射对象===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 斯卡蒂.png|100px|link=斯卡蒂]]
+|style="text-align:left;"|[[文件:图标_职业_近卫_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[斯卡蒂]]'''</big>
+|}
+
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|3}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+====初始收藏品====
+{{收藏品
+|主题=水月与深蓝之树
+|ID=140
+|名称=折戟-一夫当关
+|iconId=rogue_2_relic_fight_54
+|稀有度=1
+|效果=所有【近卫】干员的阻挡数+1
+|描述=并不是只有身穿重甲或是手持盾牌的人才擅长抵御敌人的攻击。迅速击溃有可能对你造成伤害的敌人才是最好的防守。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;9,研究分队}}
+====初始干员招募券====
+在以下招募券中随机抽取两张（可能出现两张同一职业的招募券）：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|}
+===万象追忆录===
+{{#lsth:水月与深蓝之树/深蓝记录仪|2023年4月 碑文倒影}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|抵达<波涛略地>
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|生机细胞|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|辅助芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2023年5月 童年的终结==
+''是否终有一天，我们会起身反抗交予我们无解谜题的——''
+===映射对象===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 水月.png|100px|link=水月]]
+|style="text-align:left;"|[[文件:图标_职业_特种_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[水月]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|5}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+====初始收藏品====
+{{收藏品
+|主题=水月与深蓝之树
+|ID=119
+|名称=捕鳞蓑
+|iconId=rogue_2_relic_fight_132
+|稀有度=2
+|效果=远程干员获得【迷彩】
+|描述=伊比利亚海民在浅滩捕杀巨鳞时常穿的外衣，独特的造型与颜色让他们看起来像是普通的礁石。罗德岛工程部以此为原型设计了具有视觉隐匿效果的作战服，目前尚在测试阶段。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;9,研究分队}}
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #06009f;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #06009f;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===万象追忆录===
+{{#lsth:水月与深蓝之树/深蓝记录仪|2023年5月 童年的终结}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|抵达<波涛略地>
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|生机细胞|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|特种芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}<noinclude>{{#widget:style|style=
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: lightgrey;" i] {
+  background: #383838 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#0098dc;" i] {
+  background: #015e8b !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#9266b2;" i] {
+  background: #694683 !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: lightgrey;" i] {
+    background: #383838 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#0098dc;" i] {
+    background: #015e8b !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#9266b2;" i] {
+    background: #694683 !important;
+  }
+}
+/* theme-os:end */
+}}</noinclude>

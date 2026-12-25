@@ -1,0 +1,78 @@
+数字表示不遭遇鸭爵/高普尼克/流泪小子/圆仔时作战的基础敌人数量。普通与紧急作战基础敌人数量不同时用黑色/红色表示。<br>
+在险路恶敌，鸭爵与雇员和特殊挑战类关卡中，不会随机刷新鸭爵/高普尼克/流泪小子/圆仔。
+
+{| class="wikitable" style="text-align:center;width:100%;display:table;margin:0;table-layout:fixed;white-space:normal;overflow-wrap:anywhere;word-break:break-word;"
+!colspan=13 |ISW-NO<br>一般作战 & 紧急作战
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_3_层级_1.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 蓄水池|蓄水池]]：22-27或29或31
+|colspan=4 width="30.0%"|[[ISW-NO 虫群横行|虫群横行]]：37
+|colspan=4 width="30.0%"|[[ISW-NO 射手部队|射手部队]]：28
+|-
+|colspan=6 width="45.0%"|[[ISW-NO 共生|共生]]：26
+|colspan=6 width="45.0%"|[[ISW-NO 互助|互助]]：21或24
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_3_层级_2.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 无声呼号|无声呼号]]：26/{{color|darkred|27}}
+|colspan=4 width="30.0%"|[[ISW-NO 海神的信者|海神的信者]]：27
+|colspan=4 width="30.0%"|[[ISW-NO 病症|病症]]：15
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 征兆|征兆]]：20/{{color|darkred|21}}
+|colspan=4 width="30.0%"|[[ISW-NO 回溯|回溯]]：22
+|colspan=4 width="30.0%"|[[ISW-NO 饥渴|饥渴]]：22/{{color|darkred|23}}
+|-
+|rowspan=3 style="background: #343434; color:white;" width=10%|[[文件:集成战略_3_层级_3.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 除暴安良|除暴安良]]：47
+|colspan=4 width="30.0%"|[[ISW-NO 原始部落|原始部落]]：23
+|colspan=4 width="30.0%"|[[ISW-NO 精酿杀手|精酿杀手]]：19
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 大君遗脉|大君遗脉]]：31
+|colspan=4 width="30.0%"|[[ISW-NO 据险固守|据险固守]]：47/{{color|darkred|46}}
+|colspan=4 width="30.0%"|[[ISW-NO 巢穴|巢穴]]：45
+|-
+|colspan=6 width="45.0%"|[[ISW-NO 漩涡|漩涡]]：24
+|colspan=6 width="45.0%"|[[ISW-NO 瞻前顾后|瞻前顾后]]：24
+|-
+|rowspan=3 style="background: #343434; color:white;" width=10%|[[文件:集成战略_3_层级_4.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 地下天途|地下天途]]：37
+|colspan=4 width="30.0%"|[[ISW-NO 火之骄子|火之骄子]]：23
+|colspan=4 width="30.0%"|[[ISW-NO 领地意识|领地意识]]：41
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 海窟沙暴|海窟沙暴]]：34
+|colspan=4 width="30.0%"|[[ISW-NO 溟痕乐园|溟痕乐园]]：28
+|colspan=4 width="30.0%"|[[ISW-NO 狩猎场|狩猎场]]：42
+|-
+|colspan=6 width="45.0%"|[[ISW-NO 崇敬深海|崇敬深海]]：23
+|colspan=6 width="45.0%"|[[ISW-NO 铳与秩序|铳与秩序]]：30/{{color|darkred|31}}
+|-
+|rowspan=3 style="background: #343434; color:white;" width=10%|[[文件:集成战略_3_层级_5.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 机械之灾|机械之灾]]：42
+|colspan=4 width="30.0%"|[[ISW-NO 教徒居所|教徒居所]]：32
+|colspan=4 width="30.0%"|[[ISW-NO 失控|失控]]：51-52
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 吹笛人的号召|吹笛人的号召]]：24
+|colspan=4 width="30.0%"|[[ISW-NO 好梦在何方|好梦在何方]]：43/{{color|darkred|44}}
+|colspan=4 width="30.0%"|[[ISW-NO 育生池|育生池]]：49/{{color|darkred|53}}
+|-
+|colspan=6 width="45.0%"|[[ISW-NO 蔓延|蔓延]]：46/{{color|darkred|47}}
+|colspan=6 width="45.0%"|[[ISW-NO 余烬方阵|余烬方阵]]：25/{{color|darkred|29}}
+|-
+|rowspan=1 style="background: #343434; color:white;" width=10%|[[文件:集成战略_3_层级_6.png|x25px|link=]]
+|colspan=6 width="45.0%"|[[ISW-NO 水火相容|水火相容]]：71
+|colspan=6 width="45.0%"|[[ISW-NO 深度认知|深度认知]]：43
+|}
+[[分类:集成战略速查表]]<noinclude>{{#widget:style|style=
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:darkred;" i] {
+  color: #e57667 !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:darkred;" i] {
+    color: #e57667 !important;
+  }
+}
+/* theme-os:end */
+}}</noinclude>

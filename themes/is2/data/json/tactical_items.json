@@ -1,0 +1,56 @@
+[
+ {
+  "id": 1,
+  "name": "支援补给站",
+  "effect": "每次战斗中携带1个便携式补给站（每4秒对友方单位回复3点技力）",
+  "device": "便携式补给站",
+  "icon_file": "集成战略 2 战术道具 支援补给站.png",
+  "device_icon_file": "头像 装置 便携式补给站.png",
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#战术道具箱"
+ },
+ {
+  "id": 2,
+  "name": "支援地雷组",
+  "effect": "每次战斗中携带3个干扰地雷（启动后敌人经过时会触发爆炸，对周围所有敌人造成2000真实伤害，并在15秒内使其受到的伤害+50%）",
+  "device": "干扰地雷",
+  "icon_file": "集成战略 2 战术道具 支援地雷组.png",
+  "device_icon_file": "头像 装置 干扰地雷.png",
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#战术道具箱"
+ },
+ {
+  "id": 3,
+  "name": "支援轰隆隆",
+  "effect": "每次战斗中携带1个轰隆隆先生（部署后立刻对周围四格范围的敌人造成12秒晕眩并强制退场）",
+  "device": "轰隆隆先生",
+  "icon_file": "集成战略 2 战术道具 支援轰隆隆.png",
+  "device_icon_file": "头像 装置 轰隆隆先生.png",
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#战术道具箱"
+ },
+ {
+  "id": 4,
+  "name": "支援起重机",
+  "effect": "每次战斗中携带1个雪雉的安全起重机（立即撤退干员，并减少80%再部署时间）",
+  "device": "雪雉的安全起重机",
+  "icon_file": "集成战略 2 战术道具 支援起重机.png",
+  "device_icon_file": "头像 装置 雪雉的安全起重机.png",
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#战术道具箱"
+ },
+ {
+  "id": 5,
+  "name": "支援雾机",
+  "effect": "每次战斗中携带1个失修舞台雾机（使周围范围内的敌人移动速度-60%）",
+  "device": "失修舞台雾机",
+  "icon_file": "集成战略 2 战术道具 支援雾机.png",
+  "device_icon_file": "头像 装置 失修舞台雾机.png",
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#战术道具箱"
+ },
+ {
+  "id": 6,
+  "name": "支援气罐组",
+  "effect": "每次战斗中携带2个便携气罐（将周围的敌人较大力地推开）",
+  "device": "便携气罐",
+  "icon_file": "集成战略 2 战术道具 支援气罐组.png",
+  "device_icon_file": "头像 装置 便携气罐.png",
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#战术道具箱"
+ }
+]

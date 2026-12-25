@@ -1,0 +1,82 @@
+[
+ {
+  "floor": "初霜湖泽",
+  "floor_index": 1,
+  "description": "从这里踏入自然，洁白的新雪落在水面，冷冽的风吹送船只，游荡总使人忘记时间。",
+  "node_length": "4",
+  "max_branches": "3",
+  "layout": "【2个战斗节点】→【？个？？？？】→【？个？？？？】→【2个诡意行商】",
+  "lose_text": "Trapped in the White Walls 风雪蔽目",
+  "lose_description": "巨木的根系挽成严酷的暗示，你已经漂流得太远，而自然还未成为你的友人。"
+ },
+ {
+  "floor": "密静林地",
+  "floor_index": 2,
+  "description": "密林中的角兽伏下身体，邀请访客与它们一同休憩。漆黑树影无声无息地濡染雪地，猎物却还浑然未觉。",
+  "node_length": "4",
+  "max_branches": "3",
+  "layout": "【2个战斗节点/不期而遇】→【？个？？？？】→【？个？？？？】→【2个得偿所愿】",
+  "lose_text": "Trapped in the White Walls 风雪蔽目",
+  "lose_description": "迷路的探险者撞入无光的丛林深处，指南针再也不能指明前行的方向。"
+ },
+ {
+  "floor": "昧明冻土",
+  "floor_index": 3,
+  "description": "严寒刺入骨髓，林木逐渐稀疏，黑色的苔原析出星星点点的虹光。路线图已是一片空白，谁的指引可以信任？",
+  "node_length": "5",
+  "max_branches": "4",
+  "layout": "【3个战斗节点/不期而遇】→【？个？？？？】→【？个？？？？】→【？个？？？？】→【险路恶敌】",
+  "lose_text": "Trapped in the White Walls 风雪蔽目",
+  "lose_description": "探索者曾行走在昏昧之中，而现在跌向冻土。萨米说出关于你的，唯一和最后的谶语。"
+ },
+ {
+  "floor": "积冰岩骸",
+  "floor_index": 4,
+  "description": "探索者投向晦暗北方的视线被阻隔，坚韧的萨米抬起山脉，冷酷如岩的战士筑起高墙。还要继续向前走吗？",
+  "node_length": "5",
+  "max_branches": "4",
+  "layout": "【3个战斗节点/不期而遇】→【？个？？？？】→【？个？？？？】→【？个？？？？】→【3个得偿所愿】",
+  "lose_text": "Trapped in the White Walls 风雪蔽目",
+  "lose_description": "越过边界的勇气或许会被常人斥为鲁莽，但自然从来一言不发，无论它收留了什么。"
+ },
+ {
+  "floor": "无瑕花园",
+  "floor_index": 5,
+  "description": "跨过群山，生命再无声息。从远古直至此刻，坚冰封存无数生灵，繁育出形如花簇的结晶。",
+  "node_length": "6",
+  "max_branches": "4",
+  "layout": "【3个战斗节点/不期而遇】→【？个？？？？】→【？个？？？？】→【？个？？？？】→【？个命运所指】→【险路恶敌】",
+  "lose_text": "Trapped in the White Walls 风雪蔽目",
+  "lose_description": "不必再用冰杖敲敲打打，你沉入其中，和过往的时间一同被影子覆盖，而冰原永无尽头。"
+ },
+ {
+  "floor": "远见之构",
+  "floor_index": 6,
+  "description": "无法回避的命运伫立在冰原的尽头，\n此刻，所有人都能看见它。",
+  "node_length": "4",
+  "max_branches": "2",
+  "layout": "【诡意行商】→【2个非战斗节点】→【2个战斗节点】→【险路恶敌】",
+  "lose_text": "Trapped in the White Walls 风雪蔽目",
+  "lose_description": "那远见于你而言仍是未来。"
+ },
+ {
+  "floor": "永恒之尘",
+  "floor_index": 7,
+  "description": "无始无终的时间被有限的生命度量，探索者的脚步扬起亘古之中的沙尘。",
+  "node_length": "5",
+  "max_branches": "1",
+  "layout": "【诡意行商】→【命运所指（重构）】→【战斗节点（第6层）】→【命运所指（探索者的一小步）】→【险路恶敌】",
+  "lose_text": "Trapped in the White Walls 风雪蔽目",
+  "lose_description": "一粒沙尘仍然太过沉重，你不曾预期，也不曾后悔。"
+ },
+ {
+  "floor": "深埋迷境",
+  "floor_index": 0,
+  "description": "人迹罕至的深林一隅，迎来了又一批新的客人。大自然从不欢迎，也从不拒绝。",
+  "node_length": "？",
+  "max_branches": "",
+  "layout": "①【3个诡意行商】→【3个诡意行商】\n②【2个不期而遇/失与得】→【2个不期而遇/失与得】\n③【2个非战斗节点】→【2个非战斗节点】→【2个非战斗节点】\n④【2个战斗节点】→【3个非战斗节点】→【不期而遇/兴致盎然】\n⑤【2个战斗节点】→【2个非战斗节点】→【不期而遇/兴致盎然】\n⑥【2个战斗节点】→【2~3个战斗节点】→【2个不期而遇】\n⑦【3个战斗节点】→【1个得偿所愿】\n⑧【3个战斗节点】→【2个战斗节点】\n⑨【2个战斗节点】→【3个战斗节点】",
+  "lose_text": "Trapped in the White Walls 风雪蔽目",
+  "lose_description": "因此，当你倒在土壤中，当你化作养料时，大自然仍选择袖手旁观。"
+ }
+]

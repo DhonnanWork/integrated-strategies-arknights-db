@@ -1,0 +1,1287 @@
+{
+ "levels": [
+  {
+   "level": 1,
+   "exp_required": 200,
+   "reward": "龙门币",
+   "count": "20000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 2,
+   "exp_required": 200,
+   "reward": "高级作战记录",
+   "count": "10",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 3,
+   "exp_required": 200,
+   "reward": "半自然溶剂",
+   "count": "10",
+   "icon_item": "半自然溶剂",
+   "special_reward": false
+  },
+  {
+   "level": 4,
+   "exp_required": 200,
+   "reward": "技巧概要·卷1",
+   "count": "30",
+   "icon_item": "技巧概要·卷1",
+   "special_reward": false
+  },
+  {
+   "level": 5,
+   "exp_required": 200,
+   "reward": "切削原液",
+   "count": "3",
+   "icon_item": "切削原液",
+   "special_reward": false
+  },
+  {
+   "level": 6,
+   "exp_required": 200,
+   "reward": "龙门币",
+   "count": "20000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 7,
+   "exp_required": 200,
+   "reward": "高级作战记录",
+   "count": "10",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 8,
+   "exp_required": 200,
+   "reward": "化合切削液",
+   "count": "10",
+   "icon_item": "化合切削液",
+   "special_reward": false
+  },
+  {
+   "level": 9,
+   "exp_required": 200,
+   "reward": "技巧概要·卷2",
+   "count": "10",
+   "icon_item": "技巧概要·卷2",
+   "special_reward": false
+  },
+  {
+   "level": 10,
+   "exp_required": 200,
+   "reward": "精炼溶剂",
+   "count": "3",
+   "icon_item": "精炼溶剂",
+   "special_reward": false
+  },
+  {
+   "level": 11,
+   "exp_required": 200,
+   "reward": "龙门币",
+   "count": "20000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 12,
+   "exp_required": 200,
+   "reward": "高级作战记录",
+   "count": "10",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 13,
+   "exp_required": 225,
+   "reward": "半自然溶剂",
+   "count": "10",
+   "icon_item": "半自然溶剂",
+   "special_reward": false
+  },
+  {
+   "level": 14,
+   "exp_required": 225,
+   "reward": "技巧概要·卷3",
+   "count": "3",
+   "icon_item": "技巧概要·卷3",
+   "special_reward": false
+  },
+  {
+   "level": 15,
+   "exp_required": 225,
+   "reward": "切削原液",
+   "count": "3",
+   "icon_item": "切削原液",
+   "special_reward": false
+  },
+  {
+   "level": 16,
+   "exp_required": 225,
+   "reward": "龙门币",
+   "count": "20000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 17,
+   "exp_required": 225,
+   "reward": "高级作战记录",
+   "count": "10",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 18,
+   "exp_required": 225,
+   "reward": "精炼溶剂",
+   "count": "3",
+   "icon_item": "精炼溶剂",
+   "special_reward": false
+  },
+  {
+   "level": 19,
+   "exp_required": 225,
+   "reward": "技巧概要·卷1",
+   "count": "30",
+   "icon_item": "技巧概要·卷1",
+   "special_reward": false
+  },
+  {
+   "level": 20,
+   "exp_required": 225,
+   "reward": "晶体电子单元",
+   "count": "1",
+   "icon_item": "晶体电子单元",
+   "special_reward": false
+  },
+  {
+   "level": 21,
+   "exp_required": 250,
+   "reward": "龙门币",
+   "count": "30000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 22,
+   "exp_required": 250,
+   "reward": "晶体电路",
+   "count": "3",
+   "icon_item": "晶体电路",
+   "special_reward": false
+  },
+  {
+   "level": 23,
+   "exp_required": 250,
+   "reward": "高级作战记录",
+   "count": "15",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 24,
+   "exp_required": 250,
+   "reward": "异铁块",
+   "count": "3",
+   "icon_item": "异铁块",
+   "special_reward": false
+  },
+  {
+   "level": 25,
+   "exp_required": 250,
+   "reward": "暮落",
+   "count": "1",
+   "icon_item": "",
+   "special_reward": true
+  },
+  {
+   "level": 26,
+   "exp_required": 250,
+   "reward": "龙门币",
+   "count": "30000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 27,
+   "exp_required": 250,
+   "reward": "D32钢",
+   "count": "1",
+   "icon_item": "D32钢",
+   "special_reward": false
+  },
+  {
+   "level": 28,
+   "exp_required": 250,
+   "reward": "高级作战记录",
+   "count": "15",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 29,
+   "exp_required": 275,
+   "reward": "糖聚块",
+   "count": "3",
+   "icon_item": "糖聚块",
+   "special_reward": false
+  },
+  {
+   "level": 30,
+   "exp_required": 275,
+   "reward": "暮落的信物",
+   "count": "1",
+   "icon_item": "暮落的信物",
+   "special_reward": false
+  },
+  {
+   "level": 31,
+   "exp_required": 275,
+   "reward": "龙门币",
+   "count": "30000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 32,
+   "exp_required": 275,
+   "reward": "提纯源岩",
+   "count": "3",
+   "icon_item": "提纯源岩",
+   "special_reward": false
+  },
+  {
+   "level": 33,
+   "exp_required": 275,
+   "reward": "高级作战记录",
+   "count": "15",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 34,
+   "exp_required": 275,
+   "reward": "炽合金块",
+   "count": "3",
+   "icon_item": "炽合金块",
+   "special_reward": false
+  },
+  {
+   "level": 35,
+   "exp_required": 275,
+   "reward": "暮落的信物",
+   "count": "1",
+   "icon_item": "暮落的信物",
+   "special_reward": false
+  },
+  {
+   "level": 36,
+   "exp_required": 275,
+   "reward": "龙门币",
+   "count": "30000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 37,
+   "exp_required": 300,
+   "reward": "双极纳米片",
+   "count": "1",
+   "icon_item": "双极纳米片",
+   "special_reward": false
+  },
+  {
+   "level": 38,
+   "exp_required": 300,
+   "reward": "高级作战记录",
+   "count": "15",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 39,
+   "exp_required": 300,
+   "reward": "五水研磨石",
+   "count": "3",
+   "icon_item": "五水研磨石",
+   "special_reward": false
+  },
+  {
+   "level": 40,
+   "exp_required": 300,
+   "reward": "暮落的信物",
+   "count": "1",
+   "icon_item": "暮落的信物",
+   "special_reward": false
+  },
+  {
+   "level": 41,
+   "exp_required": 300,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 42,
+   "exp_required": 300,
+   "reward": "改量装置",
+   "count": "3",
+   "icon_item": "改量装置",
+   "special_reward": false
+  },
+  {
+   "level": 43,
+   "exp_required": 300,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 44,
+   "exp_required": 325,
+   "reward": "RMA70-24",
+   "count": "3",
+   "icon_item": "RMA70-24",
+   "special_reward": false
+  },
+  {
+   "level": 45,
+   "exp_required": 325,
+   "reward": "暮落的信物",
+   "count": "1",
+   "icon_item": "暮落的信物",
+   "special_reward": false
+  },
+  {
+   "level": 46,
+   "exp_required": 325,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 47,
+   "exp_required": 325,
+   "reward": "聚合剂",
+   "count": "1",
+   "icon_item": "聚合剂",
+   "special_reward": false
+  },
+  {
+   "level": 48,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 49,
+   "exp_required": 400,
+   "reward": "酮阵列",
+   "count": "3",
+   "icon_item": "酮阵列",
+   "special_reward": false
+  },
+  {
+   "level": 50,
+   "exp_required": 400,
+   "reward": "暮落的信物",
+   "count": "1",
+   "icon_item": "暮落的信物",
+   "special_reward": false
+  },
+  {
+   "level": 51,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 52,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 53,
+   "exp_required": 400,
+   "reward": "白马醇",
+   "count": "3",
+   "icon_item": "白马醇",
+   "special_reward": false
+  },
+  {
+   "level": 54,
+   "exp_required": 400,
+   "reward": "技巧概要·卷1",
+   "count": "30",
+   "icon_item": "技巧概要·卷1",
+   "special_reward": false
+  },
+  {
+   "level": 55,
+   "exp_required": 400,
+   "reward": "晶体电子单元",
+   "count": "1",
+   "icon_item": "晶体电子单元",
+   "special_reward": false
+  },
+  {
+   "level": 56,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 57,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 58,
+   "exp_required": 400,
+   "reward": "“猩红剧团”",
+   "count": "1",
+   "icon_item": "",
+   "special_reward": true
+  },
+  {
+   "level": 59,
+   "exp_required": 400,
+   "reward": "技巧概要·卷2",
+   "count": "10",
+   "icon_item": "技巧概要·卷2",
+   "special_reward": false
+  },
+  {
+   "level": 60,
+   "exp_required": 400,
+   "reward": "三水锰矿",
+   "count": "3",
+   "icon_item": "三水锰矿",
+   "special_reward": false
+  },
+  {
+   "level": 61,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 62,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 63,
+   "exp_required": 400,
+   "reward": "D32钢",
+   "count": "1",
+   "icon_item": "D32钢",
+   "special_reward": false
+  },
+  {
+   "level": 64,
+   "exp_required": 400,
+   "reward": "技巧概要·卷3",
+   "count": "3",
+   "icon_item": "技巧概要·卷3",
+   "special_reward": false
+  },
+  {
+   "level": 65,
+   "exp_required": 400,
+   "reward": "“傀影常在”",
+   "count": "1",
+   "icon_item": "",
+   "special_reward": true
+  },
+  {
+   "level": 66,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 67,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 68,
+   "exp_required": 400,
+   "reward": "聚合凝胶",
+   "count": "3",
+   "icon_item": "聚合凝胶",
+   "special_reward": false
+  },
+  {
+   "level": 69,
+   "exp_required": 400,
+   "reward": "技巧概要·卷1",
+   "count": "30",
+   "icon_item": "技巧概要·卷1",
+   "special_reward": false
+  },
+  {
+   "level": 70,
+   "exp_required": 400,
+   "reward": "双极纳米片",
+   "count": "1",
+   "icon_item": "双极纳米片",
+   "special_reward": false
+  },
+  {
+   "level": 71,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 72,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 73,
+   "exp_required": 400,
+   "reward": "聚酸酯块",
+   "count": "3",
+   "icon_item": "聚酸酯块",
+   "special_reward": false
+  },
+  {
+   "level": 74,
+   "exp_required": 400,
+   "reward": "技巧概要·卷2",
+   "count": "10",
+   "icon_item": "技巧概要·卷2",
+   "special_reward": false
+  },
+  {
+   "level": 75,
+   "exp_required": 400,
+   "reward": "切削原液",
+   "count": "3",
+   "icon_item": "切削原液",
+   "special_reward": false
+  },
+  {
+   "level": 76,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 77,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 78,
+   "exp_required": 400,
+   "reward": "聚合剂",
+   "count": "1",
+   "icon_item": "聚合剂",
+   "special_reward": false
+  },
+  {
+   "level": 79,
+   "exp_required": 400,
+   "reward": "技巧概要·卷3",
+   "count": "3",
+   "icon_item": "技巧概要·卷3",
+   "special_reward": false
+  },
+  {
+   "level": 80,
+   "exp_required": 400,
+   "reward": "古堡印象家具收藏包一",
+   "count": "1",
+   "icon_item": "古堡印象家具收藏包一",
+   "special_reward": true
+  },
+  {
+   "level": 81,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 82,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 83,
+   "exp_required": 400,
+   "reward": "精炼溶剂",
+   "count": "3",
+   "icon_item": "精炼溶剂",
+   "special_reward": false
+  },
+  {
+   "level": 84,
+   "exp_required": 400,
+   "reward": "技巧概要·卷1",
+   "count": "30",
+   "icon_item": "技巧概要·卷1",
+   "special_reward": false
+  },
+  {
+   "level": 85,
+   "exp_required": 400,
+   "reward": "晶体电子单元",
+   "count": "1",
+   "icon_item": "晶体电子单元",
+   "special_reward": false
+  },
+  {
+   "level": 86,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 87,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 88,
+   "exp_required": 400,
+   "reward": "晶体电路",
+   "count": "3",
+   "icon_item": "晶体电路",
+   "special_reward": false
+  },
+  {
+   "level": 89,
+   "exp_required": 400,
+   "reward": "技巧概要·卷2",
+   "count": "10",
+   "icon_item": "技巧概要·卷2",
+   "special_reward": false
+  },
+  {
+   "level": 90,
+   "exp_required": 400,
+   "reward": "异铁块",
+   "count": "3",
+   "icon_item": "异铁块",
+   "special_reward": false
+  },
+  {
+   "level": 91,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 92,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 93,
+   "exp_required": 400,
+   "reward": "D32钢",
+   "count": "1",
+   "icon_item": "D32钢",
+   "special_reward": false
+  },
+  {
+   "level": 94,
+   "exp_required": 400,
+   "reward": "技巧概要·卷3",
+   "count": "3",
+   "icon_item": "技巧概要·卷3",
+   "special_reward": false
+  },
+  {
+   "level": 95,
+   "exp_required": 400,
+   "reward": "焦点",
+   "count": "1",
+   "icon_item": "",
+   "special_reward": true
+  },
+  {
+   "level": 96,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 97,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 98,
+   "exp_required": 400,
+   "reward": "糖聚块",
+   "count": "3",
+   "icon_item": "糖聚块",
+   "special_reward": false
+  },
+  {
+   "level": 99,
+   "exp_required": 400,
+   "reward": "技巧概要·卷1",
+   "count": "30",
+   "icon_item": "技巧概要·卷1",
+   "special_reward": false
+  },
+  {
+   "level": 100,
+   "exp_required": 400,
+   "reward": "双极纳米片",
+   "count": "1",
+   "icon_item": "双极纳米片",
+   "special_reward": false
+  },
+  {
+   "level": 101,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 102,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 103,
+   "exp_required": 400,
+   "reward": "提纯源岩",
+   "count": "3",
+   "icon_item": "提纯源岩",
+   "special_reward": false
+  },
+  {
+   "level": 104,
+   "exp_required": 400,
+   "reward": "技巧概要·卷2",
+   "count": "10",
+   "icon_item": "技巧概要·卷2",
+   "special_reward": false
+  },
+  {
+   "level": 105,
+   "exp_required": 400,
+   "reward": "古堡印象家具收藏包二",
+   "count": "1",
+   "icon_item": "古堡印象家具收藏包二",
+   "special_reward": true
+  },
+  {
+   "level": 106,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 107,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 108,
+   "exp_required": 400,
+   "reward": "聚合剂",
+   "count": "1",
+   "icon_item": "聚合剂",
+   "special_reward": false
+  },
+  {
+   "level": 109,
+   "exp_required": 400,
+   "reward": "技巧概要·卷3",
+   "count": "3",
+   "icon_item": "技巧概要·卷3",
+   "special_reward": false
+  },
+  {
+   "level": 110,
+   "exp_required": 400,
+   "reward": "特种皇家信物",
+   "count": "4",
+   "icon_item": "特种皇家信物",
+   "special_reward": true
+  },
+  {
+   "level": 111,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 112,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 113,
+   "exp_required": 400,
+   "reward": "炽合金块",
+   "count": "3",
+   "icon_item": "炽合金块",
+   "special_reward": false
+  },
+  {
+   "level": 114,
+   "exp_required": 400,
+   "reward": "技巧概要·卷1",
+   "count": "30",
+   "icon_item": "技巧概要·卷1",
+   "special_reward": false
+  },
+  {
+   "level": 115,
+   "exp_required": 400,
+   "reward": "晶体电子单元",
+   "count": "1",
+   "icon_item": "晶体电子单元",
+   "special_reward": false
+  },
+  {
+   "level": 116,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 117,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 118,
+   "exp_required": 400,
+   "reward": "五水研磨石",
+   "count": "3",
+   "icon_item": "五水研磨石",
+   "special_reward": false
+  },
+  {
+   "level": 119,
+   "exp_required": 400,
+   "reward": "技巧概要·卷2",
+   "count": "10",
+   "icon_item": "技巧概要·卷2",
+   "special_reward": false
+  },
+  {
+   "level": 120,
+   "exp_required": 400,
+   "reward": "改量装置",
+   "count": "3",
+   "icon_item": "改量装置",
+   "special_reward": false
+  },
+  {
+   "level": 121,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 122,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 123,
+   "exp_required": 400,
+   "reward": "D32钢",
+   "count": "1",
+   "icon_item": "D32钢",
+   "special_reward": false
+  },
+  {
+   "level": 124,
+   "exp_required": 400,
+   "reward": "技巧概要·卷3",
+   "count": "3",
+   "icon_item": "技巧概要·卷3",
+   "special_reward": false
+  },
+  {
+   "level": 125,
+   "exp_required": 400,
+   "reward": "“终幕之告”",
+   "count": "1",
+   "icon_item": "“终幕之告”",
+   "special_reward": true
+  },
+  {
+   "level": 126,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 127,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 128,
+   "exp_required": 400,
+   "reward": "RMA70-24",
+   "count": "3",
+   "icon_item": "RMA70-24",
+   "special_reward": false
+  },
+  {
+   "level": 129,
+   "exp_required": 400,
+   "reward": "技巧概要·卷1",
+   "count": "30",
+   "icon_item": "技巧概要·卷1",
+   "special_reward": false
+  },
+  {
+   "level": 130,
+   "exp_required": 400,
+   "reward": "双极纳米片",
+   "count": "1",
+   "icon_item": "双极纳米片",
+   "special_reward": false
+  },
+  {
+   "level": 131,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 132,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 133,
+   "exp_required": 400,
+   "reward": "酮阵列",
+   "count": "3",
+   "icon_item": "酮阵列",
+   "special_reward": false
+  },
+  {
+   "level": 134,
+   "exp_required": 400,
+   "reward": "技巧概要·卷2",
+   "count": "10",
+   "icon_item": "技巧概要·卷2",
+   "special_reward": false
+  },
+  {
+   "level": 135,
+   "exp_required": 400,
+   "reward": "白马醇",
+   "count": "3",
+   "icon_item": "白马醇",
+   "special_reward": false
+  },
+  {
+   "level": 136,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 137,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 138,
+   "exp_required": 400,
+   "reward": "聚合剂",
+   "count": "1",
+   "icon_item": "聚合剂",
+   "special_reward": false
+  },
+  {
+   "level": 139,
+   "exp_required": 400,
+   "reward": "技巧概要·卷3",
+   "count": "3",
+   "icon_item": "技巧概要·卷3",
+   "special_reward": false
+  },
+  {
+   "level": 140,
+   "exp_required": 400,
+   "reward": "残垣",
+   "count": "1",
+   "icon_item": "",
+   "special_reward": true
+  },
+  {
+   "level": 141,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 142,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 143,
+   "exp_required": 400,
+   "reward": "三水锰矿",
+   "count": "3",
+   "icon_item": "三水锰矿",
+   "special_reward": false
+  },
+  {
+   "level": 144,
+   "exp_required": 400,
+   "reward": "技巧概要·卷1",
+   "count": "30",
+   "icon_item": "技巧概要·卷1",
+   "special_reward": false
+  },
+  {
+   "level": 145,
+   "exp_required": 400,
+   "reward": "晶体电子单元",
+   "count": "1",
+   "icon_item": "晶体电子单元",
+   "special_reward": false
+  },
+  {
+   "level": 146,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 147,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 148,
+   "exp_required": 400,
+   "reward": "聚合凝胶",
+   "count": "3",
+   "icon_item": "聚合凝胶",
+   "special_reward": false
+  },
+  {
+   "level": 149,
+   "exp_required": 400,
+   "reward": "技巧概要·卷2",
+   "count": "10",
+   "icon_item": "技巧概要·卷2",
+   "special_reward": false
+  },
+  {
+   "level": 150,
+   "exp_required": 400,
+   "reward": "聚酸酯块",
+   "count": "3",
+   "icon_item": "聚酸酯块",
+   "special_reward": false
+  },
+  {
+   "level": 151,
+   "exp_required": 400,
+   "reward": "龙门币",
+   "count": "50000",
+   "icon_item": "龙门币",
+   "special_reward": false
+  },
+  {
+   "level": 152,
+   "exp_required": 400,
+   "reward": "高级作战记录",
+   "count": "20",
+   "icon_item": "高级作战记录",
+   "special_reward": false
+  },
+  {
+   "level": 153,
+   "exp_required": 400,
+   "reward": "切削原液",
+   "count": "3",
+   "icon_item": "切削原液",
+   "special_reward": false
+  },
+  {
+   "level": 154,
+   "exp_required": 400,
+   "reward": "技巧概要·卷3",
+   "count": "3",
+   "icon_item": "技巧概要·卷3",
+   "special_reward": false
+  },
+  {
+   "level": 155,
+   "exp_required": 400,
+   "reward": "D32钢",
+   "count": "1",
+   "icon_item": "D32钢",
+   "special_reward": false
+  }
+ ],
+ "phases": [
+  {
+   "phase": "2022/01",
+   "level_from": 1,
+   "level_to": 50
+  },
+  {
+   "phase": "2022/02",
+   "level_from": 51,
+   "level_to": 65
+  },
+  {
+   "phase": "2022/03",
+   "level_from": 66,
+   "level_to": 80
+  },
+  {
+   "phase": "2022/04",
+   "level_from": 81,
+   "level_to": 95
+  },
+  {
+   "phase": "2022/05",
+   "level_from": 96,
+   "level_to": 110
+  },
+  {
+   "phase": "2022/06",
+   "level_from": 111,
+   "level_to": 125
+  },
+  {
+   "phase": "2022/07",
+   "level_from": 126,
+   "level_to": 140
+  },
+  {
+   "phase": "2022/08",
+   "level_from": 141,
+   "level_to": 155
+  }
+ ],
+ "page": "https://prts.wiki/w/傀影与猩红孤钻#古堡笔记"
+}

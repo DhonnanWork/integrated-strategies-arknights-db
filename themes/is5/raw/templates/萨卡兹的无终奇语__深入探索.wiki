@@ -1,0 +1,628 @@
+<templatestyles src="集成战略选项/styles.css" />
+{{cbox2|lv=1|title=本页面的初始状态值不计入初始收藏品、固定分队与历史重构的影响。|text=正式开始探索时，由于分队选择和初始藏品会造成实际的初始状态值与原值有出入。<br/>无特殊声明时，总体难度以最低难度计算（不含敌人属性削弱），敌人属性以敌人难度+0{{popup|内容=每进入一个新的区域时（含第1层，不含诡谲断章），敌方单位的'''某些属性{{color|red|提升至(1+敌人难度%）倍}}'''，通常情况下为攻击力与生命值（其他属性提升时会进行标注），与追加条件、收藏品、紧急难度加成等作叠乘计算。<br>下述敌人不应用敌人难度带来的加成：[[诗画卷轴]]、[[红木瑞印]]、[[红木镇纸]]、[[黄铜镜]]、[[铁矛头]]、[[铁灯盘]]}}进行计算}}
+==Chapter.1 不成熟的想法==
+初始解锁
+===语奇终无 1-1#===
+<div class="nomobile">[[文件:集成战略_5_深入探索条目_1-1.png|缩略图]]</div>
+''。始开将即想畅的地大脱超''
+{{简易折叠/button|id=challenge_item_1|折叠文字=&#8238;发生什么事了？|折叠图标={{mdi|fast-forward|flip=h}}|展开文字=什么都没发生。|展开图标={{mdi|play}}}}
+<div class="mw-collapsible" id="mw-customcollapsible-challenge_item_1">
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | &#8238;初始状态值
+|-
+| &#8238;{{color|yellow|8}}
+! style="background: #000;" | &#8238;[[文件:图标 希望.png|x12px|link=]] 希望
+| &#8238;{{color|dodgerblue|10}}
+! style="background: #000;" | &#8238;[[文件:任务_印章.png|x12px|link=]] 目标生命值
+|-
+| &#8238;{{color|white|6}}
+! style="background: #000;" | &#8238;[[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| &#8238;{{color|mediumspringgreen|8}}
+! style="background: #000;" | &#8238;[[文件:图标 源石锭.png|x12px|link=]] 源石锭
+|-
+| &#8238;0
+! style="background: #000;" |  &#8238;{{mdi|thought-bubble|flip=h}} 构想数量
+| &#8238;{{color|orange|3}}
+! style="background: #000;" |  &#8238;{{mdi|weight}} 思维负荷<br/>&#8238;临界值
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#ffaca7;"|&#8238;'''调查条件'''
+|-
+|&#8238;到达第五层【虚实疆界】
+|style="background: #ffaca7; color: #2f2f2f;" width=120px|&#8238;'''调查目标'''
+|-
+|&#8238;无限制
+|style="color:#ffaca7;"|&#8238;'''初始招募与干员'''
+|-
+|style="background:#83231d;"|&#8238;{{收藏品/快捷图标|&#8238;189|萨卡兹的无终奇语|iconId=rogue_4_relic_legacy_54|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|&#8238;188|萨卡兹的无终奇语|iconId=rogue_4_relic_legacy_53|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|&#8238;023|萨卡兹的无终奇语|iconId=rogue_4_relic_legacy_173|width=40|relink=想象实体图鉴}}
+|style="color:#ffaca7;"|&#8238;'''初始持有收藏品'''
+|-
+|&#8238;无限制
+|style="color:#ffaca7;"|&#8238;'''可用分队'''
+|-
+|style="background:#83231d;"|&#8238;{{mdi|door-open|flip=h}} 对换主要层地图池 {{popup|颜色=white|内容=<p style="direction:rtl;unicode-bidi:bidi-override">第1层出现原第5层的地图，第2层出现原第4层的地图，以此类推（指挥经验按原地图计算）；进入【诡谲断章】时同理，且仅出现下一层的地图（第5层除外，此时进入仅出现原第2层的地图）；不期而遇的地图池不受影响。</p>}}<br/>&#8238;{{mdi|emoticon-devil-outline}} 敌方单位的攻击力与生命值-75%，防御力-50%<br>&#8238;'''敌人难度'''+100（攻击力与生命值）<br>&#8238;'''敌人难度'''+20（仅防御力）<!--此处数值描述无误，详见页面顶部敌人难度相关-->
+|style="color:#ffaca7;"|&#8238;'''特殊环境'''
+|-
+|colspan = 2 style="color:#ffaca7; font-size:12pt"|&#8238;'''调查报酬'''
+|-
+|colspan = 2|&#8238;{{道具图标|D32钢|&#8238;1|50px}}{{道具图标|五水研磨石|&#8238;2|50px}}{{道具图标|中级作战记录|&#8238;10|50px}}{{道具图标|龙门币|&#8238;1万|50px}}{{道具图标|技巧概要·卷1|&#8238;15|50px}}
+|}
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-challenge_item_1">
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|10}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|8}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| 0
+|}
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#ffaca7;"|'''调查条件'''
+|-
+|style="background: #ffaca7; color: #2f2f2f;" width=120px|'''调查目标'''
+|到达第五层【虚实疆界】
+|-
+|style="color:#ffaca7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''初始持有收藏品'''
+|style="background:#83231d;"|{{收藏品/快捷图标|189|萨卡兹的无终奇语|iconId=rogue_4_relic_legacy_54|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|188|萨卡兹的无终奇语|iconId=rogue_4_relic_legacy_53|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|023|萨卡兹的无终奇语|iconId=rogue_4_relic_legacy_173|width=40|relink=想象实体图鉴}}
+|-
+|style="color:#ffaca7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''特殊环境'''
+|style="background:#83231d;"|{{mdi|door-open}} 对换主要层地图池 {{popup|颜色=white|内容=第1层出现原第5层的地图，第2层出现原第4层的地图，以此类推（指挥经验按原地图计算）；进入【诡谲断章】时同理，且仅出现下一层的地图（第5层除外，此时进入仅出现原第2层的地图）；不期而遇的地图池不受影响。}}<br/>{{mdi|emoticon-devil-outline}} 敌方单位的攻击力与生命值-75%，防御力-50%<br>'''敌人难度'''+100（攻击力与生命值）<br>'''敌人难度'''+20（仅防御力）<!--此处数值描述无误，详见页面顶部敌人难度相关-->
+|-
+|colspan = 2 style="color:#ffaca7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|D32钢|1|50px}}{{道具图标|五水研磨石|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+</div>
+
+===#1-2 机械降门===
+<div class="nomobile">[[文件:集成战略_5_深入探索条目_1-2.png|缩略图]]</div>
+''说不清楚的成长与转变，就让“门”来代劳吧。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|6}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|8}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|8}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| 0
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#ffaca7;"|'''调查条件'''
+|-
+|style="background: #ffaca7; color: #2f2f2f;" width=120px|'''调查目标'''
+|击败5次[[“门”|{{color|orange|“门”}}]]
+|-
+|style="color:#ffaca7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''初始持有收藏品'''
+|style="background:#83231d;"|{{收藏品/快捷图标|205|萨卡兹的无终奇语|iconId=rogue_4_relic_fight_4|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|032|萨卡兹的无终奇语|iconId=rogue_4_relic_legacy_26|width=40|relink=想象实体图鉴}}
+|-
+|style="color:#ffaca7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''特殊环境'''
+|style="background:#83231d;"|<div style="display: flex;align-items: center;justify-content: center;">{{mdi|thought-bubble}} 初始持有思绪：{{:萨卡兹的无终奇语/思绪图标|巫术|2|width=40|link=萨卡兹的无终奇语/佚散思维辑录#巫术}}×1</div>{{mdi|arrow-up}}【巫术】掉落的概率大幅提升<br>{{mdi|alert-rhombus-outline}} 进阶干员所需希望+12
+|-
+|colspan = 2 style="color:#ffaca7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|聚合剂|1|50px}}{{道具图标|酮阵列|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+==Chapter.2 当点子来敲门==
+{{mdi|lock-open-variant}} 完成【不成熟的想法】分类条目中任意一个调查条目的调查目标以解锁此分类。
+===#2-1 魔王与苦难===
+<div class="nomobile">[[文件:集成战略_5_深入探索条目_2-1.png|缩略图]]</div>
+''你已经受够那些关于魔王和苦难的故事了，萨卡兹明明还有许多能讲的！''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|10}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| 0
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#ffaca7;"|'''调查条件'''
+|-
+|style="background: #ffaca7; color: #2f2f2f;" width=120px|'''调查目标'''
+|到达第五层【虚实疆界】
+|-
+|style="color:#ffaca7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''初始持有收藏品'''
+|style="background:#83231d;"|{{收藏品/快捷图标|271|萨卡兹的无终奇语|iconId=rogue_4_relic_curse_1|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|273|萨卡兹的无终奇语|iconId=rogue_4_relic_curse_3|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|274|萨卡兹的无终奇语|iconId=rogue_4_relic_curse_4|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|275|萨卡兹的无终奇语|iconId=rogue_4_relic_curse_5|width=40|relink=想象实体图鉴}}
+|-
+|style="color:#ffaca7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''特殊环境'''
+|style="background:#83231d;"|{{mdi|arrow-up}} 失与得出现的概率小幅提升<br/>{{mdi|hand-coin}} 每经过一个失与得节点，额外获得3希望，2源石锭，1[[萨卡兹的无终奇语/佚散思维辑录#构想|{{color|orange|构想}}]]
+|-
+|colspan = 2 style="color:#ffaca7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|晶体电子单元|1|50px}}{{道具图标|RMA70-24|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#2-2 念力===
+<div class="nomobile">[[文件:集成战略_5_深入探索条目_2-2.png|缩略图]]</div>
+''只有想不到，没有做不到。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|6}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|'''80'''}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| 0
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#ffaca7;"|'''调查条件'''
+|-
+|style="background: #ffaca7; color: #2f2f2f;" width=120px|'''调查目标'''
+|通过任意结局
+|-
+|style="color:#ffaca7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''初始持有收藏品'''
+|style="background:#83231d;"|{{收藏品/快捷图标|218|萨卡兹的无终奇语|iconId=rogue_4_relic_fight_22|width=40|relink=想象实体图鉴}}
+|-
+|style="color:#ffaca7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''特殊环境'''
+|style="background:#83231d;"|<div style="display: flex;align-items: center;justify-content: center;">{{mdi|thought-bubble}} 初始持有思绪：{{:萨卡兹的无终奇语/思绪图标|枯木新枝|2|width=40|link=萨卡兹的无终奇语/佚散思维辑录#枯木新枝}}×2</div>{{mdi|routes}} 特殊的区域布局 {{popup|颜色=white|内容=第2层：去伪存真被替换为【得偿所愿】<br>第3层：有且仅有1列【作战/紧急作战】，去伪存真不再出现（节点长度由6变为5）<br>第4层：去伪存真不再出现（节点长度由6变为5），本层末尾仅出现一个【得偿所愿】<br>第5层：有且仅有2列【作战/紧急作战】}}
+|-
+|colspan = 2 style="color:#ffaca7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|烧结核凝晶|1|50px}}{{道具图标|改量装置|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#2-3 旁观者===
+<div class="nomobile">[[文件:集成战略_5_深入探索条目_2-3.png|缩略图]]</div>
+''比起亲身体验，你更渴望和先祖们坐在一起，旁观他人的故事。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|8}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|4}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| 0
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#ffaca7;"|'''调查条件'''
+|-
+|style="background: #ffaca7; color: #2f2f2f;" width=120px|'''调查目标'''
+|通过10次狭路相逢节点
+|-
+|style="color:#ffaca7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''初始持有收藏品'''
+|style="background:#83231d;"|{{收藏品/快捷图标|262|iconId=rogue_4_relic_fight_16|萨卡兹的无终奇语|width=40|relink=想象实体图鉴}}
+|-
+|style="color:#ffaca7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''特殊环境'''
+|style="background:#83231d;"|{{mdi|routes}} 特殊的区域布局 {{popup|颜色=white|内容=第1层：狭路相逢-狭路相逢-狭路相逢-诡意行商<br/>第2层：命运所指（戴冠式）-<随机节点>-狭路相逢-狭路相逢-去伪存真<br/>第3层：<随机节点>-<随机节点>-狭路相逢-狭路相逢-去伪存真-险路恶敌<br/>第4层：<随机节点>-<随机节点>-狭路相逢-狭路相逢-得偿所愿-去伪存真<br/>第5层：<随机节点>-狭路相逢-狭路相逢-狭路相逢-去伪存真-命运所指（尾页）-险路恶敌<br>※固定出现的【狭路相逢】必定不会出现纵向通路<br>※<随机节点>仍有概率出现【狭路相逢】}}<br/>{{mdi|autorenew-off}} 节点的'''初始'''可刷新次数变为0 {{popup|颜色=white|内容=仍可通过分队/收藏品效果提升节点可刷新次数}}
+|-
+|colspan = 2 style="color:#ffaca7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|D32钢|1|50px}}{{道具图标|精炼溶剂|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+==Chapter.3 及时转换思路==
+{{mdi|lock-open-variant}} 完成【当点子来敲门】分类条目中任意一个调查条目的调查目标以解锁此分类。
+===#3-1 鸭个故事===
+<div class="nomobile">[[文件:集成战略_5_深入探索条目_3-1.png|缩略图]]</div>
+''鸭爵只是想在你的故事里随便看看，绝不是准备在这里建立什么商业帝国。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| 0
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#ffaca7;"|'''调查条件'''
+|-
+|style="background: #ffaca7; color: #2f2f2f;" width=120px|'''调查目标'''
+|击败[[流泪小子|{{color|orange|流泪小子}}]]/[[鸭爵|{{color|orange|鸭爵}}]]/[[高普尼克|{{color|orange|高普尼克}}]]/[[圆仔|{{color|orange|圆仔}}]]，总计至少2次
+|-
+|style="color:#ffaca7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''初始持有收藏品'''
+|style="background:#83231d;"|{{收藏品/快捷图标|024|萨卡兹的无终奇语|iconId=rogue_4_relic_legacy_176|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|025|萨卡兹的无终奇语|iconId=rogue_4_relic_legacy_183|width=40|relink=想象实体图鉴}}
+|-
+|style="color:#ffaca7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''特殊环境'''
+|style="background:#83231d;"|{{mdi|routes}} 特殊的区域布局 {{popup|颜色=#fff|内容=在原有层级布局的基础上：<br>'''初始'''不会出现作战/紧急作战节点（可通过刷新刷出）}}
+|-
+|colspan = 2 style="color:#ffaca7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|聚合剂|1|50px}}{{道具图标|聚合凝胶|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#3-2 另辟蹊径===
+<div class="nomobile">[[文件:集成战略_5_深入探索条目_3-2.png|缩略图]]</div>
+''没有坚不可摧的现状，只有尚未触及的灵感。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| 0
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#ffaca7;"|'''调查条件'''
+|-
+|style="background: #ffaca7; color: #2f2f2f;" width=120px|'''调查目标'''
+|击败200名敌人
+|-
+|style="color:#ffaca7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''初始持有收藏品'''
+|style="background:#83231d;"|{{收藏品/快捷图标|185|萨卡兹的无终奇语|iconId=rogue_4_relic_hand_5|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|263|萨卡兹的无终奇语|iconId=rogue_4_relic_fight_19|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|260|萨卡兹的无终奇语|iconId=rogue_4_relic_fight_2|width=40|relink=想象实体图鉴}}
+|-
+|style="color:#ffaca7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''特殊环境'''
+|style="background:#83231d;"|<div style="display: flex;align-items: center;justify-content: center;">{{mdi|arrow-up}} {{:萨卡兹的无终奇语/思绪图标|淬刃|2|width=40|link=萨卡兹的无终奇语/佚散思维辑录#淬刃}}{{:萨卡兹的无终奇语/思绪图标|折磨|3|width=40|link=萨卡兹的无终奇语/佚散思维辑录#折磨}}的掉落概率大幅提升</div>{{mdi|emoticon-devil}} 所有敌人的防御力'''+2000'''，法术抗性+40
+|-
+|colspan = 2 style="color:#ffaca7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|晶体电子单元|1|50px}}{{道具图标|转质盐聚块|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#3-3 焦点史诗===
+<div class="nomobile">[[文件:集成战略_5_深入探索条目_3-3.png|缩略图]]</div>
+''每个人都将自己最美好的想象倾注在了“英雄”们身上，于是他们理所应当地被神化，变得遥不可及。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| 0
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#ffaca7;"|'''调查条件'''
+|-
+|style="background: #ffaca7; color: #2f2f2f;" width=120px|'''调查目标'''
+|通过任意结局
+|-
+|style="color:#ffaca7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''初始持有收藏品'''
+|style="background:#83231d;"|{{收藏品/快捷图标|216|萨卡兹的无终奇语|iconId=rogue_4_relic_fight_18|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|232|萨卡兹的无终奇语|iconId=rogue_4_relic_explore_7|width=40|relink=想象实体图鉴}}
+|-
+|style="color:#ffaca7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''特殊环境'''
+|style="background:#83231d;"|{{mdi|crown-circle}} 领袖级敌人的生命值与攻击力提升至'''500%'''
+|-
+|colspan = 2 style="color:#ffaca7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|烧结核凝晶|1|50px}}{{道具图标|提纯源岩|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+==Chapter.4 有理有据有节==
+{{mdi|lock-open-variant}} 完成【及时转换思路】分类条目中任意一个调查条目的调查目标以解锁此分类。
+===#4-1 脚踏实地===
+<div class="nomobile">[[文件:集成战略_5_深入探索条目_4-1.png|缩略图]]</div>
+''这一次，无须后方支援也能夺取胜利。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|8}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|8}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| 0
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#ffaca7;"|'''调查条件'''
+|-
+|style="background: #ffaca7; color: #2f2f2f;" width=120px|'''调查目标'''
+|击败200名敌人
+|-
+|style="color:#ffaca7;"|'''初始招募与干员'''
+|style="background:#83231d;"|{{mdi|pin|rotate=45}} 脚踏实地招募组合<br/><span class="mc-tooltips"><div style="display:inline-block;"><span style="display:inline-block;position:relative;width:40px;height:40px;padding:4px;background:#464646;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)">[[File:集成战略 道具 近卫招募券.png|40px|x40px|link=]]</span></span></div><span style="display:none;" data-size="500"><div style="text-align:center;"><span class="integrated-strategy-tooltip-name">'''近卫招募券'''</span><br><span style="display:inline-block;text-align:center;width:90%;border-radius:.5em;padding:.1em .5em;background:#898988;color:white;white-space:normal;">招募一个近卫干员</span></div></span>
+<span class="mc-tooltips"><div style="display:inline-block;"><span style="display:inline-block;position:relative;width:40px;height:40px;padding:4px;background:#464646;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)">[[File:集成战略 道具 高级近卫招募券.png|40px|x40px|link=]]</span></span></div><span style="display:none;" data-size="500"><div style="text-align:center;"><span class="integrated-strategy-tooltip-name">'''高级近卫招募券'''</span><br><span style="display:inline-block;text-align:center;width:90%;border-radius:.5em;padding:.1em .5em;background:#898988;color:white;white-space:normal;">招募一个近卫干员（必定出现4星临时招募）</span></div></span>
+<span class="mc-tooltips"><div style="display:inline-block;"><span style="display:inline-block;position:relative;width:40px;height:40px;padding:4px;background:#464646;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)">[[File:集成战略 道具 重装招募券.png|40px|x40px|link=]]</span></span></div><span style="display:none;" data-size="500"><div style="text-align:center;"><span class="integrated-strategy-tooltip-name">'''重装招募券'''</span><br><span style="display:inline-block;text-align:center;width:90%;border-radius:.5em;padding:.1em .5em;background:#898988;color:white;white-space:normal;">招募一个重装干员</span></div></span>
+<span class="mc-tooltips"><div style="display:inline-block;"><span style="display:inline-block;position:relative;width:40px;height:40px;padding:4px;background:#464646;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)">[[File:集成战略 道具 高级重装招募券.png|40px|x40px|link=]]</span></span></div><span style="display:none;" data-size="500"><div style="text-align:center;"><span class="integrated-strategy-tooltip-name">'''高级重装招募券'''</span><br><span style="display:inline-block;text-align:center;width:90%;border-radius:.5em;padding:.1em .5em;background:#898988;color:white;white-space:normal;">招募一个重装干员（必定出现4星临时招募）</span></div></span>
+|-
+|style="color:#ffaca7;"|'''初始持有收藏品'''
+|style="background:#83231d;"|{{收藏品/快捷图标|103|萨卡兹的无终奇语|iconId=rogue_4_relic_legacy_95|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|081|萨卡兹的无终奇语|iconId=rogue_4_relic_legacy_73|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|129|萨卡兹的无终奇语|iconId=rogue_4_relic_legacy_167|width=40|relink=想象实体图鉴}}
+|-
+|style="color:#ffaca7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''特殊环境'''
+|style="background:#83231d;"|{{mdi|arrow-up}} 近卫、重装相关的招募券/收藏品出现的概率大幅提升
+|-
+|colspan = 2 style="color:#ffaca7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|D32钢|1|50px}}{{道具图标|切削原液|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+===#4-2 旁门正道===
+<div class="nomobile">[[文件:集成战略_5_深入探索条目_4-2.png|缩略图]]</div>
+''这一次，并非只有战士才能成为主角。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|8}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|8}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| 0
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#ffaca7;"|'''调查条件'''
+|-
+|style="background: #ffaca7; color: #2f2f2f;" width=120px|'''调查目标'''
+|遭遇战斗节点10次
+|-
+|style="color:#ffaca7;"|'''初始招募与干员'''
+|style="background:#83231d;"|{{mdi|pin|rotate=45}} 旁门正道招募组合<br/><span class="mc-tooltips"><div style="display:inline-block;"><span style="display:inline-block;position:relative;width:40px;height:40px;padding:4px;background:#464646;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)">[[File:集成战略 道具 医疗招募券.png|40px|x40px|link=]]</span></span></div><span style="display:none;" data-size="500"><div style="text-align:center;"><span class="integrated-strategy-tooltip-name">'''医疗招募券'''</span><br><span style="display:inline-block;text-align:center;width:90%;border-radius:.5em;padding:.1em .5em;background:#898988;color:white;white-space:normal;">招募一个医疗干员</span></div></span>
+<span class="mc-tooltips"><div style="display:inline-block;"><span style="display:inline-block;position:relative;width:40px;height:40px;padding:4px;background:#464646;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)">[[File:集成战略 道具 高级医疗招募券.png|40px|x40px|link=]]</span></span></div><span style="display:none;" data-size="500"><div style="text-align:center;"><span class="integrated-strategy-tooltip-name">'''高级医疗招募券'''</span><br><span style="display:inline-block;text-align:center;width:90%;border-radius:.5em;padding:.1em .5em;background:#898988;color:white;white-space:normal;">招募一个医疗干员（必定出现4星临时招募）</span></div></span>
+<span class="mc-tooltips"><div style="display:inline-block;"><span style="display:inline-block;position:relative;width:40px;height:40px;padding:4px;background:#464646;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)">[[File:集成战略 道具 辅助招募券.png|40px|x40px|link=]]</span></span></div><span style="display:none;" data-size="500"><div style="text-align:center;"><span class="integrated-strategy-tooltip-name">'''辅助招募券'''</span><br><span style="display:inline-block;text-align:center;width:90%;border-radius:.5em;padding:.1em .5em;background:#898988;color:white;white-space:normal;">招募一个辅助干员</span></div></span>
+<span class="mc-tooltips"><div style="display:inline-block;"><span style="display:inline-block;position:relative;width:40px;height:40px;padding:4px;background:#464646;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)">[[File:集成战略 道具 高级辅助招募券.png|40px|x40px|link=]]</span></span></div><span style="display:none;" data-size="500"><div style="text-align:center;"><span class="integrated-strategy-tooltip-name">'''高级辅助招募券'''</span><br><span style="display:inline-block;text-align:center;width:90%;border-radius:.5em;padding:.1em .5em;background:#898988;color:white;white-space:normal;">招募一个辅助干员（必定出现4星临时招募）</span></div></span>
+|-
+|style="color:#ffaca7;"|'''初始持有收藏品'''
+|style="background:#83231d;"|{{收藏品/快捷图标|180|萨卡兹的无终奇语|iconId=rogue_4_relic_legacy_165|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|095|萨卡兹的无终奇语|iconId=rogue_4_relic_legacy_87|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|115|萨卡兹的无终奇语|iconId=rogue_4_relic_legacy_138|width=40|relink=想象实体图鉴}}
+|-
+|style="color:#ffaca7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''特殊环境'''
+|style="background:#83231d;"|{{mdi|arrow-up}} 辅助、医疗相关的招募券/收藏品出现的概率大幅提升<br/>战斗掉落不再出现先锋、重装、近卫、特种、突击协议招募券
+|-
+|colspan = 2 style="color:#ffaca7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|聚合剂|1|50px}}{{道具图标|异铁块|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#4-3 自闭===
+<div class="nomobile">[[文件:集成战略_5_深入探索条目_4-3.png|缩略图]]</div>
+''我觉得大家都不想交流......所以就这样吧......''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|12}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|4}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| 0
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#ffaca7;"|'''调查条件'''
+|-
+|style="background: #ffaca7; color: #2f2f2f;" width=120px|'''调查目标'''
+|使30个敌人进入目标点
+|-
+|style="color:#ffaca7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''初始持有收藏品'''
+|style="background:#83231d;"|{{收藏品/快捷图标|127|萨卡兹的无终奇语|iconId=rogue_4_relic_legacy_158|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|222|萨卡兹的无终奇语|iconId=rogue_4_relic_res_6|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|268|iconId=rogue_4_relic_legacy_153|萨卡兹的无终奇语|width=40|relink=想象实体图鉴}}
+|-
+|style="color:#ffaca7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''特殊环境'''
+|style="background:#83231d;"|{{mdi|shield-plus-outline}} 解读获得的护盾量提升至3倍<br/>{{mdi|emoticon-devil}} 所有敌人的防御力提升至300%、法术抗性+30、移动速度提升至150%
+|-
+|colspan = 2 style="color:#ffaca7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|晶体电子单元|1|50px}}{{道具图标|炽合金块|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#4-4 金翼辉煌===
+<div class="nomobile">[[文件:集成战略_5_深入探索条目_4-4.png|缩略图]]</div>
+''金翼魔是什么？冰翼魔是什么？我只听说过石翼魔。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|16}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| 0
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#ffaca7;"|'''调查条件'''
+|-
+|style="background: #ffaca7; color: #2f2f2f;" width=120px|'''调查目标'''
+|赚取150源石锭
+|-
+|style="color:#ffaca7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''初始持有收藏品'''
+|style="background:#83231d;"|{{收藏品/快捷图标|295|iconId=rogue_4_relic_explore_10|萨卡兹的无终奇语|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|227|萨卡兹的无终奇语|iconId=rogue_4_relic_res_16|width=40|relink=想象实体图鉴}}{{收藏品/快捷图标|023|萨卡兹的无终奇语|iconId=rogue_4_relic_legacy_173|width=40|relink=想象实体图鉴}}
+|-
+|style="color:#ffaca7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#ffaca7;"|'''特殊环境'''
+|style="background:#83231d;"|<div style="display: flex;align-items: center;justify-content: center;">{{mdi|arrow-up}} {{:萨卡兹的无终奇语/思绪图标|机器|3|width=40|link=萨卡兹的无终奇语/佚散思维辑录#机器}}的掉落概率大幅提升</div>{{mdi|treasure-chest-outline}} 战斗中必定出现各类宝箱共2个
+|-
+|colspan = 2 style="color:#ffaca7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|烧结核凝晶|1|50px}}{{道具图标|提纯源岩|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}<noinclude>{{#widget:style|style=
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: #ffaca7;" i] {
+  background: #632a28 !important;
+  color: #f0f0f0 !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: #ffaca7;" i] {
+    background: #632a28 !important;
+    color: #f0f0f0 !important;
+  }
+}
+/* theme-os:end */
+}}</noinclude>

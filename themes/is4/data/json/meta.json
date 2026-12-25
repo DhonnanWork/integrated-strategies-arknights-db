@@ -1,0 +1,463 @@
+{
+ "theme": {
+  "id": 4,
+  "code": "IS4",
+  "name_cn": "探索者的银凇止境",
+  "name_en": "Expeditioner's Joklumarkar",
+  "subtitle": "EXPEDITIONER'S JǪKLUMARKAR",
+  "game": "Arknights / 明日方舟",
+  "type": "集成战略 / Integrated Strategies",
+  "start": "2023-07-13 16:00:00",
+  "end": "2024-03-01 03:59:59",
+  "unlock": "通关主线关卡3-8",
+  "primary_source": "PRTS Wiki Chinese (https://prts.wiki/api.php)"
+ },
+ "counts": {
+  "events": 44,
+  "event_types": {
+   "不期而遇": 37,
+   "命运所指": 1,
+   "得偿所愿": 1,
+   "安全的角落": 1,
+   "兴致盎然": 1,
+   "失与得": 1,
+   "先行一步": 1,
+   "树篱之途": 1
+  },
+  "collectibles": 263,
+  "collectible_categories": {
+   "多元奇物": 18,
+   "生存助力": 33,
+   "斗争之物": 93,
+   "专业工具": 41,
+   "巧用收藏": 28,
+   "支援道具": 6,
+   "调查装备": 6,
+   "叙事珍奇": 3,
+   "泰拉之密": 8,
+   "尘封遗物": 27
+  },
+  "stages": 63,
+  "stage_categories": {
+   "一般作战/紧急作战": 36,
+   "险路恶敌": 14,
+   "鸭爵与雇员": 4,
+   "特殊挑战": 7,
+   "坎诺特的挑战": 2
+  },
+  "stage_floors": {
+   "Ⅰ": 5,
+   "Ⅱ": 6,
+   "Ⅲ": 13,
+   "Ⅳ": 8,
+   "Ⅴ": 12,
+   "Ⅵ": 4,
+   "¬ΔS": 2,
+   "": 13
+  },
+  "stage_with_emergency_variant": 36,
+  "endings": 4,
+  "endings_including_deep_investigation": 5,
+  "foldartal": 47,
+  "foldartal_categories": {
+   "布局": 21,
+   "本因": 22,
+   "修辞": 4
+  },
+  "collapse_paradigms": 20,
+  "collapse_groups": 10,
+  "regions": 8,
+  "squads": 13,
+  "expeditioner_profiles": 8,
+  "deep_investigation_entries": 13,
+  "trader_dialogue_lines": 89
+ },
+ "systems": [
+  "密文板/Foldartal (布局/本因/协语/修辞)",
+  "坍缩值/坍缩等级/坍缩范式/Collapse Paradigm",
+  "抗干扰指数与节点勘察",
+  "远见",
+  "宝箱",
+  "科考记录/Cultural Comparison",
+  "探索者档案",
+  "深入调查"
+ ],
+ "sources": [
+  {
+   "page": "探索者的银凇止境",
+   "url": "https://prts.wiki/w/探索者的银凇止境",
+   "raw_file": "raw/探索者的银凇止境.wikitext"
+  },
+  {
+   "page": "探索者的银凇止境/事件一览",
+   "url": "https://prts.wiki/w/探索者的银凇止境/事件一览",
+   "raw_file": "raw/探索者的银凇止境__事件一览.wikitext"
+  },
+  {
+   "page": "探索者的银凇止境/仪式用品索引",
+   "url": "https://prts.wiki/w/探索者的银凇止境/仪式用品索引",
+   "raw_file": "raw/探索者的银凇止境__仪式用品索引.wikitext"
+  },
+  {
+   "page": "探索者的银凇止境/冬夜展览馆",
+   "url": "https://prts.wiki/w/探索者的银凇止境/冬夜展览馆",
+   "raw_file": "raw/探索者的银凇止境__冬夜展览馆.wikitext"
+  },
+  {
+   "page": "探索者的银凇止境/密文板",
+   "url": "https://prts.wiki/w/探索者的银凇止境/密文板",
+   "raw_file": "raw/探索者的银凇止境__密文板.wikitext"
+  },
+  {
+   "page": "探索者的银凇止境/密文板图标",
+   "url": "https://prts.wiki/w/探索者的银凇止境/密文板图标",
+   "raw_file": "raw/探索者的银凇止境__密文板图标.wikitext"
+  },
+  {
+   "page": "探索者的银凇止境/密文板研究",
+   "url": "https://prts.wiki/w/探索者的银凇止境/密文板研究",
+   "raw_file": "raw/探索者的银凇止境__密文板研究.wikitext"
+  },
+  {
+   "page": "探索者的银凇止境/探索者档案",
+   "url": "https://prts.wiki/w/探索者的银凇止境/探索者档案",
+   "raw_file": "raw/探索者的银凇止境__探索者档案.wikitext"
+  },
+  {
+   "page": "探索者的银凇止境/深入调查",
+   "url": "https://prts.wiki/w/探索者的银凇止境/深入调查",
+   "raw_file": "raw/探索者的银凇止境__深入调查.wikitext"
+  },
+  {
+   "page": "探索者的银凇止境/诡意行商",
+   "url": "https://prts.wiki/w/探索者的银凇止境/诡意行商",
+   "raw_file": "raw/探索者的银凇止境__诡意行商.wikitext"
+  },
+  {
+   "page": "探索者的银凇止境/关卡敌人数量速查",
+   "url": "https://prts.wiki/w/探索者的银凇止境/关卡敌人数量速查",
+   "raw_file": "raw/探索者的银凇止境__关卡敌人数量速查.wikitext"
+  },
+  {
+   "page": "关卡一览/活动关卡",
+   "url": "https://prts.wiki/w/关卡一览/活动关卡",
+   "raw_file": "raw/关卡一览__活动关卡.wikitext"
+  },
+  {
+   "page": "ISW-NO 死囚之夜",
+   "url": "https://prts.wiki/w/ISW-NO_死囚之夜",
+   "raw_file": "raw/ISW-NO_死囚之夜.wikitext"
+  },
+  {
+   "page": "ISW-NO 度假村冤魂",
+   "url": "https://prts.wiki/w/ISW-NO_度假村冤魂",
+   "raw_file": "raw/ISW-NO_度假村冤魂.wikitext"
+  },
+  {
+   "page": "ISW-NO 苔手",
+   "url": "https://prts.wiki/w/ISW-NO_苔手",
+   "raw_file": "raw/ISW-NO_苔手.wikitext"
+  },
+  {
+   "page": "ISW-NO 待宰的兽群",
+   "url": "https://prts.wiki/w/ISW-NO_待宰的兽群",
+   "raw_file": "raw/ISW-NO_待宰的兽群.wikitext"
+  },
+  {
+   "page": "ISW-NO 事不过四",
+   "url": "https://prts.wiki/w/ISW-NO_事不过四",
+   "raw_file": "raw/ISW-NO_事不过四.wikitext"
+  },
+  {
+   "page": "ISW-NO 没有尽头的路",
+   "url": "https://prts.wiki/w/ISW-NO_没有尽头的路",
+   "raw_file": "raw/ISW-NO_没有尽头的路.wikitext"
+  },
+  {
+   "page": "ISW-NO 低空机动",
+   "url": "https://prts.wiki/w/ISW-NO_低空机动",
+   "raw_file": "raw/ISW-NO_低空机动.wikitext"
+  },
+  {
+   "page": "ISW-NO 违和",
+   "url": "https://prts.wiki/w/ISW-NO_违和",
+   "raw_file": "raw/ISW-NO_违和.wikitext"
+  },
+  {
+   "page": "ISW-NO 幽影与鬼魅",
+   "url": "https://prts.wiki/w/ISW-NO_幽影与鬼魅",
+   "raw_file": "raw/ISW-NO_幽影与鬼魅.wikitext"
+  },
+  {
+   "page": "ISW-NO 虫虫别回头",
+   "url": "https://prts.wiki/w/ISW-NO_虫虫别回头",
+   "raw_file": "raw/ISW-NO_虫虫别回头.wikitext"
+  },
+  {
+   "page": "ISW-NO 还之彼身",
+   "url": "https://prts.wiki/w/ISW-NO_还之彼身",
+   "raw_file": "raw/ISW-NO_还之彼身.wikitext"
+  },
+  {
+   "page": "ISW-NO 弄假成真",
+   "url": "https://prts.wiki/w/ISW-NO_弄假成真",
+   "raw_file": "raw/ISW-NO_弄假成真.wikitext"
+  },
+  {
+   "page": "ISW-NO 饥渴祭坛",
+   "url": "https://prts.wiki/w/ISW-NO_饥渴祭坛",
+   "raw_file": "raw/ISW-NO_饥渴祭坛.wikitext"
+  },
+  {
+   "page": "ISW-NO 狡兽九窟",
+   "url": "https://prts.wiki/w/ISW-NO_狡兽九窟",
+   "raw_file": "raw/ISW-NO_狡兽九窟.wikitext"
+  },
+  {
+   "page": "ISW-NO 冰海疑影",
+   "url": "https://prts.wiki/w/ISW-NO_冰海疑影",
+   "raw_file": "raw/ISW-NO_冰海疑影.wikitext"
+  },
+  {
+   "page": "ISW-NO 咫尺天涯",
+   "url": "https://prts.wiki/w/ISW-NO_咫尺天涯",
+   "raw_file": "raw/ISW-NO_咫尺天涯.wikitext"
+  },
+  {
+   "page": "ISW-NO 思维折断",
+   "url": "https://prts.wiki/w/ISW-NO_思维折断",
+   "raw_file": "raw/ISW-NO_思维折断.wikitext"
+  },
+  {
+   "page": "ISW-NO 恃强凌弱",
+   "url": "https://prts.wiki/w/ISW-NO_恃强凌弱",
+   "raw_file": "raw/ISW-NO_恃强凌弱.wikitext"
+  },
+  {
+   "page": "ISW-NO 公司纠葛",
+   "url": "https://prts.wiki/w/ISW-NO_公司纠葛",
+   "raw_file": "raw/ISW-NO_公司纠葛.wikitext"
+  },
+  {
+   "page": "ISW-NO 应用测试",
+   "url": "https://prts.wiki/w/ISW-NO_应用测试",
+   "raw_file": "raw/ISW-NO_应用测试.wikitext"
+  },
+  {
+   "page": "ISW-NO 坍缩体的午后",
+   "url": "https://prts.wiki/w/ISW-NO_坍缩体的午后",
+   "raw_file": "raw/ISW-NO_坍缩体的午后.wikitext"
+  },
+  {
+   "page": "ISW-NO 大迁徙",
+   "url": "https://prts.wiki/w/ISW-NO_大迁徙",
+   "raw_file": "raw/ISW-NO_大迁徙.wikitext"
+  },
+  {
+   "page": "ISW-NO 以守代攻",
+   "url": "https://prts.wiki/w/ISW-NO_以守代攻",
+   "raw_file": "raw/ISW-NO_以守代攻.wikitext"
+  },
+  {
+   "page": "ISW-NO 杂音干扰",
+   "url": "https://prts.wiki/w/ISW-NO_杂音干扰",
+   "raw_file": "raw/ISW-NO_杂音干扰.wikitext"
+  },
+  {
+   "page": "ISW-NO 禁区",
+   "url": "https://prts.wiki/w/ISW-NO_禁区",
+   "raw_file": "raw/ISW-NO_禁区.wikitext"
+  },
+  {
+   "page": "ISW-NO 冰凝之所",
+   "url": "https://prts.wiki/w/ISW-NO_冰凝之所",
+   "raw_file": "raw/ISW-NO_冰凝之所.wikitext"
+  },
+  {
+   "page": "ISW-NO 乐理之灾",
+   "url": "https://prts.wiki/w/ISW-NO_乐理之灾",
+   "raw_file": "raw/ISW-NO_乐理之灾.wikitext"
+  },
+  {
+   "page": "ISW-NO 生人勿近",
+   "url": "https://prts.wiki/w/ISW-NO_生人勿近",
+   "raw_file": "raw/ISW-NO_生人勿近.wikitext"
+  },
+  {
+   "page": "ISW-NO 混乱的表象",
+   "url": "https://prts.wiki/w/ISW-NO_混乱的表象",
+   "raw_file": "raw/ISW-NO_混乱的表象.wikitext"
+  },
+  {
+   "page": "ISW-NO 求敌得敌",
+   "url": "https://prts.wiki/w/ISW-NO_求敌得敌",
+   "raw_file": "raw/ISW-NO_求敌得敌.wikitext"
+  },
+  {
+   "page": "ISW-NO 亡者行军",
+   "url": "https://prts.wiki/w/ISW-NO_亡者行军",
+   "raw_file": "raw/ISW-NO_亡者行军.wikitext"
+  },
+  {
+   "page": "ISW-NO 何处无山海",
+   "url": "https://prts.wiki/w/ISW-NO_何处无山海",
+   "raw_file": "raw/ISW-NO_何处无山海.wikitext"
+  },
+  {
+   "page": "ISW-NO 本能污染",
+   "url": "https://prts.wiki/w/ISW-NO_本能污染",
+   "raw_file": "raw/ISW-NO_本能污染.wikitext"
+  },
+  {
+   "page": "ISW-NO 人造物狂欢节",
+   "url": "https://prts.wiki/w/ISW-NO_人造物狂欢节",
+   "raw_file": "raw/ISW-NO_人造物狂欢节.wikitext"
+  },
+  {
+   "page": "ISW-NO 霜与沙",
+   "url": "https://prts.wiki/w/ISW-NO_霜与沙",
+   "raw_file": "raw/ISW-NO_霜与沙.wikitext"
+  },
+  {
+   "page": "ISW-NO 生灵的终点",
+   "url": "https://prts.wiki/w/ISW-NO_生灵的终点",
+   "raw_file": "raw/ISW-NO_生灵的终点.wikitext"
+  },
+  {
+   "page": "ISW-NO 利刃所指",
+   "url": "https://prts.wiki/w/ISW-NO_利刃所指",
+   "raw_file": "raw/ISW-NO_利刃所指.wikitext"
+  },
+  {
+   "page": "ISW-NO 新部族",
+   "url": "https://prts.wiki/w/ISW-NO_新部族",
+   "raw_file": "raw/ISW-NO_新部族.wikitext"
+  },
+  {
+   "page": "ISW-NO 自然之怒",
+   "url": "https://prts.wiki/w/ISW-NO_自然之怒",
+   "raw_file": "raw/ISW-NO_自然之怒.wikitext"
+  },
+  {
+   "page": "ISW-NO 呼吸",
+   "url": "https://prts.wiki/w/ISW-NO_呼吸",
+   "raw_file": "raw/ISW-NO_呼吸.wikitext"
+  },
+  {
+   "page": "ISW-NO 夺树者",
+   "url": "https://prts.wiki/w/ISW-NO_夺树者",
+   "raw_file": "raw/ISW-NO_夺树者.wikitext"
+  },
+  {
+   "page": "ISW-NO 大地醒转",
+   "url": "https://prts.wiki/w/ISW-NO_大地醒转",
+   "raw_file": "raw/ISW-NO_大地醒转.wikitext"
+  },
+  {
+   "page": "ISW-DF 巍峨银凇",
+   "url": "https://prts.wiki/w/ISW-DF_巍峨银凇",
+   "raw_file": "raw/ISW-DF_巍峨银凇.wikitext"
+  },
+  {
+   "page": "ISW-DF 萨米之熵",
+   "url": "https://prts.wiki/w/ISW-DF_萨米之熵",
+   "raw_file": "raw/ISW-DF_萨米之熵.wikitext"
+  },
+  {
+   "page": "ISW-DF 深寒造像",
+   "url": "https://prts.wiki/w/ISW-DF_深寒造像",
+   "raw_file": "raw/ISW-DF_深寒造像.wikitext"
+  },
+  {
+   "page": "ISW-DF 虚无之偶",
+   "url": "https://prts.wiki/w/ISW-DF_虚无之偶",
+   "raw_file": "raw/ISW-DF_虚无之偶.wikitext"
+  },
+  {
+   "page": "ISW-DF 园丁",
+   "url": "https://prts.wiki/w/ISW-DF_园丁",
+   "raw_file": "raw/ISW-DF_园丁.wikitext"
+  },
+  {
+   "page": "ISW-DF 哨兵",
+   "url": "https://prts.wiki/w/ISW-DF_哨兵",
+   "raw_file": "raw/ISW-DF_哨兵.wikitext"
+  },
+  {
+   "page": "ISW-DF 时光之沙",
+   "url": "https://prts.wiki/w/ISW-DF_时光之沙",
+   "raw_file": "raw/ISW-DF_时光之沙.wikitext"
+  },
+  {
+   "page": "ISW-DF 迈入永恒",
+   "url": "https://prts.wiki/w/ISW-DF_迈入永恒",
+   "raw_file": "raw/ISW-DF_迈入永恒.wikitext"
+  },
+  {
+   "page": "ISW-DF 半吊子之旅",
+   "url": "https://prts.wiki/w/ISW-DF_半吊子之旅",
+   "raw_file": "raw/ISW-DF_半吊子之旅.wikitext"
+  },
+  {
+   "page": "ISW-DF 无中生钱",
+   "url": "https://prts.wiki/w/ISW-DF_无中生钱",
+   "raw_file": "raw/ISW-DF_无中生钱.wikitext"
+  },
+  {
+   "page": "ISW-DF 豪华车队",
+   "url": "https://prts.wiki/w/ISW-DF_豪华车队",
+   "raw_file": "raw/ISW-DF_豪华车队.wikitext"
+  },
+  {
+   "page": "ISW-DF “正义使者”",
+   "url": "https://prts.wiki/w/ISW-DF_“正义使者”",
+   "raw_file": "raw/ISW-DF_“正义使者”.wikitext"
+  },
+  {
+   "page": "ISW-SP 天途半道",
+   "url": "https://prts.wiki/w/ISW-SP_天途半道",
+   "raw_file": "raw/ISW-SP_天途半道.wikitext"
+  },
+  {
+   "page": "ISW-SP 夙愿将偿",
+   "url": "https://prts.wiki/w/ISW-SP_夙愿将偿",
+   "raw_file": "raw/ISW-SP_夙愿将偿.wikitext"
+  },
+  {
+   "page": "ISW-SP 惩罚",
+   "url": "https://prts.wiki/w/ISW-SP_惩罚",
+   "raw_file": "raw/ISW-SP_惩罚.wikitext"
+  },
+  {
+   "page": "ISW-SP 英雄无名",
+   "url": "https://prts.wiki/w/ISW-SP_英雄无名",
+   "raw_file": "raw/ISW-SP_英雄无名.wikitext"
+  },
+  {
+   "page": "ISW-SP 腹背受敌",
+   "url": "https://prts.wiki/w/ISW-SP_腹背受敌",
+   "raw_file": "raw/ISW-SP_腹背受敌.wikitext"
+  },
+  {
+   "page": "ISW-SP 黄沙幻境",
+   "url": "https://prts.wiki/w/ISW-SP_黄沙幻境",
+   "raw_file": "raw/ISW-SP_黄沙幻境.wikitext"
+  },
+  {
+   "page": "ISW-SP 亘古仇敌",
+   "url": "https://prts.wiki/w/ISW-SP_亘古仇敌",
+   "raw_file": "raw/ISW-SP_亘古仇敌.wikitext"
+  },
+  {
+   "page": "ISW-SP 长期试用",
+   "url": "https://prts.wiki/w/ISW-SP_长期试用",
+   "raw_file": "raw/ISW-SP_长期试用.wikitext"
+  },
+  {
+   "page": "ISW-SP 自然条款",
+   "url": "https://prts.wiki/w/ISW-SP_自然条款",
+   "raw_file": "raw/ISW-SP_自然条款.wikitext"
+  }
+ ],
+ "generated_at": "2026-12-26T00:05:24"
+}

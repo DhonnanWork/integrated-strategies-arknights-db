@@ -1,0 +1,76 @@
+<includeonly><div class="stage-enemy-table-scroll">
+{|class="wikitable sortable mw-collapsible stage-enemy-table" style="text-align:center; width:80%; display:table; white-space:normal;"
+{{敌方情报/标题行|标题=敌方情报|列数=16}}
+|-
+! style="width:5%" | 头像
+! style="width:8%" | 名称
+! style="width:6%" | 数量
+! style="width:7%" | 地位
+! style="width:7%" | 级别
+! style="width:7%" | 生命值
+! style="width:7%" | 攻击力
+! style="width:7%" | 防御力
+! style="width:8%" | 法术抗性
+! style="width:8%" | 攻击间隔
+! style="width:8%" | 元素抗性
+! style="width:8%" | 损伤抵抗
+! style="width:8%" | 重量等级
+! style="width:8%" | 移动速度
+! style="width:7%" | 攻击半径
+! style="width:7%" | 目标价值
+{{#vardefine:i|1}}{{#while:
+|{{{敌人{{#var:i}}|}}}
+|<nowiki/>
+{{!}}-
+{{!}} data-sort-value="{{#var:i}}" {{!}} {{敌人头像|{{#ifeq:{{#show:{{{敌人{{#var:i}}|}}}|?无头像}}|false|{{{敌人{{#var:i}}|}}}|无头像}}|px=50|link={{{敌人{{#var:i}}|}}}}}
+{{!}}style="white-space:nowrap;" {{!}} {{#if:{{{敌人{{#var:i}}显示名|}}}|[[{{{敌人{{#var:i}}|}}}|{{{敌人{{#var:i}}显示名|}}}]]|[[{{{敌人{{#var:i}}|}}}]]}}
+{{!}} {{#if:{{{敌人{{#var:i}}数量下限|}}}|{{{敌人{{#var:i}}数量下限|}}}~}}{{{敌人{{#var:i}}数量|}}}
+{{!}} {{#switch:{{{敌人{{#var:i}}地位级别|{{#show:{{{敌人{{#var:i}}|}}}#LEVEL{{{敌人{{#var:i}}级别|}}}|?地位}}}}}|普通=data-sort-value="R1"|精英=data-sort-value="R2"|领袖=data-sort-value="R3"}}<!--
+-->{{#if:{{{敌人{{#var:i}}地位级别|{{#if:{{#regex:{{#show:{{{敌人{{#var:i}}|}}}|?分类}}|/非常规敌人/}}||{{#ifeq:{{#show:{{{敌人{{#var:i}}|}}}|?地位级别}}|{{#show:{{{敌人{{#var:i}}|}}}#LEVEL{{{敌人{{#var:i}}级别|}}}|?地位}}||diff}}}}}}}|style='background:#2F2F2F;color:#FFF' {{!}} {{{敌人{{#var:i}}地位级别|{{#show:{{{敌人{{#var:i}}|}}}#LEVEL{{{敌人{{#var:i}}级别|}}}|?地位}}}}}|{{!}}{{#show:{{{敌人{{#var:i}}|}}}#LEVEL{{{敌人{{#var:i}}级别|}}}|?地位}}}}
+{{!}} {{#ifeq:{{{敌人{{#var:i}}级别名|{{{敌人{{#var:i}}级别|}}}}}}|0||style='background:#2F2F2F;color:#FFF'}} {{!}} {{{敌人{{#var:i}}级别名|{{{敌人{{#var:i}}级别|}}}}}}
+{{!}} {{#if:{{{敌人{{#var:i}}生命值|}}}|style='background:#2F2F2F;color:#FFF' {{!}} {{{敌人{{#var:i}}生命值|}}}|{{#show:{{{敌人{{#var:i}}|}}}#LEVEL{{{敌人{{#var:i}}级别|}}}|?最大生命值#}}}}
+{{!}} {{#if:{{{敌人{{#var:i}}攻击力|}}}|style='background:#2F2F2F;color:#FFF' {{!}} {{{敌人{{#var:i}}攻击力|}}}|{{#show:{{{敌人{{#var:i}}|}}}#LEVEL{{{敌人{{#var:i}}级别|}}}|?攻击力#}}}}
+{{!}} {{#if:{{{敌人{{#var:i}}防御力|}}}|style='background:#2F2F2F;color:#FFF' {{!}} {{{敌人{{#var:i}}防御力|}}}|{{#show:{{{敌人{{#var:i}}|}}}#LEVEL{{{敌人{{#var:i}}级别|}}}|?防御力#}}}}
+{{!}} {{#if:{{{敌人{{#var:i}}法术抗性|}}}|style='background:#2F2F2F;color:#FFF' {{!}} {{{敌人{{#var:i}}法术抗性|}}}|{{#show:{{{敌人{{#var:i}}|}}}#LEVEL{{{敌人{{#var:i}}级别|}}}|?法术抗性#}}}}
+{{!}} {{#if:{{{敌人{{#var:i}}攻击间隔|}}}|style='background:#2F2F2F;color:#FFF' {{!}} {{{敌人{{#var:i}}攻击间隔|}}}|{{#show:{{{敌人{{#var:i}}|}}}#LEVEL{{{敌人{{#var:i}}级别|}}}|?攻击间隔#}}}}
+{{!}} {{#if:{{{敌人{{#var:i}}元素抗性|}}}|style='background:#2F2F2F;color:#FFF' {{!}} {{{敌人{{#var:i}}元素抗性|}}}|{{#show:{{{敌人{{#var:i}}|}}}#LEVEL{{{敌人{{#var:i}}级别|}}}|?元素抗性#}}}}
+{{!}} {{#if:{{{敌人{{#var:i}}损伤抵抗|}}}|style='background:#2F2F2F;color:#FFF' {{!}} {{{敌人{{#var:i}}损伤抵抗|}}}|{{#show:{{{敌人{{#var:i}}|}}}#LEVEL{{{敌人{{#var:i}}级别|}}}|?损伤抵抗#}}}}
+{{!}} {{#if:{{{敌人{{#var:i}}重量等级|}}}|style='background:#2F2F2F;color:#FFF' {{!}} {{{敌人{{#var:i}}重量等级|}}}|{{#show:{{{敌人{{#var:i}}|}}}#LEVEL{{{敌人{{#var:i}}级别|}}}|?重量等级#}}}}
+{{!}} {{#if:{{{敌人{{#var:i}}移动速度|}}}|style='background:#2F2F2F;color:#FFF' {{!}} {{{敌人{{#var:i}}移动速度|}}}|{{#show:{{{敌人{{#var:i}}|}}}#LEVEL{{{敌人{{#var:i}}级别|}}}|?移动速度#}}}}
+{{!}} {{#if:{{{敌人{{#var:i}}攻击范围半径|}}}|style='background:#2F2F2F;color:#FFF' {{!}} {{#ifexpr:{{{敌人{{#var:i}}攻击范围半径|}}} = -1|—|{{{敌人{{#var:i}}攻击范围半径|}}}}}|{{#show:{{{敌人{{#var:i}}|}}}#LEVEL{{{敌人{{#var:i}}级别|}}}|?攻击范围半径#}}}}
+{{!}} {{#if:{{{敌人{{#var:i}}目标价值|}}}|style='background:#2F2F2F;color:#FFF' {{!}} {{{敌人{{#var:i}}目标价值|}}}|{{#show:{{{敌人{{#var:i}}|}}}#LEVEL{{{敌人{{#var:i}}级别|}}}|?目标价值#}}}}<!--
+-->{{#if:{{{敌人{{#var:i}}备注|}}}|[[分类:需要人工复查的页面]]|}}<!--
+-->{{#if:{{NAMESPACE}}||{{#set:|关卡出场敌人={{{敌人{{#var:i}}|}}}}}}}
+{{#vardefine:i|{{#expr: {{#var:i}}+1}} }}}}{{#set:|敌人类数={{#expr: {{#var:i}}-1}}}}
+|}
+</div>{{#widget:style|style=
+#EnemyCE > span > a{color:#FFF}
+@media screen and (max-width:700px) {
+  .stage-enemy-table-scroll {
+    max-width:100%;
+    overflow-x:auto;
+    overflow-y:hidden;
+    -webkit-overflow-scrolling:touch;
+    margin:0.8em 0;
+    border:1px solid #a2a9b1;
+    background:
+      linear-gradient(to right, #fff 30%, rgba(255,255,255,0)),
+      linear-gradient(to left, #fff 30%, rgba(255,255,255,0)) right,
+      radial-gradient(farthest-side at left center, rgba(0,0,0,.18), rgba(0,0,0,0)),
+      radial-gradient(farthest-side at right center, rgba(0,0,0,.18), rgba(0,0,0,0)) right;
+    background-repeat:no-repeat;
+    background-size:24px 100%,24px 100%,10px 100%,10px 100%;
+    background-attachment:local,local,scroll,scroll;
+  }
+  .stage-enemy-table-scroll > .stage-enemy-table {
+    width:max-content !important;
+    min-width:900px;
+    margin:0;
+    white-space:nowrap;
+  }
+  .stage-enemy-table-scroll > .stage-enemy-table th,
+  .stage-enemy-table-scroll > .stage-enemy-table td {
+    white-space:nowrap;
+  }
+}
+}}{{关卡模组任务|关卡模组任务off={{{关卡模组任务off|}}}}}</includeonly><noinclude>{{Documentation}}[[分类:PRTS模板]]</noinclude>

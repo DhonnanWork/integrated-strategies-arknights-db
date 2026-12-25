@@ -1,0 +1,452 @@
+[
+  {
+    "chapter": "Chapter.1 不成熟的想法",
+    "chapter_unlock": "初始解锁",
+    "name": "语奇终无 1-1#",
+    "quote": "。始开将即想畅的地大脱超",
+    "image": "集成战略_5_深入探索条目_1-1.png",
+    "goal": "-",
+    "recruit_restriction": "-",
+    "initial_collectible_ids": [
+      "189",
+      "188",
+      "023"
+    ],
+    "squad_restriction": "-",
+    "special_environment": "-",
+    "rewards": [
+      {
+        "name": "D32钢",
+        "amount": "1"
+      },
+      {
+        "name": "五水研磨石",
+        "amount": "2"
+      },
+      {
+        "name": "中级作战记录",
+        "amount": "10"
+      },
+      {
+        "name": "龙门币",
+        "amount": "1万"
+      },
+      {
+        "name": "技巧概要·卷1",
+        "amount": "15"
+      }
+    ]
+  },
+  {
+    "chapter": "Chapter.1 不成熟的想法",
+    "chapter_unlock": "初始解锁",
+    "name": "#1-2 机械降门",
+    "quote": "说不清楚的成长与转变，就让“门”来代劳吧。",
+    "image": "集成战略_5_深入探索条目_1-2.png",
+    "goal": "击败5次“门”",
+    "recruit_restriction": "无限制",
+    "initial_collectible_ids": [
+      "205",
+      "032"
+    ],
+    "squad_restriction": "无限制",
+    "special_environment": "初始持有思绪：×1↑【巫术】掉落的概率大幅提升\n 进阶干员所需希望+12",
+    "rewards": [
+      {
+        "name": "聚合剂",
+        "amount": "1"
+      },
+      {
+        "name": "酮阵列",
+        "amount": "2"
+      },
+      {
+        "name": "中级作战记录",
+        "amount": "10"
+      },
+      {
+        "name": "龙门币",
+        "amount": "1万"
+      },
+      {
+        "name": "技巧概要·卷1",
+        "amount": "15"
+      }
+    ]
+  },
+  {
+    "chapter": "Chapter.2 当点子来敲门",
+    "chapter_unlock": "完成【不成熟的想法】分类条目中任意一个调查条目的调查目标",
+    "name": "#2-1 魔王与苦难",
+    "quote": "你已经受够那些关于魔王和苦难的故事了，萨卡兹明明还有许多能讲的！",
+    "image": "集成战略_5_深入探索条目_2-1.png",
+    "goal": "到达第五层【虚实疆界】",
+    "recruit_restriction": "无限制",
+    "initial_collectible_ids": [
+      "271",
+      "273",
+      "274",
+      "275"
+    ],
+    "squad_restriction": "无限制",
+    "special_environment": "↑ 失与得出现的概率小幅提升\n 每经过一个失与得节点，额外获得3希望，2源石锭，1构想",
+    "rewards": [
+      {
+        "name": "晶体电子单元",
+        "amount": "1"
+      },
+      {
+        "name": "RMA70-24",
+        "amount": "2"
+      },
+      {
+        "name": "中级作战记录",
+        "amount": "10"
+      },
+      {
+        "name": "龙门币",
+        "amount": "1万"
+      },
+      {
+        "name": "技巧概要·卷1",
+        "amount": "15"
+      }
+    ]
+  },
+  {
+    "chapter": "Chapter.2 当点子来敲门",
+    "chapter_unlock": "完成【不成熟的想法】分类条目中任意一个调查条目的调查目标",
+    "name": "#2-2 念力",
+    "quote": "只有想不到，没有做不到。",
+    "image": "集成战略_5_深入探索条目_2-2.png",
+    "goal": "通过任意结局",
+    "recruit_restriction": "无限制",
+    "initial_collectible_ids": [
+      "218"
+    ],
+    "squad_restriction": "无限制",
+    "special_environment": "初始持有思绪：×2 特殊的区域布局",
+    "rewards": [
+      {
+        "name": "烧结核凝晶",
+        "amount": "1"
+      },
+      {
+        "name": "改量装置",
+        "amount": "2"
+      },
+      {
+        "name": "中级作战记录",
+        "amount": "10"
+      },
+      {
+        "name": "龙门币",
+        "amount": "1万"
+      },
+      {
+        "name": "技巧概要·卷1",
+        "amount": "15"
+      }
+    ]
+  },
+  {
+    "chapter": "Chapter.2 当点子来敲门",
+    "chapter_unlock": "完成【不成熟的想法】分类条目中任意一个调查条目的调查目标",
+    "name": "#2-3 旁观者",
+    "quote": "比起亲身体验，你更渴望和先祖们坐在一起，旁观他人的故事。",
+    "image": "集成战略_5_深入探索条目_2-3.png",
+    "goal": "通过10次狭路相逢节点",
+    "recruit_restriction": "无限制",
+    "initial_collectible_ids": [
+      "262"
+    ],
+    "squad_restriction": "无限制",
+    "special_environment": "特殊的区域布局 \n 节点的初始可刷新次数变为0",
+    "rewards": [
+      {
+        "name": "D32钢",
+        "amount": "1"
+      },
+      {
+        "name": "精炼溶剂",
+        "amount": "2"
+      },
+      {
+        "name": "中级作战记录",
+        "amount": "10"
+      },
+      {
+        "name": "龙门币",
+        "amount": "1万"
+      },
+      {
+        "name": "技巧概要·卷1",
+        "amount": "15"
+      }
+    ]
+  },
+  {
+    "chapter": "Chapter.3 及时转换思路",
+    "chapter_unlock": "完成【当点子来敲门】分类条目中任意一个调查条目的调查目标",
+    "name": "#3-1 鸭个故事",
+    "quote": "鸭爵只是想在你的故事里随便看看，绝不是准备在这里建立什么商业帝国。",
+    "image": "集成战略_5_深入探索条目_3-1.png",
+    "goal": "击败流泪小子/鸭爵/高普尼克/圆仔，总计至少2次",
+    "recruit_restriction": "无限制",
+    "initial_collectible_ids": [
+      "024",
+      "025"
+    ],
+    "squad_restriction": "无限制",
+    "special_environment": "特殊的区域布局",
+    "rewards": [
+      {
+        "name": "聚合剂",
+        "amount": "1"
+      },
+      {
+        "name": "聚合凝胶",
+        "amount": "2"
+      },
+      {
+        "name": "中级作战记录",
+        "amount": "10"
+      },
+      {
+        "name": "龙门币",
+        "amount": "1万"
+      },
+      {
+        "name": "技巧概要·卷1",
+        "amount": "15"
+      }
+    ]
+  },
+  {
+    "chapter": "Chapter.3 及时转换思路",
+    "chapter_unlock": "完成【当点子来敲门】分类条目中任意一个调查条目的调查目标",
+    "name": "#3-2 另辟蹊径",
+    "quote": "没有坚不可摧的现状，只有尚未触及的灵感。",
+    "image": "集成战略_5_深入探索条目_3-2.png",
+    "goal": "击败200名敌人",
+    "recruit_restriction": "无限制",
+    "initial_collectible_ids": [
+      "185",
+      "263",
+      "260"
+    ],
+    "squad_restriction": "无限制",
+    "special_environment": "↑ 的掉落概率大幅提升 所有敌人的防御力+2000，法术抗性+40",
+    "rewards": [
+      {
+        "name": "晶体电子单元",
+        "amount": "1"
+      },
+      {
+        "name": "转质盐聚块",
+        "amount": "2"
+      },
+      {
+        "name": "中级作战记录",
+        "amount": "10"
+      },
+      {
+        "name": "龙门币",
+        "amount": "1万"
+      },
+      {
+        "name": "技巧概要·卷1",
+        "amount": "15"
+      }
+    ]
+  },
+  {
+    "chapter": "Chapter.3 及时转换思路",
+    "chapter_unlock": "完成【当点子来敲门】分类条目中任意一个调查条目的调查目标",
+    "name": "#3-3 焦点史诗",
+    "quote": "每个人都将自己最美好的想象倾注在了“英雄”们身上，于是他们理所应当地被神化，变得遥不可及。",
+    "image": "集成战略_5_深入探索条目_3-3.png",
+    "goal": "通过任意结局",
+    "recruit_restriction": "无限制",
+    "initial_collectible_ids": [
+      "216",
+      "232"
+    ],
+    "squad_restriction": "无限制",
+    "special_environment": "领袖级敌人的生命值与攻击力提升至500%",
+    "rewards": [
+      {
+        "name": "烧结核凝晶",
+        "amount": "1"
+      },
+      {
+        "name": "提纯源岩",
+        "amount": "2"
+      },
+      {
+        "name": "中级作战记录",
+        "amount": "10"
+      },
+      {
+        "name": "龙门币",
+        "amount": "1万"
+      },
+      {
+        "name": "技巧概要·卷1",
+        "amount": "15"
+      }
+    ]
+  },
+  {
+    "chapter": "Chapter.4 有理有据有节",
+    "chapter_unlock": "完成【及时转换思路】分类条目中任意一个调查条目的调查目标",
+    "name": "#4-1 脚踏实地",
+    "quote": "这一次，无须后方支援也能夺取胜利。",
+    "image": "集成战略_5_深入探索条目_4-1.png",
+    "goal": "击败200名敌人",
+    "recruit_restriction": "脚踏实地招募组合\n近卫招募券\n招募一个近卫干员",
+    "initial_collectible_ids": [
+      "103",
+      "081",
+      "129"
+    ],
+    "squad_restriction": "无限制",
+    "special_environment": "↑ 近卫、重装相关的招募券/收藏品出现的概率大幅提升",
+    "rewards": [
+      {
+        "name": "D32钢",
+        "amount": "1"
+      },
+      {
+        "name": "切削原液",
+        "amount": "2"
+      },
+      {
+        "name": "中级作战记录",
+        "amount": "10"
+      },
+      {
+        "name": "龙门币",
+        "amount": "1万"
+      },
+      {
+        "name": "技巧概要·卷1",
+        "amount": "15"
+      }
+    ]
+  },
+  {
+    "chapter": "Chapter.4 有理有据有节",
+    "chapter_unlock": "完成【及时转换思路】分类条目中任意一个调查条目的调查目标",
+    "name": "#4-2 旁门正道",
+    "quote": "这一次，并非只有战士才能成为主角。",
+    "image": "集成战略_5_深入探索条目_4-2.png",
+    "goal": "遭遇战斗节点10次",
+    "recruit_restriction": "旁门正道招募组合\n医疗招募券\n招募一个医疗干员",
+    "initial_collectible_ids": [
+      "180",
+      "095",
+      "115"
+    ],
+    "squad_restriction": "无限制",
+    "special_environment": "↑ 辅助、医疗相关的招募券/收藏品出现的概率大幅提升\n战斗掉落不再出现先锋、重装、近卫、特种、突击协议招募券",
+    "rewards": [
+      {
+        "name": "聚合剂",
+        "amount": "1"
+      },
+      {
+        "name": "异铁块",
+        "amount": "2"
+      },
+      {
+        "name": "中级作战记录",
+        "amount": "10"
+      },
+      {
+        "name": "龙门币",
+        "amount": "1万"
+      },
+      {
+        "name": "技巧概要·卷1",
+        "amount": "15"
+      }
+    ]
+  },
+  {
+    "chapter": "Chapter.4 有理有据有节",
+    "chapter_unlock": "完成【及时转换思路】分类条目中任意一个调查条目的调查目标",
+    "name": "#4-3 自闭",
+    "quote": "我觉得大家都不想交流......所以就这样吧......",
+    "image": "集成战略_5_深入探索条目_4-3.png",
+    "goal": "使30个敌人进入目标点",
+    "recruit_restriction": "无限制",
+    "initial_collectible_ids": [
+      "127",
+      "222",
+      "268"
+    ],
+    "squad_restriction": "无限制",
+    "special_environment": "解读获得的护盾量提升至3倍\n 所有敌人的防御力提升至300%、法术抗性+30、移动速度提升至150%",
+    "rewards": [
+      {
+        "name": "晶体电子单元",
+        "amount": "1"
+      },
+      {
+        "name": "炽合金块",
+        "amount": "2"
+      },
+      {
+        "name": "中级作战记录",
+        "amount": "10"
+      },
+      {
+        "name": "龙门币",
+        "amount": "1万"
+      },
+      {
+        "name": "技巧概要·卷1",
+        "amount": "15"
+      }
+    ]
+  },
+  {
+    "chapter": "Chapter.4 有理有据有节",
+    "chapter_unlock": "完成【及时转换思路】分类条目中任意一个调查条目的调查目标",
+    "name": "#4-4 金翼辉煌",
+    "quote": "金翼魔是什么？冰翼魔是什么？我只听说过石翼魔。",
+    "image": "集成战略_5_深入探索条目_4-4.png",
+    "goal": "赚取150源石锭",
+    "recruit_restriction": "无限制",
+    "initial_collectible_ids": [
+      "295",
+      "227",
+      "023"
+    ],
+    "squad_restriction": "无限制",
+    "special_environment": "↑ 的掉落概率大幅提升 战斗中必定出现各类宝箱共2个",
+    "rewards": [
+      {
+        "name": "烧结核凝晶",
+        "amount": "1"
+      },
+      {
+        "name": "提纯源岩",
+        "amount": "2"
+      },
+      {
+        "name": "中级作战记录",
+        "amount": "10"
+      },
+      {
+        "name": "龙门币",
+        "amount": "1万"
+      },
+      {
+        "name": "技巧概要·卷1",
+        "amount": "15"
+      }
+    ]
+  }
+]

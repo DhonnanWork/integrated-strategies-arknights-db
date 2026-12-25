@@ -1,0 +1,738 @@
+__NOTOC__
+{{#widget:ISEvent}}
+{{#vardefine:theme|探索者的银凇止境}}{{#vardefine:link|仪式用品索引}}
+{{ISEvent|theme={{#var:theme}}
+<!--不期而遇-->
+|事件1=
+{{ISEvent/scene|floor=I,II,III,IV,V,VI,VII|etype=不期而遇|开始|Avg_pic_rogue_3_4|吉兆|你在空地上发现了鼷兽的聚落。白色的小家伙们团在一起，就像一床绒被子。它们并没有被你吓跑，相反，你隐约觉得它们在邀请你。
+|选项={{ISEvent/choose|simple|和鼷兽玩|gold|desc1=获得{{color|#b4f7ff|4}}源石锭|dest=1}}
+{{ISEvent/choose|simple|扑进去！|population|desc1=获得{{color|#b4f7ff|2}}希望|dest=2}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_4|吉兆|你度过了快乐的时光，你握了许多小爪子，你的脖子里也塞进了绒毛。过了一阵，鼷兽群散去了，在原先那床“绒被子”所在的地方，留下了一些亮晶晶的东西。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_4|吉兆|哪怕隔着防寒服，你也能完全地体会到这份柔软、这份温暖。那个下午，你趴在那里，思考着天空、森林、雪山和大地，什么事情也没有干。}}
+
+|事件2=
+{{ISEvent/scene|floor=I,II,III,IV,V,VI,VII|开始|Avg_pic_rogue_3_5|雨！|“是黑色的雨......<br/>“我们当时刚采伐完几份样本，”男人用麻木的声音说道，“现在我的样本和设备都毁了，我的人也跑了......我欠公司的钱怎么办？”
+|选项={{ISEvent/choose|simple|把他的探测器举到他面前|vision|desc1=获得{{color|#b4f7ff|1}}抗干扰指数|dest=1}}
+{{ISEvent/choose|simple|让他好好看看他的无人机|shield|desc1=获得{{color|#b4f7ff|3}}护盾值|dest=2}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_5|雨！|这些设备完好无损，滴雨未沾。但男人看到的似乎完全是另一幅景象，他烦躁地推开你，令你带着想拿的东西，赶紧离开。你又劝了几次，他完全不理会你。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_5|雨！|他的设备上一点水都没有，完全可以工作。但男人看到的似乎完全是另一幅景象，他烦躁地推开你，令你带着想拿的东西，赶紧离开。你又劝了几次，他完全不理会你。}}
+
+|事件3=
+{{ISEvent/scene|floor=I,II,III,IV,V,VI,VII|开始|Avg_pic_rogue_3_4|随到随取|就你所知，本地部族的猎人和斥候经常结队穿行森林和雪原，进行长达数十日的野外活动。他们会挖掘地洞、凿空树干，在里面储存补给，以备不时之需。按照习惯，这些补给品可以按需任意取用——森林自会把它们的贮藏地低语给萨米的猎手们。但你不一样，你不需要听懂树的声音，你有设备和仪器。
+|选项={{ISEvent/choose|simple|检查探测器|hp|desc1=回复{{color|#b4f7ff|3}}目标生命|dest=1}}
+{{ISEvent/choose|simple|使用热像仪|hp|desc1=<small>''（需要抗干扰指数大于{{color|#b4f7ff|3}}）''</small>获得{{color|#b4f7ff|3}}目标生命上限|dest=2}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_4|随到随取|探测器找到了一座空洞，设备屏幕上的“几何体”显然就是眼前这些堆放着的盒子，它们有些是木制的、条编的，有些则是塑料的。你和同伴并不急缺物资，但本地人特制的冻汤毕竟鲜美非凡，对于吃了一路汤凝胶和脂肪聚块的你来说，不可不尝。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_4|随到随取|你伸手在这棵树的树干上摸了摸，很快按到了一块松动的树皮，密文板就堆放在它掩藏着的树洞里。按你的向导的说法，它们“都是同一款的，只要用手摩擦就能一直发热”。你们每个人都拿了一块，还剩下很多。}}
+
+|事件4=
+{{ISEvent/scene|floor=I,II,III,IV,V,VI,VII|开始|Avg_pic_rogue_3_6|定期维护|与南方人惯常的想象不同，雪原上天气晴朗的日子其实并不少——眼下就是这样一个日子。你与同伴们正七手八脚地摆出各种仪器设备，以便借此机会进行检查。远处的雪原上，裂兽的幼崽和猎物嬉戏，岩角兽的群落正在迁徙。
+|选项={{ISEvent/choose|simple|看看定位仪，又敲敲通讯器|population|desc1=获得{{color|#b4f7ff|2}}希望|dest=1}}
+{{ISEvent/choose|simple|检查多色测光望远镜的目镜|population|desc1=<small>''（需要抗干扰指数大于{{color|#b4f7ff|4}}）''</small>获得{{color|#b4f7ff|3}}希望|dest=2}}
+{{ISEvent/choose|simple|不紧不慢地打开一听罐头汤|population|desc1=失去{{color|red|安玛的爱}}，获得{{color|#b4f7ff|15}}希望|desc2=<small>{{mdi|help-circle}} 仅持有{{color|#b4f7ff|安玛的爱}}时出现</small>|dest=3}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_6|定期维护|定位仪显示你们的方向正确；而通讯器毫无反应，说明你们已经离开了萨米少数几座基站覆盖的范围。总体来说，没有坏消息。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_6|定期维护|看上去没有问题——然后你想起这架望远镜并非是用来“望远”，便取出双筒望远镜。你看到那群岩角兽正朝你走来：它们要去找苔藓，你们要去没有苔藓的地方，这说明你们都掌握着正确的方向。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_6|定期维护|设备检查和方向验证工作都十分顺利，就连罐头汤打开之后也不知怎地冒着热气，你和同伴们觉得今天运气好极了。如果明天也像今天该多好啊——你简直愿意接受任何代价。银色的雪花飘过，你一转念想到，也许你确实已付出了什么东西。}}
+
+|事件5=
+{{ISEvent/scene|floor=II,III,IV,V,VI,VII|开始|Avg_pic_rogue_3_8|昏黑之室|循着一名雪祀临终前留下的指引，你在风雪里找到了这处落脚的小屋。你的同伴打开探照灯，但是黑暗几乎没有被驱散。你注意到，光亮的边缘残留着雪祀法术的痕迹。他在这里与什么战斗过？<br/>大门猛地关上了。
+|选项={{ISEvent/choose|simple|原地张望|gold|desc1=提升{{color|red|1}}坍缩值，获得{{color|#b4f7ff|5}}源石锭|dest=1}}
+{{ISEvent/choose|simple|仔细探索|unknown|desc1=恐惧只是来自未知|dest=2}}
+{{ISEvent/choose|simple|离开|leave|desc1=门内的黑暗比门外更让人害怕！|dest=3}}
+{{ISEvent/choose|desc|desc1={{mdi|information-variant-circle}} '''若是在探索者档案【[[探索者的银凇止境/探索者档案#2023年8月_直视|{{color|#b4f7ff|直视}}]]】中通过【命运所指】遭遇此事件，则【原地张望】替换为：'''}}
+{{ISEvent/choose|simple|听从提丰|chaos_purify|desc1={{color|#b4f7ff|清空}}坍缩值|dest=6}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_8|昏黑之室|周围十分安静，没有异动，你弯腰捡起脚边的几枚硬币。接着，你感到呼吸越来越困难，你意识到，自己恐怕误解了那名雪祀指向这里的意思。出于对窒息的非理性恐惧，你撞开了门。<br/>狂风灌进小屋，但很长一段时间里，你耳边一片寂静。}}
+{{ISEvent/scene|仔细探索|Avg_pic_rogue_3_8|昏黑之室|毫无来由的恐慌笼罩着房间，但你和同伴们都对此闭口不谈。你发现这里还留有一些物资，或许其中能找到对科考队有用的物件。
+|选项={{ISEvent/choose|simple|往深处翻找|relic|desc1=提升{{color|red|3}}坍缩值，获得一件随机收藏品|dest=4}}
+{{ISEvent/choose|simple|用仪器探测|relic|desc1=<small>''（需要抗干扰指数大于{{color|#b4f7ff|5}}）''</small>获得一件随机收藏品|dest=5}}
+{{ISEvent/choose|simple|离开|leave|desc1=雪祀留下的荆棘都已枯萎|dest=3}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_8|昏黑之室|来到萨米之后，你已经学会了相信自己的直觉，尤其是不好的直觉。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_8|昏黑之室|推开一扇门，你发现了一个安全的房间，房间里的物件似乎也保存完好。<br/>——你如此解释自己手中物品的来历，可你的同伴全部面色古怪地看着你。<br/>“那里没有房间，也没有门。”}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_8|昏黑之室|当你手持设备靠近一面墙壁时，你确定自己捕捉到了一些能量信号，稳定，持续不断。随后你和同伴对整个房间进行了检测，但对于这些随机分布的能量信号，你们始终一头雾水。最终，你们选择避开信号明显的位置，带了些看起来较为安全的物件上路。}}
+{{ISEvent/scene|提丰的命运所指|Avg_pic_rogue_3_8|昏黑之室|你们一步也不敢动，看着萨卡兹少女抽出一支箭，用箭头划过墙面。或许是她的源石技艺作用，墙面的苔藓烧焦般卷曲，大块大块地脱落。<br><br>小屋里明亮了起来。你和同伴们感激地坐下休息，并决定相信，提丰总是对的。}}
+
+|事件6=
+{{ISEvent/scene|floor=I,II|edesc={{Cbox2|mdi=true|icon=information-outline|text=仅有概率在<深埋迷境>区域出现。}}|开始|Avg_40_i05|疗愈仪式|这支送葬的船队正在举行某种仪式。鼓声有节奏地响着，人们俯身亲吻水面，低声祈祷万灵和太阳的照耀。主持者请你入乡随俗。
+|选项={{ISEvent/choose|simple|谨慎尝试|hp|desc1=消耗{{color|red|1}}抗干扰指数，获得{{color|#b4f7ff|3}}目标生命上限|dest=1}}
+{{ISEvent/choose|simple|欣然加入|unknown|desc1=抗干扰指数为{{color|red|0}}，消耗{{color|red|3}}目标生命，获得一件随机收藏品|desc2=<small>{{mdi|help-circle}} 仅抗干扰指数为{{color|red|0}}时出现</small>|dest=2}}
+{{ISEvent/choose|simple|离开|leave|desc1=多一事不如少一事|dest=3}}
+}}
+{{ISEvent/scene|结束|Avg_40_i05|疗愈仪式|冰冷的水打湿了嘴唇，你蓦地感到一阵放松，自踏上萨米的土地以来，似乎从没有这样平静的一刻。你想通过分析水质来理解该仪式的科学性，但悄悄取样时，设备却不慎落入水中。所有当地人都抬起头来看向你，你知道自己该赶快离开了。}}
+{{ISEvent/scene|结束|Avg_40_i05|疗愈仪式|仪式结束后，你得知近年来当地人总是被梦里的巨大影子搅得心神不宁。这种仪式真的能改善他们的境况吗？你还没有将自己的疑虑问出口，就因为饮下的泽水而头晕眼花。当地人哄笑起来，但送了你一件物品作为赔偿。}}
+{{ISEvent/scene|结束|Avg_40_i05|疗愈仪式|你听说这种仪式能使人心神安宁，获得对抗邪祟的勇气，但你至今还不知道萨米人所见的邪祟究竟是什么呢。带着对科考队设备和物资的自信，你谢绝了他们的邀请。}}
+
+|事件7=
+{{ISEvent/scene|floor=I,II,III,IV,V,VI,VII|edesc={{Cbox2|mdi=true|icon=information-outline|text=仅有概率在<深埋迷境>区域出现。}}|开始|Avg_pic_rogue_3_9|黑色足迹|你的牙齿在打架。死去的兽，无数死去的兽，污浊的雪盖在它们身上。直觉告诉你，绝不能再往这个方向前进，可你无法从恐惧的泥沼中拔出双腿。你不知道自己站了多久，直到魁梧的当地战士围住了你。
+|选项={{ISEvent/choose|simple|沉默对峙|unknown|desc1=恐慌时言多必失|dest=1}}
+{{ISEvent/choose|simple|逃离|unknown|desc1=消耗{{color|red|3}}目标生命|dest=2}}
+{{ISEvent/choose|simple|解释情况|hp|desc1=抗干扰指数为{{color|red|0}}，获得{{color|#b4f7ff|一些}}目标生命上限|desc2=<small>{{mdi|help-circle}} 仅抗干扰指数为{{color|red|0}}时出现</small>|dest=3}}
+{{ISEvent/choose|simple|回忆信息|leave|desc1=你遇到过搬迁的族树|desc2=<small>{{mdi|help-circle}} 仅遭遇过事件【负伤的主树】时出现</small>|dest=4}}
+{{ISEvent/choose|desc|desc1={{mdi|information-variant-circle}} '''若是在探索者档案【[[探索者的银凇止境/探索者档案#2023年9月_探足|{{color|#b4f7ff|告别}}]]】中通过【命运所指】遭遇此事件，则除以上选项外必定出现：'''}}
+{{ISEvent/choose|simple|寒檀的庇护|hp|desc1=回复{{color|#b4f7ff|5}}目标生命，获得{{color|#b4f7ff|10}}护盾|dest=5}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_9|黑色足迹|你被当成了盗猎者，你携带的设备和仪器在这些萨米人眼中无比可疑。他们究竟经历了什么，才会以暴力对待一切外来者？此时你已经无暇思考。
+|选项={{ISEvent/choose|simple|保护自己|battle|desc1=遭遇一场{{color|#b4f7ff|艰难的战斗}}<br>{{mdi|information-variant-circle}} 随机出现以下'''紧急作战'''中的一个：[[ISW-NO 以守代攻|{{color|orange|ISW-NO 以守代攻}}]] / [[ISW-NO 大迁徙|{{color|orange|ISW-NO 大迁徙}}]] / [[ISW-NO 禁区|{{color|orange|ISW-NO 禁区}}]] / [[ISW-NO 坍缩体的午后|{{color|orange|ISW-NO 坍缩体的午后}}]] / [[ISW-NO 应用测试|{{color|orange|ISW-NO 应用测试}}]] / [[ISW-NO 公司纠葛|{{color|orange|ISW-NO 公司纠葛}}]] / [[ISW-NO 杂音干扰|{{color|orange|ISW-NO 杂音干扰}}]]}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_9|黑色足迹|逃跑，逃跑，逃跑。萨米人的箭矢擦过你的身体，而你脑中的想法只有远离那片雪地，逃往与那条污浊的痕迹相反的方向。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_9|黑色足迹|你的设备都已经损坏，自身力量甚至无法与一只角兽抗衡，萨米的战士们仔细打量了你一番，一言不发地将陷于恐惧的你带回了部落。服用了几名当地人提供的药草后，你慢慢恢复了平静。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_9|黑色足迹|你向这些战士分享了你所知的情报，这个染黑雪原的威胁已经漫游过几百公里的路程，或许更远。从他们若有所思的神情来看，这些萨米人似乎知道那是什么，但坚决不肯对你透露哪怕一个字。作为回报，他们给了你一些物资。
+|选项={{ISEvent/choose|simple|收下|hp|desc1=回复{{color|#b4f7ff|3}}目标生命|dest=}}
+}}
+{{ISEvent/scene|寒檀的命运所指|Avg_pic_rogue_3_9|黑色足迹|老树的侍者帮助你在这灾异肆虐的土地上看到了真相：即使不前进，恐惧也终究会到来，逃避的终点只有虚无，而你从来都没得选。万幸的是，同伴们就在你身边，而他们都愿意陪伴你踏上这条几无胜算的长路。
+|选项={{ISEvent/choose|simple|挑战恐惧|battle|desc1=遭遇一场{{color|#b4f7ff|更艰难的战斗}}<br>{{mdi|information-variant-circle}} 随机出现以下'''紧急作战'''中的一个：[[ISW-NO 本能污染|{{color|orange|ISW-NO 本能污染}}]] / [[ISW-NO 混乱的表象|{{color|orange|ISW-NO 混乱的表象}}]] / [[ISW-NO 生人勿近|{{color|orange|ISW-NO 生人勿近}}]] / [[ISW-NO 何处无山海|{{color|orange|ISW-NO 何处无山海}}]] / [[ISW-NO 乐理之灾|{{color|orange|ISW-NO 乐理之灾}}]] / [[ISW-NO 求敌得敌|{{color|orange|ISW-NO 求敌得敌}}]] / [[ISW-NO 亡者行军|{{color|orange|ISW-NO 亡者行军}}]]}}
+}}
+|事件8=
+{{ISEvent/scene|floor=IV,V,VI,VII|edesc={{Cbox2|mdi=true|icon=information-outline|text=仅有概率在<深埋迷境>区域出现。}}|开始|Avg_pic_rogue_3_10|不冻河|看到那条河流时，你不自觉地后退了一步。那条河流似乎凭空出现，拦住了你的去路，沿着山涧一路向下奔腾。你和同伴利用了携带的各种仪器，但没有收集到任何异常数据，更无从解释自己心头的惶恐不安。
+|选项={{ISEvent/choose|simple|绕道而行|hp|desc1=消耗{{color|red|3}}希望及等量上限，回复{{color|#b4f7ff|4}}目标生命|dest=1}}
+{{ISEvent/choose|simple|直接渡河|chaos|desc1=提升{{color|red|4}}坍缩值|dest=2}}
+{{ISEvent/choose|simple|寻找工具|relic|desc1=失去{{color|red|安玛的爱}}，获得一件随机收藏品|desc2=<small>{{mdi|help-circle}} 仅持有{{color|#b4f7ff|安玛的爱}}时出现</small>|dest=3}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_10|不冻河|出于安全考虑，你临时改变了科考队行进的路线。走到温暖的阳光下时，你的双手终于不再颤抖，但所有人依然沉默而沮丧——你们都知道那条河流正流向附近的萨米聚落。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_10|不冻河|被侵蚀的大地，消失的飞羽走兽，向内生长的自我的躯体......当你的同伴将你救上岸时，你的脑海中闪现着无数混沌的预兆。你已经回忆不起自己究竟是先因恐惧而跳入了河中，还是在河水里被恐惧掐住了咽喉。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_10|不冻河|运气真好。你在河道上游发现了一只足够稳固的船，船中甚至还余有少量物资。只是，在行船渡河时，似乎是被落在手背上融化的一粒冰晶提醒，你蓦地低头，而后看到了......星空？}}
+
+|事件9=
+{{ISEvent/scene|floor=II,III|开始|Avg_pic_rogue_3_4|野外生存专家|这个灰头土脸的独行探险者向你打听当前日期，你听到他小声计算年月，然后猛地拍了拍自己的脸。“管他的，我活着回来了。”他咕哝了几句哥伦比亚粗口，“又是谁把你骗来的？要我帮你传个口信吗？”
+|选项={{ISEvent/choose|simple|意思意思|recruit|desc1=消耗{{color|red|2}}源石锭，招募一名干员（从随机2个职业中选择）|dest=1}}
+{{ISEvent/choose|item|重金酬谢|高级人事调度函|desc1=<small>''（需要抗干扰指数大于{{color|#b4f7ff|2}}）''</small><br/>消耗{{color|red|4}}源石锭，招募任意一名干员<br/>{{color|#b4f7ff|高级人事调度函}}|dest=2}}
+{{ISEvent/choose|simple|祝他好运|leave|desc1=相信诚意能打动他|dest=3}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_4|野外生存专家|“崭新的硬币！至少比我的装备新多了！虽然和我的工资相比不值一提，但反正那帮人都以为我失踪了！”<br/>接着，他向你保证这几枚硬币足够他活着骑自行车回到自己温暖的公寓，再帮你打几个电话。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_4|野外生存专家|他突然神情严肃起来，给你分享了大量探险结果。<br/>“理论上讲，这算是莱茵生命的保密内容，但你是个好心人，我希望你也活着回来。”叮嘱你一路小心之后，他保证你提供的资金足够他安全抵达南部的科考据点。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_4|野外生存专家|“你说得对，在萨米，运气很管用。”<br/>他把你的口信记在一张便条纸上，潦草地塞进背包，然后骂骂咧咧地离开了。你记得他骂的那个名字好像是......莱茵生命科考科主任的名字？}}
+
+|事件10=
+{{ISEvent/scene|floor=IV,V,VI,VII|开始|Avg_pic_rogue_3_12|在地公共信号放大站756号|你根据部族人的说法找到了这片“踩上去就会发光的空地”，它似乎是本地区一个重要的地标。你走到空地中央，发现周围一部分积雪居然开始凭空消失，露出了地面上壮观的明亮条纹。随后，你的通讯器竟久违地收到了信号，远在南方营地的留守同伴的声音直接传了出来，听上去充满了难以置信。
+|选项={{ISEvent/choose|item|呼叫增援|高级人事调度函|desc1=招募任意一名干员<br/>{{color|#b4f7ff|高级人事调度函}}|dest=1}}
+{{ISEvent/choose|item|提供位置，呼叫增援|高级人事调度函|desc1=<small>''（需要抗干扰指数大于{{color|#b4f7ff|3}}）''</small><br/>获得{{color|#b4f7ff|2}}希望，招募任意一名干员<br/>{{color|#b4f7ff|高级人事调度函}}|dest=2}}
+{{ISEvent/choose|simple|报平安|leave|desc1=信号很可能持续不了多久|dest=3}}
+{{ISEvent/choose|desc|desc1={{mdi|information-variant-circle}} '''若是在探索者档案【[[探索者的银凇止境/探索者档案#2024年1月_使命|{{color|#b4f7ff|使命}}]]】中通过【命运所指】遭遇此事件，则除以上选项外必定出现：'''}}
+{{ISEvent/choose|item|接通凯尔希寻求增援|高级人事资深招募券|desc1=获得{{color|#b4f7ff|2}}希望，招募任意一名干员，部分干员直接就是已进阶的状态<br/>{{color|#b4f7ff|高级人事资深招募券}}|dest=4}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_12|在地公共信号放大站756号|你尽可能简明扼要地交代了你的需求、相对位置和行进方向，地面的光芒很快黯淡了下去，通信也断开了。后来，增援队伍在这同一座地标的帮助下成功赶上了你们。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_12|在地公共信号放大站756号|你尽可能简明扼要地交代了你的需求，在设备的帮助下提供了相当准确的定位，还有时间远程闲聊了一阵。你挂断通信后，地面的光芒黯淡了下去。后来，增援队伍在你准确的指示下很快赶上了你们。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_12|在地公共信号放大站756号|你想让队伍里的每个人都和后方谈话，然而，地面的光芒很快黯淡了下去，通信也断开了。你和同伴原地休息了片刻，又迈开了脚步。}}
+{{ISEvent/scene|凯尔希的命运所指|Avg_pic_rogue_3_12|在地公共信号放大站756号|你尽可能简明扼要地向这位罗德岛负责人交代了你的需求。地面的光芒很快黯淡了下去，通信也断开了。后来，当增援队伍赶上你们后，你惊喜地发现，凯尔希不仅完全理解了你的意思，还对加入你的增援进行了进阶培训，让他们能更好地参加探索任务。}}
+
+|事件11=
+{{ISEvent/scene|floor=III|开始|Avg_pic_rogue_3_13|特里蒙旅行社特派团|一架微型移动作业平台在你们面前停了下来。它的车身用绳索绑上了几个科考常用的大型耐低温贮藏盒，巨大的低温护盾上则焊了一个带盖子的小铁筐，里面是一些旅游宣传单，印着特里蒙、堡垒山城、麦克斯特区的风景照片和一些很尴尬的广告语，说这个旅行社现在“有讲萨米语的导游！”。
+|选项={{ISEvent/choose|simple|翻找载物台|relic|desc1=获得收藏品|dest=1}}
+{{ISEvent/choose|simple|检查底盘|relic|desc1=获得收藏品|dest=2}}
+{{ISEvent/choose|simple|打开贮藏盒|gold|desc1=抗干扰指数为{{color|red|0}}，获得{{color|#b4f7ff|6}}源石锭|desc2=<small>{{mdi|help-circle}} 仅抗干扰指数为{{color|red|0}}时出现</small>|dest=3}}
+{{ISEvent/choose|simple|拿走广告|leave|desc1=“来啊！看峭壁和沙漠！”|dest=5}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_13|特里蒙旅行社特派团|你的设备嘀嘀作响，帮你找到了些东西。作业平台前后摇摆着，似乎有话要说，但你还没来得及反应，它便发出一阵炫目的闪光，消失了。你和同伴面面相觑，你的仪器也没记录下任何有价值的信息。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_13|特里蒙旅行社特派团|你拉开一个暗格，里面有不少物品。作业平台随后开始发出嗡嗡的声音，凑近你，好像有事相告，但你还没来得及回应，它便发出一阵炫目的闪光，消失了。你和同伴面面相觑，你的仪器也没记录下任何有价值的信息。}}
+{{ISEvent/scene|打开贮藏盒|Avg_pic_rogue_3_13|特里蒙旅行社特派团|盒子里的东西大多用途有限，但似乎有几件价值很高的物品埋在底下。只是它们取起来十分费劲，令你不禁想对收纳这些物品的人发发牢骚。
+|选项={{ISEvent/choose|simple|使劲往盒子底下挖，它就在那里|relic|desc1=获得收藏品|dest=4}}
+{{ISEvent/choose|simple|卖力把没用的物品往盒子两边刨|relic|desc1=获得收藏品|dest=4}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_13|特里蒙旅行社特派团|你胜利地拿出了想要的东西，气喘吁吁地坐在了地上，打算歇一会儿，让同伴去对付剩下的盒子。但你还没来得及张口，作业平台突然发出一阵炫目的闪光，消失了。你和同伴面面相觑，你的仪器也没记录下任何有价值的信息。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_13|特里蒙旅行社特派团|作业平台一边转圈，一边发出嘀嘀嗒嗒、带有韵律的声音，像是在告诉你一些事。但你还没来得及细想，它便发出一阵炫目的闪光，消失了。在和同伴的面面相觑中你恍然大悟，把手上的旅游宣传单翻了过来——它们每一张背面都赫然印着同一组坐标和同一道口令。}}
+
+|事件12=
+{{ISEvent/scene|floor=IV,V|开始|Avg_pic_rogue_3_14|在地公共移动站N6号|你眼前出现了一座一人多高的雪堆，在仪器的提示下，你和同伴发掘出了一座半掩埋金属建筑的一角和它的两扇大门。门上的灯还亮着，一绿一红，闪着幽幽的光。
+|选项={{ISEvent/choose|simple|寻找线索|relic|desc1=获得一件随机小玩意|dest=1}}
+{{ISEvent/choose|simple|“敲一敲”都能解决|relic|desc1=获得{{color|#b4f7ff|2件}}收藏品|desc2=<small>{{mdi|help-circle}} 仅持有{{color|#b4f7ff|安玛的爱}}时出现，选择后会失去{{color|#b4f7ff|安玛的爱}}</small>|dest=2}}
+{{ISEvent/choose|simple|诵读口令|relic|desc1=你拿走过广告单，获得{{color|#b4f7ff|2件}}收藏品|desc2=<small>{{mdi|help-circle}} 仅选择过事件【特里蒙旅行社特派团】的【拿走广告】选项时出现</small>|dest=3}}
+{{ISEvent/choose|desc|desc1={{mdi|information-variant-circle}} '''若是在探索者档案【[[探索者的银凇止境/探索者档案#2024年2月_恒在|{{color|#b4f7ff|恒在}}]]】中通过【命运所指】遭遇此事件，则除以上选项外必定出现：'''}}
+{{ISEvent/choose|simple|安洁莉娜好像想发言|population|desc1=获得{{color|#b4f7ff|5}}护盾值、{{color|#b4f7ff|8}}希望、{{color|#b4f7ff|20}}源石锭|dest=4}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_14|在地公共移动站N6号|你花了不少工夫调查这座建筑。你没能成功进入，也没找到任何揭示建筑功用的线索，但找到了一些你也不确定为何出现在此的物品。也许这是哥伦比亚或者乌萨斯的什么秘密设施，还是不要深究为好。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_14|在地公共移动站N6号|几片银色的雪花飘过，你福至心灵，便一脚踢到红色灯光的大门上，门竟直接向后倒下！但一个像是广播的女声响起，用一种陌生的方言提起了“破损”“交通安全”和“将返回停车场”等。一道光闪过，你们全员出现在一片雪地上，周围散落着物品。你远远地还能看到建筑，但它似乎重新被掩埋了。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_14|在地公共移动站N6号|正是旅游传单指示的坐标！绿色灯光的大门应你的口令而开！但一个像是广播的女声响起，用一种陌生的方言提起了“禁止”“携带宠物”和“将返回停车场”等。一道光闪过，你们全员出现在一片雪地上，周围散落着物品。你远远地还能看到建筑，但它似乎重新被掩埋了。}}
+{{ISEvent/scene|安洁莉娜的命运所指|Avg_pic_rogue_3_14|在地公共移动站N6号|听完你点点头，女孩举起法杖。一堆东西便开始伴着闪光凭空出现，叮叮咣咣地掉落到你面前。一个像是广播的女声响起，用一种陌生的方言提起了“道路疏通”和“感谢”等。一道光闪过，你们全员出现在一片雪地上，周围散落着刚才那些物品。你远远地还能看到建筑，但它似乎重新被掩埋了。}}
+
+|事件13=
+{{ISEvent/scene|floor=I,II,III,IV,V,VI,VII|开始|Avg_pic_rogue_3_15|度假胜地|关于为何会有人在萨米这样的苦寒之地投资建设度假村这点，至今都没有准确的答案。但事实上，这里的生意一直很火爆，老板赚得钵满盆满。而且，作为科考队的赞助商之一，他很乐意让疲惫的科考队员在这里免费休息一晚，享受下独属于萨米的花天酒地。
+|选项={{ISEvent/choose|simple|入住|hp|desc1=回复{{color|#b4f7ff|所有}}目标生命|dest=1}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_15|度假胜地|冰湖垂钓、篝火晚会、木屋桑拿，特别是木屋桑拿！人们算是明白了这里受欢迎的原因。当科考队第二天准备出发时，大家相约回程后要再来这里，好好享受一番。}}
+
+|事件14=
+{{ISEvent/scene|floor=I,II,III,IV,V,VI,VII|开始|Avg_40_i04|负伤的主树|对萨米人来说，举族迁徙虽不能说是家常便饭，但也绝不少见。你现在就身处一支迁徙着的萨米部族之中，他们的族树迈开长而大的步伐，走走停停，不断地等待族人和他们牲畜的脚步。这些部族人看上去非常疲倦，但仍然礼貌地和你打招呼。他们的雪祀已经同意要告诉你一些来路上的见闻。
+|选项={{ISEvent/choose|simple|询问路况|vision|desc1=获得{{color|#b4f7ff|1}}抗干扰指数|dest=1}}
+{{ISEvent/choose|simple|凝视族树|vision|desc1=提升{{color|red|3}}坍缩值，获得{{color|#b4f7ff|2}}抗干扰指数|dest=2}}
+}}
+{{ISEvent/scene|结束|Avg_40_i04|负伤的主树|雪祀对你开诚布公，知无不言。在对话的结尾，她祝你们好运，称相信你们会“让预言应验”。}}
+{{ISEvent/scene|结束|Avg_40_i04|负伤的主树|突然间，你感觉到头晕目眩，视野似乎蒙上了一层闪烁的星空，精力也飞速流失。雪祀双手攥住你的肩膀，你才回过神来。她严肃地叮嘱你在旅途上要“目不斜视”，并告诉了你许多关于前方地带的有用信息。在后来的对话中，你识趣地避开了族树的话题。}}
+
+|事件15=
+{{ISEvent/scene|floor=I,II,III,IV,V,VI,VII|edesc={{Cbox2|mdi=true|icon=information-outline|text=仅有概率在<深埋迷境>区域出现。}}|开始|Avg_pic_rogue_3_16|不见群山|在你将要踏错之际，有人拉住了你。群山的阴影交叠，扭曲的黑暗从你们眼前爬过。面对你的惶惑，占卜者模样的女性请你抽一张牌。
+<br>——奇怪。据你所知，萨米人与萨卡兹独眼巨人，都不以塔罗作为预知未来的途径。
+|选项={{ISEvent/choose|collection|选择左边的塔罗牌|129|desc1=获得收藏品{{color|#b4f7ff|“永夜的窥视”}}|dest=1}}
+{{ISEvent/choose|collection|选择右边的塔罗牌|130|desc1=获得收藏品{{color|#b4f7ff|“枯木的回声”}}|dest=2}}
+{{ISEvent/choose|simple|选择她弃在手边的塔罗牌|gold|desc1=<small>''（需要抗干扰指数大于{{color|#b4f7ff|3}}）''</small>获得{{color|#b4f7ff|7}}源石锭|dest=3}}
+{{ISEvent/choose|simple|不做选择|leave|desc1=也许这一切还是留给她自己更好|dest=4}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_16|不见群山|“别害怕自己的命运......也别害怕背离自己的命运。
+<br>“预言啊，你与它重逢时，就会恍然大悟，明白它始终在未来等待着你。”
+<br>你看向她赠予的水晶球。可是，里面只有一片黑色的群山，清晰地凝固下来，就好像......不是在诉说你的命运。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_16|不见群山|“放心吧，他留下的这件东西没有被污染。
+<br>“他是个带着许多人出生入死的萨满，直到最后他自己也‘起死回生’......那真是让人恐惧的回忆啊。
+<br>“为了从巨大的阴影中夺回他，我从此在群山间奔走流浪。”}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_16|不见群山|你看不清她的神情，是遗憾......还是释然？她解下随身的钱袋，声称这是“输给你的无用之物”。
+<br>接过钱袋时，你注意到她体表有大量源石结晶。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_16|不见群山|“愿我们的命运还能再次交汇......”
+<br>她与你告别，走入了风雪之中。}}
+
+|事件16=
+{{ISEvent/scene|floor=I,II,III,IV,V,VI,VII|edesc={{Cbox2|mdi=true|icon=information-outline|text=仅有概率在<深埋迷境>区域出现。}}|开始|Avg_pic_rogue_3_13|远见所向|无人冰原上的风雪令人睁不开眼睛，你和科考队的同伴在极寒中竭尽全力地追赶着那支神秘的黑色队伍。这些独眼巨人要前往何处？
+<br>他们回答：“下一个千年。”
+|选项={{ISEvent/choose|collection|请告诉我“工具”|131|desc1=获得收藏品{{color|#b4f7ff|凝冰砥石}}|dest=1}}
+{{ISEvent/choose|collection|请告诉我“路径”|132|desc1=获得收藏品{{color|#b4f7ff|远见者之示}}|dest=2}}
+{{ISEvent/choose|simple|我们或许能协作互助|relic|desc1=<small>''（需要抗干扰指数大于{{color|#b4f7ff|4}}）''</small>获得一件珍贵的收藏品|dest=3}}
+{{ISEvent/choose|simple|离开|leave|desc1=万一他们会做出不好的预言呢？|dest=4}}
+{{ISEvent/choose|desc|desc1={{mdi|information-variant-circle}} '''若是在探索者档案【[[探索者的银凇止境/探索者档案#2023年10月_未见终局|{{color|#b4f7ff|未见终局}}]]】中通过【命运所指】遭遇此事件，则【我们或许能协作互助】替换为：'''}}
+{{ISEvent/choose|simple|请告诉我“原因”|relic|desc1=获得一件珍贵的收藏品|dest=5}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_13|远见所向|他们叹息着，一言不发地向北前行，没有人回答你的问题，只有一位在路过你身边时，将什么东西交到了你手中。你发现那是一块能催动萨米法术的砥石。“唯一的工具，就是无坚不摧的自身。”}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_13|远见所向|他们叹息着，一言不发地向北前行，没有人回答你的问题，只有一位在路过你身边时，将什么东西交到了你手中。你发现那是一个蕴含独眼巨人源石技艺的罗盘。“既然你已动身，那就再也不要停下。”}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_13|远见所向|高大的独眼巨人们逐渐走远，似乎没有人相信，你能为他们提供任何帮助。你再也没有追上他们，只是在他们短暂驻足休憩的火堆余烬旁，你发现了一件遗落的物品。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_13|远见所向|关于这一支萨卡兹，你听过许多传说，但若不是此刻亲眼见到，你原本并不相信他们真的存在于萨米的极北地区。你很担心他们带来厄运的传闻也是真的，因此你默默地目送他们远去。}}
+{{ISEvent/scene|凛视的命运所指|Avg_pic_rogue_3_13|远见所向|那些独眼巨人没有回答，只有一位在路过时，对着你身旁低声警告：“命运已难以看清，你又是否记得自己要前往何处？”<br><br>你转过头。凛视不知何时走了过来，喃喃自语：“结果即目的，目的即原因。”}}
+
+|事件17=
+{{ISEvent/scene|floor=I|开始|Avg_pic_rogue_3_18|萨米之语|“从语言学角度破译当地人手中的芙尔妲密文板并不是难事，难题在于，它们从何而来，是不是人为雕刻......等等，那是什么声音？”
+<br>科考队中的专业人士正向你提议设置摄像机以监控当地萨满的行动，因此你们共同目睹了这一刻：眼前古木的表皮在巨响中开裂剥落，错综复杂的纹路浮现其上。
+|选项={{ISEvent/choose|simple|揭下它|totem|desc1=获得一个随机密文板|dest=1}}
+{{ISEvent/choose|desc|desc1={{mdi|information-variant-circle}} '''若是在探索者档案【[[探索者的银凇止境/探索者档案#2023年11月_没有终点的小径|{{color|#b4f7ff|没有终点的小径}}]]】中通过【命运所指】遭遇此事件，则除以上选项外必定出现：'''}}
+{{ISEvent/choose|simple|宣示它|totem|desc1=获得{{color|#b4f7ff|2}}个较为稀有的密文板|dest=2}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_18|萨米之语|部族的萨满为你解读了自然的密文，同时你还获知了一些传说：“神灵藏身万物，最初的密文是遍布山野的哀鸣”；“萨米曾经预兆自身，显现被火焰熔化的山脉与冰原，祂们的战争远在万物醒来之前，且还将再来”。
+<br>你很庆幸。只凭破译语言或符号，你们是无法得到这些信息的。}}
+{{ISEvent/scene|史尔特尔的命运所指|Avg_pic_rogue_3_18|萨米之语|史尔特尔来到古木边，为它带去了无可抗拒的火焰。在噼啪声中，不止一块密文板带着灼痕落向地面。“火焰、战争、我的记忆......”她喃喃自语，看着古木上的火焰在风雪中熄灭。随后，她拿出笔记，记录了些内容，又划去了一条备注。}}
+
+|事件18=
+{{ISEvent/scene|floor=I|开始|Avg_pic_rogue_3_19|乌萨斯|一座大概曾是裂兽巢穴的洞窟中回荡着笑声、叫声和*乌萨斯粗口*，一些像是新居民的人显然正在享受生活。而在角落里，你能看到洞窟那被拳打脚踢后奄奄一息的“原主人”。
+|选项={{ISEvent/choose|simple|为什么这里满地都是乌萨斯人？|hp|desc1=获得{{color|#b4f7ff|1}}目标生命上限|dest=1}}
+{{ISEvent/choose|simple|显然这是某种占洞为王的竞赛！|gold|desc1=消耗{{color|red|1}}目标生命，获得{{color|#b4f7ff|4}}源石锭|dest=2}}
+{{ISEvent/choose|simple|让他们疯吧，我们还有路要赶|leave|desc1=你不想和一大群醉鬼纠缠|dest=3}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_19|乌萨斯|“满地都是乌萨斯人的地方，自然已经是乌萨斯啦！”一个醉醺醺的人回应了你，他们似乎打算把洞窟改造成某种领土管治办公室。这些人随后塞给你许多伏特加包装纸，说凭着这些“官方殖民许可证”，你能够获得国家的一切援助。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_19|乌萨斯|一个新的挑战者——你！一番激烈的肉搏（主要是他们自己打自己）过后，乌萨斯们相当佩服你干架的本事，塞给你很多“礼物”，然后横七竖八地倒在地上打起了呼噜。整件事里最可怜的可能还是那只裂兽，它又被打了好多拳。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_19|乌萨斯|你和同伴把洞窟抛在了身后。你十分确认，当地的萨米部族不会对此事置之不理。}}
+
+|事件19=
+{{ISEvent/scene|floor=I,II|开始|Avg_pic_rogue_3_20|无用之物|迷路的你被一名当地萨满搭救，对方似乎对这种事情已经见怪不怪。她热忱地提出给你一些帮助，因为自己手中有多余的东西。可是，与她交谈时，你的视线控制不住地飘向她走来的那条路，还有那些枯萎的植物枝叶。
+|选项={{ISEvent/choose|simple|请求生存|gold|desc1=提升{{color|red|1}}坍缩值，获得{{color|#b4f7ff|3}}源石锭|dest=1}}
+{{ISEvent/choose|simple|请求知识|totem|desc1=提升{{color|red|2}}坍缩值，获得一个随机密文板|dest=2}}
+{{ISEvent/choose|simple|请求治愈|chaos_purify|desc1=降低{{color|#b4f7ff|2}}坍缩值|dest=3}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_20|无用之物|几枚散发着不祥气息的硬币落在你手里，你不禁追问她是否与萨米传说中北地的邪祟有所关联。她告诉你，那些硬币是牺牲的同伴留下的财物。
+<br>“自然即力量，我们既然汲取了力量，当然会去对抗威胁。”}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_20|无用之物|一块密文板落在你手里，你很惊讶，这也是她口中“多余的东西”吗？
+<br>“我们不承认它是萨米。它借用了萨米。”语毕，她为你解读了密文板上的预兆。你感觉她的叙述方式很陌生，或许过于直白，以至于......你感到毫无缘由地害怕。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_20|无用之物|她握住了你的手，低声念诵祷告。你很害怕你的生命会和那些野地的林木一样枯竭，但听着她的声音，你的确感到越来越平静、放松。她究竟在向什么祷告？面对这个问题，她只是笑了笑，没有回答。}}
+
+|事件20=
+{{ISEvent/scene|floor=I|开始|Avg_pic_rogue_2_32|沼泽里的抽泣声|你带着队伍小心翼翼地前进，生怕遇上什么奇怪的萨米玩意。可没过多久，你就听到有什么东西不停在你耳边抽泣。你赶紧让队员们全体警戒准备战斗，但过了好长一段时间，也没什么恐怖的敌人出现。最后，你鼓起勇气向着声音的来源走去，发现那儿有一个不停抽泣的佩洛。
+|选项=
+{{ISEvent/choose|simple|你是故意的吗！|unknown|desc1=气不打一处来|dest=1}}
+{{ISEvent/choose|simple|要来点糖吗？|shield|desc1=消耗{{color|red|5}}源石锭，获得{{color|#b4f7ff|2}}护盾值|dest=2}}
+{{ISEvent/choose|simple|你迷路了？|leave|desc1=离开|dest=3}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_2_32|沼泽里的抽泣声|你让他赶紧离开，但他就是待在那里，扭扭捏捏的，一边抽泣一边徘徊。这搞得你十分烦躁，最终准备强行驱逐他。
+|选项=
+{{ISEvent/choose|simple|进入战斗|battle|desc1=遭遇一场[[ISW-DF 半吊子之旅|{{color|#b4f7ff|特殊的战斗}}]]}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_2_32|沼泽里的抽泣声|你看得出他不太会说话，于是递给了他一块软糖以示友好。他闻了闻，拿走吃了，随后从口袋里拿出了一包未拆封的餐巾纸送给你。谢天谢地，你还是能在萨米遇见正常人的——虽然他从头到尾一句话都不说，还总在那儿哭哭唧唧。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_2_32|沼泽里的抽泣声|你虽然很生气他在树后面藏了半天也不回你一句话，但他至少也是个人类，不是什么吓人的萨米怪物。于是你让队员们原地休息了一会，随后继续向前进发。}}
+
+|事件21=
+{{ISEvent/scene|floor=II,III|开始|Avg_pic_rogue_2_16|有利可图|你从不怀疑鸭爵带来麻烦的能力，但看到他聚集起一帮受到污染的萨米人在举行仪式，你还是感到背后一凉。即使他和你说，这些东西只是用来创造财富的道具，它们也没有主动攻击你，但这件事本身，实在是太诡异了！
+|选项=
+{{ISEvent/choose|simple|破坏仪式|unknown|desc1=你不能这样做！|dest=1}}
+{{ISEvent/choose|simple|分我一点|gold|desc1=<small>''（需要抗干扰指数大于{{color|#b4f7ff|3}}）''</small>获得{{color|#b4f7ff|7}}源石锭|dest=2}}
+{{ISEvent/choose|simple|算了|leave|desc1=多一事不如少一事|dest=3}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_2_16|有利可图|你对仪式内容一无所知，但有一点你很清楚：不能让这些受污染的萨米人继续在萨米的大地上存在。除此之外，你还要给这只无法无天的鸭子一点教训。
+|选项=
+{{ISEvent/choose|simple|进入战斗|battle|desc1=遭遇一场[[ISW-DF 无中生钱|{{color|#b4f7ff|特殊的战斗}}]]}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_2_16|有利可图|鸭爵虽然抠门，但似乎并不排斥花钱消灾这件事。在收到一些源石后，你开开心心离开了。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_2_16|有利可图|萨米的怪事太多了，遇上没什么威胁的，就睁一只眼闭一只眼吧。}}
+
+|事件22=
+{{ISEvent/scene|floor=III,IV|开始|Avg_pic_rogue_2_17|随行人员|你见到了一支停在萨米的豪华车队，坐在车里的人看上去都非富即贵，而周围却没什么保镖或是雇佣兵之类的角色。无意间，你瞥到了在一辆车中谈天说地的鸭爵，而后你又扫视了一圈，最终看到了靠在一棵树上的高普尼克。
+|选项=
+{{ISEvent/choose|simple|这里不安全！|unknown|desc1=你不能这样做！|dest=1}}
+{{ISEvent/choose|simple|偷听他们聊天|population|desc1=<small>''（需要抗干扰指数大于{{color|#b4f7ff|1}}）''</small>消耗{{color|red|3}}目标生命，获得{{color|#b4f7ff|3}}希望|dest=2}}
+{{ISEvent/choose|simple|还是走吧|leave|desc1=和我有什么关系呢？|dest=3}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_2_17|随行人员|很显然，是鸭爵把这帮人忽悠到这危险的地方来的。为了把他们赶回哥伦比亚，你抡起了自己的拳头。哦，高普尼克看到你了。
+|选项=
+{{ISEvent/choose|simple|进入战斗|battle|desc1=遭遇一场[[ISW-DF 豪华车队|{{color|#b4f7ff|特殊的战斗}}]]}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_2_17|随行人员|高普尼克瞟了你一眼，见你没有进一步接近的意思，也就没有管你。于是你耗费了人生中重要的时间听这群人谈天说地吹了整整二十四小时。整理一下后，你获得了几条能够让你赚得盆满钵满的消息。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_2_17|随行人员|就算他们透露了什么惊天动地的大消息，你现在也没法把它们换成实实在在的利益，算啦算啦。}}
+
+|事件23=
+{{ISEvent/scene|floor=V,VI,VII|开始|Avg_pic_rogue_2_18|邪恶计划鸭|就像那些哥伦比亚漫画中所描绘的一样，在远离人烟的荒山野岭中，坐落着一座反派堡垒，他和他的爪牙潜藏其间，秘密开发着威胁整片大地的可怕武器......哦，这个反派......是一只鸭子？
+|选项=
+{{ISEvent/choose|simple|他准没做好事！|unknown|desc1=捣毁他的老窝！|dest=1}}
+{{ISEvent/choose|simple|你在做什么？|relic|desc1=获得一件随机收藏品|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=2}}
+{{ISEvent/choose|simple|离开|leave|desc1=和我有什么关系呢？|dest=3}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_2_18|邪恶计划鸭|你看到鸭爵出现就知道一定没好事，趁着他们没反应过来，你准备先发制人。
+|选项=
+{{ISEvent/choose|simple|进入战斗|battle|desc1=遭遇一场[[ISW-DF “正义使者”|{{color|#b4f7ff|特殊的战斗}}]]}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_2_18|邪恶计划鸭|在发现了你之后，鸭爵邀请你进来参观。原来，这里并不是什么“邪恶堡垒”，只是一个被蓝卡坞剧组租借来拍摄影片的科考站。你和导演主演们握手畅谈，还收到了一份来自剧组的小礼物。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_2_18|邪恶计划鸭|科考任务繁重，你不准备花时间去掺和鸭爵的邪恶计划了。毕竟，万一发生什么事，哥伦比亚政府总会解决的，不是么？}}
+
+|事件24=
+{{ISEvent/scene|floor=III,IV|开始|Avg_23_I08|百里连营|似乎有一支规模庞大的军队驻扎在了冰原上，营寨一眼望不到头。是乌萨斯吗？还是东国？抑或是大炎？也有可能都不是，这些营寨的样式完全与之不符。或许你应该近距离观察一下。
+|选项=
+{{ISEvent/choose|simple|走近一些|unknown|desc1=消耗{{color|red|3}}目标生命|dest=1}}
+{{ISEvent/choose|simple|一边警戒一边前进|unknown|desc1=<small>''（需要抗干扰指数大于{{color|#b4f7ff|1}}）''</small>安全至上|dest=1}}
+{{ISEvent/choose|simple|还是离开吧|leave|desc1=太危险了|dest=2}}
+}}
+{{ISEvent/scene|遭遇|Avg_23_I08|百里连营|营寨中射出的箭矢对你的队伍造成了一定的伤害，可当你走到营寨中时，里面却什么都没有。就像是一个幻影，一场骗局。正当你准备离开时，嘹亮的号角声凭空响起，原本空无一物的幻影帐篷中走出一位位身着异服的库兰塔，他们迅速排好阵列，将一位库兰塔将军拱卫在其间。他将武器指向了你。
+|选项=
+{{ISEvent/choose|simple|进入战斗|battle|desc1=遭遇一场[[ISW-SP 天途半道|{{color|#b4f7ff|特殊的战斗}}]]}}
+{{ISEvent/choose|simple|快逃！|leave|desc1=太危险了|dest=2}}
+}}
+{{ISEvent/scene|结束|Avg_23_I08|百里连营|这座营寨太过庞大，你花费了好长时间才到达它的边界。然而，你惊讶地发现，还有数个规模相当的营寨首尾相连，向着北方不断延伸，正如一位独行的骑士，在大地上留下一个个脚印。}}
+
+|事件25=
+{{ISEvent/scene|floor=III,IV|开始|Avg_pic_rogue_1_2|请君入戏|银白的冰原上搭起了猩红色的帐篷，不知内情的人们掀开帘子，发现一幕戏剧正待上演。
+|选项=
+{{ISEvent/choose|simple|看一会吧|unknown|desc1=就当是休息了|dest=1}}
+{{ISEvent/choose|simple|钱包掉了|totem|desc1=消耗{{color|red|12}}源石锭，获得一个较为稀有的密文板|dest=2}}
+{{ISEvent/choose|simple|一看就不对劲|leave|desc1=多一事不如少一事|dest=3}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_1_2|请君入戏|这里上演的剧目叫做《霜牡与雪牝》，讲述雪祀的一对双子护卫惨死的故事，真是恶趣味......等等，那对演员怎么把武器对着观众？......伴舞们怎么也从舞台上跳下来了？......你们想要干什么？
+|选项=
+{{ISEvent/choose|simple|进入战斗|battle|desc1=遭遇一场[[ISW-SP 夙愿将偿|{{color|#b4f7ff|特殊的战斗}}]]}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_1_2|请君入戏|在你准备进去看戏前，你突然发现自己的钱包不见了，你在帐篷外找了许久，却只发现了一块奇怪的木刻。当你回头时，不远处的帐篷已经烧了起来，无人生还。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_1_2|请君入戏|哪有什么剧团会跑到人烟稀少的萨米来演出戏剧呢？还是离他们远点吧。}}
+
+|事件26=
+{{ISEvent/scene|floor=IV,V|开始|Avg_pic_rogue_3_42|北风女巫|你无论如何也没想到，半个人影都见不到的冰原上会有一座小木屋，屋子的主人会是一位通晓多国语言、礼貌得体的萨卡兹女士。她邀请你进屋休息，还为你准备了茶水和甜点。随后，她就带上篮子，冒着风雪出门采摘植物，临走前，她嘱咐你就在屋子里好好休息，不要胡乱走动，也可以休息好后直接离开。总之，她似乎不希望你探查她藏在屋子里的秘密。
+|选项=
+{{ISEvent/choose|simple|随意走动触摸|unknown|desc1=简单转转不会有事的|dest=1}}
+{{ISEvent/choose|simple|乖乖照做|gold|desc1=<small>''（需要抗干扰指数大于{{color|#b4f7ff|5}}）''</small>获得{{color|#b4f7ff|6}}源石锭和{{color|#b4f7ff|3}}希望|dest=2}}
+{{ISEvent/choose|simple|那就赶紧走吧|leave|desc1=小命要紧|dest=3}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_42|北风女巫|房子似乎被你的无礼激怒了。它分裂开来，变成了四根食腐者枯枝，火炉旁休息的那些......哦不，那是逐腐兽？！这可怕的女人难道是什么食腐者王庭里的重要人物吗？！不然哪有正常人会用这些东西建房子！
+|选项=
+{{ISEvent/choose|simple|进入战斗|battle|desc1=遭遇一场[[ISW-SP 惩罚|{{color|#b4f7ff|特殊的战斗}}]]}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_42|北风女巫|没过多久，女巫就回来了，她为你准备了一顿丰盛的大餐，还为你准备了些口粮。你好奇她为什么要对自己那么好，她只用一句“您使命重大”的托词就含糊敷衍了过去。既然没发生什么坏事，你也就安然接受了。至于她的初衷？谁知道呢，反正不是一见钟情。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_42|北风女巫|你听说过许多和萨米有关的奇闻异事，听说一些可怕的萨满会把人骗进屋子中，然后让活体房屋把人吃掉。你越想越觉得可怕，趁着这房子还没什么动静，女巫也还没对你做些什么，还是赶紧离开比较好。}}
+
+|事件27=
+{{ISEvent/scene|floor=V,VI,VII|开始|Avg_pic_rogue_3_43|时刻警惕|你在冰原上遇见了六个彷徨的灵魂。毫无疑问，他们已经被污染了。从外表上看，他们就像是无名无姓的普通受害者。或许你愿意大发慈悲，让他们在此解脱。
+|选项=
+{{ISEvent/choose|simple|动手|unknown|desc1=长痛不如短痛|dest=1}}
+{{ISEvent/choose|simple|算了|leave|desc1=多一事不如少一事|dest=2}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_43|时刻警惕|你让队伍做好准备，然后狙击干员率先发起了攻击。然而，射向敌人的弩箭被他们随手抓住，源石技艺则在半空中就消融殆尽。你顿时明白，眼前的家伙们并不好惹，但现在已经没有退路了。
+|选项=
+{{ISEvent/choose|simple|进入战斗|battle|desc1=遭遇一场[[ISW-SP 英雄无名|{{color|#b4f7ff|特殊的战斗}}]]}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_43|时刻警惕|你的直觉告诉你，这些家伙不好对付。于是你带着队伍绕开了他们。}}
+
+|事件28=
+{{ISEvent/scene|floor=V,VI,VII|开始|Avg_pic_rogue_3_44|猜疑链|一个萨米部族接纳了大量外乡人。然而种族与国别的差异让他们相互之间猜忌重重，抱怨与窃窃私语汇成了一条暗流在部族里流淌。这里并没有坍缩体出现，但最终，谎言的影子击碎了人们的理智，整个部族里乱作一团。
+|选项=
+{{ISEvent/choose|simple|维持秩序|shield|desc1=获得{{color|#b4f7ff|1}}护盾值|dest=1}}
+{{ISEvent/choose|simple|勘察情况并维持秩序|shield|desc1=<small>''（需要抗干扰指数大于{{color|#b4f7ff|3}}）''</small>获得{{color|#b4f7ff|3}}护盾值|dest=2}}
+{{ISEvent/choose|simple|避免纷争|leave|desc1=多一事不如少一事|dest=3}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_44|猜疑链|你和萨米部族的萨满一起为尚有理智的人开辟了避难区，然后开始着手应对暴徒。
+|选项=
+{{ISEvent/choose|simple|进入战斗|battle|desc1=遭遇一场[[ISW-SP 腹背受敌|{{color|#b4f7ff|特殊的战斗}}]]}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_44|猜疑链|你和萨米部族的萨满一起在易守难攻的位置设置了避难区为那些尚有理智的人提供庇护，极力将暴徒们阻隔在外。
+|选项=
+{{ISEvent/choose|simple|进入战斗|battle|desc1=遭遇一场[[ISW-SP 腹背受敌|{{color|#b4f7ff|特殊的战斗}}]]}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_44|猜疑链|你发现自己心头也涌上了一股宣泄暴力的冲动，这绝对不合常理，于是你赶紧带着自己的队员离开了。}}
+
+|事件ex1=
+{{ISEvent/scene|floor=I,II,III,IV,V,VI|开始|Avg_pic_rogue_3_45|变化|距离第一次发现冰原尽头的巨大设施已经过去了许多年，在这期间发生了诸多大事：《泰拉冰原巨构研究及修复公约》——黑洞协议的诞生，巨兽萨米的离去，坍缩体研究带来的又一次科技爆发。前往北方，去到那个改变一切的地方无疑是探险家们的夙愿，可是，邀请函上所说的考验......到底是什么呢？就在这时，你发现营地里多了个陌生的人影，而其他队员似乎都没看到他。
+|选项=
+{{ISEvent/choose|simple|出示视界邀约|unknown|desc1=持有{{color|#b4f7ff|视界邀约}}|dest=1}}
+{{ISEvent/choose|simple|伸手去够武器|leave|desc1=有入侵者！|dest=2}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_45|变化|你下意识地掏出了邀约交给来人，他看了一眼，点点头，随后就转身消失在你眼前。在他消失的那一刻，你似乎看到了罗德岛的标志与一支骨笔。然而，下一秒，你就置身于萨尔贡的黄沙之中，队员们在这突变下陷入恐慌，而你却很清楚，这就是对你的考验，你得证明自己。
+|选项=
+{{ISEvent/choose|simple|进入战斗|battle|desc1=遭遇一场[[ISW-SP 黄沙幻境|{{color|#b4f7ff|特殊的战斗}}]]}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_45|变化|就在你想要攻击他的时候，他消失在了雾气之中，其他科考队员都带着惊讶的目光看着你。还好，这场闹剧很快就过去了，你们再次踏上了前往冰原的道路。}}
+
+<!--命运所指-->
+|事件story1=
+{{ISEvent/scene|etype=命运所指|开始|Avg_pic_rogue_3_28|走过萨米的臂膀|科考队走上山脊，大地渐渐消失在身后，远方景色被风雪笼罩，近处只余一条看不到终点的路。你和队员走在其间，不知从何而来，不知到何处去，只是不断重复行进这一过程。山风轰鸣，落雪隆隆，自然向众人提出疑问——<br/>“还要前进吗？”
+|选项={{ISEvent/choose|simple|前进|unknown|desc1=没有什么可以阻挡我们！|dest=1}}
+{{ISEvent/choose|simple|戴上头盔|unknown|desc1=<small>''（需要{{color|#b4f7ff|树痕之盔}}）''</small>持有{{color|#b4f7ff|树痕之盔}}，决心已定|dest=2}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_28|走过萨米的臂膀|很显然，环境已不能阻挡人类的脚步，于是，古老山脉抬起一座山峰横在众人面前。萨米想要了解你们的决心。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_28|走过萨米的臂膀|战士的决心不容置疑，萨米也知晓这一点。于是风雪慢慢散去。在目力可及的远方，黑暗愈发清晰。}}
+
+|事件story2=
+{{ISEvent/scene|开始|Avg_pic_rogue_3_29|木裂前兆|密文板将你引到了“树痕”的所在地。他的部队似乎刚刚经历过一场惨烈的战斗，每个人身上都多少带了点伤。但没有人呻吟，也没有人咒骂，他们就像林地本身，寂静，却充满力量。你想上前与他搭话，将密文板亲手交给他。但他远远看到你手中的木刻后，便命令战士们起身，继续向雪原前进。留给你的，只有一个杂乱的营地。
+|选项={{ISEvent/choose|collection|搜索营地|226|desc1=获得收藏品{{color|#b4f7ff|树痕之盔}}|dest=1}}
+{{ISEvent/choose|simple|拿取资源|hp|desc1=回复{{color|#b4f7ff|3}}目标生命|dest=2}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_29|木裂前兆|他们前进时带走了几乎所有物资。但在“树痕”的帐篷里，你找到了他的头盔。当一个萨米战士丢下头盔迎战，就说明，他已有了必死的决心。考虑到密文板上所雕刻的内容，你赶紧带领队伍去追赶“树痕”。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_29|木裂前兆|你搜刮了些营地里剩余的物资后便和队友们一起离开了，你关心这个萨米人的生死，然而对于他的结局，密文板上已经说得很清楚了。你不想以身犯险。}}
+
+|事件story3=
+{{ISEvent/scene|开始|Avg_pic_rogue_3_30|悲观者囚笼|凛视绘制的路线把你带到了一处巨大的洞窟中。这里没有光源，每当你想要点灯或者打开手电筒时，凛视都会阻止你。你只能抓着她的手，一步一步往前走。当你再次见到光芒时，你看到了一个祭坛，祭坛上放着一朵花，没有根系、正在绽放、尖锐无比。祭坛四周坐着许多独眼巨人，然而他们都不出声，只是“盯着”眼前的花。“你的前路会比刚刚走过的更为黑暗，”凛视自言自语道，“如果还能走，就去拿起花吧。”在说到“花”这个词的瞬间，所有独眼巨人都望向了你。
+|选项={{ISEvent/choose|collection|捧起祭坛上的花|227|desc1=获得收藏品{{color|#b4f7ff|无垠赠礼}}|dest=1}}
+{{ISEvent/choose|simple|还是算了|chaos_purify|desc1=降低{{color|#b4f7ff|3}}坍缩值|dest=2}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_30|悲观者囚笼|你伸手去捧。却连触摸都做不到。你试图将精神集中在花上，不一会就觉得自己头晕目眩......你尝试了许多办法，都没能移动这朵花分毫——就在脑袋里混沌一片的瞬间，它的根系在你脑海中扎根。“非实之土，无根之花，彼方之钥。”凛视喃喃自语。你仍碰不到那朵花，但它与你之间的相对坐标被固定了下来。你能够“带走”它了。独眼巨人们探头低语，目送你与凛视离开。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_30|悲观者囚笼|“那就让我们回去吧，这条路并不好走。”凛视带着你回到了队伍中，一切就像从未发生过一样。自始至终，其他独眼巨人都没发声。不知为何，你觉得心里轻松了许多。}}
+
+|事件ex2=
+{{ISEvent/scene|开始|Avg_pic_rogue_3_46|重构|当你的队伍到达营地时，其他相关准备都已就绪了，你将材料交付给凯尔希，她把材料解离后分发至各个部门。随着仪器发出轰鸣，科学家们各就各位，浩大的巨构修复工程正式开启。在第一阶段，探索者们需要清理坍缩体，彻底隔绝它们对环形巨构的影响。
+|选项={{ISEvent/choose|collection|无视坍缩污染|239|desc1=获得负面收藏品{{color|#b4f7ff|坍缩之种}}|dest=1}}
+{{ISEvent/choose|simple|过载使用探测仪器|unknown|desc1=消耗{{color|red|3}}抗干扰指数|dest=1}}
+{{ISEvent/choose|simple|依靠安玛的遗赠|unknown|desc1=失去{{color|red|安玛的爱}}|desc2=<small>{{mdi|help-circle}} 仅持有{{color|#b4f7ff|安玛的爱}}时出现</small>|dest=1}}
+}}
+{{ISEvent/scene|第一阶段结束|Avg_pic_rogue_3_46|重构|消除坍缩体的威胁后，我们需要调查巨构与其附属建筑，用泰拉的材料尽可能修复一切破损部位，同时启动当初用以应对克雷松的空间稳定装置，在萨米雪祀的协助，以及对精灵所拥有的先史知识的解析应用下，应当能够彻底稳定此处失序的空间洪流，保证调查与修复工作不受干扰。
+|选项={{ISEvent/choose|collection|强行修复，无视空间撕裂|240|desc1=获得负面收藏品{{color|#b4f7ff|空间碎片}}|dest=2}}
+{{ISEvent/choose|simple|斥资购买高精尖材料|unknown|desc1=消耗{{color|red|50}}源石锭|dest=2}}
+{{ISEvent/choose|simple|以雪祀遗物加强稳定性|unknown|desc1=失去{{color|red|树痕之盔}}|dest=2}}
+{{ISEvent/choose|simple|依靠安玛的遗赠|unknown|desc1=失去{{color|red|安玛的爱}}|desc2=<small>{{mdi|help-circle}} 仅持有{{color|#b4f7ff|安玛的爱}}时出现</small>|dest=2}}
+}}
+{{ISEvent/scene|第二阶段结束|Avg_pic_rogue_3_46|重构|现场清理与建筑修复工作皆已完成。最后，我们需要破解建筑中各类操作装置与巨构本身的联系。哥伦比亚的科研人员、莱塔尼亚的术师、萨米的萨满和几支精通巫术的萨卡兹一起攻克这最后的难题。而工程人员需要解决的，则是整个巨构的供能问题。
+|选项={{ISEvent/choose|collection|以最粗暴的方式解决供能|241|desc1=获得负面收藏品{{color|#b4f7ff|深度灼痕}}|dest=3}}
+{{ISEvent/choose|simple|心怀希望，步步为营|unknown|desc1=消耗{{color|red|20}}希望|dest=3}}
+{{ISEvent/choose|simple|以无垠赠礼保证供能|unknown|desc1=失去{{color|red|无垠赠礼}}|dest=3}}
+{{ISEvent/choose|simple|依靠安玛的遗赠|unknown|desc1=失去{{color|red|安玛的爱}}|desc2=<small>{{mdi|help-circle}} 仅持有{{color|#b4f7ff|安玛的爱}}时出现</small>|dest=3}}
+}}
+{{ISEvent/scene|巨构重新启动|Avg_pic_rogue_3_46|重构|整个设施被修复一新，巨构重新启动。无根花园圃泛起点点星光，圆环现出幽深空洞。门扉已然打开，静静等待着访客的到来。进入大门的物资、人员、预案都已准备完毕，而你将是第一个跨进它的人。}}
+
+|事件ex3=
+{{ISEvent/scene|开始|Avg_pic_rogue_3_47|探索者的一小步|前一秒，你仍身在冰原深处，下一秒，你就进入了炽热的荒漠。在你背后，是一个与冰原的巨构相同，但几乎已经被风沙侵蚀殆尽的残破巨构。考虑到前方环境十分恶劣，你立刻向门的另一端发出求援讯息。
+|选项={{ISEvent/choose|simple|等待回应|unknown|desc1=小心为上|dest=1}}
+}}
+{{ISEvent/scene|回应|Avg_pic_rogue_3_47|探索者的一小步| {{mdi|information-variant-circle}} 以下选项随机出现
+|选项={{ISEvent/choose|desc|desc1=【护盾值】||dest=2}}
+{{ISEvent/choose|desc|desc1=【进阶2名干员】||dest=3}}
+{{ISEvent/choose|desc|desc1=【招募1名任意干员】||dest=4}}
+{{ISEvent/choose|desc|desc1=【收藏品】||dest=5}}
+{{ISEvent/choose|desc|desc1=【战斗】||dest=6}}
+}}
+{{ISEvent/scene|护盾值|Avg_pic_rogue_3_47|探索者的一小步|等待了一段时间后，一支小队带着构建阵地的材料从门内出现。
+|选项={{ISEvent/choose|simple|好了，让我们前进吧|shield|desc1=获得{{color|#b4f7ff|5}}护盾值|dest=7}}}}
+{{ISEvent/scene|进阶干员|Avg_pic_rogue_3_47|探索者的一小步|等待了一段时间后，一支运输队带着足够武装两位干员的物资从门内出现。
+|选项={{ISEvent/choose|item|好了，让我们前进吧|高级物资配给券|desc1=提升{{color|red|2}}坍缩值，但立即进阶2名干员<br/>{{color|#b4f7ff|高级物资配给券}}|dest=7}}}}
+{{ISEvent/scene|招募干员|Avg_pic_rogue_3_47|探索者的一小步|等待了一段时间后，一位你急需的干员从门内出现。
+|选项={{ISEvent/choose|item|好了，让我们前进吧|高级人事调度函|desc1=提升{{color|red|2}}坍缩值，但立即招募1名任意干员<br/>{{color|#b4f7ff|高级人事调度函}}|dest=7}}}}
+{{ISEvent/scene|收藏品|Avg_pic_rogue_3_47|探索者的一小步|等待了一段时间后，一件物品被送到了你手中。
+|选项={{ISEvent/choose|simple|好了，让我们前进吧|relic|desc1=获得收藏品|dest=7}}}}
+{{ISEvent/scene|战斗|Avg_pic_rogue_3_47|探索者的一小步|等待了一段时间后，一支充满敌意的队伍从门内出现。等等，他们不是从冰原尽头来的，讯息发去哪里了？难道门还能通向其他地方吗？！
+{{ISEvent/choose|simple|先迎战吧|battle|desc1=遭遇一场[[ISW-SP 亘古仇敌|{{color|#b4f7ff|特殊的战斗}}]]}}}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_47|探索者的一小步|似乎是因为年久失修，支援到来后巨构便停止了工作。你和队员们商议决定先就地探索一下周边，在巨构重启后立刻返回。高温让刚从极地来的你们感到极度不适，但这不是最糟糕的。前方的黄沙泛起金光，金属反射出的光线不断闪烁，后方响起若有若无的号角声，恐惧与臣服的威压如浪潮般袭来。你突然明白过来，现在的当务之急不是探索，而是在一场绝无胜算的战争中幸存下来。}}
+
+<!--得偿所愿-->
+|事件chest=
+{{ISEvent/scene|etype=得偿所愿|开始|Avg_pic_rogue_3_23|鲍勃杂货店|蔬菜罐头、啤酒、香料，这些产品在当地显然很受欢迎，你等了半天才有机会单独和这家小店的店主攀谈。你刚说上两句话，对方就激动地一头钻进货架，想从那些滞销积压的货品里找出一件送给你作礼物。
+|选项={{ISEvent/choose|simple|选择他手中的货品|relic|desc1=获得收藏品|dest=1}}
+{{ISEvent/choose|simple|选择他脚边的货品|relic|desc1=<small>''（需要抗干扰指数大于{{color|#b4f7ff|1}}）''</small>获得收藏品|dest=1}}
+{{ISEvent/choose|simple|选择仓库深处的货品|relic|desc1=<small>''（需要抗干扰指数大于{{color|#b4f7ff|3}}）''</small>获得收藏品|dest=1}}
+{{ISEvent/choose|simple|选择推车里刚到的新货品|relic|desc1=获得收藏品|desc2=<small>{{mdi|help-circle}} 仅持有{{color|#b4f7ff|四叶草化石}}时出现</small>|dest=1}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_23|鲍勃杂货店|他告诉你，多亏了那段时间里每个愿意买酒的人，他的老板“通过一些手段”提前出了狱，正好赶上了哥伦比亚向北开拓的热潮，甚至扩展了业务范围。“不过我们确实不该想着把这些现代科技玩意卖给萨米人。”他拍了拍给你的礼物，显然并不在意这一点亏损。}}
+
+<!--安全的角落-->
+|事件safe=
+{{ISEvent/scene|etype=安全的角落|开始|Avg_pic_rogue_2_46|科考站|你与科考队员们找到了一座无人使用的科考站。麦哲伦熟练地打开了站点入口的密码锁并把大家迎了进去。萨米的寒风已经暂时远离，现在可以静下心来，好好整理一下思绪。
+|选项={{ISEvent/choose|desc|desc1={{mdi|information-variant-circle}} '''以下选项随机出现3个'''}}
+{{ISEvent/choose|simple|稍事休息|hp|desc1=获得{{color|#b4f7ff|3}}目标生命上限|dest=1}}
+{{ISEvent/choose|item|强化训练|高级物资配给券|desc1=获得进阶券<br/>{{color|#b4f7ff|高级物资配给券}}|dest=2}}
+{{ISEvent/choose|simple|鼓舞士气|population|desc1=获得{{color|#b4f7ff|3}}希望|dest=3}}
+{{ISEvent/choose|simple|重整编制|member|desc1=可携带干员{{color|#b4f7ff|+1}}|dest=4}}
+{{ISEvent/choose|simple|维护设备|vision|desc1=提升{{color|#b4f7ff|1}}抗干扰指数|dest=5}}
+{{ISEvent/choose|simple|求得启示|totem|desc1=获得密文板|dest=6}}
+{{ISEvent/choose|desc|desc1={{mdi|information-variant-circle}} '''若是在探索者档案【[[探索者的银凇止境/探索者档案#2023年7月_探足|{{color|#b4f7ff|探足}}]]】中通过【命运所指】遭遇此事件，则除以上选项外必定出现：'''}}
+{{ISEvent/choose|simple|无人机好像有新发现|hp|desc1=回复{{color|#b4f7ff|所有}}目标生命，获得{{color|#b4f7ff|3}}希望，进阶一名干员|dest=7}}
+}}
+{{ISEvent/scene|稍事休息|avg_pic_rogue_2_46|科考站|处在荒野之中，享受文明的便利与安全成了一种奢侈。趁着还暖和，闭眼歇息吧。}}
+{{ISEvent/scene|强化训练|avg_pic_rogue_2_46|科考站|踏足雪原更需要的是经验，而非设备。}}
+{{ISEvent/scene|鼓舞士气|avg_pic_rogue_2_46|科考站|当怪谈、仪式与自然的话题充斥整个房间时，人们就会更加急切地想要去探索前方的未竟之地。}}
+{{ISEvent/scene|重整编制|avg_pic_rogue_2_46|科考站|科考站的通讯设备尚能使用，是时候联系后备人员加入队伍了。}}
+{{ISEvent/scene|维护设备|avg_pic_rogue_2_46|科考站|勘察设备是雪原探索的重中之重，为了维持其运作，定期检修必不可少。}}
+{{ISEvent/scene|求得启示|avg_pic_rogue_2_46|科考站|萨米的萨满们在屋外的树木处求得了启示，于是他们将萨米的旨意分享给了众人。}}
+{{ISEvent/scene|麦哲伦的命运所指|avg_pic_rogue_2_46|科考站|探险中的选择有很多，有时应依照经验，有时应听从命运。跟着麦哲伦的无人机，你在屋中的角落发现了一些陈旧的物资。在一个包装完整的铁盒子中，存放着非常多口味丰富的哥伦比亚营养零食。是哪个吃独食的研究员偷偷藏在这里的呢？}}
+
+<!--兴致盎然-->
+|事件ent1=
+{{ISEvent/scene|etype=兴致盎然|开始|Avg_pic_rogue_3_1|北地巫师竞技|各个部族正在聚会！连误闯的你们也受到了邀请。在分享了不少故事、笑话和树汁饮料后，萨米人突然安静了下来，几个穿着打扮明显是雪祀的人步态庄严地走进了树林。聚会的萨米主持人走了过来，用一板一眼的腔调询问你愿不愿意“选择一位斗士”。在他身后，一群奇形怪状的“巨人”在雪祀们的驱使下走出了树林。
+|选项={{ISEvent/choose|simple|接过名册木板，是该选择了！|unknown|desc1=消耗{{color|red|3}}源石锭|dest=1}}
+{{ISEvent/choose|simple|这好像要挺久的，还是赶路要紧|leave|desc1=他向你道别，并祝你吃饱穿暖|dest=9}}
+}}
+{{ISEvent/scene|选择一位斗士|Avg_pic_rogue_3_1|北地巫师竞技| {{mdi|information-variant-circle}} 以下选项随机出现
+|选项={{ISEvent/choose|desc|desc1=【源石锭】20%概率||dest=2}}
+{{ISEvent/choose|desc|desc1=【护盾值】20%概率||dest=3}}
+{{ISEvent/choose|desc|desc1=【抗干扰指数】15%概率||dest=4}}
+{{ISEvent/choose|desc|desc1=【收藏品】5%概率||dest=5}}
+{{ISEvent/choose|desc|desc1=【可惜！】40%概率||dest=6}}
+}}
+{{ISEvent/scene|“兽角岩”|Avg_pic_rogue_3_1|北地巫师竞技|“兽角岩”大获全胜，一拳将“莫西巨草”打得翻了个四脚朝天，后者身体上附着的苔藓洒得到处都是！你选择的战争傀儡赢了！主持人哈哈大笑着送来了你的奖品。
+|选项={{ISEvent/choose|simple|哈！几根柳条怎能胜过磐石！|gold|desc1=获得{{color|#b4f7ff|4}}源石锭|dest=7}}
+}}
+{{ISEvent/scene|“树眉毛”|Avg_pic_rogue_3_1|北地巫师竞技|“树眉毛”一甩身就闪过了“大雪暴”投来的巨大雪块，然后跑步接近对方，还接了一个敏捷的空翻，用腿部的重量将对手轰倒在地——你也没想到它还有这一招！你选择的战争傀儡赢了！主持人哈哈大笑着送来了你的奖品，这次是更多的食用聚块和凝胶。
+|选项={{ISEvent/choose|simple|不要光靠体格评判对手的能耐！|shield|desc1=获得{{color|#b4f7ff|1}}护盾值|dest=7}}
+}}
+{{ISEvent/scene|“烫手斯丹”|Avg_pic_rogue_3_1|北地巫师竞技|“烫手斯丹”泥土的双掌上竟显现出密文！它们显然散发出了高温！“烫手斯丹”火热的连续掌击打得“异铁皮阿萨格”浑身冒火花！你选择的战争傀儡赢了！主持人哈哈大笑着送来了你的奖品，你惊奇地发现其中竟有一架微型作业平台。
+|选项={{ISEvent/choose|simple|“烫手斯丹”掌法显然是练过！|vision|desc1=获得{{color|#b4f7ff|1}}抗干扰指数|dest=7}}
+}}
+{{ISEvent/scene|“老比约恩”|Avg_pic_rogue_3_1|北地巫师竞技|像一堆枯树杈搭起的羽兽窝一样、摇摇欲坠、步履蹒跚的“老比约恩”突然大显神威，一把将“走路石墙”推倒并狂殴！你选择的战争傀儡赢了！这个结果除了你没多少人料到！操控它的年轻姑娘显然长出了一口气。“她刚接班，干得不错！”主持人一边把大奖递给你一边喊，声音几乎要被观众的叫好声掩盖。
+|选项={{ISEvent/choose|simple|花草根须令顽石也不得不让道！|relic|desc1=获得一件随机收藏品|dest=7}}
+}}
+{{ISEvent/scene|可惜！|Avg_pic_rogue_3_1|北地巫师竞技|有那么一会儿，你觉得你选中的战争傀儡肯定要赢了，但“门卫海尔玛”使出了扬起地上积雪和泥土的技能，最终更胜一筹。主持人朝你耸了耸肩，然后便笑眯眯地凑近，等着你开口说话。
+|选项={{ISEvent/choose|simple|可惜！|unknown|desc1=还以为这次可以赢的|dest=7}}
+{{ISEvent/choose|desc|desc1= {{mdi|information-variant-circle}} 如果连续触发5次【可惜！】选项，则在第五次触发【可惜！】时替换为：}}
+{{ISEvent/choose|simple|连输五次！|unknown|desc1=你在心中质问时间、自我和大地|dest=8}}
+}}
+{{ISEvent/scene|再来一次|Avg_pic_rogue_3_1|北地巫师竞技|巨大的战争傀儡完全不知疲倦，操控它取胜的雪祀正得意地挥舞着木杖。“下一场！再打啊！”你不禁觉得这些一反常态大吼着、吹着口哨的萨米人亲切了不少。主持人笑呵呵地把名册又朝你递来——整个聚会场上，严肃的气氛已经一点都没剩下了。
+|选项=
+{{ISEvent/choose|simple|没来过萨米的人一定没见过！|unknown|desc1=消耗{{color|red|3}}源石锭|dest=1}}
+{{ISEvent/choose|simple|劲爆！刺激！但是该离开了|leave|desc1=这种几率控制的游戏应该适度|dest=9}}
+}}
+{{ISEvent/scene|连输五次！|Avg_pic_rogue_3_1|北地巫师竞技|打不过就加入！这回你选“门卫海尔玛”！你赢了！你恶狠狠地朝天空挥舞着拳头，仿佛向它释放着一切。主持人拍拍你的肩膀，微笑着说奖品已经准备好，但享乐总应有度，也许你该上路了。你看了看你的奖品，发现它比事前约定的更加豪华。
+|选项=
+{{ISEvent/choose|simple|但总觉得，有那么一点，空虚|relic|desc1=获得一件随机收藏品}}
+}}
+{{ISEvent/scene|离开|Avg_pic_rogue_3_1|北地巫师竞技|你离开了部族的聚会场，身后传来了树干与泥土碰撞的声音和人们欢乐尽兴的大笑。}}
+
+|事件ent2=
+{{ISEvent/scene|开始|Avg_pic_rogue_3_2|最好的朋友|“亲爱的朋友，听我说......”在远离部族集会篝火的地方，你见到一个搂着树独自喝酒的萨米人。看到你走过来，他眼神闪躲地询问身旁的树：“你介意认识一个陌生人吗？不介意？好吧。”
+|选项={{ISEvent/choose|simple|加入他们|unknown|desc1=来一杯吧，大家都会熟络起来的|dest=1}}
+{{ISEvent/choose|simple|离开|leave|desc1=还是不要打扰他们了|dest=2}}
+}}
+{{ISEvent/scene|加入他们|Avg_pic_rogue_3_2|最好的朋友| {{mdi|information-variant-circle}} 以下选项随机出现
+|选项=
+{{ISEvent/choose|desc|desc1=【RESULT 1】<br>他讲了部族里一名战士牺牲的故事，但你听到一半时意识到，他所说的这个人正“生活”在部族之中。不知是酒精还是故事的作用，你感到自己开始冒汗。}}
+{{ISEvent/choose|simple|听下去|chaos|desc1=提升{{color|red|2}}坍缩值|dest=3}}
+{{ISEvent/choose|simple|仓皇离开|unknown|desc1=消耗{{color|red|1}}护盾值|dest=2}}
+{{ISEvent/choose|simple|留下|unknown|desc1=消耗{{color|red|1}}目标生命上限|dest=3}}
+{{ISEvent/choose|desc|desc1=【RESULT 2】<br>当舌头尝出那种奇妙的滋味时，你有点后悔自己这杯酒喝得太快了......你想抱怨一下这种酒有多难喝，但对方根本没有抬头看你的表情，只是笨拙地又给你倒了一杯酒。}}
+{{ISEvent/choose|simple|仓皇离开|unknown|desc1=消耗{{color|red|1}}护盾值|dest=2}}
+{{ISEvent/choose|simple|留下|unknown|desc1=消耗{{color|red|1}}目标生命上限|dest=3}}
+{{ISEvent/choose|desc|desc1=【RESULT 3】<br>他讲了部族里一个卧病在床的老人被角兽接走，在林地最高处度过生命最后时刻的故事。讲完之后，他拍拍身旁的树，请求树也在他临死前将他接走，举到很高的地方看看太阳。}}
+{{ISEvent/choose|simple|他们关系真好！|population|desc1=获得{{color|#b4f7ff|2}}希望|dest=3}}
+{{ISEvent/choose|desc|desc1=【RESULT 4】<br>他讲了一个路过部族的哥伦比亚商人不幸遇到牙兽的故事。你循着他说的方向找过去，在积雪底下发现了一件商人遗留的货品。令人疑虑的是，周围明显留下了萨米人的法术痕迹。}}
+{{ISEvent/choose|simple|收下|relic|desc1=获得一件随机收藏品|dest=3}}
+{{ISEvent/choose|desc|desc1=【RESULT END】<br>你恢复意识时，发现自己正蜷缩成一团趴在地上，唯一能想起来的事情是自己似乎一口气喝得太多。那个萨米人很快地瞟了你一眼，扔给你什么东西，又转头继续和树聊起天来。}}
+{{ISEvent/choose|simple|离开|population|desc1=提升{{color|red|2}}坍缩值，获得{{color|#b4f7ff|2}}希望，获得一件随机收藏品|dest=2}}
+}}
+{{ISEvent/scene|离开|Avg_pic_rogue_3_2|最好的朋友|你向这名萨米人告别，而他从始至终都没有看过你一眼，只是对身边的树张开双手，请他的树朋友送他回家。他话音刚落，一根树枝便哗啦啦地降到了他身边。}}
+{{ISEvent/scene|留下|Avg_pic_rogue_3_2|最好的朋友|“我可以再给你讲一个秘密......有人在听也没、没关系，那个人不是本地人，听不懂我在说什么。”这个萨米人又灌下一大口酒，对着树絮絮叨叨地说。
+|选项=
+{{ISEvent/choose|simple|再喝一口|unknown|desc1=消耗{{color|red|3}}目标生命|dest=1}}
+{{ISEvent/choose|simple|离开|leave|desc1=还是不要打扰他们了|dest=2}}
+}}
+
+|事件ent3=
+{{ISEvent/scene|开始|Avg_pic_rogue_3_3|深渊入口|科考队发现了一个深不见底的大洞。坑洞的表面十分规则，向下望去，能看到各种奇异的植物与符号。科考队员们十分兴奋，他们希望你能够批准他们使用野外勘察设备，向下探明深洞的极限。
+|选项={{ISEvent/choose|desc|desc1={{mdi|information-variant-circle}} 根据抗干扰指数出现【那就试试看】或【设备坏了，就地点样】选项}}
+{{ISEvent/choose|simple|那就试试看|unknown|desc1=系好缆绳，勘察设备缓缓下降|dest=1}}
+{{ISEvent/choose|simple|设备坏了，就地点样|gold|desc1=抗干扰指数为{{color|red|0}}，获得{{color|#b4f7ff|大量}}源石锭|dest=7}}
+{{ISEvent/choose|simple|拒绝|leave|desc1=安全第一|dest=6}}
+{{ISEvent/choose|desc|desc1={{mdi|information-variant-circle}} '''若是在探索者档案【[[探索者的银凇止境/探索者档案#2023年12月_血脉|{{color|#b4f7ff|血脉}}]]】中通过【命运所指】遭遇此事件，则除以上选项外必定出现：'''}}
+{{ISEvent/choose|simple|抛下寻路种|relic|desc1=获得一件随机收藏品|dest=8}}
+}}
+{{ISEvent/scene|进行勘察|Avg_pic_rogue_3_3|深渊入口| {{mdi|information-variant-circle}} 以下结果和选项随机出现
+|选项=
+{{ISEvent/choose|desc|desc1=【RESULT 1】<br>显示屏中什么都没有出现，只有平整而光滑的岩壁。对于它的成因，科考队员们毫无头绪。}}
+{{ISEvent/choose|simple|重新操作设备|unknown|desc1=再试试看|dest=2}}
+{{ISEvent/choose|simple|设备过热，暂时休息|unknown|desc1=停工了！|dest=3}}
+{{ISEvent/choose|desc|desc1=【RESULT 2】<br>显示屏中出现了一些从未见过的植物。它们攀附在岩壁上，如网格般相互连接，似乎是在填补这个空洞。一些队员已经想到了它所能产生的经济价值。}}
+{{ISEvent/choose|simple|重新操作设备|gold|desc1=获得{{color|#b4f7ff|3}}源石锭|dest=2}}
+{{ISEvent/choose|simple|设备过热，暂时休息|gold|desc1=获得{{color|#b4f7ff|3}}源石锭|dest=3}}
+{{ISEvent/choose|desc|desc1=【RESULT 3】<br>显示屏中出现了一些不规则的岩壁隆起。在这些位置上，粘液状分泌物在不断涌出，顺着岩壁缓缓流淌。一些队员记录了勘察设备所在的相对位置，并对这些分泌物进行了取样。}}
+{{ISEvent/choose|simple|重新操作设备|hp|desc1=回复{{color|#b4f7ff|1}}目标生命|dest=2}}
+{{ISEvent/choose|simple|设备过热，暂时休息|hp|desc1=回复{{color|#b4f7ff|1}}目标生命|dest=3}}
+{{ISEvent/choose|desc|desc1=【RESULT 4】<br>显示屏中出现了多个从未见过的符号样式。这些符号忽明忽暗，保持着呼吸般的平稳节奏。一些队员取出笔记本开始临摹，随后开始思考符号背后的含义。}}
+{{ISEvent/choose|simple|重新操作设备|population|desc1=获得{{color|#b4f7ff|1}}希望|dest=2}}
+{{ISEvent/choose|simple|设备过热，暂时休息|population|desc1=获得{{color|#b4f7ff|1}}希望|dest=3}}
+}}
+{{ISEvent/scene|再试试看|Avg_pic_rogue_3_3|深渊入口|设备仍在运作，科考队员们紧张地盯着屏幕。
+|选项={{ISEvent/choose|simple|继续下降|unknown|desc1=会有什么呢？|dest=1}}
+}}
+{{ISEvent/scene|设备过热|Avg_pic_rogue_3_3|深渊入口|勘察暂时停止，科考队员们开始比对研究刚刚获得的资料，想据此推测大洞的成因。
+|选项={{ISEvent/choose|desc|desc1= {{mdi|information-variant-circle}}以下选项随机出现 }}
+{{ISEvent/choose|simple|一无所获|unknown|desc1=白费功夫|dest=4}}
+{{ISEvent/choose|simple|从信息中拼凑出新挖掘点的位置|unknown|desc1=好像有些发现？|dest=5}}
+}}
+{{ISEvent/scene|设备降温|Avg_pic_rogue_3_3|深渊入口|当设备降温后，科考队员们又跃跃欲试，想要申请使用设备的权限。
+|选项=
+{{ISEvent/choose|simple|再试试看吧|unknown|desc1=消耗{{color|red|1}}抗干扰指数|dest=1}}
+{{ISEvent/choose|simple|拒绝|leave|desc1=安全第一|dest=6}}
+}}
+{{ISEvent/scene|有些发现|Avg_pic_rogue_3_3|深渊入口|拼凑出的线索最终让科考队在大洞边缘挖出了一件遗物。用于储存该物品的容器由一种有机高分子生物材料制成。没有泰拉文明能够制作这样的材料，难道说，这里也是一处史前遗迹？
+|选项=
+{{ISEvent/choose|simple|离开|unknown|desc1=获得收藏品|dest=4}}
+}}
+{{ISEvent/scene|离开|Avg_pic_rogue_3_3|深渊入口|要是勘察设备全用在这地方，一会我们连回去的路都找不到，于是你果断拒绝了队员们的请求。}}
+{{ISEvent/scene|就地点样|Avg_pic_rogue_3_3|深渊入口|你们在洞的边缘就地采样，结果无意中发现了一个存满贵金属的盒子！这可是实打实的价值，比虚无缥缈的勘察未知要实在多了。}}
+{{ISEvent/scene|缪尔赛思的命运所指|Avg_pic_rogue_3_3|深渊入口|从莱茵生命生态实验室送来的特殊种子被抛入空洞，队员们急切地等待着种子标示出空洞的深度。然而，种子很快就停止了下落。一位队员穿戴好装备下去回收种子。当她回来时，手上只捧回了一件物品。根据她的陈述与拍摄的照片，洞内似乎形成了独特的生态系统，而他们投下的种子，刚刚被一只羽兽吃了。}}
+
+<!--失与得-->
+|事件sacrifice1=
+{{ISEvent/scene|etype=失与得|开始|Avg_pic_rogue_3_21|低地市集|一棵巨大的族树沉在泥沼中，树干、根系、沼泽边到处都是萨米商贩。树枝来回搬动摊位，动物大声呼喊叫卖商品或是传递信息，木械傀儡行走于地面与沼泽间存储货物。一切都是那么地新奇！
+|选项={{ISEvent/choose|simple|在粗枝前以物易物|sacrifice|desc1=请问交易员在哪里？<br>''※选择一个收藏品''|dest=1}}
+{{ISEvent/choose|simple|帮助拿着密文板的萨米人|chaos|desc1=提升{{color|red|4}}坍缩值，获得一组{{color|#b4f7ff|特别}}的密文板|desc2=<small>{{mdi|help-circle}} 仅未持有{{color|#bfbfbf|伤痕}}与{{color|#bfbfbf|空无}}密文板时出现</small>|dest=6}}
+{{ISEvent/choose|simple|匆匆离开|leave|desc1=真邪门！|dest=7}}
+{{ISEvent/choose|simple|循着嚎叫声走去|battle|desc1=获得{{color|#b4f7ff|1}}护盾值，并遭遇挑战|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级5或6时出现</small>|dest=8}}
+{{ISEvent/choose|simple|循着号角声走去|battle|desc1=获得{{color|#b4f7ff|1}}护盾值，并遭遇挑战|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级7或以上时出现</small>|dest=9}}
+}}
+{{ISEvent/scene|开始交易|Avg_pic_rogue_3_21|低地市集|{{mdi|help-circle}} ''根据选择的收藏品的稀有度进入不同的事件''
+|选项=
+{{ISEvent/choose|simple|【选择一个低稀有度收藏品】||dest=2}}
+{{ISEvent/choose|simple|【选择一个中稀有度收藏品】||dest=4}}
+{{ISEvent/choose|simple|【选择一个高稀有度收藏品】||dest=5}}
+}}
+{{ISEvent/scene|低稀有度交易|Avg_pic_rogue_3_21|低地市集|树枝上的一只小鼷兽叼走了你拿来交易的物品，然后从树枝间取出了一些货物让你选择。
+|选项=
+{{ISEvent/choose|simple|选择粗糙奇物|relic|desc1=获得收藏品|desc2=※随机低稀有度收藏品|dest=3}}
+{{ISEvent/choose|simple|选择碎草药|hp|desc1=回复{{color|#b4f7ff|4}}目标生命|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=3}}
+{{ISEvent/choose|simple|选择好看的织物|gold|desc1=获得{{color|#b4f7ff|6}}源石锭|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=3}}
+}}
+{{ISEvent/scene|交易结束|Avg_pic_rogue_3_25|低地市集|你从萨米人手中获得了现在急需的物资，现在可以继续前进了。临行前，你让随行的科考队员多拍了几张照，这样一来，当同伴们不相信你那添油加醋的吹嘘时，你就有办法让他们沉默。}}
+{{ISEvent/scene|中稀有度交易|Avg_pic_rogue_3_21|低地市集|一个覆满藤蔓的傀儡从沼泽中冒出，拿走了你拿来交易的物品，与此同时，它从水中拖出了一个箱子，里面放着供你选择的货物。
+|选项=
+{{ISEvent/choose|simple|选择古朴奇物|relic|desc1=获得收藏品|desc2=※随机中稀有度收藏品|dest=3}}
+{{ISEvent/choose|simple|选择湿膏药|hp|desc1=回复{{color|#b4f7ff|6}}目标生命|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=3}}
+{{ISEvent/choose|simple|选择好看的木刻|gold|desc1=获得{{color|#b4f7ff|8}}源石锭|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=3}}
+}}
+{{ISEvent/scene|高稀有度交易|Avg_pic_rogue_3_21|低地市集|操控这根粗树枝的萨满走下枝条，取走了你拿来交易的物品。在他的咒语声中，树枝为你带来了些珍贵的货物供你选择。
+|选项=
+{{ISEvent/choose|simple|选择精良奇物|relic|desc1=获得收藏品|desc2=※随机高稀有度收藏品|dest=3}}
+{{ISEvent/choose|simple|选择纯霜露|hp|desc1=回复{{color|#b4f7ff|8}}目标生命|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=3}}
+{{ISEvent/choose|simple|选择琥珀核|gold|desc1=获得{{color|#b4f7ff|12}}源石锭|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=3}}
+}}
+{{ISEvent/scene|帮助|Avg_pic_rogue_3_25|低地市集|有个萨满学徒在市场被人纠缠，你上前帮他解了围。攀谈之中，你了解到了他与他的部族。见你对他们的历史感兴趣，这位萨满学徒想了想，将手上的两块密文板交给了你。他拥有密文板，却不知道如何解读它们，所以他决定交给你，请你将这两块密文板带给他们的领袖。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_25|低地市集|这地方太奇怪了，你赶紧催促随行的科考队员离开。}}
+{{ISEvent/scene|嚎叫声|Avg_pic_rogue_3_25|低地市集|码头边，一只驮兽高昂着头颅大声吼叫。那是艘通向战争的船，已有一帮萨米战士坐在了船上。你加入了他们，船顺着狭窄的支流驶向战场。
+|选项={{ISEvent/choose|simple|进入战斗|battle|desc1=遭遇一场{{color|#b4f7ff|艰难的战斗}}<br>{{mdi|information-variant-circle}} 随机出现以下'''紧急作战'''中的一个：[[ISW-NO 以守代攻|{{color|orange|ISW-NO 以守代攻}}]] / [[ISW-NO 大迁徙|{{color|orange|ISW-NO 大迁徙}}]] / [[ISW-NO 禁区|{{color|orange|ISW-NO 禁区}}]] / [[ISW-NO 坍缩体的午后|{{color|orange|ISW-NO 坍缩体的午后}}]] / [[ISW-NO 应用测试|{{color|orange|ISW-NO 应用测试}}]] / [[ISW-NO 公司纠葛|{{color|orange|ISW-NO 公司纠葛}}]] / [[ISW-NO 杂音干扰|{{color|orange|ISW-NO 杂音干扰}}]]}}
+}}
+{{ISEvent/scene|号角声|Avg_pic_rogue_3_25|低地市集|架设在族树主干上的号角只会在市集遇到危险时响起。响应号声的战士，将得到丰厚的奖励。
+|选项={{ISEvent/choose|simple|进入战斗|battle|desc1=遭遇一场{{color|#b4f7ff|极为艰难的战斗}}<br>{{mdi|information-variant-circle}} 随机出现以下'''紧急作战'''中的一个：[[ISW-NO 本能污染|{{color|orange|ISW-NO 本能污染}}]] / [[ISW-NO 亡者行军|{{color|orange|ISW-NO 亡者行军}}]] / [[ISW-NO 求敌得敌|{{color|orange|ISW-NO 求敌得敌}}]] / [[ISW-NO 乐理之灾|{{color|orange|ISW-NO 乐理之灾}}]] / [[ISW-NO 混乱的表象|{{color|orange|ISW-NO 混乱的表象}}]] / [[ISW-NO 生人勿近|{{color|orange|ISW-NO 生人勿近}}]] / [[ISW-NO 何处无山海|{{color|orange|ISW-NO 何处无山海}}]]}}
+}}
+
+|事件sacrifice1a=
+{{ISEvent/scene|开始|Avg_pic_rogue_3_22|雪与木的笆篱|萨米一隅有块被覆雪荆棘环绕的空地，你不知何时已在其间。双月光芒从天而降，虽没有热量，却如太阳般刺眼。你想找个阴影躲避光亮，却发现整个空地上，只有一棵老树/一位人类/一只巨鸦。他们离你很远，那影子却已到你脚下。只要以一词作为贡品，你就能够受到庇荫。你脱口而出——
+|选项={{ISEvent/choose|simple|“交易”|sacrifice|desc1=词语的重量取决于物品<br>''※选择一个收藏品''|dest=1}}
+{{ISEvent/choose|simple|“树痕”|chaos|desc1=提升{{color|red|4}}坍缩值，获得一组{{color|#b4f7ff|特别}}的密文板|desc2=<small>{{mdi|help-circle}} 仅未持有{{color|#bfbfbf|伤痕}}与{{color|#bfbfbf|空无}}密文板时出现</small>|dest=6}}
+{{ISEvent/choose|simple|“疑惑”|leave|desc1=我在这里做什么？|dest=7}}
+{{ISEvent/choose|simple|“战斗”|battle|desc1=获得{{color|#b4f7ff|1}}护盾值，内心涌起争斗的渴望|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级5或6时出现</small>|dest=8}}
+{{ISEvent/choose|simple|“护卫”|battle|desc1=获得{{color|#b4f7ff|1}}护盾值，你坚持护卫一切|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级7或以上时出现</small>|dest=9}}
+}}
+{{ISEvent/scene|开始交易|Avg_pic_rogue_3_22|雪与木的笆篱|{{mdi|help-circle}} ''根据选择的收藏品的稀有度进入不同的事件''
+|选项=
+{{ISEvent/choose|simple|【选择一个低稀有度收藏品】||dest=2}}
+{{ISEvent/choose|simple|【选择一个中稀有度收藏品】||dest=4}}
+{{ISEvent/choose|simple|【选择一个高稀有度收藏品】||dest=5}}
+}}
+{{ISEvent/scene|低稀有度交易|Avg_pic_rogue_3_22|雪与木的笆篱|词语不经思考地从你口中蹦了出来，而手上拿着的，正是你想要拿来交易的物品。“过往的价值尽在于此。你有何诉求？”
+|选项=
+{{ISEvent/choose|simple|“奇物”|relic|desc1=获得收藏品|desc2=※随机低稀有度收藏品|dest=3}}
+{{ISEvent/choose|simple|“活力”|hp|desc1=回复{{color|#b4f7ff|4}}目标生命|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=3}}
+{{ISEvent/choose|simple|“金钱”|gold|desc1=获得{{color|#b4f7ff|6}}源石锭|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=3}}
+}}
+{{ISEvent/scene|交易结束|Avg_pic_rogue_3_22|雪与木的笆篱|价值已被衡定。你走入阴影，行在了队友的身旁。}}
+{{ISEvent/scene|中稀有度交易|Avg_pic_rogue_3_22|雪与木的笆篱|词语不经思考地从你口中蹦了出来，而手上拿着的，正是你想要拿来交易的物品。“未来的价值变幻莫测。你的愿望是？”
+|选项=
+{{ISEvent/choose|simple|“奇物”|relic|desc1=获得收藏品|desc2=※随机中稀有度收藏品|dest=3}}
+{{ISEvent/choose|simple|“活力”|hp|desc1=回复{{color|#b4f7ff|6}}目标生命|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=3}}
+{{ISEvent/choose|simple|“金钱”|gold|desc1=获得{{color|#b4f7ff|8}}源石锭|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=3}}
+}}
+{{ISEvent/scene|高稀有度交易|Avg_pic_rogue_3_22|雪与木的笆篱|词语不经思考地从你口中蹦了出来，而手上拿着的，正是你想要拿来交易的物品。“未来的价值变幻莫测。你的愿望是？”
+|选项=
+{{ISEvent/choose|simple|“奇物”|relic|desc1=获得收藏品|desc2=※随机高稀有度收藏品|dest=3}}
+{{ISEvent/choose|simple|“活力”|hp|desc1=回复{{color|#b4f7ff|1或12}}目标生命|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=3}}
+{{ISEvent/choose|simple|“金钱”|gold|desc1=有15%概率获得{{color|#b4f7ff|30}}源石锭|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=3}}
+}}
+{{ISEvent/scene|“树痕”|Avg_pic_rogue_3_22|雪与木的笆篱|词语不经思考地从你口中蹦了出来，继而你向前走入阴影。你向着那三而为一的存在走去，但走到尽头，却发现只有一扇打开的木门。你走进去，便回到了队友的身旁。门的两面化作密文板，落在了你的手中。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_22|雪与木的笆篱|这地方太奇怪了，你赶紧催促随行的科考队员离开。}}
+{{ISEvent/scene|“战斗”|Avg_pic_rogue_3_22|雪与木的笆篱|词语不经思考地从你口中蹦了出来，当你走入阴影时，敌人从阴影中浮现。
+|选项={{ISEvent/choose|simple|进入战斗|battle|desc1=遭遇一场{{color|#b4f7ff|艰难的战斗}}<br>{{mdi|information-variant-circle}} 随机出现以下'''紧急作战'''中的一个：[[ISW-NO 以守代攻|{{color|orange|ISW-NO 以守代攻}}]] / [[ISW-NO 大迁徙|{{color|orange|ISW-NO 大迁徙}}]] / [[ISW-NO 禁区|{{color|orange|ISW-NO 禁区}}]] / [[ISW-NO 坍缩体的午后|{{color|orange|ISW-NO 坍缩体的午后}}]] / [[ISW-NO 应用测试|{{color|orange|ISW-NO 应用测试}}]] / [[ISW-NO 公司纠葛|{{color|orange|ISW-NO 公司纠葛}}]] / [[ISW-NO 杂音干扰|{{color|orange|ISW-NO 杂音干扰}}]]}}
+}}
+{{ISEvent/scene|“护卫”|Avg_pic_rogue_3_22|雪与木的笆篱|词语不经思考地从你口中蹦了出来，你正想走入阴影，却发现月光照耀下，敌人早已整装待发。
+|选项={{ISEvent/choose|simple|进入战斗|battle|desc1=遭遇一场{{color|#b4f7ff|极为艰难的战斗}}<br>{{mdi|information-variant-circle}} 随机出现以下'''紧急作战'''中的一个：[[ISW-NO 本能污染|{{color|orange|ISW-NO 本能污染}}]] / [[ISW-NO 亡者行军|{{color|orange|ISW-NO 亡者行军}}]] / [[ISW-NO 求敌得敌|{{color|orange|ISW-NO 求敌得敌}}]] / [[ISW-NO 乐理之灾|{{color|orange|ISW-NO 乐理之灾}}]] / [[ISW-NO 混乱的表象|{{color|orange|ISW-NO 混乱的表象}}]] / [[ISW-NO 生人勿近|{{color|orange|ISW-NO 生人勿近}}]] / [[ISW-NO 何处无山海|{{color|orange|ISW-NO 何处无山海}}]]}}
+}}
+
+|事件sacrifice2=
+{{ISEvent/scene|开始|Avg_40_i06|安玛塔卢|你本以为这只是另一条兽道，可走到半路时，你突然发现，与你一同前行的，不是你的科考队员，而是一头又一头的岩角兽。在兽道尽头，巨大的白色角兽正在花圃中酣睡。角兽在祂周围吃食嬉戏，清泉从祂身旁潺潺流过。你心中突然跳出了一个念头——祂并非栖息于此，林地因祂的休憩而存在。
+|选项={{ISEvent/choose|simple|奉上密文板|sacrifice|desc1=我愿向祂寻求<br>''※选择一个密文板''|dest=1}}
+{{ISEvent/choose|simple|寻求“树痕”的踪迹|chaos|desc1=提升{{color|red|4}}坍缩值，获得一组{{color|#b4f7ff|特别}}的密文板|desc2=<small>{{mdi|help-circle}} 仅未持有{{color|#bfbfbf|伤痕}}与{{color|#bfbfbf|空无}}密文板时出现</small>|dest=6}}
+{{ISEvent/choose|simple|啜饮清泉|leave|desc1=从祂身边走过|dest=7}}
+{{ISEvent/choose|simple|护卫林地|battle|desc1=获得{{color|#b4f7ff|1}}希望，祂的休憩不容侵扰|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级5或6时出现</small>|dest=8}}
+{{ISEvent/choose|simple|坚守林地|battle|desc1=获得{{color|#b4f7ff|1}}希望，祂的休憩不容侵扰|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级7或以上时出现</small>|dest=9}}
+}}
+{{ISEvent/scene|开始交易|Avg_40_i06|安玛塔卢|{{mdi|help-circle}} ''根据选择的密文板的稀有度进入不同的事件''
+|选项=
+{{ISEvent/choose|simple|【选择一个低稀有度密文板】||dest=2}}
+{{ISEvent/choose|simple|【选择一个中稀有度密文板】||dest=4}}
+{{ISEvent/choose|simple|【选择一个高稀有度密文板】||dest=5}}
+}}
+{{ISEvent/scene|低稀有度交易|Avg_40_i06|安玛塔卢|白色角兽抖了下耳朵，木刻上的符号消弭于无形。祂接受了你的奉献，现在你想要——
+|选项=
+{{ISEvent/choose|simple|寻求新的启示|totem|desc1=获得密文板|desc2=※随机低稀有度密文板|dest=3}}
+{{ISEvent/choose|simple|寻求希望|population|desc1=获得{{color|#b4f7ff|2}}希望|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=3}}
+{{ISEvent/choose|simple|寻求护佑|shield|desc1=获得{{color|#b4f7ff|2}}护盾值|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=3}}
+}}
+{{ISEvent/scene|交易结束|Avg_40_i06|安玛塔卢|你献上奉献，你获得回馈。当你从梦中醒来时，科考队的其他成员还在各忙各的，没有打扰你休息。}}
+{{ISEvent/scene|中稀有度交易|Avg_40_i06|安玛塔卢|白色角兽甩了甩尾巴，木刻上的符号消弭于无形。祂接受了你的奉献，现在你想要——
+|选项=
+{{ISEvent/choose|simple|寻求新的启示|totem|desc1=获得密文板|desc2=※随机中稀有度密文板|dest=3}}
+{{ISEvent/choose|simple|寻求希望|population|desc1=获得{{color|#b4f7ff|3}}希望|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=3}}
+{{ISEvent/choose|simple|寻求护佑|shield|desc1=获得{{color|#b4f7ff|3}}护盾值|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=3}}
+}}
+{{ISEvent/scene|高稀有度交易|Avg_40_i06|安玛塔卢|白色角兽睁开一只眼睛。祂的瞳孔清澈而纯净，让你一时忘记了一切，只是怔怔与祂对视。当你回过神来时，祂已闭上了眼睛，木刻上的符号消弭于无形。祂接受了你的奉献，现在你想要——
+|选项=
+{{ISEvent/choose|simple|寻求新的启示|totem|desc1=获得密文板|desc2=※随机高稀有度密文板|dest=3}}
+{{ISEvent/choose|simple|寻求希望|population|desc1=获得{{color|#b4f7ff|4}}希望|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=3}}
+{{ISEvent/choose|simple|寻求护佑|shield|desc1=获得{{color|#b4f7ff|4}}护盾值|desc2=<small>{{mdi|help-circle}} 仅在坍缩等级3或以上时出现</small>|dest=3}}
+}}
+{{ISEvent/scene|“树痕”|Avg_40_i06|安玛塔卢|当你提出疑问后，那缀满冰晶的兽角便开始脱落，碎片落在了你的面前。你刚要道谢，一抬头，才发现眼前并不是什么角兽，而是一位随行萨满。梦中的启示落在手中，成了两块不祥的密文板。}}
+{{ISEvent/scene|结束|Avg_40_i06|安玛塔卢|你不想打扰角兽休息，于是尝了一口祂身旁流淌的清泉。泉水清冽而甘甜，心头的悲苦似乎都减少了一些。正当你回味那丝甜蜜时，你被身旁的队友摇醒。似乎刚刚发生的一切，只是一场幻梦。}}
+{{ISEvent/scene|护卫|Avg_40_i06|安玛塔卢|林地边缘气氛压抑，黑影缓缓逼近，于是你走上前去，准备给那些不速之客一个教训，好似保卫祂，就如保卫自己那般重要。
+|选项={{ISEvent/choose|simple|进入战斗|battle|desc1=遭遇一场{{color|#b4f7ff|艰难的战斗}}<br>{{mdi|information-variant-circle}} 随机出现以下'''紧急作战'''中的一个：[[ISW-NO 以守代攻|{{color|orange|ISW-NO 以守代攻}}]] / [[ISW-NO 大迁徙|{{color|orange|ISW-NO 大迁徙}}]] / [[ISW-NO 禁区|{{color|orange|ISW-NO 禁区}}]] / [[ISW-NO 坍缩体的午后|{{color|orange|ISW-NO 坍缩体的午后}}]] / [[ISW-NO 应用测试|{{color|orange|ISW-NO 应用测试}}]] / [[ISW-NO 公司纠葛|{{color|orange|ISW-NO 公司纠葛}}]] / [[ISW-NO 杂音干扰|{{color|orange|ISW-NO 杂音干扰}}]]}}
+}}
+{{ISEvent/scene|坚守|Avg_40_i06|安玛塔卢|林地边缘火光点点，那是准备狩猎祂的异象。你拔出武器，向着不速之客的位置走去。你不太清楚自己为何要挺身而出保卫一头野兽，可能在你的潜意识中，保护祂本身，便是一种奖赏。
+|选项={{ISEvent/choose|simple|进入战斗|battle|desc1=遭遇一场{{color|#b4f7ff|极为艰难的战斗}}<br>{{mdi|information-variant-circle}} 随机出现以下'''紧急作战'''中的一个：[[ISW-NO 本能污染|{{color|orange|ISW-NO 本能污染}}]] / [[ISW-NO 亡者行军|{{color|orange|ISW-NO 亡者行军}}]] / [[ISW-NO 求敌得敌|{{color|orange|ISW-NO 求敌得敌}}]] / [[ISW-NO 乐理之灾|{{color|orange|ISW-NO 乐理之灾}}]] / [[ISW-NO 混乱的表象|{{color|orange|ISW-NO 混乱的表象}}]] / [[ISW-NO 生人勿近|{{color|orange|ISW-NO 生人勿近}}]] / [[ISW-NO 何处无山海|{{color|orange|ISW-NO 何处无山海}}]]}}
+}}
+
+<!--先行一步-->
+|事件scout=
+{{ISEvent/scene|etype=先行一步|开始|Avg_pic_rogue_3_25|探寻前路|前面便是未曾踏足的地域，你停下脚步，准备先找人到前面去探探路。
+|选项={{ISEvent/choose|simple|派遣科考队员|adventure|desc1=选择一名干员|dest=1}}
+{{ISEvent/choose|simple|咨询当地土著|population|desc1=获得{{color|#b4f7ff|2}}希望|dest=2}}
+{{ISEvent/choose|collection|征求凛视的意见|228|desc1=获得收藏品{{color|#b4f7ff|路网}}|dest=3}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_25|探寻前路|你选定的科考队员很快就收拾完毕，带着设备出发了。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_25|探寻前路|经过交流，你从当地萨米人口中了解了前方的一些情况。}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_25|探寻前路|凛视向你转述了她所“见”的事物——轻雾帷幕、刺痛迷梦、无形针刺、黑色钥匙。你完全搞不懂她在说些什么，于是请求她为你指一条路。这一次，她没有和你打哑谜，将一条清晰可见的路线画在了你的地图上。}}
+<!--树篱之途-->
+|事件迷境=
+{{ISEvent/scene|etype=树篱之途|开始|Avg_pic_rogue_3_27|前行的林地|虬结的树木与藤蔓彻底拦住了你的去路，萨米人口中无数生灵的命运顺枝叶延伸，在你眼前交错相连。你反复确认过，当地人给你的路线图确实指向这个方向。
+|选项={{ISEvent/choose|simple|树上就不能走吗？|teleport|desc1=消耗{{color|red|1}}抗干扰指数，进入深埋迷境（{{color|#b4f7ff|此处环境发生变化}}）|dest=1}}
+{{ISEvent/choose|simple|取出伐木斧|unknown|desc1=清除林木，开出道路|dest=2}}
+}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_27|前行的林地|''进入【[[探索者的银凇止境#区域|{{color|#b4f7ff|深埋迷境}}]]】''}}
+{{ISEvent/scene|结束|Avg_pic_rogue_3_27|前行的林地|你终于砍开了杂乱的林木和藤条，阳光照入林间，什么东西掉在了地上。你产生了一种奇怪的直觉——或许你刚刚破坏了什么精妙的人造物。但造成的损坏已经无法复原，你只好捡起掉落的物件离开。
+|选项=
+{{ISEvent/choose|desc|desc1={{mdi|information-variant-circle}} 以下选项随机出现一项}}
+{{ISEvent/choose|simple|离开|gold|desc1=获得{{color|#b4f7ff|2}}源石锭}}
+{{ISEvent/choose|simple|离开|population|desc1=获得{{color|#b4f7ff|1}}希望}}
+{{ISEvent/choose|simple|离开|hp|desc1=回复{{color|#b4f7ff|1}}目标生命}}
+{{ISEvent/choose|simple|离开|relic|desc1=获得一件随机收藏品}}
+}}
+
+}}

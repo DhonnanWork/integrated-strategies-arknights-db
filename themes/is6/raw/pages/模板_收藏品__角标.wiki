@@ -1,0 +1,77 @@
+<includeonly>{{#switch:{{{1|}}}
+
+|notrade=
+<span class="mc-tooltips"><span style="cursor:help;background:#cd0000;color:white;padding:0 5px;border:1px solid #ffffff85;border-radius:2px;box-shadow:0 0 5px 1px #cd0000a1;">{{mdi|close-circle}}</span><span style="display:none;" data-size="350" data-trigger="mouseenter focus">不可于【失与得】交换</span></span>
+
+|stack=
+<span class="mc-tooltips"><span style="cursor:help;background:#00aa00;color:white;padding:0 5px;border:1px solid #ffffff85;border-radius:2px;box-shadow:0 0 5px 1px #00aa00ad;">{{mdi|transfer-up}}</span><span style="display:none;" data-size="350" data-trigger="mouseenter focus">可计数叠加层数</span></span>
+
+|oneoff=
+<span class="mc-tooltips"><span style="cursor:help;background:#663399;color:white;padding:0 5px;border:1px solid #ffffff85;border-radius:2px;box-shadow:0 0 5px 1px #663399a1;">{{mdi|trophy-broken}}</span><span style="display:none;" data-size="350" data-trigger="mouseenter focus">一次性使用</span></span>
+
+|noshop=
+<span class="mc-tooltips"><span style="cursor:help;background:#005EAD;color:white;padding:0 5px;border:1px solid #9DD8FF;border-radius:2px;">{{mdi|currency-usd-off}}</span><span style="display:none;" data-size="350" data-trigger="mouseenter focus">不在诡意行商中出售</span></span>
+
+|dlc1=
+<span class="mc-tooltips"><span style="cursor:help;background:linear-gradient(90deg,#bcaec4,#4e6d92);color:white;padding:0 5px;border:1px solid #ffffff85;border-radius:2px;box-shadow:0 0 5px 1px #663399a1;">{{mdi|numeric-1-box-outline}}</span><span style="display:none;" data-size="350" data-trigger="mouseenter focus">【内容拓展·Ⅰ】加入的收藏品</span></span>
+
+|dlc2=
+<span class="mc-tooltips"><span style="cursor:help;background:linear-gradient(90deg,#c3ad27,#302317);color:white;padding:0 5px;border:1px solid #ffffff85;border-radius:2px;box-shadow:0 0 5px 1px #663399a1;">{{mdi|numeric-2-box-outline}}</span><span style="display:none;" data-size="350" data-trigger="mouseenter focus">【内容拓展·Ⅱ】加入的收藏品</span></span>
+
+|type_doghunt=
+<span class="mc-tooltips"><span style="cursor:help;background:radial-gradient(black,#9d0c0c);color:white;padding:0 5px;border:1px solid #ff808085;border-radius:2px;box-shadow:0 0 5px 1px #a12f2fa1;">{{mdi|dog-side}}</span><span style="display:none;text-align:center;" data-size="350" data-trigger="mouseenter focus">与“追猎”作战有关</span></span>
+
+|suit_king=
+<span class="mc-tooltips"><span style="cursor:help;background:radial-gradient(black,#1179b5);color:white;padding:0 5px;border:1px solid #00b8ff85;border-radius:2px;box-shadow:0 0 5px 1px #000000a1;">{{mdi|chess-king}}</span><span style="display:none;text-align:center;" data-size="350" data-trigger="mouseenter focus">属性：国王收藏品<br>（可被收藏品【诸王的冠冕】识别）</span></span>
+
+|suit_demonking=
+<span class="mc-tooltips"><span style="cursor:help;background:radial-gradient(black,#B52711);color:white;padding:0 5px;border:1px solid #ff000085;border-radius:2px;box-shadow:0 0 5px 1px #000000a1;">{{mdi|crown}}</span><span style="display:none;text-align:center;" data-size="350" data-trigger="mouseenter focus">属性：魔王收藏品<br>（可被收藏品【魔王的祭器】识别）</span></span>
+
+|trade_levelup=
+<span class="mc-tooltips"><span style="cursor:help;background:#51f6b9;color:white;padding:0 5px;border:1px solid #9DD8FF;border-radius:2px;">{{mdi|autorenew}}</span><span style="display:none;" data-size="350" data-trigger="mouseenter focus">在失与得中交换低稀有度的藏品时有概率出现</span></span>
+
+|noyiyu=
+<span class="mc-tooltips"><span style="cursor:help;background:#9B1D48;color:white;padding:0 5px;border:1px solid #FFD1DD;border-radius:2px;">{{mdi|heart-off-outline}}</span><span style="display:none;" data-size="350" data-trigger="mouseenter focus">不在易与中出售</span></span>
+
+|bossdrop=
+<span class="mc-tooltips"><span style="cursor:help;background:#8c1d2d;color:white;padding:0px 5px;border:1px solid #ffd6a8;border-radius:2px;">{{mdi|sword}}</span><span style="display:none;text-align:center;" data-size="350" data-trigger="mouseenter focus">可能在“险路恶敌”类关卡通关后，或在“天师府分队”完成所有“传说”、完成所有“杂疑”时掉落</span></span>
+
+|seedreward=
+<span class="mc-tooltips"><span style="cursor:help;background:#6B4F1D;color:white;padding:0px 5px;border:1px solid #F5D98C;border-radius:2px;">{{mdi|seed-outline}}</span><span style="display:none;text-align:center;" data-size="350" data-trigger="mouseenter focus">可能在“种因得果”事件中奖励</span></span>
+
+|type_curse=
+<span class="mc-tooltips"><span style="cursor:help;background:radial-gradient(black,#3c0c9d);color:white;padding:0 5px;border:1px solid #aa80ff85;border-radius:2px;box-shadow:0 0 5px 1px #000000a1;">{{mdi|eye|rotate=90}}</span><span style="display:none;text-align:center;" data-size="350" data-trigger="mouseenter focus">属性：诡谲断章收藏品<br>（可被【论断】类收藏品识别）</span></span>
+
+|merchant_refresh=
+<span class="mc-tooltips"><span style="cursor:help;background:#e65a10;color:white;padding:0 5px;border:1px solid #ff9a3d;border-radius:2px;">{{mdi|store-clock-outline}}</span><span style="display:none;text-align:center;" data-size="350" data-trigger="mouseenter focus">仅在加深效果为“诡意行商刷新后更容易销售贵重收藏品”的印象重建后有概率于诡意行商出售</span></span>
+
+|merchant_refresh2=
+<span class="mc-tooltips"><span style="cursor:help;background:#00c87e;color:white;padding:0 5px;border:1px solid #008152;border-radius:2px;">{{mdi|store-clock-outline}}</span><span style="display:none;text-align:center;" data-size="350" data-trigger="mouseenter focus">仅在使用“触锁代币”刷新后出现的诡意行商中有概率出售</span></span>
+
+|truth_common=
+<span class="mc-tooltips"><span style="cursor:help;background:#16a34a;color:white;padding:0 5px;border:1px solid #86efac;border-radius:2px;">{{mdi|gift-outline}}</span><span style="display:none;text-align:center;" data-size="350" data-trigger="mouseenter focus">有概率于去伪存真“寻常奖励”（投入★稀有和2-3）中出现</span></span>
+
+|truth_advanced=
+<span class="mc-tooltips"><span style="cursor:help;background:#2563eb;color:white;padding:0 5px;border:1px solid #93c5fd;border-radius:2px;">{{mdi|treasure-chest-outline}}</span><span style="display:none;text-align:center;" data-size="350" data-trigger="mouseenter focus">有概率于去伪存真“高级奖励”（投入★稀有和4-5）中出现</span></span>
+
+|truth_rare=
+<span class="mc-tooltips"><span style="cursor:help;background:#9333ea;color:white;padding:0 5px;border:1px solid #d8b4fe;border-radius:2px;">{{mdi|diamond-stone}}</span><span style="display:none;text-align:center;" data-size="350" data-trigger="mouseenter focus">有概率于去伪存真“稀有奖励”（投入★稀有和≥6）中出现</span></span>
+
+|truth_flash=
+<span class="mc-tooltips"><span style="cursor:help;background:#f59e0b;color:white;padding:0 5px;border:1px solid #fde68a;border-radius:2px;">{{mdi|lightbulb-on-outline}}</span><span style="display:none;text-align:center;" data-size="350" data-trigger="mouseenter focus">有概率于去伪存真“灵光乍现”中出现</span></span>
+
+|final_chorus_wealth=
+<span class="mc-tooltips"><span style="cursor:help;background:#0f766e;color:white;padding:0 5px;border-radius:2px;">{{mdi|music-note}}</span><span style="display:none;text-align:center;" data-size="350" data-trigger="mouseenter focus">有概率于“终曲合声”进入保护目标点后作为“无主的财富”掉落</span></span>
+
+|curse=
+<span class="mc-tooltips"><span style="cursor:help;background:#cd0000;color:white;padding:0 5px;border:1px solid #ffffff85;border-radius:2px;box-shadow:0 0 5px 1px #cd0000a1;">{{mdi|ghost|color=black|style=text-shadow:0 0 5px #ffb2b2}}</span><span style="display:none;" data-size="350" data-trigger="mouseenter focus">{{color|red|遭诅古物}}，带来负面效果的同时可被部分收藏品所识别</span></span>
+
+|notrade_rogue_2=
+<span class="mc-tooltips"><span style="cursor:help;background:#cd0000;color:white;padding:0px 5px;border: 1px solid #ffffff85;border-radius:2px;box-shadow: 0 0 5px 1px #cd0000a1;">{{mdi|close-circle}}</span><span style="display:none" data-size="350" data-trigger="mouseenter focus">不可于【风雨际会】交换</span></span>
+
+|#default=
+}}</includeonly><noinclude>
+本模板用于为[[模板:收藏品/common]]添加对应的角标<br>
+用法：<code><nowiki>{{收藏品/角标|角标代码}}</nowiki></code>
+{{Documentation}}
+</noinclude>

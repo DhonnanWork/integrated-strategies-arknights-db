@@ -1,0 +1,214 @@
+[
+  {
+    "name": "子武",
+    "iconId": "子武",
+    "motto": "敬刻一道破勇力 入时者畏惧退避",
+    "levels": {
+      "朦胧": "所有我方干员部署时，有10％概率最大生命值-20％",
+      "真切": "所有我方干员部署时，有10％概率最大生命值-30％",
+      "入髓": "所有我方干员部署时，有15％概率最大生命值-40％"
+    },
+    "awakened_effect": "【伺烛客】生命值+10％",
+    "awakened_quote": "敬刻一道破勇力 岁时醒觉 承名重岳",
+    "awakened_name": "重岳",
+    "notes": [],
+    "prts_url": "https://prts.wiki/w/岁的界园志异/见字图册#秉烛岁谱",
+    "image_path": "assets/images/presences/子武.png",
+    "image_url": "https://media.prts.wiki/9/91/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_6_%E5%B2%81%E6%97%B6_%E5%AD%90%E6%AD%A6.png"
+  },
+  {
+    "name": "丑谋",
+    "iconId": "丑谋",
+    "motto": "敬刻二思算八方 入时者移步尽失",
+    "levels": {
+      "朦胧": "每进入一个非战斗节点，有10％概率目标生命值-1",
+      "真切": "每进入一个非战斗节点，有10％概率希望、目标生命值-1",
+      "入髓": "每进入一个非战斗节点，有20％概率希望、目标生命值-1"
+    },
+    "awakened_effect": "每场战斗获得1点临时目标生命值",
+    "awakened_quote": "敬刻二思算八方 岁时醒觉 承名为望",
+    "awakened_name": "望",
+    "notes": [],
+    "prts_url": "https://prts.wiki/w/岁的界园志异/见字图册#秉烛岁谱",
+    "image_path": "assets/images/presences/丑谋.png",
+    "image_url": "https://media.prts.wiki/9/97/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_6_%E5%B2%81%E6%97%B6_%E4%B8%91%E8%B0%8B.png"
+  },
+  {
+    "name": "寅诗",
+    "iconId": "寅诗",
+    "motto": "敬刻三白日逍遥 入时者所思非人",
+    "levels": {
+      "朦胧": "所有敌人对非秉烛状态干员造成10％额外伤害",
+      "真切": "所有敌人对非秉烛状态干员造成15％额外伤害",
+      "入髓": "所有敌人对非秉烛状态干员造成25％额外伤害"
+    },
+    "awakened_effect": "【伺烛客】攻击力+10％",
+    "awakened_quote": "敬刻三白日逍遥 岁时醒觉 承名为令",
+    "awakened_name": "令",
+    "notes": [],
+    "prts_url": "https://prts.wiki/w/岁的界园志异/见字图册#秉烛岁谱",
+    "image_path": "assets/images/presences/寅诗.png",
+    "image_url": "https://media.prts.wiki/2/24/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_6_%E5%B2%81%E6%97%B6_%E5%AF%85%E8%AF%97.png"
+  },
+  {
+    "name": "卯律",
+    "iconId": "卯律",
+    "motto": "敬刻四天音传法 入时者难逾规矩",
+    "levels": {
+      "朦胧": "所有我方单位造成伤害后有0.5％概率晕眩0.5秒",
+      "真切": "所有我方单位造成伤害后有1％概率晕眩0.5秒",
+      "入髓": "所有我方单位造成伤害后有1％概率晕眩1秒"
+    },
+    "awakened_effect": "所有我方干员对每个单位造成首次伤害时还会使该单位晕眩1秒",
+    "awakened_quote": "敬刻四天音传法 岁时醒觉 承名为均",
+    "awakened_name": "均",
+    "notes": [],
+    "prts_url": "https://prts.wiki/w/岁的界园志异/见字图册#秉烛岁谱",
+    "image_path": "assets/images/presences/卯律.png",
+    "image_url": "https://media.prts.wiki/a/aa/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_6_%E5%B2%81%E6%97%B6_%E5%8D%AF%E5%BE%8B.png"
+  },
+  {
+    "name": "辰■",
+    "iconId": "辰■",
+    "motto": "敬刻授解 入时者不分",
+    "levels": {
+      "朦胧": "所有干员形象不可见",
+      "真切": "所有干员形象不可见",
+      "入髓": "所有干员形象不可见"
+    },
+    "awakened_effect": "所有干员形象不可见，初始部署费用+3",
+    "awakened_quote": "敬刻五授道解惑 岁时醒觉 承名为",
+    "awakened_name": "",
+    "notes": [
+      "※只在触发过后被收录"
+    ],
+    "prts_url": "https://prts.wiki/w/岁的界园志异/见字图册#秉烛岁谱",
+    "image_path": "assets/images/presences/辰■.png",
+    "image_url": "https://media.prts.wiki/3/3f/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_6_%E5%B2%81%E6%97%B6_%E8%BE%B0%E2%96%A0.png"
+  },
+  {
+    "name": "巳农",
+    "iconId": "巳农",
+    "motto": "敬刻六谷稻丰足 入时者朴食多餐",
+    "levels": {
+      "朦胧": "干员部署费用+2",
+      "真切": "干员部署费用+3",
+      "入髓": "干员部署费用+4"
+    },
+    "awakened_effect": "首位干员部署费用-6",
+    "awakened_quote": "敬刻六谷稻丰足 岁时醒觉 承名为黍",
+    "awakened_name": "黍",
+    "notes": [],
+    "prts_url": "https://prts.wiki/w/岁的界园志异/见字图册#秉烛岁谱",
+    "image_path": "assets/images/presences/巳农.png",
+    "image_url": "https://media.prts.wiki/c/c9/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_6_%E5%B2%81%E6%97%B6_%E5%B7%B3%E5%86%9C.png"
+  },
+  {
+    "name": "午商",
+    "iconId": "午商",
+    "motto": "敬刻七长绢聚富 入时者不知财数",
+    "levels": {
+      "朦胧": "诡意行商较为稀有的商品售价提升25％",
+      "真切": "诡意行商商品售价提升25％",
+      "入髓": "诡意行商商品售价提升25％，较为稀有的商品售价提升50％"
+    },
+    "awakened_effect": "诡意行商及易与有概率随机一件商品售价降低100％",
+    "awakened_quote": "敬刻七长绢聚富 岁时醒觉 承名为绩",
+    "awakened_name": "绩",
+    "notes": [],
+    "prts_url": "https://prts.wiki/w/岁的界园志异/见字图册#秉烛岁谱",
+    "image_path": "assets/images/presences/午商.png",
+    "image_url": "https://media.prts.wiki/8/8c/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_6_%E5%B2%81%E6%97%B6_%E5%8D%88%E5%95%86.png"
+  },
+  {
+    "name": "未建",
+    "iconId": "未建",
+    "motto": "敬刻八筑巧藏珍 入时者流连难返",
+    "levels": {
+      "朦胧": "所有我方干员部署时，流失10％最大技力值",
+      "真切": "所有我方干员部署时，流失20％最大技力值",
+      "入髓": "所有我方干员部署时，流失30％最大技力值"
+    },
+    "awakened_effect": "所有我方干员技力消耗-5％",
+    "awakened_quote": "敬刻八筑巧藏珍 岁时醒觉 承名为易",
+    "awakened_name": "易",
+    "notes": [],
+    "prts_url": "https://prts.wiki/w/岁的界园志异/见字图册#秉烛岁谱",
+    "image_path": "assets/images/presences/未建.png",
+    "image_url": "https://media.prts.wiki/a/ad/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_6_%E5%B2%81%E6%97%B6_%E6%9C%AA%E5%BB%BA.png"
+  },
+  {
+    "name": "申铸",
+    "iconId": "申铸",
+    "motto": "敬刻九铸金熔火 入时者得见其妙",
+    "levels": {
+      "朦胧": "所有【化物】敌人生命值、攻击力+10％",
+      "真切": "所有【化物】敌人生命值、攻击力+20％",
+      "入髓": "所有【化物】敌人生命值、攻击力+30％"
+    },
+    "awakened_effect": "【化物】敌人攻击力-5％",
+    "awakened_quote": "敬刻九铸金熔火 岁时醒觉 承名为年",
+    "awakened_name": "年",
+    "notes": [],
+    "prts_url": "https://prts.wiki/w/岁的界园志异/见字图册#秉烛岁谱",
+    "image_path": "assets/images/presences/申铸.png",
+    "image_url": "https://media.prts.wiki/f/fa/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_6_%E5%B2%81%E6%97%B6_%E7%94%B3%E9%93%B8.png"
+  },
+  {
+    "name": "酉疗",
+    "iconId": "酉疗",
+    "motto": "敬刻十抚伤愈痕 入时者以眠抗害",
+    "levels": {
+      "朦胧": "所有敌方受到伤害后有1％概率【沉睡】5秒",
+      "真切": "所有敌方受到伤害后有1％概率【沉睡】5秒",
+      "入髓": "所有敌方受到伤害后有1％概率【沉睡】5秒"
+    },
+    "awakened_effect": "所有敌方受到伤害后有1％概率【沉睡】5秒，所有敌方受到伤害+5％",
+    "awakened_quote": "敬刻十抚伤愈痕 岁时醒觉 承名为方",
+    "awakened_name": "方",
+    "notes": [
+      "※只在触发过后被收录"
+    ],
+    "prts_url": "https://prts.wiki/w/岁的界园志异/见字图册#秉烛岁谱",
+    "image_path": "assets/images/presences/酉疗.png",
+    "image_url": "https://media.prts.wiki/e/e3/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_6_%E5%B2%81%E6%97%B6_%E9%85%89%E7%96%97.png"
+  },
+  {
+    "name": "戌绘",
+    "iconId": "戌绘",
+    "motto": "敬刻十一卷生花 入时者皆赏便符",
+    "levels": {
+      "朦胧": "随机一个职业的干员 首次部署后立即受到便符附着",
+      "真切": "随机两个职业的干员 首次部署后立即受到便符附着",
+      "入髓": "随机三个职业的干员 首次部署后立即受到便符附着"
+    },
+    "awakened_effect": "所有【化物】敌人每秒受到1点伤害",
+    "awakened_quote": "敬刻十一卷生花 岁时醒觉 承名为夕",
+    "awakened_name": "夕",
+    "notes": [
+      "※可重复触发同等级不同效果的同名岁时，皆会生效\n※附着效果在非【狭路相逢】准备阶段时生效，令干员在部署动画播放完毕时在自身所在地块中心以自动路径召唤1个便符（不仅限于首次部署，但每场战斗每名干员仅限成功召唤1次）"
+    ],
+    "prts_url": "https://prts.wiki/w/岁的界园志异/见字图册#秉烛岁谱",
+    "image_path": "assets/images/presences/戌绘.png",
+    "image_url": "https://media.prts.wiki/7/74/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_6_%E5%B2%81%E6%97%B6_%E6%88%8C%E7%BB%98.png"
+  },
+  {
+    "name": "亥食",
+    "iconId": "亥食",
+    "motto": "敬刻十二催饭香 入时亲属饱肚肠",
+    "levels": {
+      "朦胧": "场上每有一个岁阵营干员，所有岁阵营干员每4秒回复一点技力",
+      "真切": "场上每有一个岁阵营干员，所有岁阵营干员每3秒回复一点技力",
+      "入髓": "场上每有一个岁阵营干员，所有岁阵营干员每2秒回复一点技力"
+    },
+    "awakened_effect": "场上每有一个岁阵营干员，所有干员每3秒回复一点技力",
+    "awakened_quote": "敬刻十二催饭香 岁时醒觉 承名为余",
+    "awakened_name": "余",
+    "notes": [
+      "※不会自然触发；只在【存形失意】中通过招募过多名炎国阵营干员的方法通过节点时可以进入"
+    ],
+    "prts_url": "https://prts.wiki/w/岁的界园志异/见字图册#秉烛岁谱",
+    "image_path": "assets/images/presences/亥食.png",
+    "image_url": "https://media.prts.wiki/0/0e/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_6_%E5%B2%81%E6%97%B6_%E4%BA%A5%E9%A3%9F.png"
+  }
+]

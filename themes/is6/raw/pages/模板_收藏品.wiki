@@ -1,0 +1,42 @@
+<includeonly>{{锚点|{{{ID}}}}}{{锚点|{{{名称}}}}}
+{| class="wikitable logo prts-table-dark" style="width:100%;max-width:800px;text-align:center;white-space:normal;background:#7F8082;--color-base:white"
+|-
+!style="background:#{{#switch:{{{稀有度|0}}}|稀有|RARE|1=1f999c|超稀有|SUPER_RARE|2=7d0022|313131}};"|{{#if:{{{nono|}}}||No.}}{{{ID}}}
+!style="background:#{{#switch:{{{稀有度|0}}}|稀有|RARE|1=2ac5c9|超稀有|SUPER_RARE|2=c10e3f|464646}};position:relative;" colspan=2|{{{名称}}}<!--
+--><div style="position: absolute; top: 0.2em; left: 0.5em;"><span style="background:#3175d3;color:white;padding:0px 5px;border: 1px solid #abe0ff;border-radius: 2px;">{{mdi|information-slab-circle}} [[{{{链接|{{{名称|}}}}}}|{{color|white|查看详情页面}}]]</span></div><!--
+-->{{#if:{{{角标|}}}|<div style="position:absolute;top:0.2em;right:0.5em;">{{{角标|}}}</div>}}
+|-
+|rowspan={{#if:<!--
+-->{{{条件|}}}|{{#if:<!--
+-->{{{获取|}}}|{{#if:<!--
+-->{{{备注|}}}|5|4}}|{{#if:<!--
+-->{{{备注|}}}|4|3}}}}|{{#if:<!--
+-->{{{获取|}}}|{{#if:<!--
+-->{{{备注|}}}|4|3}}|{{#if:<!--
+-->{{{备注|}}}|3|2}}}}}} style="width:15%;height:100px;background:#464646;"|{{#if: {{{iconId|}}}|{{#widget:torappu|alt={{{名称}}}|src=roguelike_topic_itempic/{{{iconId}}}.png|css=width:100px;height:100px;object-fit:contain;}}|{{#if:{{{主题|}}}|[[文件:收藏品 {{{主题}}} {{{ID}}}.png|100x100px]]|[[文件:收藏品 {{{ID}}}.png|100x100px]]}}}}
+{{#if:{{{售价|}}}{{{售价2|}}}|!style="width:100px;height:16px;background:#686868"{{!}}售价}}
+!colspan=2 style="height:16px;background:#676767"|效果
+|-
+{{#if:{{{售价|}}}{{{售价2|}}}|{{!}}style="width:100px"{{!}}{{#if:{{{售价2|}}}|{{#if:{{{售价|}}}|{{价格|{{{货币|源石锭}}}|{{{售价}}}}}<br><div style="display:inline-flex;align-items:center;gap:3px;margin-top:4px;white-space:nowrap;">{{价格|{{{货币2|目标生命}}}|{{{售价2}}}}}</div>|{{价格|{{{货币2|目标生命}}}|{{{售价2}}}}}}}|{{#ifeq:{{{价格样式|}}}|小条|{{价格|{{{货币|源石锭}}}|{{{售价}}}}}|{{#ifeq:{{{货币|源石锭}}}|目标生命|{{价格|目标生命|{{{售价}}}}}|{{数量|icon=集成战略 道具 {{{货币|源石锭}}}.png|num={{{售价}}}}}}}}}}}
+{{!}}|{{!}}colspan=2 wdith=100px }}style="background:#7F8082;"|'''{{{效果}}}'''<br>''{{{描述}}}''{{#if:{{{条件|}}}|<nowiki/>
+{{!}}-
+!style="width:100px;color:orange;background:#313131;height:16px"{{!}}解锁条件
+{{!}}style="background:#464646;"{{!}}{{{条件}}}|}}{{#if:{{{获取|}}}|<nowiki/>
+{{!}}-
+!style="width:100px;color:orange;background:#313131;height:16px"{{!}}获取方式
+{{!}}style="background:#464646;"{{!}}{{{获取}}}|}}
+{{#if:{{{备注|}}}|{{!}}-
+!style="width:100px;color:orange;background:#313131;height:16px"{{!}}备注
+{{!}}style="background:#464646;"{{!}}{{{备注}}}|}}
+|}{{#if:{{NAMESPACE}}{{{nosmw|}}}||{{#subobject:{{{ID|}}}
+|主题={{{主题|}}}
+|名称={{{名称|}}}
+|稀有度={{{稀有度|}}}
+|iconId={{{iconId|}}}
+|效果={{{未修正效果|{{{效果|}}}}}}
+|描述={{{描述|}}}
+|条件={{{条件|}}}
+|售价={{{售价|}}}
+|售价2={{{售价2|}}}
+|货币2={{#if:{{{售价2|}}}|{{{货币2|目标生命}}}|}}
+|获取={{{获取|}}}}}}}</includeonly><noinclude>{{documentation}}</noinclude>

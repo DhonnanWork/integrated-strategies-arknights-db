@@ -1,0 +1,166 @@
+数字分别表示正常年代（黑色）/{{color|darkred|天灾年代（红色）}}情况下关卡的[[年代之刺]]数量。
+
+{| class="wikitable" style="text-align:center;width:100%;display:table;margin:0;table-layout:fixed;white-space:normal;overflow-wrap:anywhere;word-break:break-word;"
+!colspan=13 |ISW-NO<br>一般作战 & 紧急作战
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_5_层级_1.png|x25px|link=]]
+|colspan=6 width=45%|[[ISW-NO 坏邻居|坏邻居]]：1/{{color|darkred|2}}
+|colspan=6 width=45%|[[ISW-NO 公害|公害]]：0/{{color|darkred|1}}
+|-
+|colspan=4 width="22.5%"|[[ISW-NO 夺路而跳|夺路而跳]]：0/{{color|darkred|1}}
+|colspan=4 width="22.5%"|[[ISW-NO 安全检查|安全检查]]：1/{{color|darkred|2}}
+|colspan=4 width="22.5%"|[[ISW-NO 冰川期|{{Font|color=#B52711|css=text-shadow:0 0 2px #f0f|冰川期<sup>[Ⅱ]</sup>}}]]：0/{{color|darkred|1}}
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_5_层级_2.png|x25px|link=]]
+|colspan=4 width="22.5%"|[[ISW-NO 拆东补西|拆东补西]]：0（普通）1（紧急）/{{color|darkred|1（普通）2（紧急）}}
+|colspan=4 width="22.5%"|[[ISW-NO 排风口|排风口]]：1/{{color|darkred|2}}
+|colspan=4 width="22.5%"|[[ISW-NO 炉工志愿队|炉工志愿队]]：1/{{color|darkred|2}}
+|- 
+|colspan=3 width="22.5%"|[[ISW-NO 有序清场|有序清场]]：1/{{color|darkred|2}}
+|colspan=3 width="22.5%"|[[ISW-NO 见闻峰会|见闻峰会]]：1/{{color|darkred|2}}
+|colspan=3 width="22.5%"|[[ISW-NO 卡兹瀑布|{{Font|color=#72a|css=text-shadow:0 0 2px #f0f|卡兹瀑布<sup>[Ⅰ]{{mdi|flag}}</sup>}}]]：0/{{color|darkred|1}}
+|colspan=3 width="22.5%"|[[ISW-NO 丛林密布|{{Font|color=#B52711|css=text-shadow:0 0 2px #f0f|丛林密布<sup>[Ⅱ]</sup>}}]]：1/{{color|darkred|2}}
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_5_层级_3.png|x25px|link=]]
+|colspan=3 width="22.5%"|[[ISW-NO 大棋一盘|大棋一盘]]：1/{{color|darkred|2}}
+|colspan=3 width="22.5%"|[[ISW-NO 血脉之辩|血脉之辩]]：2/{{color|darkred|3}}
+|colspan=3 width="22.5%"|[[ISW-NO 遮天蔽日|遮天蔽日]]：1/{{color|darkred|2}}
+|colspan=3 width="22.5%"|[[ISW-NO 劳作的清晨|劳作的清晨]]：1/{{color|darkred|2}}
+|- 
+|colspan=3 width="22.5%"|[[ISW-NO 溃乱魔典|溃乱魔典]]：0/{{color|darkred|2}}
+|colspan=3 width="22.5%"|[[ISW-NO 盲盒商场|盲盒商场]]：1/{{color|darkred|2}}
+|colspan=3 width="22.5%"|[[ISW-NO 火力小队|{{Font|color=#72a|css=text-shadow:0 0 2px #f0f|火力小队<sup>[Ⅰ]{{mdi|flag}}</sup>}}]]：0/{{color|darkred|1}}
+|colspan=3 width="22.5%"|[[ISW-NO 机动队|{{Font|color=#B52711|css=text-shadow:0 0 2px #f0f|机动队<sup>[Ⅱ]</sup>}}]]：1/{{color|darkred|2}}
+|-
+|rowspan=3 style="background: #343434; color:white;" width=10%|[[文件:集成战略_5_层级_4.png|x25px|link=]]
+|colspan=3 width="22.5%"|[[ISW-NO 年代断层|年代断层]]：8/{{color|darkred|9}}
+|colspan=3 width="22.5%"|[[ISW-NO 朽败考察|朽败考察]]：3/{{color|darkred|4}}
+|colspan=3 width="22.5%"|[[ISW-NO 飞越大水坑|飞越大水坑]]：1/{{color|darkred|2}}
+|colspan=3 width="22.5%"|[[ISW-NO 现代战争法则|现代战争法则]]：0/{{color|darkred|1}}
+|- 
+|colspan=3 width="22.5%"|[[ISW-NO 假想对冲|假想对冲]]：1/{{color|darkred|2}}
+|colspan=3 width="22.5%"|[[ISW-NO 幽灵城|幽灵城]]：0/{{color|darkred|1}}
+|colspan=3 width="22.5%"|[[ISW-NO 猩红甬道|猩红甬道]]：0/{{color|darkred|1}}
+|colspan=3 width="22.5%"|[[ISW-NO 神出鬼没|{{Font|color=#72a|css=text-shadow:0 0 2px #f0f|神出鬼没<sup>[Ⅰ]{{mdi|flag}}</sup>}}]]：0/{{color|darkred|1}}
+|-
+|colspan=6 width="22.5%"|[[ISW-NO 混沌|{{Font|color=#72a|css=text-shadow:0 0 2px #f0f|混沌<sup>[Ⅰ]{{mdi|flag}}</sup>}}]]：0/{{color|darkred|1}}
+|colspan=6 width="22.5%"|[[ISW-NO 争议频发|{{Font|color=#B52711|css=text-shadow:0 0 2px #f0f|争议频发<sup>[Ⅱ]</sup>}}]]：1或3/{{color|darkred|2或4}}
+|-
+|rowspan=3 style="background: #343434; color:white;" width=10%|[[文件:集成战略_5_层级_5.png|x25px|link=]]
+|colspan=4 width="22.5%"|[[ISW-NO 寄人城池下|寄人城池下]]：0/{{color|darkred|2}}
+|colspan=4 width="22.5%"|[[ISW-NO 计划耕种|计划耕种]]：0/{{color|darkred|1}}
+|colspan=4 width="22.5%"|[[ISW-NO 巫咒同盟|巫咒同盟]]：0/{{color|darkred|1}}
+|- 
+|colspan=4 width="22.5%"|[[ISW-NO 通道封锁|通道封锁]]：1/{{color|darkred|2}}
+|colspan=4 width="22.5%"|[[ISW-NO 无罪净土|无罪净土]]：0/{{color|darkred|1}}
+|colspan=4 width="22.5%"|[[ISW-NO 浮空城接舷战|浮空城接舷战]]：0/{{color|darkred|1}}
+|-
+|colspan=4 width="22.5%"|[[ISW-NO 残损学院|残损学院]]：1/{{color|darkred|2}}
+|colspan=4 width="22.5%"|[[ISW-NO 建制|{{Font|color=#72a|css=text-shadow:0 0 2px #f0f|建制<sup>[Ⅰ]{{mdi|flag}}</sup>}}]]：0/{{color|darkred|1}}
+|colspan=4 width="22.5%"|[[ISW-NO 莱茵卫士|{{Font|color=#B52711|css=text-shadow:0 0 2px #f0f|莱茵卫士<sup>[Ⅱ]</sup>}}]]：0/{{color|darkred|1}}
+|-
+|style="background: #343434; color:white;" width=10%|[[文件:集成战略_5_层级_6.png|x25px|link=]]
+|colspan=6 width=50%|[[ISW-NO 谋求共识|谋求共识]]：0/{{color|darkred|2}}
+|colspan=6 width=50%|[[ISW-NO 神圣的渴求|神圣的渴求]]：0/{{color|darkred|2}}
+|-
+|style="background: linear-gradient(90deg, #7722aa, magenta); color:white;" width=10%|[[文件:集成战略_5_层级_6b.png|x25px|link=]]
+|colspan=6 width=50%|[[ISW-NO 洞天福地|{{Font|color=#72a|css=text-shadow:0 0 2px #f0f|洞天福地<sup>[Ⅰ]</sup>}}]]：0/{{color|darkred|1}}
+|colspan=6 width=50%|[[ISW-NO “外道”|{{Font|color=#72a|css=text-shadow:0 0 2px #f0f|“外道”<sup>[Ⅰ]</sup>}}]]：0/{{color|darkred|1}}
+|-
+!colspan=13 |ISW-NO & ISW-DF<br>险路恶敌
+|-
+|rowspan=3 style="background: #343434; color:white;" width=10%|[[文件:集成战略_5_层级_3.png|x25px|link=]]
+|colspan=4 width=34%|[[ISW-NO 守望的河水|守望的河水]]：0/{{color|darkred|1}}（[[菈玛莲]]离场后召唤[[饮泣之刺]]）
+|colspan=4 width=34%|[[ISW-NO 或然面纱|或然面纱]]：0/{{color|darkred|1}}（[[编织泪水的术师]]离场后召唤[[饮泣之刺]]）
+|colspan=4 width=34%|[[ISW-NO 离歌的庭院|离歌的庭院]]：0/{{color|darkred|1}}
+|- 
+|colspan=4 width=34%|[[ISW-NO 卫士不语功|卫士不语功]]：1/{{color|darkred|3}}
+|colspan=4 width=34%|[[ISW-NO 奉献|奉献]]：1/{{color|darkred|3}}
+|colspan=4 width=34%|[[ISW-NO 赴敌者|赴敌者]]：0/{{color|darkred|1}}
+|- 
+|colspan=4 width=34%|[[ISW-NO 存亡之战|存亡之战]]：2/{{color|darkred|3}}
+|colspan=4 width=34%|[[ISW-NO 斩首|斩首]]：2/{{color|darkred|3}}
+|colspan=4 width=34%|[[ISW-NO 王冠之下|王冠之下]]：1/{{color|darkred|2}}
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_5_层级_5.png|x25px|link=]]
+|colspan=3 width=22.5%|[[ISW-DF 紧急授课|紧急授课]]：0/{{color|darkred|1}}
+|colspan=3 width=22.5%|[[ISW-DF 紧急授课(阿纳萨羯磨)|{{Font|color=#72a|css=text-shadow:0 0 2px #f0f|紧急授课(羯磨)<sup>[Ⅰ]</sup>}}]]：0/{{color|darkred|1}}
+|colspan=3 width=22.5%|[[ISW-DF 朝谒|朝谒]]：0/{{color|darkred|2}}
+|colspan=3 width=22.5%|[[ISW-DF 朝谒(阿纳萨羯磨)|{{Font|color=#72a|css=text-shadow:0 0 2px #f0f|朝谒(羯磨)<sup>[Ⅰ]</sup>}}]]：0/{{color|darkred|2}}
+|-
+|colspan=3 width=22.5%|[[ISW-DF 思维矫正|{{Font|color=#72a|css=text-shadow:0 0 2px #f0f|思维矫正<sup>[Ⅰ]{{mdi|bullseye}}</sup>}}]]：0/{{color|darkred|1}}
+|colspan=3 width=22.5%|[[ISW-DF 思维矫正(阿纳萨羯磨)|{{Font|color=#72a|css=text-shadow:0 0 2px #f0f|思维矫正(羯磨)<sup>[Ⅰ]{{mdi|bullseye}}</sup>}}]]：0/{{color|darkred|1}}
+|colspan=3 width=22.5%|[[ISW-DF 魂灵朝谒|{{Font|color=#72a|css=text-shadow:0 0 2px #f0f|魂灵朝谒<sup>[Ⅰ]{{mdi|bullseye}}</sup>}}]]：0/{{color|darkred|2}}
+|colspan=3 width=22.5%|[[ISW-DF 魂灵朝谒(阿纳萨羯磨)|{{Font|color=#72a|css=text-shadow:0 0 2px #f0f|魂灵朝谒(羯磨)<sup>[Ⅰ]{{mdi|bullseye}}</sup>}}]]：0/{{color|darkred|2}}
+|-
+|style="background: #343434; color:white;" width=10%|[[文件:集成战略_5_层级_未知.png|x25px|link=]]
+|colspan=6 width=50%|[[ISW-DF 时光凯旋|时光凯旋]]：1/{{color|darkred|2}}
+|colspan=6 width=50%|[[(ISW-DF_%3F%3F%3F)|{{Font|color=#B52711|css=text-shadow:0 0 2px #f0f|&emsp;&emsp;&emsp;&emsp;<sup>[Ⅱ]</sup>}}]]
+|-
+|style="background: #343434; color:white;" width=10%|[[文件:集成战略_5_层级_6.png|x25px|link=]]
+|colspan=12 width=100%|[[ISW-DF 圣城|圣城]]：0/{{color|darkred|2}}
+|-
+|style="background: linear-gradient(90deg, #7722aa, magenta); color:white;" width=10%|[[文件:集成战略_5_层级_6b.png|x25px|link=]]
+|colspan=12 width=50%|[[ISW-DF 授法|{{Font|color=#72a|css=text-shadow:0 0 2px #f0f|授法<sup>[Ⅰ]</sup>}}]]：0/{{color|darkred|2}}
+|-
+|style="background: linear-gradient(90deg, #B52711, magenta); color:white;" width=10%|[[文件:集成战略_5_层级_7.png|x25px|link=]]
+|colspan=12 width=100%|[[ISW-DF 不容拒绝|{{Font|color=#B52711|css=text-shadow:0 0 2px #f0f|不容拒绝<sup>[Ⅱ]</sup>}}]]：0/{{color|darkred|0}}
+|}
+{| class="wikitable" style="text-align:center;width:100%;display:table;margin:0;table-layout:fixed;white-space:normal;overflow-wrap:anywhere;word-break:break-word;"
+!colspan=6 style="border-top: 2px solid #a2a9b1"|ISW-SP<br>鸭爵与雇员
+|-
+|colspan=3|[[ISW-SP 失败的试胆|失败的试胆]]：0/{{color|darkred|1}}
+|colspan=3|[[ISW-SP 信号灯|信号灯]]：0/{{color|darkred|1}}
+|-
+|colspan=2|[[ISW-SP 劫虚济实|劫虚济实]]：2（普通）3（紧急）/{{color|darkred|3（普通）4（紧急）}}
+|colspan=2|[[ISW-SP 鸭速公路|鸭速公路]]：0/{{color|darkred|4}}
+|colspan=2|[[ISW-SP 玩具的报复|玩具的报复]]：0/{{color|darkred|1}}
+|}
+{| class="wikitable" style="text-align:center;width:100%;display:table;margin:0;table-layout:fixed;white-space:normal;overflow-wrap:anywhere;word-break:break-word;"
+!colspan=4 style="border-top: 2px solid #a2a9b1"|ISW-NO<br>狭路相逢
+|-
+|[[ISW-NO 以血还血|以血还血]]：0/{{color|darkred|0}}
+|[[ISW-NO 善恶同道|善恶同道]]：0/{{color|darkred|0}}
+|[[ISW-NO 石心双子|石心双子]]：0/{{color|darkred|0}}
+|[[ISW-NO 轻舟共渡|{{Font|color=#72a|css=text-shadow:0 0 2px #f0f|轻舟共渡<sup>[Ⅰ]</sup>}}]]：0/{{color|darkred|0}}
+|}
+{| class="wikitable" style="text-align:center;width:100%;display:table;margin:0;table-layout:fixed;white-space:normal;overflow-wrap:anywhere;word-break:break-word;"
+!colspan=4 style="border-top: 2px solid #a2a9b1"|ISW-SP<br>特殊挑战
+|-
+|[[ISW-SP 战场侧面|战场侧面]]：0/{{color|darkred|1}}
+|[[ISW-SP 继承|继承]]：1/{{color|darkred|2}}
+|[[ISW-SP 物权纠纷|物权纠纷]]：0/{{color|darkred|1}}
+|[[ISW-SP 叙事要约|叙事要约]]：0/{{color|darkred|1}}
+[[分类:集成战略速查表]]<noinclude>{{#widget:style|style=
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:darkred;" i] {
+  color: #e57667 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #B52711;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #B52711;" i]:not([style*="background" i]) {
+  color: #ed745e !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #72a;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #72a;" i]:not([style*="background" i]) {
+  color: #b67ce5 !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:darkred;" i] {
+    color: #e57667 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #B52711;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #B52711;" i]:not([style*="background" i]) {
+    color: #ed745e !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #72a;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #72a;" i]:not([style*="background" i]) {
+    color: #b67ce5 !important;
+  }
+}
+/* theme-os:end */
+}}</noinclude>

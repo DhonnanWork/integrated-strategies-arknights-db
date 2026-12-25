@@ -1,0 +1,65 @@
+{
+ "theme": "傀影与猩红孤钻",
+ "theme_en": "Phantom & Crimson Solitaire",
+ "theme_full_cn": "集成战略「傀影与猩红孤钻」",
+ "subtitle": "PHANTOM & CRIMSON SOLITAIRE",
+ "theme_id": "ro1 / IS2",
+ "release_cn": "2022-01-05 16:00:00",
+ "end_cn": "2022-09-01 03:59:59",
+ "status": "已完结 (完结; 2025-06-05 集成回顾：重返古堡 added 15-level progression, 10 collectibles, 4 base hallucinations, 猩红剧目 & 幻觉融合)",
+ "counts": {
+  "events": 45,
+  "collectibles": 245,
+  "collectibles_numbered": 238,
+  "collectibles_pcs": 7,
+  "stages": 54,
+  "stages_by_category": {
+   "一般作战 / 紧急作战": 36,
+   "险路恶敌": 9,
+   "鸭爵表演": 4,
+   "特殊挑战": 5
+  },
+  "stages_by_code": {
+   "ISW-NO": 36,
+   "ISW-DF": 9,
+   "ISW-DU": 4,
+   "ISW-SP": 5
+  },
+  "stages_with_emergency": 36,
+  "endings": 4,
+  "squads": 10,
+  "plays": 26,
+  "plays_normal": 13,
+  "plays_crimson": 13,
+  "tactical_items": 6,
+  "hallucinations_basic": 13,
+  "hallucinations_fusions": 7,
+  "deep_investigation": 12,
+  "monthly_squads": 8,
+  "castle_note_levels": 155,
+  "backstage_nodes": 45,
+  "illustrations": 41,
+  "regions": 6,
+  "node_types": 8,
+  "enemies_indexed": 398
+ },
+ "source_urls": {
+  "main": "https://prts.wiki/w/傀影与猩红孤钻",
+  "events": "https://prts.wiki/w/傀影与猩红孤钻/事件一览",
+  "collectibles": "https://prts.wiki/w/傀影与猩红孤钻/长生者宝盒",
+  "crimson_collection": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏",
+  "squads": "https://prts.wiki/w/傀影与猩红孤钻/小队编队",
+  "monthly_squads": "https://prts.wiki/w/傀影与猩红孤钻/月度小队",
+  "deep_investigation": "https://prts.wiki/w/傀影与猩红孤钻/深入调查",
+  "merchant": "https://prts.wiki/w/傀影与猩红孤钻/诡意行商",
+  "quick_counts": "https://prts.wiki/w/傀影与猩红孤钻/关卡敌人数量速查",
+  "stage_list": "https://prts.wiki/w/关卡一览/活动关卡#傀影与猩红孤钻"
+ },
+ "notes": [
+  "Primary source: PRTS Wiki Chinese, action=parse wikitext + rendered text, archived 2026-12-25/26.",
+  "45 events = 36 launch + 2 content-expansion events + 4 special/extra events (41-43,45) + 3 special-node variants (39-40,44).",
+  "54 stages = 36 ISW-NO (normal/emergency pairs) + 9 ISW-DF + 4 ISW-DU + 5 ISW-SP.",
+  "245 collectibles = 238 sequential numbered + 7 PCS (剧团之密) non-sequential special collectibles."
+ ],
+ "fetched_at": "2026-12-26"
+}

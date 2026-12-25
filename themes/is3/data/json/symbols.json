@@ -1,0 +1,479 @@
+{
+  "inspirations": [
+    {
+      "name": "乌萨斯的怒号",
+      "image": "集成战略 3 启示 1.png",
+      "image_url": "https://media.prts.wiki/e/e5/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_1.png",
+      "effect": "战斗开始后30秒内，所有敌人攻击力-30%，移动速度-30%",
+      "notes": [],
+      "flavor": "“冬雷轰鸣，那是乌萨斯胜利的呼喊。”",
+      "id": "insp_01",
+      "image_index": 1,
+      "image_path": "assets/images/symbols/insp_01.png"
+    },
+    {
+      "name": "大炎的沧桑",
+      "image": "集成战略 3 启示 2.png",
+      "image_url": "https://media.prts.wiki/9/91/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_2.png",
+      "effect": "场上最大生命值最高的我方干员每秒额外回复2点技力",
+      "notes": [
+        "※同时应用于所有满足条件的目标"
+      ],
+      "flavor": "“岁月如梭，织就大炎锦绣山河。”",
+      "id": "insp_02",
+      "image_index": 2,
+      "image_path": "assets/images/symbols/insp_02.png"
+    },
+    {
+      "name": "哥伦比亚的创想",
+      "image": "集成战略 3 启示 3.png",
+      "image_url": "https://media.prts.wiki/9/99/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_3.png",
+      "effect": "下次战斗结束时额外获得70点指挥等级经验（仅触发一次）",
+      "notes": [],
+      "flavor": "“这片大地仍被过往束缚，哥伦比亚已在创造未来。”",
+      "id": "insp_03",
+      "image_index": 3,
+      "image_path": "assets/images/symbols/insp_03.png"
+    },
+    {
+      "name": "萨米的坚韧",
+      "image": "集成战略 3 启示 4.png",
+      "image_url": "https://media.prts.wiki/9/99/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_4.png",
+      "effect": "场上当前生命比例最低的我方干员获得50点生命回复",
+      "notes": [
+        "※同时应用于所有满足条件的目标"
+      ],
+      "flavor": "“只要自然一息尚存，萨米的血脉便不会断绝。”",
+      "id": "insp_04",
+      "image_index": 4,
+      "image_path": "assets/images/symbols/insp_04.png"
+    },
+    {
+      "name": "维多利亚的荣耀",
+      "image": "集成战略 3 启示 5.png",
+      "image_url": "https://media.prts.wiki/9/9d/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_5.png",
+      "effect": "所有友方近战单位获得35%物理和法术闪避",
+      "notes": [],
+      "flavor": "“历史见证了维多利亚的崛起，它仍将见证。”",
+      "id": "insp_05",
+      "image_index": 5,
+      "image_path": "assets/images/symbols/insp_05.png"
+    },
+    {
+      "name": "莱塔尼亚的优雅",
+      "image": "集成战略 3 启示 6.png",
+      "image_url": "https://media.prts.wiki/a/a6/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_6.png",
+      "effect": "所有友方远程单位防御力+300，法术抗性+30",
+      "notes": [],
+      "flavor": "“如果心中没有艺术与情感，我们与磐蟹又有什么不同？”",
+      "id": "insp_06",
+      "image_index": 6,
+      "image_path": "assets/images/symbols/insp_06.png"
+    },
+    {
+      "name": "萨尔贡的慷慨",
+      "image": "集成战略 3 启示 7.png",
+      "image_url": "https://media.prts.wiki/e/e3/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_7.png",
+      "effect": "获得时随机获得2个收藏品",
+      "notes": [],
+      "flavor": "“黄金之城的财富落入风沙，萨尔贡就此闪闪发亮。”",
+      "id": "insp_07",
+      "image_index": 7,
+      "image_path": "assets/images/symbols/insp_07.png"
+    }
+  ],
+  "rejections_base": [
+    {
+      "name": "造血障碍",
+      "image": "集成战略 3 排异 1.png",
+      "image_url": "https://media.prts.wiki/1/1a/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_1.png",
+      "effect": "产生排异反应的干员在血量未满时不断流失生命值",
+      "notes": [
+        "※生命值未满时每秒受到150点无来源真实普通伤害，不会致命且最低保留1生命值"
+      ],
+      "flavor": "血细胞凋亡加速，骨髓造血机能受抑制",
+      "id": "rej_01",
+      "image_index": 1,
+      "image_path": "assets/images/symbols/rej_01.png"
+    },
+    {
+      "name": "专注失调",
+      "image": "集成战略 3 排异 2.png",
+      "image_url": "https://media.prts.wiki/9/91/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_2.png",
+      "effect": "产生排异反应的干员的所有技能自动开启",
+      "notes": [],
+      "flavor": "感知机能减弱，丧失协调性，应激机制失控",
+      "id": "rej_02",
+      "image_index": 2,
+      "image_path": "assets/images/symbols/rej_02.png"
+    },
+    {
+      "name": "神经退行",
+      "image": "集成战略 3 排异 3.png",
+      "image_url": "https://media.prts.wiki/a/a4/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_3.png",
+      "effect": "产生排异反应的干员部署后陷入冻结，持续15秒（每名干员退场前只会生效一次）",
+      "notes": [
+        "※部署时立即生效，若上次撤退原因为移动则不会触发；可以同化时，于部署动画完成后/被同化时生效"
+      ],
+      "flavor": "大脑神经元萎缩，反应迟缓，意识游离",
+      "id": "rej_03",
+      "image_index": 3,
+      "image_path": "assets/images/symbols/rej_03.png"
+    },
+    {
+      "name": "血肉畸变",
+      "image": "集成战略 3 排异 4.png",
+      "image_url": "https://media.prts.wiki/b/b4/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_4.png",
+      "effect": "产生排异反应的干员生命上限、防御力、攻击力、部署费用和再部署时间-50%",
+      "notes": [
+        "※进入战斗前立即生效；可以同化时，改为局内生效（会导致不一致的算法）"
+      ],
+      "flavor": "体外细胞进入循环系统，电信号传递异位，体组织全面收缩",
+      "id": "rej_04",
+      "image_index": 4,
+      "image_path": "assets/images/symbols/rej_04.png"
+    }
+  ],
+  "rejections_combo": [
+    {
+      "name": "退行与失调",
+      "image": "集成战略 3 排异 5.png",
+      "image_url": "https://media.prts.wiki/0/0a/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_5.png",
+      "effect": "",
+      "notes": [],
+      "flavor": "精神全面异化，失去自制力。",
+      "id": "rej_combo_01",
+      "image_index": 5,
+      "components": [
+        "神经退行",
+        "专注失调"
+      ],
+      "image_path": "assets/images/symbols/rej_combo_01.png"
+    },
+    {
+      "name": "退行与障碍",
+      "image": "集成战略 3 排异 6.png",
+      "image_url": "https://media.prts.wiki/3/3e/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_6.png",
+      "effect": "",
+      "notes": [],
+      "flavor": "体内各结构阻塞，思考无法转化为实践。",
+      "id": "rej_combo_02",
+      "image_index": 6,
+      "components": [
+        "神经退行",
+        "造血障碍"
+      ],
+      "image_path": "assets/images/symbols/rej_combo_02.png"
+    },
+    {
+      "name": "退行与畸变",
+      "image": "集成战略 3 排异 7.png",
+      "image_url": "https://media.prts.wiki/0/09/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_7.png",
+      "effect": "",
+      "notes": [],
+      "flavor": "躯体不可逆老化，极易受到外部伤害",
+      "id": "rej_combo_03",
+      "image_index": 7,
+      "components": [
+        "神经退行",
+        "血肉畸变"
+      ],
+      "image_path": "assets/images/symbols/rej_combo_03.png"
+    },
+    {
+      "name": "失调与障碍",
+      "image": "集成战略 3 排异 8.png",
+      "image_url": "https://media.prts.wiki/8/8a/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_8.png",
+      "effect": "",
+      "notes": [],
+      "flavor": "意识浑浊，判断能力减弱。",
+      "id": "rej_combo_04",
+      "image_index": 8,
+      "components": [
+        "专注失调",
+        "造血障碍"
+      ],
+      "image_path": "assets/images/symbols/rej_combo_04.png"
+    },
+    {
+      "name": "失调与畸变",
+      "image": "集成战略 3 排异 9.png",
+      "image_url": "https://media.prts.wiki/b/b9/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_9.png",
+      "effect": "",
+      "notes": [],
+      "flavor": "人体系统紊乱，不适感增强，行动困难",
+      "id": "rej_combo_05",
+      "image_index": 9,
+      "components": [
+        "专注失调",
+        "血肉畸变"
+      ],
+      "image_path": "assets/images/symbols/rej_combo_05.png"
+    },
+    {
+      "name": "障碍与畸变",
+      "image": "集成战略 3 排异 10.png",
+      "image_url": "https://media.prts.wiki/5/5e/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_10.png",
+      "effect": "",
+      "notes": [],
+      "flavor": "肉体萎缩，无力对环境变化做出反应。",
+      "id": "rej_combo_06",
+      "image_index": 10,
+      "components": [
+        "造血障碍",
+        "血肉畸变"
+      ],
+      "image_path": "assets/images/symbols/rej_combo_06.png"
+    }
+  ],
+  "calls": [
+    {
+      "name": "回响：探索",
+      "image": "集成战略 3 回响 1.png",
+      "image_url": "https://media.prts.wiki/c/cb/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%9B%9E%E5%93%8D_1.png",
+      "effect": "本层+2节点长度，本层灯火降低变为2倍",
+      "notes": [
+        "※会导致满足进入条件的事件出现时，其需要消耗灯火的选项因不满足消耗需求而不可选"
+      ],
+      "flavor": "我们不需要界限",
+      "id": "call_01",
+      "image_index": 1,
+      "image_path": "assets/images/symbols/call_01.png"
+    },
+    {
+      "name": "回响：争斗",
+      "image": "集成战略 3 回响 2.png",
+      "image_url": "https://media.prts.wiki/0/02/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%9B%9E%E5%93%8D_2.png",
+      "effect": "本层中，所有我方单位和敌方非领袖单位攻速+50，我方单位受到的治疗和生命回复效果-70%",
+      "notes": [
+        "※非险路恶敌作战中出现的领袖敌人在该主题下不属于领袖敌人"
+      ],
+      "flavor": "威胁我们的便要驱逐",
+      "id": "call_02",
+      "image_index": 2,
+      "image_path": "assets/images/symbols/call_02.png"
+    },
+    {
+      "name": "回响：改造",
+      "image": "集成战略 3 回响 3.png",
+      "image_url": "https://media.prts.wiki/3/34/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%9B%9E%E5%93%8D_3.png",
+      "effect": "本层中每次进入非战斗节点都会获得3源石锭，但离开本层时会失去所有在本层获得的源石锭",
+      "notes": [
+        "※以任意方式离开所在层时（包括通过误入奇境节点进入第？层），如果源石锭数量高于进入所在层时的数量，则扣减至该数量"
+      ],
+      "flavor": "环境理应加入大群",
+      "id": "call_03",
+      "image_index": 3,
+      "image_path": "assets/images/symbols/call_03.png"
+    },
+    {
+      "name": "回响：枯荣",
+      "image": "集成战略 3 回响 4.png",
+      "image_url": "https://media.prts.wiki/5/5c/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%9B%9E%E5%93%8D_4.png",
+      "effect": "战斗掉落的源石锭+100%；进入一个战斗节点后，立即失去1点目标生命（最多降至1）",
+      "notes": [
+        "※因该回响造成的目标生命损失不视为战斗损失"
+      ],
+      "flavor": "死亡延续生命，生命成就死亡",
+      "id": "call_04",
+      "image_index": 4,
+      "image_path": "assets/images/symbols/call_04.png"
+    },
+    {
+      "name": "回响：给养",
+      "image": "集成战略 3 回响 5.png",
+      "image_url": "https://media.prts.wiki/2/21/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%9B%9E%E5%93%8D_5.png",
+      "effect": "本层战斗后有30%的几率掉落一张招募券；所有敌方单位的法术抗性+15",
+      "notes": [],
+      "flavor": "幼子啊，接受馈赠，活下去",
+      "id": "call_05",
+      "image_index": 5,
+      "image_path": "assets/images/symbols/call_05.png"
+    },
+    {
+      "name": "回响：众我",
+      "image": "集成战略 3 回响 6.png",
+      "image_url": "https://media.prts.wiki/e/ea/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%9B%9E%E5%93%8D_6.png",
+      "effect": "本层我方指挥经验获取+50%；敌方单位的防御力+50%",
+      "notes": [],
+      "flavor": "幼子啊，你从不孤单，大群与你同在",
+      "id": "call_06",
+      "image_index": 6,
+      "image_path": "assets/images/symbols/call_06.png"
+    },
+    {
+      "name": "回响：徒长",
+      "image": "集成战略 3 回响 7.png",
+      "image_url": "https://media.prts.wiki/6/6b/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%9B%9E%E5%93%8D_7.png",
+      "effect": "本层每次战斗结算额外获得1目标生命上限，但损失的护盾值和目标生命提高至2倍",
+      "notes": [],
+      "flavor": "进化……代价……",
+      "id": "call_07",
+      "image_index": 7,
+      "image_path": "assets/images/symbols/call_07.png"
+    },
+    {
+      "name": "回响：适应",
+      "image": "集成战略 3 回响 8.png",
+      "image_url": "https://media.prts.wiki/f/fe/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%9B%9E%E5%93%8D_8.png",
+      "effect": "本层首次进入得偿所愿节点时获得1个随机收藏品。无法看到下一节点以外的节点类型",
+      "notes": [
+        "※除下一步的节点外的所有节点的图案全部替换为UNKNOWN FOG，且均无法点击查看信息。"
+      ],
+      "flavor": "了解异类……了解族群……",
+      "id": "call_08",
+      "image_index": 8,
+      "image_path": "assets/images/symbols/call_08.png"
+    }
+  ],
+  "inspirations_plus": [
+    {
+      "name": "乌萨斯的怒号+",
+      "image": "集成战略 3 启示 1.png",
+      "image_url": "https://media.prts.wiki/e/e5/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_1.png",
+      "effect": "战斗开始后300秒内，所有敌人攻击力-30%，移动速度-30%",
+      "notes": [],
+      "flavor": "“冬雷轰鸣，那是乌萨斯胜利的呼喊。”",
+      "id": "insp_plus_01",
+      "image_index": 1,
+      "image_path": "assets/images/symbols/insp_plus_01.png"
+    },
+    {
+      "name": "大炎的沧桑+",
+      "image": "集成战略 3 启示 2.png",
+      "image_url": "https://media.prts.wiki/9/91/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_2.png",
+      "effect": "场上最大生命值最高的我方干员每秒额外回复4点技力",
+      "notes": [
+        "※同时应用于所有满足条件的目标"
+      ],
+      "flavor": "“岁月如梭，织就大炎锦绣山河。”",
+      "id": "insp_plus_02",
+      "image_index": 2,
+      "image_path": "assets/images/symbols/insp_plus_02.png"
+    },
+    {
+      "name": "哥伦比亚的创想+",
+      "image": "集成战略 3 启示 3.png",
+      "image_url": "https://media.prts.wiki/9/99/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_3.png",
+      "effect": "下次战斗结束时额外获得120点指挥等级经验（仅触发一次）",
+      "notes": [],
+      "flavor": "“这片大地仍被过往束缚，哥伦比亚已在创造未来。”",
+      "id": "insp_plus_03",
+      "image_index": 3,
+      "image_path": "assets/images/symbols/insp_plus_03.png"
+    },
+    {
+      "name": "萨米的坚韧+",
+      "image": "集成战略 3 启示 4.png",
+      "image_url": "https://media.prts.wiki/9/99/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_4.png",
+      "effect": "场上当前生命比例最低的我方干员获得100点生命回复",
+      "notes": [
+        "※同时应用于所有满足条件的目标"
+      ],
+      "flavor": "“只要自然一息尚存，萨米的血脉便不会断绝。”",
+      "id": "insp_plus_04",
+      "image_index": 4,
+      "image_path": "assets/images/symbols/insp_plus_04.png"
+    },
+    {
+      "name": "维多利亚的荣耀+",
+      "image": "集成战略 3 启示 5.png",
+      "image_url": "https://media.prts.wiki/9/9d/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_5.png",
+      "effect": "所有友方近战单位获得55%物理和法术闪避",
+      "notes": [],
+      "flavor": "“历史见证了维多利亚的崛起，它仍将见证。”",
+      "id": "insp_plus_05",
+      "image_index": 5,
+      "image_path": "assets/images/symbols/insp_plus_05.png"
+    },
+    {
+      "name": "莱塔尼亚的优雅+",
+      "image": "集成战略 3 启示 6.png",
+      "image_url": "https://media.prts.wiki/a/a6/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_6.png",
+      "effect": "所有友方远程单位防御力+500，法术抗性+50",
+      "notes": [],
+      "flavor": "“如果心中没有艺术与情感，我们与磐蟹又有什么不同？”",
+      "id": "insp_plus_06",
+      "image_index": 6,
+      "image_path": "assets/images/symbols/insp_plus_06.png"
+    },
+    {
+      "name": "萨尔贡的慷慨+",
+      "image": "集成战略 3 启示 7.png",
+      "image_url": "https://media.prts.wiki/e/e3/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_7.png",
+      "effect": "获得时随机获得4个收藏品",
+      "notes": [],
+      "flavor": "“黄金之城的财富落入风沙，萨尔贡就此闪闪发亮。”",
+      "id": "insp_plus_07",
+      "image_index": 7,
+      "image_path": "assets/images/symbols/insp_plus_07.png"
+    },
+    {
+      "name": "萨尔贡的慷慨",
+      "image": "集成战略 3 启示 7.png",
+      "image_url": "https://media.prts.wiki/e/e3/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_7.png",
+      "effect": "获得时随机获得2个收藏品",
+      "notes": [
+        "※获得过全部7个启示+的场合，后续获得启示时固定出现慷慨"
+      ],
+      "flavor": "“黄金之城的财富落入风沙，萨尔贡就此闪闪发亮。”",
+      "id": "insp_plus_08",
+      "image_index": 7,
+      "image_path": "assets/images/symbols/insp_plus_08.png"
+    }
+  ],
+  "rejections_plus": [
+    {
+      "name": "造血障碍+",
+      "image": "集成战略 3 排异 1.png",
+      "image_url": "https://media.prts.wiki/1/1a/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_1.png",
+      "effect": "产生排异反应的干员在血量未满时不断流失生命值，但生命值越低，攻击力越高",
+      "notes": [
+        "※生命值未满时每秒受到300点无来源真实普通伤害，不会致命且最低保留1生命值；",
+        "※每损失1%生命值，攻击力+1.2%"
+      ],
+      "flavor": "血细胞凋亡加速，骨髓造血机能受抑制",
+      "id": "rej_plus_01",
+      "image_index": 1,
+      "image_path": "assets/images/symbols/rej_plus_01.png"
+    },
+    {
+      "name": "专注失调+",
+      "image": "集成战略 3 排异 2.png",
+      "image_url": "https://media.prts.wiki/9/91/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_2.png",
+      "effect": "产生排异反应的干员的所有技能自动开启，但未开启时攻击力逐渐提升，攻击速度逐渐降低，技能结束时效果重置",
+      "notes": [
+        "※技能未开启时：每秒攻击力+2%但攻击速度-2，30秒后达到最大叠加攻击力+60%，攻击速度-60",
+        "※攻击力提升同类效果不叠加"
+      ],
+      "flavor": "感知机能减弱，丧失协调性，应激机制失控",
+      "id": "rej_plus_02",
+      "image_index": 2,
+      "image_path": "assets/images/symbols/rej_plus_02.png"
+    },
+    {
+      "name": "神经退行+",
+      "image": "集成战略 3 排异 3.png",
+      "image_url": "https://media.prts.wiki/a/a4/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_3.png",
+      "effect": "产生排异反应的干员部署后陷入冻结，持续30秒，但期间攻击力和防御力+200%（每名干员退场前只会生效一次）",
+      "notes": [
+        "该冻结被提前解除的场合攻防增益也会被提前解除"
+      ],
+      "flavor": "大脑神经元萎缩，反应迟缓，意识游离",
+      "id": "rej_plus_03",
+      "image_index": 3,
+      "image_path": "assets/images/symbols/rej_plus_03.png"
+    },
+    {
+      "name": "血肉畸变+",
+      "image": "集成战略 3 排异 4.png",
+      "image_url": "https://media.prts.wiki/b/b4/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_4.png",
+      "effect": "产生排异反应的干员生命上限、防御力、攻击力、部署费用和再部署时间-75%，但初始技力+80",
+      "notes": [],
+      "flavor": "体外细胞进入循环系统，电信号传递异位，体组织全面收缩",
+      "id": "rej_plus_04",
+      "image_index": 4,
+      "image_path": "assets/images/symbols/rej_plus_04.png"
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+ "nodes": [
+  {
+   "type": "偏好",
+   "group": "A",
+   "tier": "Ⅰ",
+   "name": "力量",
+   "effect": "我方单位攻击力+1%",
+   "icon": "2 力量",
+   "cost": "10"
+  },
+  {
+   "type": "偏好",
+   "group": "A",
+   "tier": "Ⅱ",
+   "name": "力量",
+   "effect": "我方单位攻击力+1%",
+   "icon": "2 力量",
+   "cost": "20"
+  },
+  {
+   "type": "才华",
+   "group": "",
+   "tier": "Ⅰ",
+   "name": "活力",
+   "effect": "分数转换蜡烛效率+4%，初始目标生命+2",
+   "icon": "2 才华",
+   "cost": "30"
+  },
+  {
+   "type": "偏好",
+   "group": "B",
+   "tier": "Ⅰ",
+   "name": "耐力",
+   "effect": "我方单位防御力+1%",
+   "icon": "2 耐力",
+   "cost": "10"
+  },
+  {
+   "type": "偏好",
+   "group": "B",
+   "tier": "Ⅱ",
+   "name": "耐力",
+   "effect": "我方单位防御力+1%",
+   "icon": "2 耐力",
+   "cost": "20"
+  },
+  {
+   "type": "偏好",
+   "group": "C",
+   "tier": "Ⅰ",
+   "name": "体质",
+   "effect": "我方单位生命+1%",
+   "icon": "2 体质",
+   "cost": "10"
+  },
+  {
+   "type": "偏好",
+   "group": "C",
+   "tier": "Ⅱ",
+   "name": "体质",
+   "effect": "我方单位生命+1%",
+   "icon": "2 体质",
+   "cost": "20"
+  },
+  {
+   "type": "偏好",
+   "group": "D",
+   "tier": "Ⅰ",
+   "name": "财富",
+   "effect": "初始源石锭+1",
+   "icon": "2 财富",
+   "cost": "10"
+  },
+  {
+   "type": "偏好",
+   "group": "D",
+   "tier": "Ⅱ",
+   "name": "财富",
+   "effect": "初始源石锭+1",
+   "icon": "2 财富",
+   "cost": "20"
+  },
+  {
+   "type": "偏好",
+   "group": "A",
+   "tier": "Ⅲ",
+   "name": "力量",
+   "effect": "我方单位攻击力+1%",
+   "icon": "2 力量",
+   "cost": "20"
+  },
+  {
+   "type": "偏好",
+   "group": "A",
+   "tier": "Ⅳ",
+   "name": "力量",
+   "effect": "我方单位攻击力+1%",
+   "icon": "2 力量",
+   "cost": "30"
+  },
+  {
+   "type": "才华",
+   "group": "",
+   "tier": "Ⅱ",
+   "name": "凝聚",
+   "effect": "分数转换蜡烛效率+4%，可携带干员数+1",
+   "icon": "2 才华",
+   "cost": "60"
+  },
+  {
+   "type": "偏好",
+   "group": "B",
+   "tier": "Ⅲ",
+   "name": "耐力",
+   "effect": "我方单位防御力+1%",
+   "icon": "2 耐力",
+   "cost": "20"
+  },
+  {
+   "type": "偏好",
+   "group": "B",
+   "tier": "Ⅳ",
+   "name": "耐力",
+   "effect": "我方单位防御力+1%",
+   "icon": "2 耐力",
+   "cost": "30"
+  },
+  {
+   "type": "偏好",
+   "group": "C",
+   "tier": "Ⅲ",
+   "name": "体质",
+   "effect": "我方单位生命+1%",
+   "icon": "2 体质",
+   "cost": "20"
+  },
+  {
+   "type": "偏好",
+   "group": "C",
+   "tier": "Ⅳ",
+   "name": "体质",
+   "effect": "我方单位生命+1%",
+   "icon": "2 体质",
+   "cost": "30"
+  },
+  {
+   "type": "偏好",
+   "group": "D",
+   "tier": "Ⅲ",
+   "name": "财富",
+   "effect": "初始源石锭+1",
+   "icon": "2 财富",
+   "cost": "20"
+  },
+  {
+   "type": "偏好",
+   "group": "D",
+   "tier": "Ⅳ",
+   "name": "财富",
+   "effect": "初始源石锭+1",
+   "icon": "2 财富",
+   "cost": "30"
+  },
+  {
+   "type": "偏好",
+   "group": "A",
+   "tier": "Ⅴ",
+   "name": "力量",
+   "effect": "我方单位攻击力+1%",
+   "icon": "2 力量",
+   "cost": "30"
+  },
+  {
+   "type": "偏好",
+   "group": "A",
+   "tier": "Ⅵ",
+   "name": "力量",
+   "effect": "我方单位攻击力+1%",
+   "icon": "2 力量",
+   "cost": "40"
+  },
+  {
+   "type": "才华",
+   "group": "",
+   "tier": "Ⅲ",
+   "name": "专注",
+   "effect": "分数转换蜡烛效率+4%，战斗获取指挥经验+20%",
+   "icon": "2 才华",
+   "cost": "80"
+  },
+  {
+   "type": "偏好",
+   "group": "B",
+   "tier": "Ⅴ",
+   "name": "耐力",
+   "effect": "我方单位防御力+1%",
+   "icon": "2 耐力",
+   "cost": "30"
+  },
+  {
+   "type": "偏好",
+   "group": "B",
+   "tier": "Ⅵ",
+   "name": "耐力",
+   "effect": "我方单位防御力+1%",
+   "icon": "2 耐力",
+   "cost": "40"
+  },
+  {
+   "type": "偏好",
+   "group": "C",
+   "tier": "Ⅴ",
+   "name": "体质",
+   "effect": "我方单位生命+1%",
+   "icon": "2 体质",
+   "cost": "30"
+  },
+  {
+   "type": "偏好",
+   "group": "C",
+   "tier": "Ⅵ",
+   "name": "体质",
+   "effect": "我方单位生命+1%",
+   "icon": "2 体质",
+   "cost": "40"
+  },
+  {
+   "type": "偏好",
+   "group": "D",
+   "tier": "Ⅴ",
+   "name": "财富",
+   "effect": "初始源石锭+1",
+   "icon": "2 财富",
+   "cost": "30"
+  },
+  {
+   "type": "偏好",
+   "group": "D",
+   "tier": "Ⅵ",
+   "name": "财富",
+   "effect": "初始源石锭+1",
+   "icon": "2 财富",
+   "cost": "40"
+  },
+  {
+   "type": "偏好",
+   "group": "A",
+   "tier": "Ⅶ",
+   "name": "力量",
+   "effect": "我方单位攻击力+1%",
+   "icon": "2 力量",
+   "cost": "40"
+  },
+  {
+   "type": "偏好",
+   "group": "A",
+   "tier": "Ⅷ",
+   "name": "力量",
+   "effect": "我方单位攻击力+1%",
+   "icon": "2 力量",
+   "cost": "50"
+  },
+  {
+   "type": "才华",
+   "group": "",
+   "tier": "Ⅳ",
+   "name": "协调",
+   "effect": "分数转换蜡烛效率+4%，可同时部署人数+1",
+   "icon": "2 才华",
+   "cost": "120"
+  },
+  {
+   "type": "偏好",
+   "group": "B",
+   "tier": "Ⅶ",
+   "name": "耐力",
+   "effect": "我方单位防御力+1%",
+   "icon": "2 耐力",
+   "cost": "40"
+  },
+  {
+   "type": "偏好",
+   "group": "B",
+   "tier": "Ⅷ",
+   "name": "耐力",
+   "effect": "我方单位防御力+1%",
+   "icon": "2 耐力",
+   "cost": "50"
+  },
+  {
+   "type": "偏好",
+   "group": "C",
+   "tier": "Ⅶ",
+   "name": "体质",
+   "effect": "我方单位生命+1%",
+   "icon": "2 体质",
+   "cost": "40"
+  },
+  {
+   "type": "偏好",
+   "group": "C",
+   "tier": "Ⅷ",
+   "name": "体质",
+   "effect": "我方单位生命+1%",
+   "icon": "2 体质",
+   "cost": "50"
+  },
+  {
+   "type": "偏好",
+   "group": "D",
+   "tier": "Ⅶ",
+   "name": "财富",
+   "effect": "初始源石锭+1",
+   "icon": "2 财富",
+   "cost": "40"
+  },
+  {
+   "type": "偏好",
+   "group": "D",
+   "tier": "Ⅷ",
+   "name": "财富",
+   "effect": "初始源石锭+1",
+   "icon": "2 财富",
+   "cost": "50"
+  },
+  {
+   "type": "偏好",
+   "group": "A",
+   "tier": "Ⅸ",
+   "name": "力量",
+   "effect": "我方单位攻击力+1%",
+   "icon": "2 力量",
+   "cost": "50"
+  },
+  {
+   "type": "偏好",
+   "group": "A",
+   "tier": "Ⅹ",
+   "name": "力量",
+   "effect": "我方单位攻击力+1%",
+   "icon": "2 力量",
+   "cost": "70"
+  },
+  {
+   "type": "才华",
+   "group": "",
+   "tier": "Ⅴ",
+   "name": "应变",
+   "effect": "分数转换蜡烛效率+4%，战斗中临时目标生命+1",
+   "icon": "2 才华",
+   "cost": "170"
+  },
+  {
+   "type": "偏好",
+   "group": "B",
+   "tier": "Ⅸ",
+   "name": "耐力",
+   "effect": "我方单位防御力+1%",
+   "icon": "2 耐力",
+   "cost": "50"
+  },
+  {
+   "type": "偏好",
+   "group": "B",
+   "tier": "Ⅹ",
+   "name": "耐力",
+   "effect": "我方单位防御力+1%",
+   "icon": "2 耐力",
+   "cost": "70"
+  },
+  {
+   "type": "偏好",
+   "group": "C",
+   "tier": "Ⅸ",
+   "name": "体质",
+   "effect": "我方单位生命+1%",
+   "icon": "2 体质",
+   "cost": "50"
+  },
+  {
+   "type": "偏好",
+   "group": "C",
+   "tier": "Ⅹ",
+   "name": "体质",
+   "effect": "我方单位生命+1%",
+   "icon": "2 体质",
+   "cost": "70"
+  },
+  {
+   "type": "偏好",
+   "group": "D",
+   "tier": "Ⅸ",
+   "name": "财富",
+   "effect": "初始源石锭+1",
+   "icon": "2 财富",
+   "cost": "50"
+  },
+  {
+   "type": "偏好",
+   "group": "D",
+   "tier": "Ⅹ",
+   "name": "财富",
+   "effect": "初始源石锭+1",
+   "icon": "2 财富",
+   "cost": "70"
+  }
+ ],
+ "page": "https://prts.wiki/w/傀影与猩红孤钻#幕后筹备"
+}

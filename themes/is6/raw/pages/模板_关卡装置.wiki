@@ -1,0 +1,130 @@
+<includeonly>{{#vardefine:nameCN|{{#if:{{{装置页面|}}}|{{{装置名称|}}}(装置)|{{{装置名称|}}}}}}}{{#vardefine:nameEN|{{#if:{{{装置英文名|}}}|{{{装置英文名|}}}|{{#show:{{#var:nameCN}}|?装置英文名}}}}}}
+{| class="wikitable" style="text-align:center;width:min(600px, 100%);display:table;white-space:normal;table-layout:fixed"
+{{#ifeq:{{{装置等级显示|{{#show:{{#var:nameCN}}|?装置等级显示}}}}}|否|
+! colspan="30" {{!}} '''[[{{#var:nameCN}}|{{#if:{{{装置显示名|}}}|{{{装置显示名|}}}|{{{装置名称|}}}}}]]'''{{#set:|关卡装置={{{装置名称|}}}}}{{popup|内容=本表格信息仅供当前关卡参考，如需了解更多信息，请点击蓝色表格标题进入对应装置页面}}
+{{#if:{{#var:nameEN}}|
+{{!}}-
+{{!}} colspan="30" {{!}} {{#var:nameEN}}<!--
+-->|}}
+{{!}}-
+|! colspan="6" {{#if:{{#var:nameEN}}|rowspan="2"| }} {{!}} Lv.{{{装置等级|1}}}
+! colspan="24" {{!}} '''[[{{#var:nameCN}}|{{#if:{{{装置显示名|}}}|{{{装置显示名|}}}|{{{装置名称|}}}}}]]'''{{#set:|关卡装置={{{装置名称|}}}}}{{popup|内容=本表格信息仅供当前关卡参考，如需了解更多信息，请点击蓝色表格标题进入对应装置页面}}
+{{#if:{{#var:nameEN}}|
+{{!}}-
+{{!}} colspan="24" {{!}} {{{装置英文名|{{#show:{{#var:nameCN}}|?装置英文名}}}}}|}}<!--
+-->}}
+|-
+{{#ifeq:{{{装置等级显示|{{#show:{{#var:nameCN}}|?装置等级显示}}}}}|否||! colspan="6" style="width:20%" {{!}} 生命值
+! colspan="6" style="width:20%" {{!}} 攻击力
+! colspan="6" style="width:20%" {{!}} 防御力
+! colspan="6" style="width:20%" {{!}} 法术抗性
+! colspan="6" style="width:20%" {{!}} 阻挡数
+{{!}}-
+{{#ifeq:{{{装置等级|1}}}|{{#show:{{#var:nameCN}}|?装置阶段{{{装置等级|1}}}等级|link=none}}|
+{{!}} colspan="6" {{!}} {{{装置生命值|{{#show:{{#var:nameCN}}|?装置阶段{{{装置等级|1}}}生命值|link=none}}}}}
+{{!}} colspan="6" {{!}} {{{装置攻击力|{{#show:{{#var:nameCN}}|?装置阶段{{{装置等级|1}}}攻击力|link=none}}}}}
+{{!}} colspan="6" {{!}} {{{装置防御力|{{#show:{{#var:nameCN}}|?装置阶段{{{装置等级|1}}}防御力|link=none}}}}}
+{{!}} colspan="6" {{!}} {{{装置法术抗性|{{safesubst:#replace:{{#show:{{#var:nameCN}}|?装置阶段{{{装置等级|1}}}法术抗性|link=none}}|.0|}}}}}|
+{{#ifeq:{{#show:{{#var:nameCN}}|?装置阶段1等级|link=none}}{{#show:{{#var:nameCN}}|?装置阶段2等级|link=none}}|130|
+{{!}} colspan="6" {{!}} {{{装置生命值|{{#expr:(({{#show:{{#var:nameCN}}|?装置阶段2生命值|link=none}} - {{#show:{{#var:nameCN}}|?装置阶段1生命值|link=none}}) / 29 * ({{{装置等级|1}}} - 1) + {{#show:{{#var:nameCN}}|?装置阶段1生命值|link=none}}) round 0}}}}}
+{{!}} colspan="6" {{!}} {{{装置攻击力|{{#expr:(({{#show:{{#var:nameCN}}|?装置阶段2攻击力|link=none}} - {{#show:{{#var:nameCN}}|?装置阶段1攻击力|link=none}}) / 29 * ({{{装置等级|1}}} - 1) + {{#show:{{#var:nameCN}}|?装置阶段1攻击力|link=none}}) round 0}}}}}
+{{!}} colspan="6" {{!}} {{{装置防御力|{{#expr:(({{#show:{{#var:nameCN}}|?装置阶段2防御力|link=none}} - {{#show:{{#var:nameCN}}|?装置阶段1防御力|link=none}}) / 29 * ({{{装置等级|1}}} - 1) + {{#show:{{#var:nameCN}}|?装置阶段1防御力|link=none}}) round 0}}}}}
+{{!}} colspan="6" {{!}} {{{装置法术抗性|{{#expr:(({{#show:{{#var:nameCN}}|?装置阶段2法术抗性|link=none}} - {{#show:{{#var:nameCN}}|?装置阶段1法术抗性|link=none}}) / 29 * ({{{装置等级|1}}} - 1) + {{#show:{{#var:nameCN}}|?装置阶段1法术抗性|link=none}}) round 0}}}}}|
+{{!}} colspan="6" {{!}} {{{装置生命值|{{#show:{{#var:nameCN}}|?装置标准生命值}}}}}
+{{!}} colspan="6" {{!}} {{{装置攻击力|{{#show:{{#var:nameCN}}|?装置标准攻击力}}}}}
+{{!}} colspan="6" {{!}} {{{装置防御力|{{#show:{{#var:nameCN}}|?装置标准防御力}}}}}
+{{!}} colspan="6" {{!}} {{{装置法术抗性|{{safesubst:#replace:{{#show:{{#var:nameCN}}|?装置标准法术抗性}}|.0|}}}}}<!--
+-->}}<!--
+-->}}
+{{!}} colspan="6" {{!}} {{{装置阻挡数|{{#show:{{#var:nameCN}}|?装置阻挡数}}}}}<!--
+-->}}
+|-
+{{#if:{{{装置可部署数量|}}}|
+! colspan="6" style="width:20%" {{!}} 部署位
+! colspan="6" style="width:20%" {{!}} 可部署数量
+! colspan="6" style="width:20%" {{!}} 部署费用
+! colspan="6" style="width:20%" {{!}} 再部署时间
+! colspan="6" style="width:20%" {{!}} 占用部署数
+{{!}}-
+{{!}} colspan="6" {{!}} {{{装置部署位|{{safesubst:#replace:{{#show:{{#var:nameCN}}|?装置部署条件}}|部署于|}}}}}
+{{!}} colspan="6" {{!}} {{{装置可部署数量|}}}
+{{!}} colspan="6" {{!}} {{{装置部署费用|{{#show:{{#var:nameCN}}|?装置部署费用}}}}}
+{{!}} colspan="6" {{!}} {{{装置再部署时间|{{#show:{{#var:nameCN}}|?装置再部署时间}}秒}}}
+{{!}} colspan="6" {{!}} {{{装置占用部署数|{{#show:{{#var:nameCN}}|?装置占用部署数}}}}}
+{{!}}-|}}
+|-
+{{#if:{{{特性|{{#show:{{#var:nameCN}}|?装置特性}}}}}|
+! colspan="30" {{!}} 特性
+{{!}}-
+{{!}} colspan="30" {{!}} {{{特性|{{#show:{{#var:nameCN}}|?装置特性}}}}}
+{{!}}-|}}
+{{#if:{{{装置天赋描述|{{#show:{{#var:nameCN}}|?装置天赋描述}}}}}|{{#ifeq:{{#expr:{{#show:{{#var:nameCN}}|?装置天赋解锁等级|default=1}}<={{{装置等级|1}}}}}|1|
+{{!}}-
+! colspan=30 {{!}} 天赋
+{{!}}-
+{{!}} colspan=30 {{!}} {{#if:{{{装置天赋名称|{{#show:{{#var:nameCN}}|?装置天赋名称}}}}}|<span style="margin-left:5px;padding-left:5px;padding-right:5px;background:#454545;border-radius:3px;color:#E8E8E8;">{{{装置天赋名称|{{#show:{{#var:nameCN}}|?装置天赋名称}}}}}</span>}} {{{装置天赋描述|{{#show:{{#var:nameCN}}|?装置天赋描述}}}}}
+{{!}}-|}}|}}
+|-
+{{#if:{{{资源|}}}|
+!colspan="15" {{!}} 攻击范围
+!colspan="15" {{!}} 资源数量
+{{!}}-
+{{!}} colspan="15" {{!}} {{攻击范围|{{{攻击范围|{{#show:{{#var:nameCN}}|?装置攻击范围}}}}}}}
+{{!}} colspan="15" {{!}} {{{资源|}}}
+|
+{{#if:{{{攻击范围|{{#show:{{#var:nameCN}}|?装置攻击范围}}}}}|{{#if:{{{攻击间隔|}}}|
+! colspan="15" style="width:50%" {{!}} 攻击范围
+! colspan="15" style="width:50%" {{!}} 攻击间隔
+{{!}}-
+{{!}} colspan="15" style="width:50%" {{!}} {{攻击范围|{{{攻击范围|{{#show:{{#var:nameCN}}|?装置攻击范围}}}}}}}
+{{!}} colspan="15" style="width:50%" {{!}} {{{攻击间隔|}}}
+|
+! colspan="30" {{!}} 攻击范围
+{{!}}-
+{{!}} colspan="30" {{!}} {{攻击范围|{{{攻击范围|{{#show:{{#var:nameCN}}|?装置攻击范围}}}}}}}
+{{!}}-}}|{{#if:{{{攻击间隔|}}}|
+!colspan="12"{{!}}攻击间隔
+{{!}} colspan="18" {{!}} {{{攻击间隔|}}}
+|}}}}}}
+|-
+{{#if:{{{装置技能1|{{{装置技能|}}}}}}|{{#if:{{{装置技能|}}}|{{#vardefine:i|0}}{{#vardefine:a|}}|{{#vardefine:i|1}}{{#vardefine:a|1}}}}{{#while:|{{{装置技能{{#var:a}}|}}}|
+{{!}}-
+! colspan="30" {{!}} {{#if:{{{技能标题{{#var:a}}|}}}|{{{技能标题{{#var:a}}|}}}|技能{{#var:a}}}}
+{{!}}-
+{{!}} colspan="5" style="width:10%" {{!}} {{#ifeq:{{{技能图标{{#var:a}}|{{#show:{{#var:nameCN}}#{{{装置技能{{#var:a}}|}}}|?装置技能图标}}}}}|无|-|<span style="display:inline-block; position:relative; margin: 5px;box-shadow: 1px 1px 5px #1B1B1B;">[[文件:技能 {{#show:{{#var:nameCN}}#{{{装置技能{{#var:a}}|}}}|?装置技能图标}}.png|50px]]</span>}}
+{{!}} colspan="10" style="width:50%" {{!}} {{#show:{{#var:nameCN}}#{{{装置技能{{#var:a}}|}}}|?装置技能名称{{{技能等级{{#var:a}}|1}}}}}
+{{!}} colspan="10" style="width:30%" {{!}} {{#if:{{{装置技能回复类型{{#var:a}}|{{#show:{{#var:nameCN}}#{{{装置技能{{#var:a}}|}}}|?装置技能回复类型{{{技能等级{{#var:a}}|1}}}}}}}}|{{技能类型|{{{装置技能回复类型{{#var:a}}|{{#show:{{#var:nameCN}}#{{{装置技能{{#var:a}}|}}}|?装置技能回复类型{{{技能等级{{#var:a}}|1}}}}}}}}}}<br>|}}{{#if:{{{装置技能触发类型{{#var:a}}|{{#show:{{#var:nameCN}}#{{{装置技能{{#var:a}}|}}}|?装置技能触发类型{{{技能等级{{#var:a}}|1}}}}}}}}|{{技能类型|{{{装置技能触发类型{{#var:a}}|{{#show:{{#var:nameCN}}#{{{装置技能{{#var:a}}|}}}|?装置技能触发类型{{{技能等级{{#var:a}}|1}}}}}}}}}}<br>|}}{{#if:{{{装置技能持续时间{{#var:a}}|{{#show:{{#var:nameCN}}#{{{装置技能{{#var:a}}|}}}|?装置技能持续时间{{{技能等级{{#var:a}}|1}}}}}}}}|{{技能类型|持续|{{{装置技能持续时间{{#var:a}}|{{#show:{{#var:nameCN}}#{{{装置技能{{#var:a}}|}}}|?装置技能持续时间{{{技能等级{{#var:a}}|1}}}}}}}}}}|}}
+{{!}} colspan="5" style="width:10%" {{!}} {{color|#8EC31F|{{#if:{{{装置技能SP{{#var:a}}|{{#show:{{#var:nameCN}}#{{{装置技能{{#var:a}}|}}}|?装置技能SP{{{技能等级{{#var:a}}|1}}}}}}}}|{{{装置技能SP{{#var:a}}|{{#show:{{#var:nameCN}}#{{{装置技能{{#var:a}}|}}}|?装置技能SP{{{技能等级{{#var:a}}|1}}}}}}}}|-}}}}
+{{!}}-
+{{#if:{{{装置技能描述{{#var:a}}|{{#show:{{#var:nameCN}}#{{{装置技能{{#var:a}}|}}}|?装置技能描述{{{技能等级{{#var:a}}|1}}}}}}}}|{{#ifeq:{{{装置技能描述{{#var:a}}|{{#show:{{#var:nameCN}}#{{{装置技能{{#var:a}}|}}}|?装置技能描述{{{技能等级{{#var:a}}|1}}}}}}}}|-||
+{{!}} colspan="30" {{!}} {{{装置技能描述{{#var:a}}|{{#show:{{#var:nameCN}}#{{{装置技能{{#var:a}}|}}}|?装置技能描述{{{技能等级{{#var:a}}|1}}}}}}}}
+{{!}}-}}|}}
+{{!}}-
+{{#if:{{{装置技能范围{{#var:a}}|{{#show:{{#var:nameCN}}#{{{装置技能{{#var:a}}|}}}|?装置技能范围}}}}}|{{#ifeq:{{{攻击范围|{{#show:{{#var:nameCN}}|?装置攻击范围}}}}}|{{{装置技能范围{{#var:a}}|{{#show:{{#var:nameCN}}#{{{装置技能{{#var:a}}|}}}|?装置技能范围}}}}}|
+|! colspan="30" {{!}} {{{技能范围标题{{#var:a}}|{{{攻击范围标题{{#var:a}}|技能范围}}}}}}
+{{!}}-
+{{!}} colspan="30" {{!}} {{攻击范围|{{{装置技能范围{{#var:a}}|{{#show:{{#var:nameCN}}#{{{装置技能{{#var:a}}|}}}|?装置技能范围}}}}}}}
+{{!}}-}}|}}{{#vardefine:i|{{#expr:{{#var:i}}+1}}}}{{#vardefine:a|{{#var:i}}}}
+}}|}}
+|-
+{{#if:{{{上方备注|}}}|
+! colspan="30" {{!}} 备注
+{{!}}-
+{{!}} colspan="30" {{!}} {{{上方备注|}}}
+{{!}}-|}}
+|-
+{{#if:{{{合约词条1|}}}|
+! colspan="30" {{!}} 相关合约
+{{#forargs:合约词条|key|value|<nowiki/>
+{{!}}-
+{{!}} colspan="8" style="width:25%;{{#switch:{{{合约等级{{#var:key}}|}}}|1=background-color:#8A8A8A;|2=background-color:#313131;|3=background-color:#A20616;|0=background-color:#90C21D;|#default={{#ifexpr:{{{合约价值{{#var:key}}|}}}<=0|background-color:#0ca778;|{{#ifexpr:{{{合约价值{{#var:key}}|}}}<20|background-color:#8A8A8A;|{{#ifexpr:{{{合约价值{{#var:key}}|}}}<40|background-color:#313131;|{{#ifexpr:{{{合约价值{{#var:key}}|}}}>=40|background-color:#8b0000;|}}}}}}}}}}{{#if:{{{合约等级{{#var:key}}|}}}{{{合约价值{{#var:key}}|}}}|color:#fff;|}}" {{!}} {{#if:{{{合约图标{{#var:key}}|}}}|{{#if:{{{合约价值{{#var:key}}|}}}|[[文件:{{{合约图标{{#var:key}}|}}}.png|40px]]<br/>|[[文件:{{{合约图标{{#var:key}}|}}}.png|50px]]<br/>}}|}}{{{合约词条{{#var:key}}|}}}
+{{!}} colspan="22" style="width:75%;" {{!}} {{{合约效果描述{{#var:key}}|}}}
+}}
+{{!}}-|}}
+|-
+{{#if:{{{备注|}}}|
+! colspan="30" {{!}} 备注
+{{!}}-
+{{!}} colspan="30" {{!}} {{{备注|}}}
+{{!}}-|}}
+|}{{#if:{{{装置复查|}}}|[[分类:需要人工复查的页面]]|}}</includeonly><noinclude>{{Documentation}}[[分类:PRTS模板]]</noinclude>

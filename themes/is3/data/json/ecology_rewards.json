@@ -1,0 +1,1022 @@
+[
+  {
+    "level": 1,
+    "exp_per_level": "200",
+    "item": "龙门币",
+    "quantity": "20000"
+  },
+  {
+    "level": 2,
+    "exp_per_level": "200",
+    "item": "高级作战记录",
+    "quantity": "10"
+  },
+  {
+    "level": 3,
+    "exp_per_level": "200",
+    "item": "晶体元件",
+    "quantity": "10"
+  },
+  {
+    "level": 4,
+    "exp_per_level": "200",
+    "item": "技巧概要·卷1",
+    "quantity": "30"
+  },
+  {
+    "level": 5,
+    "exp_per_level": "200",
+    "item": "异铁块",
+    "quantity": "3"
+  },
+  {
+    "level": 6,
+    "exp_per_level": "200",
+    "item": "龙门币",
+    "quantity": "20000"
+  },
+  {
+    "level": 7,
+    "exp_per_level": "200",
+    "item": "高级作战记录",
+    "quantity": "10"
+  },
+  {
+    "level": 8,
+    "exp_per_level": "200",
+    "item": "糖组",
+    "quantity": "10"
+  },
+  {
+    "level": 9,
+    "exp_per_level": "200",
+    "item": "技巧概要·卷2",
+    "quantity": "10"
+  },
+  {
+    "level": 10,
+    "exp_per_level": "200",
+    "item": "白马醇",
+    "quantity": "3"
+  },
+  {
+    "level": 11,
+    "exp_per_level": "200",
+    "item": "龙门币",
+    "quantity": "20000"
+  },
+  {
+    "level": 12,
+    "exp_per_level": "200",
+    "item": "高级作战记录",
+    "quantity": "10"
+  },
+  {
+    "level": 13,
+    "exp_per_level": "225",
+    "item": "炽合金",
+    "quantity": "10"
+  },
+  {
+    "level": 14,
+    "exp_per_level": "225",
+    "item": "技巧概要·卷3",
+    "quantity": "3"
+  },
+  {
+    "level": 15,
+    "exp_per_level": "225",
+    "item": "RMA70-24",
+    "quantity": "3"
+  },
+  {
+    "level": 16,
+    "exp_per_level": "225",
+    "item": "龙门币",
+    "quantity": "20000"
+  },
+  {
+    "level": 17,
+    "exp_per_level": "225",
+    "item": "高级作战记录",
+    "quantity": "10"
+  },
+  {
+    "level": 18,
+    "exp_per_level": "225",
+    "item": "晶体电路",
+    "quantity": "3"
+  },
+  {
+    "level": 19,
+    "exp_per_level": "225",
+    "item": "技巧概要·卷1",
+    "quantity": "30"
+  },
+  {
+    "level": 20,
+    "exp_per_level": "225",
+    "item": "D32钢",
+    "quantity": "1"
+  },
+  {
+    "level": 21,
+    "exp_per_level": "250",
+    "item": "龙门币",
+    "quantity": "30000"
+  },
+  {
+    "level": 22,
+    "exp_per_level": "250",
+    "item": "提纯源岩",
+    "quantity": "3"
+  },
+  {
+    "level": 23,
+    "exp_per_level": "250",
+    "item": "高级作战记录",
+    "quantity": "15"
+  },
+  {
+    "level": 24,
+    "exp_per_level": "250",
+    "item": "聚酸酯块",
+    "quantity": "3"
+  },
+  {
+    "level": "25<sup style{{=}}\"font-size: x-small;\">[{{mdi|star}}]</sup>",
+    "exp_per_level": "250",
+    "item": "海沫",
+    "quantity": "1"
+  },
+  {
+    "level": 26,
+    "exp_per_level": "250",
+    "item": "龙门币",
+    "quantity": "30000"
+  },
+  {
+    "level": 27,
+    "exp_per_level": "250",
+    "item": "晶体电子单元",
+    "quantity": "1"
+  },
+  {
+    "level": 28,
+    "exp_per_level": "250",
+    "item": "高级作战记录",
+    "quantity": "15"
+  },
+  {
+    "level": 29,
+    "exp_per_level": "275",
+    "item": "糖聚块",
+    "quantity": "3"
+  },
+  {
+    "level": 30,
+    "exp_per_level": "275",
+    "item": "海沫的信物",
+    "quantity": "1"
+  },
+  {
+    "level": 31,
+    "exp_per_level": "275",
+    "item": "龙门币",
+    "quantity": "30000"
+  },
+  {
+    "level": 32,
+    "exp_per_level": "275",
+    "item": "酮阵列",
+    "quantity": "3"
+  },
+  {
+    "level": 33,
+    "exp_per_level": "275",
+    "item": "高级作战记录",
+    "quantity": "15"
+  },
+  {
+    "level": 34,
+    "exp_per_level": "275",
+    "item": "炽合金块",
+    "quantity": "3"
+  },
+  {
+    "level": 35,
+    "exp_per_level": "275",
+    "item": "海沫的信物",
+    "quantity": "1"
+  },
+  {
+    "level": 36,
+    "exp_per_level": "275",
+    "item": "龙门币",
+    "quantity": "30000"
+  },
+  {
+    "level": 37,
+    "exp_per_level": "300",
+    "item": "聚合剂",
+    "quantity": "1"
+  },
+  {
+    "level": 38,
+    "exp_per_level": "300",
+    "item": "高级作战记录",
+    "quantity": "15"
+  },
+  {
+    "level": 39,
+    "exp_per_level": "300",
+    "item": "切削原液",
+    "quantity": "3"
+  },
+  {
+    "level": 40,
+    "exp_per_level": "300",
+    "item": "海沫的信物",
+    "quantity": "1"
+  },
+  {
+    "level": 41,
+    "exp_per_level": "300",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 42,
+    "exp_per_level": "300",
+    "item": "五水研磨石",
+    "quantity": "3"
+  },
+  {
+    "level": 43,
+    "exp_per_level": "300",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 44,
+    "exp_per_level": "325",
+    "item": "改量装置",
+    "quantity": "3"
+  },
+  {
+    "level": 45,
+    "exp_per_level": "325",
+    "item": "海沫的信物",
+    "quantity": "1"
+  },
+  {
+    "level": 46,
+    "exp_per_level": "325",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 47,
+    "exp_per_level": "325",
+    "item": "双极纳米片",
+    "quantity": "1"
+  },
+  {
+    "level": 48,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 49,
+    "exp_per_level": "400",
+    "item": "精炼溶剂",
+    "quantity": "3"
+  },
+  {
+    "level": 50,
+    "exp_per_level": "400",
+    "item": "海沫的信物",
+    "quantity": "1"
+  },
+  {
+    "level": 51,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 52,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 53,
+    "exp_per_level": "400",
+    "item": "聚合凝胶",
+    "quantity": "3"
+  },
+  {
+    "level": 54,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷1",
+    "quantity": "30"
+  },
+  {
+    "level": 55,
+    "exp_per_level": "400",
+    "item": "晶体电子单元",
+    "quantity": "1"
+  },
+  {
+    "level": 56,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 57,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 58,
+    "exp_per_level": "400",
+    "item": "数据增补条",
+    "quantity": "60"
+  },
+  {
+    "level": 59,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷2",
+    "quantity": "10"
+  },
+  {
+    "level": 60,
+    "exp_per_level": "400",
+    "item": "三水锰矿",
+    "quantity": "3"
+  },
+  {
+    "level": 61,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 62,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 63,
+    "exp_per_level": "400",
+    "item": "D32钢",
+    "quantity": "1"
+  },
+  {
+    "level": 64,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷3",
+    "quantity": "3"
+  },
+  {
+    "level": "65<sup style{{=}}\"font-size: x-small;\">[{{mdi|star}}]</sup>",
+    "exp_per_level": "400",
+    "item": "“深蓝印记”",
+    "quantity": "1"
+  },
+  {
+    "level": 66,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 67,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 68,
+    "exp_per_level": "400",
+    "item": "转质盐聚块",
+    "quantity": "3"
+  },
+  {
+    "level": 69,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷1",
+    "quantity": "30"
+  },
+  {
+    "level": 70,
+    "exp_per_level": "400",
+    "item": "烧结核凝晶",
+    "quantity": "1"
+  },
+  {
+    "level": 71,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 72,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 73,
+    "exp_per_level": "400",
+    "item": "异铁块",
+    "quantity": "3"
+  },
+  {
+    "level": 74,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷2",
+    "quantity": "10"
+  },
+  {
+    "level": 75,
+    "exp_per_level": "400",
+    "item": "白马醇",
+    "quantity": "3"
+  },
+  {
+    "level": 76,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 77,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 78,
+    "exp_per_level": "400",
+    "item": "聚合剂",
+    "quantity": "1"
+  },
+  {
+    "level": 79,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷3",
+    "quantity": "3"
+  },
+  {
+    "level": "80<sup style{{=}}\"font-size: x-small;\">[{{mdi|star}}]</sup>",
+    "exp_per_level": "400",
+    "item": "海滨印象家具收藏包一",
+    "quantity": "1"
+  },
+  {
+    "level": 81,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 82,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 83,
+    "exp_per_level": "400",
+    "item": "RMA70-24",
+    "quantity": "3"
+  },
+  {
+    "level": 84,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷1",
+    "quantity": "30"
+  },
+  {
+    "level": 85,
+    "exp_per_level": "400",
+    "item": "双极纳米片",
+    "quantity": "1"
+  },
+  {
+    "level": 86,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 87,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 88,
+    "exp_per_level": "400",
+    "item": "晶体电路",
+    "quantity": "3"
+  },
+  {
+    "level": 89,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷2",
+    "quantity": "10"
+  },
+  {
+    "level": 90,
+    "exp_per_level": "400",
+    "item": "提纯源岩",
+    "quantity": "3"
+  },
+  {
+    "level": 91,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 92,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 93,
+    "exp_per_level": "400",
+    "item": "烧结核凝晶",
+    "quantity": "1"
+  },
+  {
+    "level": 94,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷3",
+    "quantity": "3"
+  },
+  {
+    "level": "95<sup style{{=}}\"font-size: x-small;\">[{{mdi|star}}]</sup>",
+    "exp_per_level": "400",
+    "item": "夏日餮宴",
+    "quantity": "1"
+  },
+  {
+    "level": 96,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 97,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": "98<sup style{{=}}\"font-size: x-small;\">[{{mdi|star}}]</sup>",
+    "exp_per_level": "400",
+    "item": "异铁块",
+    "quantity": "3"
+  },
+  {
+    "level": 99,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷1",
+    "quantity": "30"
+  },
+  {
+    "level": 100,
+    "exp_per_level": "400",
+    "item": "D32钢",
+    "quantity": "1"
+  },
+  {
+    "level": 101,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 102,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 103,
+    "exp_per_level": "400",
+    "item": "糖聚块",
+    "quantity": "3"
+  },
+  {
+    "level": 104,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷2",
+    "quantity": "10"
+  },
+  {
+    "level": "105<sub style{{=}}\"font-size: x-small;vertical-align: baseline;\">[{{mdi|star}}]</sub>",
+    "exp_per_level": "400",
+    "item": "海滨印象家具收藏包二",
+    "quantity": "1"
+  },
+  {
+    "level": 106,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 107,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 108,
+    "exp_per_level": "400",
+    "item": "晶体电子单元",
+    "quantity": "1"
+  },
+  {
+    "level": 109,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷3",
+    "quantity": "3"
+  },
+  {
+    "level": "110<sup style{{=}}\"font-size: x-small;\">[{{mdi|star}}]</sup>",
+    "exp_per_level": "400",
+    "item": "模组数据整合箱",
+    "quantity": "1"
+  },
+  {
+    "level": 111,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 112,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 113,
+    "exp_per_level": "400",
+    "item": "酮阵列",
+    "quantity": "3"
+  },
+  {
+    "level": 114,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷1",
+    "quantity": "30"
+  },
+  {
+    "level": 115,
+    "exp_per_level": "400",
+    "item": "聚合剂",
+    "quantity": "1"
+  },
+  {
+    "level": 116,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 117,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 118,
+    "exp_per_level": "400",
+    "item": "炽合金块",
+    "quantity": "3"
+  },
+  {
+    "level": 119,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷2",
+    "quantity": "10"
+  },
+  {
+    "level": 120,
+    "exp_per_level": "400",
+    "item": "切削原液",
+    "quantity": "3"
+  },
+  {
+    "level": 121,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 122,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 123,
+    "exp_per_level": "400",
+    "item": "双极纳米片",
+    "quantity": "1"
+  },
+  {
+    "level": 124,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷3",
+    "quantity": "3"
+  },
+  {
+    "level": "125<sup style{{=}}\"font-size: x-small;\">[{{mdi|star}}]</sup>",
+    "exp_per_level": "400",
+    "item": "失效石碑",
+    "quantity": "1"
+  },
+  {
+    "level": 126,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 127,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 128,
+    "exp_per_level": "400",
+    "item": "五水研磨石",
+    "quantity": "3"
+  },
+  {
+    "level": 129,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷1",
+    "quantity": "30"
+  },
+  {
+    "level": 130,
+    "exp_per_level": "400",
+    "item": "烧结核凝晶",
+    "quantity": "1"
+  },
+  {
+    "level": 131,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 132,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 133,
+    "exp_per_level": "400",
+    "item": "改量装置",
+    "quantity": "3"
+  },
+  {
+    "level": 134,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷2",
+    "quantity": "10"
+  },
+  {
+    "level": 135,
+    "exp_per_level": "400",
+    "item": "精炼溶剂",
+    "quantity": "3"
+  },
+  {
+    "level": 136,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 137,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 138,
+    "exp_per_level": "400",
+    "item": "D32钢",
+    "quantity": "1"
+  },
+  {
+    "level": 139,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷3",
+    "quantity": "3"
+  },
+  {
+    "level": "140<sup style{{=}}\"font-size: x-small;\">[{{mdi|star}}]</sup>",
+    "exp_per_level": "400",
+    "item": "“循环”",
+    "quantity": "1"
+  },
+  {
+    "level": 141,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 142,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 143,
+    "exp_per_level": "400",
+    "item": "聚合凝胶",
+    "quantity": "3"
+  },
+  {
+    "level": 144,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷1",
+    "quantity": "30"
+  },
+  {
+    "level": 145,
+    "exp_per_level": "400",
+    "item": "晶体电子单元",
+    "quantity": "1"
+  },
+  {
+    "level": 146,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 147,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 148,
+    "exp_per_level": "400",
+    "item": "三水锰矿",
+    "quantity": "3"
+  },
+  {
+    "level": 149,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷2",
+    "quantity": "10"
+  },
+  {
+    "level": 150,
+    "exp_per_level": "400",
+    "item": "转质盐聚块",
+    "quantity": "3"
+  },
+  {
+    "level": 151,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 152,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 153,
+    "exp_per_level": "400",
+    "item": "聚合剂",
+    "quantity": "1"
+  },
+  {
+    "level": 154,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷3",
+    "quantity": "3"
+  },
+  {
+    "level": "155<sup style{{=}}\"font-size: x-small;\">[{{mdi|star}}]</sup>",
+    "exp_per_level": "400",
+    "item": "彼端",
+    "quantity": "1"
+  },
+  {
+    "level": 156,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 157,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 158,
+    "exp_per_level": "400",
+    "item": "酮阵列",
+    "quantity": "3"
+  },
+  {
+    "level": 159,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷1",
+    "quantity": "30"
+  },
+  {
+    "level": 160,
+    "exp_per_level": "400",
+    "item": "烧结核凝晶",
+    "quantity": "1"
+  },
+  {
+    "level": 161,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 162,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 163,
+    "exp_per_level": "400",
+    "item": "炽合金块",
+    "quantity": "3"
+  },
+  {
+    "level": 164,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷2",
+    "quantity": "10"
+  },
+  {
+    "level": 165,
+    "exp_per_level": "400",
+    "item": "切削原液",
+    "quantity": "3"
+  },
+  {
+    "level": 166,
+    "exp_per_level": "400",
+    "item": "龙门币",
+    "quantity": "50000"
+  },
+  {
+    "level": 167,
+    "exp_per_level": "400",
+    "item": "高级作战记录",
+    "quantity": "20"
+  },
+  {
+    "level": 168,
+    "exp_per_level": "400",
+    "item": "双极纳米片",
+    "quantity": "1"
+  },
+  {
+    "level": 169,
+    "exp_per_level": "400",
+    "item": "技巧概要·卷3",
+    "quantity": "3"
+  },
+  {
+    "level": 170,
+    "exp_per_level": "400",
+    "item": "三水锰矿",
+    "quantity": "3"
+  }
+]

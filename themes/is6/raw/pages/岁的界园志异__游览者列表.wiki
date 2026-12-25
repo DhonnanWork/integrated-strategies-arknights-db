@@ -1,0 +1,642 @@
+{{Cbox2|lv=1|mdi=true|icon=checkbox-marked|iconcolor=#f2d734|bgleft=#CC1E59|bg=#399383|title={{color|white|本主题已完结。}}|text={{color|white|所有界园游客已全部回归，您可以任意选择心仪的界园游客游玩。<br>但您将无法获得未获得的迷路幼伥，也无法再次获得已领取的奖励。}}}}
+{{Cbox2|lv=1|mdi=true|icon=information-variant-circle|title=游览者列表的所有界园游客均为满属性。|text=若该干员拥有模组，还会自动装备模组。<br>※但所有干员依旧受到进阶限制。}}
+{{Cbox2|lv=1|mdi=true|icon=information-variant-circle|text=以下所有的初始状态值均为在没有“古今学识”的影响下的数值<br>即使未能在常规行动中解锁下方列出的分队，也能在本模式中选择使用。}}
+{{#vardefine:outdated|<div style="position:absolute;color: white;background: #000000a1;padding: 18% 20%;width: max-content;left: 50%;top: 50%;transform: translate(-50%, -50%);pointer-events: none;font-size: smaller;">'''已过期'''</div>}}
+
+==2025年7月 忆峥嵘==
+''一代人有一代人的答案。''
+===界园游客===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 左乐.png|100px|link=左乐]]
+|style="text-align:left;"|[[文件:图标_职业_近卫_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[左乐]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:white;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|ticket-account|color=violet}} 招募券留存
+| 上限{{color|violet|4}}
+! style="background: #000;" | {{mdi|ticket-confirmation|color=#469b9b}} 票券
+| {{color|#469b9b|0}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 钱盒容量
+|-
+| colspan=4 | 7枚，其中的【随盒赠钱】随分队不同各异
+|}
+====初始收藏品====
+{{收藏品
+|主题=岁的界园志异
+|ID=178
+|名称=修习雷针
+|iconId=rogue_5_relic_fight_15
+|稀有度=2
+|效果=干员每使用过一次技能，自身的技力自然回复速度+0.4/秒，最多叠加5层
+|描述=位于天师府山巅的修习雷法之所。雷法学徒初学引雷之时，都需借助雷针，直至熟能生巧。在天师府别名“前辈”。
+}}
+====分队限制====
+仅可选择以下分队，分队效果不受“古今学识”中相应节点点亮与否影响：
+{{月度小队分队限制|1,指挥分队;3,后勤分队;5,突击战术分队;27,地面突破分队;28,游客分队·Ⅰ;29,司岁台分队·Ⅰ;30,天师府分队·Ⅰ}}
+
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===游园访谈===
+{{#lsth:岁的界园志异/见字图册|2025年7月 忆峥嵘}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计开启10次左乐的“佑序有炎”
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|迷路幼伥|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|先锋芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2025年8月 小玩意==
+''当年顺手送出的礼，竟换来了回礼。为“人”之道，还挺有意思。''
+===界园游客===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 年.png|100px|link=年]]
+|style="text-align:left;"|[[文件:图标_职业_重装_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[年]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:white;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|ticket-account|color=violet}} 招募券留存
+| 上限{{color|violet|4}}
+! style="background: #000;" | {{mdi|ticket-confirmation|color=#469b9b}} 票券
+| {{color|#469b9b|0}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 钱盒容量
+|-
+| colspan=4 | 7枚，其中的【随盒赠钱】随分队不同各异
+|}
+====初始收藏品====
+{{收藏品
+|主题=岁的界园志异
+|ID=123
+|名称=老者面
+|iconId=rogue_5_relic_blockg_2
+|稀有度=2
+|效果=所有干员每秒对自身阻挡的敌人造成攻击力150%的法术伤害并减低目标15%的命中率
+|描述=一位上古大炎英雄的脸谱。天师一词的源流，传说其博学多闻，为炎氏谋千载太平后消失无踪。
+|备注=※效果无视敌方目标可选性
+}}
+====分队限制====
+仅可选择以下分队，分队效果不受“古今学识”中相应节点点亮与否影响：
+{{月度小队分队限制|1,指挥分队;3,后勤分队;8,破坏战术分队;26,高台突破分队;28,游客分队·Ⅰ;29,司岁台分队·Ⅰ;30,天师府分队·Ⅰ}}
+
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===游园访谈===
+{{#lsth:岁的界园志异/见字图册|2025年8月 小玩意}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计部署10次年
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|迷路幼伥|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|近卫芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2025年9月 我见青山==
+''以画为镜，可识天地、观人心。然镜有碎时，画有破日，画中之人，又将何往？''
+===界园游客===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 夕.png|100px|link=夕]]
+|style="text-align:left;"|[[文件:图标_职业_术师_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[夕]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:white;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|ticket-account|color=violet}} 招募券留存
+| 上限{{color|violet|4}}
+! style="background: #000;" | {{mdi|ticket-confirmation|color=#469b9b}} 票券
+| {{color|#469b9b|0}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 钱盒容量
+|-
+| colspan=4 | 7枚，其中的【随盒赠钱】随分队不同各异
+|}
+====初始收藏品====
+{{收藏品
+|主题=岁的界园志异
+|ID=053
+|名称=“璀璨悲泣”
+|iconId=rogue_5_relic_legacy_18
+|稀有度=2
+|效果=所有敌方单位受到的法术伤害+40%
+|描述=他的血液仍在流淌，他从不曾真的自这里离开。
+}}
+====分队限制====
+仅可选择以下分队，分队效果不受“古今学识”中相应节点点亮与否影响：
+{{月度小队分队限制|1,指挥分队;3,后勤分队;6,堡垒战术分队;27,地面突破分队;28,游客分队·Ⅰ;29,司岁台分队·Ⅰ;30,天师府分队·Ⅰ}}
+
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===游园访谈===
+{{#lsth:岁的界园志异/见字图册|2025年9月 我见青山}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计部署10次夕
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|迷路幼伥|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|重装芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2025年10月 今朝醉==
+''为这世间一醉又何妨？''
+===界园游客===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 令.png|100px|link=令]]
+|style="text-align:left;"|[[文件:图标_职业_辅助_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[令]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:white;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|ticket-account|color=violet}} 招募券留存
+| 上限{{color|violet|4}}
+! style="background: #000;" | {{mdi|ticket-confirmation|color=#469b9b}} 票券
+| {{color|#469b9b|0}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 钱盒容量
+|-
+| colspan=4 | 7枚，其中的【随盒赠钱】随分队不同各异
+|}
+====初始收藏品====
+{{收藏品
+|主题=岁的界园志异
+|ID=065
+|名称=散轶诗简
+|iconId=rogue_5_relic_legacy_46
+|稀有度=2
+|效果=【召唤物】的生命值+30%、攻击力+30%，并且不再消耗部署位
+|描述=“酣然失千山，万物得其灵。”
+}}
+====分队限制====
+仅可选择以下分队，分队效果不受“古今学识”中相应节点点亮与否影响：
+{{月度小队分队限制|1,指挥分队;3,后勤分队;7,远程战术分队;8,破坏战术分队;28,游客分队·Ⅰ;29,司岁台分队·Ⅰ;30,天师府分队·Ⅰ}}
+
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===游园访谈===
+{{#lsth:岁的界园志异/见字图册|2025年10月 今朝醉}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计使用20个令的召唤物
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|迷路幼伥|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|狙击芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2025年11月 塞下曲==
+''塞下之曲，不止咏唱悲凉。''
+===界园游客===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 重岳.png|100px|link=重岳]]
+|style="text-align:left;"|[[文件:图标_职业_近卫_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[重岳]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:white;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|ticket-account|color=violet}} 招募券留存
+| 上限{{color|violet|4}}
+! style="background: #000;" | {{mdi|ticket-confirmation|color=#469b9b}} 票券
+| {{color|#469b9b|0}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 钱盒容量
+|-
+| colspan=4 | 7枚，其中的【随盒赠钱】随分队不同各异
+|}
+====初始收藏品====
+{{收藏品
+|主题=岁的界园志异
+|ID=175
+|名称=《拳经三问》
+|iconId=rogue_5_relic_fight_2
+|稀有度=1
+|效果=干员每使用过一次技能，自身的攻击力+5%，最多叠加40层
+|描述=朔的第一本武学笔记，记录了他对拳法的思考。一问拳招，二问拳意，三问武境。据说言语晦涩，学生苦读不懂，他向妹妹请教后又做了改良。
+|备注=※判定基于技能开启事件 {{popup|颜色=springgreen|内容=参照[[录武官]]天赋，部分“假被动”技能也可以叠加}}；干员撤退后重置
+}}
+====分队限制====
+仅可选择以下分队，分队效果不受“古今学识”中相应节点点亮与否影响：
+{{月度小队分队限制|1,指挥分队;3,后勤分队;5,突击战术分队;27,地面突破分队;28,游客分队·Ⅰ;29,司岁台分队·Ⅰ;30,天师府分队·Ⅰ}}
+
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===游园访谈===
+{{#lsth:岁的界园志异/见字图册|2025年11月 塞下曲}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计开启20次重岳的“我无”
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|迷路幼伥|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|术师芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2025年12月 生生不息==
+''她随春荣冬枯，感受生命。''
+===界园游客===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 黍.png|100px|link=黍]]
+|style="text-align:left;"|[[文件:图标_职业_重装_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[黍]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:white;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|ticket-account|color=violet}} 招募券留存
+| 上限{{color|violet|4}}
+! style="background: #000;" | {{mdi|ticket-confirmation|color=#469b9b}} 票券
+| {{color|#469b9b|0}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 钱盒容量
+|-
+| colspan=4 | 7枚，其中的【随盒赠钱】随分队不同各异
+|}
+====初始收藏品====
+{{收藏品
+|主题=岁的界园志异
+|ID=073
+|名称=“绽放”
+|iconId=rogue_5_relic_legacy_80
+|稀有度=2
+|效果=所有干员每次受到伤害时回复1点技力，每次受到元素损伤时回复1点技力
+|描述=在Touch的尝试下，自然暂时向你敞开心扉。
+}}
+====分队限制====
+仅可选择以下分队，分队效果不受“古今学识”中相应节点点亮与否影响：
+{{月度小队分队限制|1,指挥分队;3,后勤分队;5,突击战术分队;27,地面突破分队;28,游客分队·Ⅰ;29,司岁台分队·Ⅰ;30,天师府分队·Ⅰ}}
+
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===游园访谈===
+{{#lsth:岁的界园志异/见字图册|2025年12月 生生不息}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计部署10次黍
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|迷路幼伥|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|医疗芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2026年1月 个中滋味==
+''世间种种滋味，他已悉数尝过。''
+===界园游客===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 余.png|100px|link=余]]
+|style="text-align:left;"|[[文件:图标_职业_重装_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[余]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:white;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|ticket-account|color=violet}} 招募券留存
+| 上限{{color|violet|4}}
+! style="background: #000;" | {{mdi|ticket-confirmation|color=#469b9b}} 票券
+| {{color|#469b9b|0}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 钱盒容量
+|-
+| colspan=4 | 7枚，其中的【随盒赠钱】随分队不同各异
+|}
+====初始收藏品====
+{{收藏品
+|主题=岁的界园志异
+|ID=098
+|名称=“阿猛”
+|iconId=rogue_5_relic_fight_4
+|稀有度=1
+|效果=所有敌方单位受到的元素伤害+100%
+|描述=百年前岁兽苏醒的灾祸中，司岁台曾借助经特殊训练的循兽，对伥怪进行全方位的搜索及消灭。此陶制品为纪念当时牺牲的循兽而制。
+}}
+====分队限制====
+仅可选择以下分队，分队效果不受“古今学识”中相应节点点亮与否影响：
+{{月度小队分队限制|1,指挥分队;3,后勤分队;5,突击战术分队;27,地面突破分队;28,游客分队·Ⅰ;29,司岁台分队·Ⅰ;30,天师府分队·Ⅰ}}
+
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===游园访谈===
+{{#lsth:岁的界园志异/见字图册|2026年1月 个中滋味}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计开启10次余的“灶里乾坤”
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|迷路幼伥|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|辅助芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2026年2月 见剑==
+''瑰不在物，现心而起意。''
+===界园游客===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 陈.png|100px|link=陈]]
+|style="text-align:left;"|[[文件:图标_职业_近卫_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[陈]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:white;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|ticket-account|color=violet}} 招募券留存
+| 上限{{color|violet|4}}
+! style="background: #000;" | {{mdi|ticket-confirmation|color=#469b9b}} 票券
+| {{color|#469b9b|0}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 钱盒容量
+|-
+| colspan=4 | 7枚，其中的【随盒赠钱】随分队不同各异
+|}
+====初始收藏品====
+{{收藏品
+|主题=岁的界园志异
+|ID=136
+|名称=折戟-浴血
+|iconId=rogue_5_relic_legacy_57
+|稀有度=1
+|效果=所有【近卫】干员在攻击后获得2点技力
+|描述=愈战愈勇的战士十分少见，我们常需要安排一些心理辅导来缓和战后的情绪。
+}}
+====分队限制====
+仅可选择以下分队，分队效果不受“古今学识”中相应节点点亮与否影响：
+{{月度小队分队限制|1,指挥分队;3,后勤分队;5,突击战术分队;27,地面突破分队;28,游客分队·Ⅰ;29,司岁台分队·Ⅰ;30,天师府分队·Ⅰ}}
+
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===游园访谈===
+{{#lsth:岁的界园志异/见字图册|2026年2月 见剑}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计部署10次陈
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|迷路幼伥|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|特种芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}<noinclude>{{#widget:style|style=
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#16bb9f;" i] {
+  background: #055a4b !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: lightgrey;" i] {
+  background: #383838 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#469b9b;" i] {
+  color: #5ea2a2 !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#16bb9f;" i] {
+    background: #055a4b !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: lightgrey;" i] {
+    background: #383838 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#469b9b;" i] {
+    color: #5ea2a2 !important;
+  }
+}
+/* theme-os:end */
+}}</noinclude>

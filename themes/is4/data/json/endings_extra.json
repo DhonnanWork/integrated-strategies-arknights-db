@@ -1,0 +1,23 @@
+[
+ {
+  "id": 5,
+  "code": "DEEP-INVESTIGATION",
+  "name_cn": "短暂光芒",
+  "name_en": "THE FLEETEST OF LIGHT",
+  "condition": "在深入调查模式中，通过最终的险路恶敌战斗（任意调查条目）后固定达成，无结局图标。",
+  "boss_stage": "深入调查最终险路恶敌（随机或指定）",
+  "boss_stage_alt": "",
+  "boss_name": "",
+  "cg": "",
+  "story_link": "",
+  "unlock_steps": [
+   "在深入调查模式中完成任意调查条目的调查目标并通过最终的险路恶敌战斗。"
+  ],
+  "story_parts": [],
+  "notes": [
+   "仅存在于深入调查模式；常规行动不可达成。",
+   "描述：错误的推演，错误的责任，错误的牺牲。你为后来者找到了一条抵达此处的路径，而命运讳莫如深。"
+  ],
+  "mode": "深入调查"
+ }
+]

@@ -1,0 +1,287 @@
+{{编辑中}}
+{{#widget:ISEvent}}
+{{#vardefine:theme|岁的界园志异}}{{#vardefine:link|珍玩集册}}
+{{ISEvent|theme={{#var:theme}}
+|事件spband={{ISEvent/scene|etype=代理人|prtsinfo=true|事件承接|Avg_pic_rogue_5_17|代理人|当玩家使用【代理人分队】开始探索时，[[#追加选项的节点|{{color|#59dddc|'''部分节点'''}}]]将追加特殊选项，若玩家选择该选项，原来的事件将变化。<br>点击下方的选项进入变化后的特殊事件。<br>※上图为占位符，非实际情况反映
+|选项={{ISEvent/choose|simple|岁兽代理人的援助尽在眼前|unknown|desc1=真的？|dest=1}}
+}}
+{{ISEvent/scene|开始|Avg_pic_rogue_5_63|相随|你眼前的景象变得模糊，似乎能够从中看到……
+|选项=
+{{ISEvent/choose|desc|desc1={{mdi|information-variant-circle}} 以下三个选项固定出现}}
+{{ISEvent/choose|simple|索物的易|relic|desc1=获得随机收藏品|dest=2}}
+{{ISEvent/choose|simple|婉拒的绩|recruit|desc1=获得随机招募券|dest=3}}
+{{ISEvent/choose|simple|通宝|copper_drop|desc1=掷出通宝，根据结果决定事件的走向|desc2={{mdi|information}} 探索过程中仅可选择1次|dest=42}}
+{{ISEvent/choose|hr}}
+{{ISEvent/choose|desc|desc1={{mdi|information}} 以下特殊选项固定且随机出现1个}}
+<!--人物-->
+{{ISEvent/choose|simple|柳儿|unknown|desc1=招募干员或补充留存招募券|dest=7}}
+{{ISEvent/choose|simple|掌灯与引烛|adventure|desc1=选择一名干员，在返回时燃烛（需要在选择干员后消耗1目标生命值）|dest=6}}
+{{ISEvent/choose|simple|掌灯与引烛|adventure|desc1=选择一名干员|dest=22}}
+{{ISEvent/choose|simple|梁|copper_drop|desc1=投出3枚及以上厉钱，可以一次性交换所有遗物|dest=13}}
+{{ISEvent/choose|simple|令旗|stashed_recruit|desc1=使用留存的招募券，为干员燃烛|dest=5}}
+{{ISEvent/choose|simple|暂亭|unknown|desc1=进入安全的角落|dest=17}}
+<!--宝盒-->
+{{ISEvent/choose|simple|宝盒|gold|desc1=获得8源石锭|dest=21}}
+{{ISEvent/choose|simple|宝盒|unknown|desc1=获得3票券|dest=24}}
+{{ISEvent/choose|simple|宝盒|unknown|desc1=获得随机数量的源石锭|dest=25}}
+{{ISEvent/choose|simple|宝盒|unknown|desc1=获得随机数量的希望|desc2={{mdi|help-circle}} 仅在【界园】中可出现|dest=49}}
+<!--通宝-->
+{{ISEvent/choose|simple|通宝|copper_drop|desc1=消耗16源石锭，掷出通宝，根据结果决定事件的走向|dest=37}}
+{{ISEvent/choose|simple|通宝|copper_drop|desc1=掷出通宝，若投出三枚花钱、厉钱或衡钱则获得6票券|desc2={{mdi|help-circle}} 仅在【界园】中可出现|dest=44}}
+{{ISEvent/choose|simple|通宝|copper_drop|desc1=掷出通宝，若投出三枚花钱、厉钱或衡钱则获得3随机收藏品|desc2={{mdi|help-circle}} 仅在【界园】中可出现|dest=47}}
+{{ISEvent/choose|simple|通宝|unknown|desc1=消耗所有源石锭，失去所有通宝，获得相同数量的随机花钱|dest=39}}
+{{ISEvent/choose|simple|通宝|unknown|desc1=失去所有通宝，获得相同数量的随机通宝|dest=38}}
+{{ISEvent/choose|simple|通宝|unknown|desc1=消耗5目标生命，失去所有通宝，获得相同数量的随机厉钱|dest=}}
+<!--烛火-->
+{{ISEvent/choose|simple|烛火|sp_zone_ap|desc1=席地而坐，超脱神识。获得1基础烛火，随后可以进入岁兽残识|desc2={{mdi|help-circle}} 仅在【界园】中可出现|dest=40}}
+{{ISEvent/choose|simple|烛火|sp_zone_ap|desc1=席地而坐，超脱神识。获得3基础烛火，随后可以进入岁兽残识|desc2={{mdi|help-circle}} 仅在【界园】中可出现|dest=4}}
+{{ISEvent/choose|simple|烛火|sp_zone_ap|desc1=席地而坐，超脱神识。获得5基础烛火，随后可以进入岁兽残识|desc2={{mdi|help-circle}} 仅在【界园】中可出现|dest=23}}
+{{ISEvent/choose|simple|烛火|sp_zone_ap|desc1=席地而坐，超脱神识。获得6基础烛火，随后可以进入岁兽残识并使岁兽残识所有节点变为已探索状态|desc2={{mdi|help-circle}} 仅在【界园】中可出现|dest=41}}
+}}
+{{ISEvent/scene|索物的易|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|婉拒的绩|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|烛火|Avg_pic_rogue_5_63|相随|你察觉到自己的意识不断膨胀……飞升……突破云端……俯瞰大地……就如同那古老的巨兽。
+|选项={{ISEvent/choose|simple|睁开双眼——|teleport|desc1=进入岁兽残识，可能额外获得其他来源的烛火|dest=}}
+{{ISEvent/choose|simple|返回躯壳|leave|desc1=离开，获得的基础烛火可以留存至下次进入岁兽残识|dest=}}
+{{ISEvent/choose|simple|还是算了|leave|desc1=离开|dest=}}
+}}
+{{ISEvent/scene|令旗|Avg_pic_rogue_5_63|相随|在注视了烛光许久后，你离开了这里。
+|选项=
+}}
+{{ISEvent/scene|掌灯与引烛|Avg_pic_rogue_5_63|相随|木盒打开，卷轴如同触须向着四面八方飞射而出，扶住木盒的随员被卷轴包裹而后消失，去往岁陵的最深处。这卷轴是一道桥梁，从岁兽与人类的往昔中孕育，在岁兽代理人与人类的当下诞生，也将从此时此地开始，探寻岁与人类的未来。木盒与卷轴已固定在此，今后你可以随时从此地派遣随员前往卷轴所探之处。
+|选项=
+}}
+{{ISEvent/scene|柳儿|Avg_pic_rogue_5_63|相随|当你进入柳儿的隐藏工坊时，她正在琢磨通宝的奥秘。她似乎对你的来访并不意外，邀请你来看看她的研究成果。她这次并没有让你掏钱，而是时不时瞟向你的藏钱木盒。
+|选项={{ISEvent/choose|simple|看看研究|recruit|desc1=招募一名干员|dest=8}}
+{{ISEvent/choose|simple|交出木盒|copper_drop|desc1=掷出通宝，根据结果决定事件的走向|dest=10}}
+{{ISEvent/choose|simple|谢谢你的礼物|leave|desc1=离开|dest=}}
+}}
+{{ISEvent/scene|看看研究|Avg_pic_rogue_5_63|相随|她拿出一枚大炎通宝在你面前晃了晃，然后合在掌间，低声嘀咕着什么。隐约间，你似乎看到柳儿背后有几人在窃窃私语。柳儿将通宝抛向半空，在所有人都被灯光障目的瞬间，通宝化成了一面令旗落在你面前。你求她教你这一招，她却顾左右而言他，把手往袖子里缩。看着躲在阴影里的伥，还有柳儿那鼓鼓的袖子，你大概猜到了是怎么回事。
+|选项={{ISEvent/choose|simple|那是柳儿吗？|unknown|desc1=补充留存招募券至上限|dest=9}}
+}}
+{{ISEvent/scene|那是柳儿吗？|Avg_pic_rogue_5_63|相随|柳儿似乎知道自己背后有些什么，她开始自言自语，说着开发醒时塔的秘辛、时间的扰动，以及最近越来越频繁的黄粱之梦。最终，她询问你自己背后的人是什么样貌。你看着她背后的花影，那道飘逸的影子竖起手指放在唇边，示意你不要透露，而后便摸了摸柳儿的头，消散在空中。
+|选项={{ISEvent/choose|simple|总之是个好兆头。|leave|desc1=离开|dest=}}
+}}
+{{ISEvent/scene|交出木盒|Avg_pic_rogue_5_63|相随|柳儿接过盒子，学着你的样子掷钱听命。钱在半空时，你分明见到一抹花影点了这些通宝。当它们落地，你收钱归盒的时候，发现藏钱木盒里多了一个锦囊，以及一捆令旗。
+|选项={{ISEvent/choose|simple|那是……柳儿？！|unknown|desc1=获得一张6星随机直升招募券|dest=11}}
+{{ISEvent/choose|simple|那可能是柳儿。|recruit|desc1=获得一张随机招募券及4源石锭|dest=12}}
+}}
+{{ISEvent/scene|那是……柳儿？！|Avg_pic_rogue_5_63|相随|柳儿猛地回过头，却发现背后什么都没有。与此同时，那道厉影出现在了你身后，轻拍着你的肩膀，示意你照料好她的过往，在柳儿转回来前走出了工坊。当你问起柳儿发生了什么时，她将自己袖里的装置和阴影中的伥怪都交了出来，然后难得地向你袒露自己一无所知。
+|选项={{ISEvent/choose|simple|别怕，是个妙兆头。|leave|desc1=离开|dest=}}
+}}
+{{ISEvent/scene|那可能是柳儿。|Avg_pic_rogue_5_63|相随|浸在岁气中那么久，晓事如柳儿自然不会不知道自己背后的影子是什么，但对于这类残影，司岁台里有个共识：如果你见到了自己的幻象，未来就成了既定之事。所以，即使好奇心旺盛如她，也不敢回过头去。但衡影以自己的方式给了柳儿一个答案——她为过去的自己正了一下衣领，拍了拍腰牌，随后消散在半空。
+|选项={{ISEvent/choose|simple|应当是个巧兆头|leave|desc1=离开|dest=}}
+}}
+{{ISEvent/scene|梁|Avg_pic_rogue_5_63|相随|他是岁兽代理人，擅长工造的易，但他也是个对好物什没有什么抵抗力的“易先生”，只要你拿出的东西合乎心意，他从不吝啬。
+|选项={{ISEvent/choose|simple|拿运气做交易|leave|desc1=虚无之物，亦有价值|dest=14}}
+}}
+{{ISEvent/scene|拿运气做交易|Avg_pic_rogue_5_63|相随|易掂量着手中绝处逢生的厉运，觉得比起有所保留，他更愿意同你来一场豪赌。
+|选项={{ISEvent/choose|simple|好啊！|unknown|desc1=失去所有收藏品，并获得相同数量的随机收藏品|dest=15}}
+{{ISEvent/choose|simple|好吧|gold|desc1=获得8源石锭|dest=16}}
+}}
+{{ISEvent/scene|好啊！|Avg_pic_rogue_5_63|相随|厉运傍身，既要有接受它的勇气，更要有处理它的能力。你看不出易此时是喜是悲，但看了眼到手的珍宝，对于这场豪赌，你有了自己的结论。
+|选项=
+}}
+{{ISEvent/scene|好吧|Avg_pic_rogue_5_63|相随|虽然没能换到什么宝贝，但能凭运气换笔横财，本身就是件令人高兴的事。
+|选项=
+}}
+{{ISEvent/scene|暂亭|Avg_pic_rogue_5_63|相随|观览界园各处名胜，免不了人困腿乏，为了让游客驻足稍歇，此处便设了这凉亭。微风拂面，盛景在前，无论前路多么崎岖，至少在这方天地，可以安然歇息一阵。
+|选项={{ISEvent/choose|simple|稍事休息|hpmax|desc1=获得3目标生命值上限|dest=18}}
+{{ISEvent/choose|simple|医治伤口|hp|desc1=回复5目标生命值|dest=19}}
+{{ISEvent/choose|simple|饱餐一顿|hp|desc1=庆丰收生效中，获得3目标生命值上限，回复5目标生命值|dest=20}}
+}}
+{{ISEvent/scene|稍事休息|Avg_pic_rogue_5_63|相随|凉亭作枕，山川为榻，一时美梦，忧惧四散。
+|选项=
+}}
+{{ISEvent/scene|医治伤口|Avg_pic_rogue_5_63|相随|凉亭里有着供游人使用的急救医药箱，能够快速处理跌打损伤。
+|选项=
+}}
+{{ISEvent/scene|饱餐一顿|Avg_pic_rogue_5_63|相随|一些准备好的餐食端正地放在石台上，每人都有饭一碗，菜几碟，还有搭配好的肉汤与糕饼。虽不丰盛，倒也能填饱肚子，为探索前路添了几分底气。
+|选项=
+}}
+{{ISEvent/scene|宝盒|Avg_pic_rogue_5_63|相随|易与绩为一只宝盒的归属问题争执不下，既然你来了，他们就把这盒子塞给你以结束这场争吵。
+|选项=
+}}
+{{ISEvent/scene|掌灯与引烛|Avg_pic_rogue_5_63|相随|被奉为掌灯的师傅们经常巡视界园四方。在提请掌灯协助后，他们会带领一位随员先行一步，实地走访你们尚未探索的园林区域。
+|选项=
+}}
+{{ISEvent/scene|烛火|Avg_pic_rogue_5_63|相随|你察觉到自己的意识不断膨胀……飞升……突破云端……俯瞰大地……就如同那古老的巨兽。
+|选项={{ISEvent/choose|simple|睁开双眼——|teleport|desc1=进入岁兽残识，可能额外获得其他来源的烛火|dest=}}
+{{ISEvent/choose|simple|返回躯壳|leave|desc1=离开，获得的基础烛火可以留存至下次进入岁兽残识|dest=}}
+}}
+{{ISEvent/scene|宝盒|Avg_pic_rogue_5_63|相随|易与绩为一只宝盒的归属问题争执不下，既然你来了，他们就把这盒子塞给你以结束这场争吵。
+|选项=
+}}
+{{ISEvent/scene|宝盒|Avg_pic_rogue_5_63|相随|获得随机数量的源石锭
+|选项={{ISEvent/choose|desc|desc1={{mdi|information-variant-circle}} 以下选项按括号内概率随机出现1个}}
+{{ISEvent/choose|simple|有这好事？|gold|desc1=获得1源石锭（7.19%）|dest=28}}
+{{ISEvent/choose|simple|有这好事？|gold|desc1=获得4源石锭（21.23%）|dest=32}}
+{{ISEvent/choose|simple|有这好事？|gold|desc1=获得12源石锭（42.81%）|dest=33}}
+{{ISEvent/choose|simple|有这好事？|gold|desc1=获得16源石锭（16.44%）|dest=34}}
+{{ISEvent/choose|simple|有这好事？|gold|desc1=获得24源石锭（11.30%）|dest=35}}
+{{ISEvent/choose|simple|有这好事？|gold|desc1=获得99源石锭（1.03%）|dest=36}}
+}}
+{{ISEvent/scene|有这好事？|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|有这好事？|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|有这好事？|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|宝盒|Avg_pic_rogue_5_63|相随|易与绩为一只宝盒的归属问题争执不下，既然你来了，他们就把这盒子塞给你以结束这场争吵。
+|选项=
+}}
+{{ISEvent/scene|有这好事？|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|有这好事？|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|有这好事？|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|有这好事？|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|有这好事？|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|有这好事？|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|有这好事？|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|通宝|Avg_pic_rogue_5_63|相随|你提供的通宝让易从绩那儿获得了一件新宝贝，于是他给了你一些好处，随后转头和自己的哥哥谈论起了界园内售卖物品的分红机制。
+|选项=
+}}
+{{ISEvent/scene|通宝|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|通宝|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|烛火|Avg_pic_rogue_5_63|相随|你察觉到自己的意识不断膨胀……飞升……突破云端……俯瞰大地……就如同那古老的巨兽。
+|选项={{ISEvent/choose|simple|睁开双眼——|teleport|desc1=进入岁兽残识，可能额外获得其他来源的烛火|dest=}}
+{{ISEvent/choose|simple|返回躯壳|leave|desc1=离开，获得的基础烛火可以留存至下次进入岁兽残识|dest=}}
+}}
+{{ISEvent/scene|烛火|Avg_pic_rogue_5_63|相随|你察觉到自己的意识不断膨胀……飞升……突破云端……俯瞰大地……就如同那古老的巨兽。
+|选项={{ISEvent/choose|simple|睁开双眼——|teleport|desc1=进入岁兽残识，可能额外获得其他来源的烛火|dest=}}
+{{ISEvent/choose|simple|返回躯壳|leave|desc1=离开，获得的基础烛火可以留存至下次进入岁兽残识|dest=}}
+}}
+{{ISEvent/scene|通宝|Avg_pic_rogue_5_63|相随|你提供的通宝让易从绩那儿获得了一件新宝贝，于是他给了你一些好处，随后转头和自己的哥哥谈论起了界园内售卖物品的分红机制。
+|选项={{ISEvent/choose|simple|有这好事？|relic|desc1=获得3票券，获得3希望及3随机收藏品|dest=43}}
+{{ISEvent/choose|simple|不要|leave|desc1=离开|dest=}}
+}}
+{{ISEvent/scene|有这好事？|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|通宝|Avg_pic_rogue_5_63|相随|你提供的通宝让易从绩那儿获得了一件新宝贝，于是他给了你一些好处，随后转头和自己的哥哥谈论起了界园内售卖物品的分红机制。
+|选项={{ISEvent/choose|simple|有这好事？|unknown|desc1=获得6票券|dest=45}}
+{{ISEvent/choose|simple|有这好事？|gold|desc1=获得1源石锭|dest=46}}
+}}
+{{ISEvent/scene|有这好事？|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|有这好事？|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|通宝|Avg_pic_rogue_5_63|相随|你提供的通宝让绩顺利保住了自己的宝贝，于是他为你提供了报酬，随后转头找自己的弟弟谈论起了界园内售卖物品的分红机制。
+|选项={{ISEvent/choose|simple|有这好事？|relic|desc1=获得3随机收藏品|dest=48}}
+{{ISEvent/choose|simple|有这好事？|gold|desc1=获得1源石锭|dest=46}}
+}}
+{{ISEvent/scene|有这好事？|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|宝盒|Avg_pic_rogue_5_63|相随|获得随机数量的希望
+|选项={{ISEvent/choose|desc|desc1={{mdi|information-variant-circle}} 以下选项按括号内概率随机出现1个}}
+{{ISEvent/choose|simple|有这好事？|population|desc1=获得1希望（8.57%）|dest=50}}
+{{ISEvent/choose|simple|有这好事？|population|desc1=获得2希望（18.57%）|dest=51}}
+{{ISEvent/choose|simple|有这好事？|population|desc1=获得5希望（50.00%）|dest=52}}
+{{ISEvent/choose|simple|有这好事？|population|desc1=获得8希望（22.86%）|dest=53}}
+}}
+{{ISEvent/scene|有这好事？|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|有这好事？|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|有这好事？|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+{{ISEvent/scene|有这好事？|Avg_pic_rogue_5_63|相随|既然拿到了想要的东西，还是赶紧离开的好，没有必要打扰这兄弟俩的日常“交流”。
+|选项=
+}}
+}}
+
+==追加特殊选项的节点==
+岁兽残识外：
+* <span class="chn">{{color|#167872|奇事}}</span> 不期而遇（见钱问柳除外）
+* <span class="chn">{{color|#00a1e9|茶歇}}</span> 安全的角落
+* <span class="chn">{{color|#1a855b|祈願}}</span> 得偿所愿
+* <span class="chn">{{color|#167872|交易}}</span> 失与得
+* <span class="chn">{{color|#d462a6|秉燭}}</span> 指点迷津
+* <span class="chn">{{color|#d563a5|如歲}}</span> 误入奇境
+* <span class="chn">{{color|#167872|論道}}</span> 狭路相逢
+* <span class="chn">{{color|#167872|先憂}}</span> 先行一步
+
+岁兽残识内：
+* <span style="background:#008a7f;color:white;padding: 0 1em;border-radius: 3px;">传说</span>（禳解，烟火漫天除外）
+* <span style="background:#008a7f;color:white;padding: 0 1em;border-radius: 3px;">故肆</span>
+* <span style="background:#007a40;color:white;padding: 0 1em;border-radius: 3px;">拾遗</span>
+* <span style="background:#008a7f;color:white;padding: 0 1em;border-radius: 3px;">常乐</span>
+* <span style="background:#008a7f;color:white;padding: 0 1em;border-radius: 3px;">筹谋</span>
+<!--* <span style="background:#008a7f;color:white;padding: 0 1em;border-radius: 3px;">抉择</span> -->
+
+==特殊选项出现概率==
+* '''界园'''（<误入奇境>、<得偿所愿>除外）
+** 【宝盒：获得8源石锭】：9.52%
+** 其它选项：各4.76%
+* '''岁兽残识、界园<误入奇境>、界园<得偿所愿>'''
+** 【宝盒：获得8源石锭】：14.29%
+** 其它选项：各7.14%
+
+==参考资料==
+* [https://www.bilibili.com/video/BV1o5Lb6JEbu 【万物汇集#26】代理人分队概率解析：进洞、有界园行的概率有多大？]
+: 作者：里雪りあ<noinclude>{{#widget:style|style=
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#167872;" i] {
+  color: #5da39d !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#1a855b;" i] {
+  color: #56a47e !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#d462a6;" i] {
+  color: #d977af !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#d563a5;" i] {
+  color: #d675ab !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#167872;" i] {
+    color: #5da39d !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#1a855b;" i] {
+    color: #56a47e !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#d462a6;" i] {
+    color: #d977af !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#d563a5;" i] {
+    color: #d675ab !important;
+  }
+}
+/* theme-os:end */
+}}</noinclude>

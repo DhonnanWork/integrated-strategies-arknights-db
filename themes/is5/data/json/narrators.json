@@ -1,0 +1,714 @@
+[
+  {
+    "month": "2024-07",
+    "title": "新生代的创想",
+    "title_en": "Everyday New Ideas",
+    "quote": "有的人称之为叛逆，可尝试总是叛逆的。",
+    "operator": "妮芙",
+    "initial_state": {
+      "target_life": "8",
+      "hope": "6",
+      "originium": "6",
+      "squad_limit": "6",
+      "load_limit": "3",
+      "idea": "0"
+    },
+    "initial_collectibles": [
+      {
+        "id": "212",
+        "name": "灾难之源"
+      }
+    ],
+    "restricted_squads": [
+      {
+        "id": 1,
+        "name": "指挥分队"
+      },
+      {
+        "id": 2,
+        "name": "集群分队"
+      },
+      {
+        "id": 3,
+        "name": "后勤分队"
+      },
+      {
+        "id": 6,
+        "name": "堡垒战术分队"
+      },
+      {
+        "id": 8,
+        "name": "破坏战术分队"
+      },
+      {
+        "id": 10,
+        "name": "高规格分队"
+      },
+      {
+        "id": 18,
+        "name": "因地制宜分队"
+      }
+    ],
+    "recruit_classes": [
+      "狙击",
+      "术师",
+      "辅助",
+      "医疗",
+      "先锋",
+      "近卫",
+      "重装",
+      "特种"
+    ],
+    "task": "累计部署10次妮芙",
+    "rewards": [
+      {
+        "name": "魂灵书签",
+        "amount": "1000"
+      },
+      {
+        "name": "模组数据块",
+        "amount": "1"
+      },
+      {
+        "name": "芯片助剂",
+        "amount": "1"
+      },
+      {
+        "name": "先锋芯片组",
+        "amount": "4"
+      },
+      {
+        "name": "高级作战记录",
+        "amount": "15"
+      },
+      {
+        "name": "龙门币",
+        "amount": "3万"
+      }
+    ],
+    "heading": "2024年7月 新生代的创想"
+  },
+  {
+    "month": "2024-08",
+    "title": "带我进卡兹戴尔去",
+    "title_en": "Bring Me to Kazdel",
+    "quote": "她乐于助人，并不会去计数，也不会太在意帮助了谁。",
+    "operator": "泥岩",
+    "initial_state": {
+      "target_life": "8",
+      "hope": "6",
+      "originium": "6",
+      "squad_limit": "6",
+      "load_limit": "3",
+      "idea": "0"
+    },
+    "initial_collectibles": [
+      {
+        "id": "256",
+        "name": "“圣城之拥”"
+      }
+    ],
+    "restricted_squads": [
+      {
+        "id": 1,
+        "name": "指挥分队"
+      },
+      {
+        "id": 2,
+        "name": "集群分队"
+      },
+      {
+        "id": 3,
+        "name": "后勤分队"
+      },
+      {
+        "id": 6,
+        "name": "堡垒战术分队"
+      },
+      {
+        "id": 8,
+        "name": "破坏战术分队"
+      },
+      {
+        "id": 10,
+        "name": "高规格分队"
+      },
+      {
+        "id": 18,
+        "name": "因地制宜分队"
+      }
+    ],
+    "recruit_classes": [
+      "狙击",
+      "术师",
+      "辅助",
+      "医疗",
+      "先锋",
+      "近卫",
+      "重装",
+      "特种"
+    ],
+    "task": "累计部署10次泥岩",
+    "rewards": [
+      {
+        "name": "魂灵书签",
+        "amount": "1000"
+      },
+      {
+        "name": "模组数据块",
+        "amount": "1"
+      },
+      {
+        "name": "芯片助剂",
+        "amount": "1"
+      },
+      {
+        "name": "近卫芯片组",
+        "amount": "4"
+      },
+      {
+        "name": "高级作战记录",
+        "amount": "15"
+      },
+      {
+        "name": "龙门币",
+        "amount": "3万"
+      }
+    ],
+    "heading": "2024年8月 带我进卡兹戴尔去"
+  },
+  {
+    "month": "2024-09",
+    "title": "提前述职",
+    "title_en": "Early Debriefing",
+    "quote": "在回归途中，锡人被梅兰德基金会的同事拦住了。",
+    "operator": "锡人",
+    "initial_state": {
+      "target_life": "8",
+      "hope": "6",
+      "originium": "6",
+      "squad_limit": "6",
+      "load_limit": "3",
+      "idea": "0"
+    },
+    "initial_collectibles": [
+      {
+        "id": "255",
+        "name": "“讨魔义旗”"
+      }
+    ],
+    "restricted_squads": [
+      {
+        "id": 1,
+        "name": "指挥分队"
+      },
+      {
+        "id": 2,
+        "name": "集群分队"
+      },
+      {
+        "id": 3,
+        "name": "后勤分队"
+      },
+      {
+        "id": 6,
+        "name": "堡垒战术分队"
+      },
+      {
+        "id": 8,
+        "name": "破坏战术分队"
+      },
+      {
+        "id": 10,
+        "name": "高规格分队"
+      },
+      {
+        "id": 18,
+        "name": "因地制宜分队"
+      }
+    ],
+    "recruit_classes": [
+      "狙击",
+      "术师",
+      "辅助",
+      "医疗",
+      "先锋",
+      "近卫",
+      "重装",
+      "特种"
+    ],
+    "task": "累计部署10次锡人",
+    "rewards": [
+      {
+        "name": "魂灵书签",
+        "amount": "1000"
+      },
+      {
+        "name": "模组数据块",
+        "amount": "1"
+      },
+      {
+        "name": "芯片助剂",
+        "amount": "1"
+      },
+      {
+        "name": "重装芯片组",
+        "amount": "4"
+      },
+      {
+        "name": "高级作战记录",
+        "amount": "15"
+      },
+      {
+        "name": "龙门币",
+        "amount": "3万"
+      }
+    ],
+    "heading": "2024年9月 提前述职"
+  },
+  {
+    "month": "2024-10",
+    "title": "非调谐回响的诗",
+    "title_en": "Poems of The Non-Tuned Echo",
+    "quote": "在年代的尽头，她决定将一段独一无二的诗占为己有。",
+    "operator": "魔王",
+    "initial_state": {
+      "target_life": "8",
+      "hope": "6",
+      "originium": "6",
+      "squad_limit": "6",
+      "load_limit": "3",
+      "idea": "0"
+    },
+    "initial_collectibles": [
+      {
+        "id": "261",
+        "name": "“文明的存续”"
+      }
+    ],
+    "restricted_squads": [
+      {
+        "id": 1,
+        "name": "指挥分队"
+      },
+      {
+        "id": 2,
+        "name": "集群分队"
+      },
+      {
+        "id": 3,
+        "name": "后勤分队"
+      },
+      {
+        "id": 6,
+        "name": "堡垒战术分队"
+      },
+      {
+        "id": 8,
+        "name": "破坏战术分队"
+      },
+      {
+        "id": 10,
+        "name": "高规格分队"
+      },
+      {
+        "id": 18,
+        "name": "因地制宜分队"
+      }
+    ],
+    "recruit_classes": [
+      "狙击",
+      "术师",
+      "辅助",
+      "医疗",
+      "先锋",
+      "近卫",
+      "重装",
+      "特种"
+    ],
+    "task": "累计开启10次魔王的“明日渺远不及”",
+    "rewards": [
+      {
+        "name": "魂灵书签",
+        "amount": "1000"
+      },
+      {
+        "name": "模组数据块",
+        "amount": "1"
+      },
+      {
+        "name": "芯片助剂",
+        "amount": "1"
+      },
+      {
+        "name": "狙击芯片组",
+        "amount": "4"
+      },
+      {
+        "name": "高级作战记录",
+        "amount": "15"
+      },
+      {
+        "name": "龙门币",
+        "amount": "3万"
+      }
+    ],
+    "heading": "2024年10月 非调谐回响的诗"
+  },
+  {
+    "month": "2024-11",
+    "title": "阿纳萨的路",
+    "title_en": "Leave Thy Root Behind",
+    "quote": "截云踏上了一条通往那伽腊迦师坻耶的路。",
+    "operator": "截云",
+    "initial_state": {
+      "target_life": "8",
+      "hope": "6",
+      "originium": "6",
+      "squad_limit": "6",
+      "load_limit": "3",
+      "idea": "0"
+    },
+    "initial_collectibles": [
+      {
+        "id": "084",
+        "name": "损坏的左轮弹巢"
+      }
+    ],
+    "restricted_squads": [
+      {
+        "id": 1,
+        "name": "指挥分队"
+      },
+      {
+        "id": 2,
+        "name": "集群分队"
+      },
+      {
+        "id": 3,
+        "name": "后勤分队"
+      },
+      {
+        "id": 6,
+        "name": "堡垒战术分队"
+      },
+      {
+        "id": 8,
+        "name": "破坏战术分队"
+      },
+      {
+        "id": 10,
+        "name": "高规格分队"
+      },
+      {
+        "id": 18,
+        "name": "因地制宜分队"
+      }
+    ],
+    "recruit_classes": [
+      "狙击",
+      "术师",
+      "辅助",
+      "医疗",
+      "先锋",
+      "近卫",
+      "重装",
+      "特种"
+    ],
+    "task": "累计开启10次截云的“掷旧尘”",
+    "rewards": [
+      {
+        "name": "魂灵书签",
+        "amount": "1000"
+      },
+      {
+        "name": "模组数据块",
+        "amount": "1"
+      },
+      {
+        "name": "芯片助剂",
+        "amount": "1"
+      },
+      {
+        "name": "术师芯片组",
+        "amount": "4"
+      },
+      {
+        "name": "高级作战记录",
+        "amount": "15"
+      },
+      {
+        "name": "龙门币",
+        "amount": "3万"
+      }
+    ],
+    "heading": "2024年11月 阿纳萨的路"
+  },
+  {
+    "month": "2024-12",
+    "title": "往诞律",
+    "title_en": "Rhythm between Death and Life",
+    "quote": "跨越死与生的桥梁。",
+    "operator": "逻各斯",
+    "initial_state": {
+      "target_life": "8",
+      "hope": "6",
+      "originium": "6",
+      "squad_limit": "6",
+      "load_limit": "3",
+      "idea": "0"
+    },
+    "initial_collectibles": [
+      {
+        "id": "258",
+        "name": "讴歌者面纱"
+      }
+    ],
+    "restricted_squads": [
+      {
+        "id": 1,
+        "name": "指挥分队"
+      },
+      {
+        "id": 2,
+        "name": "集群分队"
+      },
+      {
+        "id": 3,
+        "name": "后勤分队"
+      },
+      {
+        "id": 6,
+        "name": "堡垒战术分队"
+      },
+      {
+        "id": 8,
+        "name": "破坏战术分队"
+      },
+      {
+        "id": 10,
+        "name": "高规格分队"
+      },
+      {
+        "id": 18,
+        "name": "因地制宜分队"
+      }
+    ],
+    "recruit_classes": [
+      "狙击",
+      "术师",
+      "辅助",
+      "医疗",
+      "先锋",
+      "近卫",
+      "重装",
+      "特种"
+    ],
+    "task": "累计开启10次逻各斯的延异视阈",
+    "rewards": [
+      {
+        "name": "魂灵书签",
+        "amount": "1000"
+      },
+      {
+        "name": "模组数据块",
+        "amount": "1"
+      },
+      {
+        "name": "芯片助剂",
+        "amount": "1"
+      },
+      {
+        "name": "医疗芯片组",
+        "amount": "4"
+      },
+      {
+        "name": "高级作战记录",
+        "amount": "15"
+      },
+      {
+        "name": "龙门币",
+        "amount": "3万"
+      }
+    ],
+    "heading": "2024年12月 往诞律"
+  },
+  {
+    "month": "2025-01",
+    "title": "弯路的终点",
+    "title_en": "the end of the wrong path",
+    "quote": "通往故乡的步伐，也是远离故乡的步伐。远离故乡的步伐，也是通往故乡的步伐。",
+    "operator": "史尔特尔",
+    "initial_state": {
+      "target_life": "8",
+      "hope": "6",
+      "originium": "6",
+      "squad_limit": "6",
+      "load_limit": "3",
+      "idea": "0"
+    },
+    "initial_collectibles": [
+      {
+        "id": "141",
+        "name": "文学的开端"
+      }
+    ],
+    "restricted_squads": [
+      {
+        "id": 1,
+        "name": "指挥分队"
+      },
+      {
+        "id": 2,
+        "name": "集群分队"
+      },
+      {
+        "id": 3,
+        "name": "后勤分队"
+      },
+      {
+        "id": 6,
+        "name": "堡垒战术分队"
+      },
+      {
+        "id": 8,
+        "name": "破坏战术分队"
+      },
+      {
+        "id": 10,
+        "name": "高规格分队"
+      },
+      {
+        "id": 18,
+        "name": "因地制宜分队"
+      }
+    ],
+    "recruit_classes": [
+      "狙击",
+      "术师",
+      "辅助",
+      "医疗",
+      "先锋",
+      "近卫",
+      "重装",
+      "特种"
+    ],
+    "task": "累计部署10次史尔特尔",
+    "rewards": [
+      {
+        "name": "魂灵书签",
+        "amount": "1000"
+      },
+      {
+        "name": "模组数据块",
+        "amount": "1"
+      },
+      {
+        "name": "芯片助剂",
+        "amount": "1"
+      },
+      {
+        "name": "辅助芯片组",
+        "amount": "4"
+      },
+      {
+        "name": "高级作战记录",
+        "amount": "15"
+      },
+      {
+        "name": "龙门币",
+        "amount": "3万"
+      }
+    ],
+    "heading": "2025年1月 弯路的终点"
+  },
+  {
+    "month": "2025-02",
+    "title": "接触",
+    "title_en": "Contact",
+    "quote": "熔炉中的故事纷纷迎来结局，你会是炉熄之后“阿米娅”想要寻找的事物吗？",
+    "operator": "阿米娅(医疗)",
+    "initial_state": {
+      "target_life": "8",
+      "hope": "6",
+      "originium": "6",
+      "squad_limit": "6",
+      "load_limit": "3",
+      "idea": "0"
+    },
+    "initial_collectibles": [
+      {
+        "id": "215",
+        "name": "魔王的旗帜"
+      }
+    ],
+    "restricted_squads": [
+      {
+        "id": 1,
+        "name": "指挥分队"
+      },
+      {
+        "id": 2,
+        "name": "集群分队"
+      },
+      {
+        "id": 3,
+        "name": "后勤分队"
+      },
+      {
+        "id": 6,
+        "name": "堡垒战术分队"
+      },
+      {
+        "id": 8,
+        "name": "破坏战术分队"
+      },
+      {
+        "id": 10,
+        "name": "高规格分队"
+      },
+      {
+        "id": 18,
+        "name": "因地制宜分队"
+      }
+    ],
+    "recruit_classes": [
+      "狙击",
+      "术师",
+      "辅助",
+      "医疗",
+      "先锋",
+      "近卫",
+      "重装",
+      "特种"
+    ],
+    "task": "累计部署10次阿米娅",
+    "rewards": [
+      {
+        "name": "魂灵书签",
+        "amount": "1000"
+      },
+      {
+        "name": "模组数据块",
+        "amount": "1"
+      },
+      {
+        "name": "芯片助剂",
+        "amount": "1"
+      },
+      {
+        "name": "特种芯片组",
+        "amount": "4"
+      },
+      {
+        "name": "高级作战记录",
+        "amount": "15"
+      },
+      {
+        "name": "龙门币",
+        "amount": "3万"
+      }
+    ],
+    "heading": "2025年2月 接触"
+  }
+]

@@ -1,0 +1,1277 @@
+stage_title,stage_id,floor,group,slot,enemy_name,display_name,count,min_count,level,stats
+ISW-NO 坏邻居,ro4_n_1_1,1,default,1,猎狗,,8,,0,"{""攻击力"": ""150""}"
+ISW-NO 坏邻居,ro4_n_1_1,1,default,2,萨卡兹狙击手,,2,,0,"{""生命值"": ""5000"", ""攻击力"": ""350"", ""防御力"": ""100""}"
+ISW-NO 坏邻居,ro4_n_1_1,1,default,3,萨卡兹刀兵,,10,,0,{}
+ISW-NO 坏邻居,ro4_n_1_1,1,default,4,残党萨克斯手,,1,,0,"{""生命值"": ""8000"", ""攻击力"": ""650"", ""防御力"": ""200""}"
+ISW-NO 坏邻居,ro4_n_1_1,1,default,5,鸭爵,,1,0,0,{}
+ISW-NO 坏邻居,ro4_n_1_1,1,default,6,高普尼克,,1,0,0,{}
+ISW-NO 坏邻居,ro4_n_1_1,1,default,7,流泪小子,,1,0,0,{}
+ISW-NO 坏邻居,ro4_n_1_1,1,default,8,圆仔,,1,0,0,{}
+ISW-NO 坏邻居,ro4_n_1_1,1,default,9,恐卡兹,,0,,0,{}
+ISW-NO 坏邻居,ro4_n_1_1,1,default,10,年代印痕,,0,,0,{}
+ISW-NO 坏邻居,ro4_n_1_1,1,default,11,“门”,,0,,0,{}
+ISW-NO 坏邻居,ro4_n_1_1,1,default,12,“窗”,,0,,0,{}
+ISW-NO 坏邻居,ro4_n_1_1,1,default,13,迷珍巧械,,0,,0,{}
+ISW-NO 坏邻居,ro4_n_1_1,1,default,14,迷珍飞械,,0,,0,{}
+ISW-NO 坏邻居,ro4_n_1_1,1,default,15,终曲合声,,0,,0,{}
+ISW-NO 公害,ro4_n_1_2,1,default,1,源石虫·β,,13,,0,{}
+ISW-NO 公害,ro4_n_1_2,1,default,2,磐蟹,,2,,0,{}
+ISW-NO 公害,ro4_n_1_2,1,default,3,沼泽钳兽,,13,5,0,{}
+ISW-NO 公害,ro4_n_1_2,1,default,4,狂暴沼泽钳兽,,8,0,0,{}
+ISW-NO 公害,ro4_n_1_2,1,default,5,辐能源石虫,,17,9,0,"{""攻击力"": ""60""}"
+ISW-NO 公害,ro4_n_1_2,1,default,6,鸭爵,,1,0,0,{}
+ISW-NO 公害,ro4_n_1_2,1,default,7,高普尼克,,1,0,0,{}
+ISW-NO 公害,ro4_n_1_2,1,default,8,流泪小子,,1,0,0,{}
+ISW-NO 公害,ro4_n_1_2,1,default,9,圆仔,,1,0,0,{}
+ISW-NO 公害,ro4_n_1_2,1,default,10,恐卡兹,,0,,0,{}
+ISW-NO 公害,ro4_n_1_2,1,default,11,年代印痕,,0,,0,{}
+ISW-NO 公害,ro4_n_1_2,1,default,12,“门”,,0,,0,{}
+ISW-NO 公害,ro4_n_1_2,1,default,13,“窗”,,0,,0,{}
+ISW-NO 公害,ro4_n_1_2,1,default,14,迷珍巧械,,0,,0,{}
+ISW-NO 公害,ro4_n_1_2,1,default,15,迷珍飞械,,0,,0,{}
+ISW-NO 公害,ro4_n_1_2,1,default,16,终曲合声,,0,,0,{}
+ISW-NO 夺路而跳,ro4_n_1_4,1,default,1,猎狗pro,,6,,0,{}
+ISW-NO 夺路而跳,ro4_n_1_4,1,default,2,萨卡兹大剑手,,1,,0,{}
+ISW-NO 夺路而跳,ro4_n_1_4,1,default,3,萨卡兹狙击手,,1,,0,{}
+ISW-NO 夺路而跳,ro4_n_1_4,1,default,4,萨卡兹刀兵,,9,,0,{}
+ISW-NO 夺路而跳,ro4_n_1_4,1,default,5,弑君者(敌方),弑君者,1,,1,{}
+ISW-NO 夺路而跳,ro4_n_1_4,1,default,6,鸭爵,,1,0,0,{}
+ISW-NO 夺路而跳,ro4_n_1_4,1,default,7,高普尼克,,1,0,0,{}
+ISW-NO 夺路而跳,ro4_n_1_4,1,default,8,流泪小子,,1,0,0,{}
+ISW-NO 夺路而跳,ro4_n_1_4,1,default,9,圆仔,,1,0,0,{}
+ISW-NO 夺路而跳,ro4_n_1_4,1,default,10,恐卡兹,,0,,0,{}
+ISW-NO 夺路而跳,ro4_n_1_4,1,default,11,年代印痕,,0,,0,{}
+ISW-NO 夺路而跳,ro4_n_1_4,1,default,12,“门”,,0,,0,{}
+ISW-NO 夺路而跳,ro4_n_1_4,1,default,13,“窗”,,0,,0,{}
+ISW-NO 夺路而跳,ro4_n_1_4,1,default,14,迷珍巧械,,0,,0,{}
+ISW-NO 夺路而跳,ro4_n_1_4,1,default,15,迷珍飞械,,0,,0,{}
+ISW-NO 夺路而跳,ro4_n_1_4,1,default,16,终曲合声,,0,,0,{}
+ISW-NO 安全检查,ro4_n_1_3,1,default,1,萨卡兹刀兵,,13,,0,{}
+ISW-NO 安全检查,ro4_n_1_3,1,default,2,战术弩手,,4,,0,"{""防御力"": ""150""}"
+ISW-NO 安全检查,ro4_n_1_3,1,default,3,破片,,0,,0,"{""生命值"": ""3000"", ""攻击力"": ""200""}"
+ISW-NO 安全检查,ro4_n_1_3,1,default,4,萨卡兹迷宫归乡者,,1,,0,"{""攻击力"": ""550"", ""防御力"": ""500""}"
+ISW-NO 安全检查,ro4_n_1_3,1,default,5,鸭爵,,1,0,0,{}
+ISW-NO 安全检查,ro4_n_1_3,1,default,6,高普尼克,,1,0,0,{}
+ISW-NO 安全检查,ro4_n_1_3,1,default,7,流泪小子,,1,0,0,{}
+ISW-NO 安全检查,ro4_n_1_3,1,default,8,圆仔,,1,0,0,{}
+ISW-NO 安全检查,ro4_n_1_3,1,default,9,恐卡兹,,0,,0,{}
+ISW-NO 安全检查,ro4_n_1_3,1,default,10,年代印痕,,0,,0,{}
+ISW-NO 安全检查,ro4_n_1_3,1,default,11,“门”,,0,,0,{}
+ISW-NO 安全检查,ro4_n_1_3,1,default,12,“窗”,,0,,0,{}
+ISW-NO 安全检查,ro4_n_1_3,1,default,13,迷珍巧械,,0,,0,{}
+ISW-NO 安全检查,ro4_n_1_3,1,default,14,迷珍飞械,,0,,0,{}
+ISW-NO 安全检查,ro4_n_1_3,1,default,15,终曲合声,,0,,0,{}
+ISW-NO 冰川期,ro4_n_1_5,1,default,1,源石虫·β,,8,,0,{}
+ISW-NO 冰川期,ro4_n_1_5,1,default,2,冰爆源石虫,,10,,0,{}
+ISW-NO 冰川期,ro4_n_1_5,1,default,3,萨卡兹刀兵,,11,,0,{}
+ISW-NO 冰川期,ro4_n_1_5,1,default,4,冰原卫法者,,2,,0,"{""攻击力"": ""300""}"
+ISW-NO 冰川期,ro4_n_1_5,1,default,5,鸭爵,,1,0,0,{}
+ISW-NO 冰川期,ro4_n_1_5,1,default,6,高普尼克,,1,0,0,{}
+ISW-NO 冰川期,ro4_n_1_5,1,default,7,流泪小子,,1,0,0,{}
+ISW-NO 冰川期,ro4_n_1_5,1,default,8,圆仔,,1,0,0,{}
+ISW-NO 冰川期,ro4_n_1_5,1,default,9,恐卡兹,,0,,0,{}
+ISW-NO 冰川期,ro4_n_1_5,1,default,10,年代印痕,,0,,0,{}
+ISW-NO 冰川期,ro4_n_1_5,1,default,11,“门”,,0,,0,{}
+ISW-NO 冰川期,ro4_n_1_5,1,default,12,“窗”,,0,,0,{}
+ISW-NO 冰川期,ro4_n_1_5,1,default,13,迷珍巧械,,0,,0,{}
+ISW-NO 冰川期,ro4_n_1_5,1,default,14,迷珍飞械,,0,,0,{}
+ISW-NO 冰川期,ro4_n_1_5,1,default,15,终曲合声,,0,,0,{}
+ISW-NO 拆东补西,ro4_n_2_2,2,default,1,猎狗pro,,6,,0,{}
+ISW-NO 拆东补西,ro4_n_2_2,2,default,2,萨卡兹术师,,2,,0,{}
+ISW-NO 拆东补西,ro4_n_2_2,2,default,3,萨卡兹刀兵,,14,,0,{}
+ISW-NO 拆东补西,ro4_n_2_2,2,default,4,萨卡兹迷宫劝导者,,4,,0,{}
+ISW-NO 拆东补西,ro4_n_2_2,2,default,5,萨卡兹迷宫归乡者,,1,,0,{}
+ISW-NO 拆东补西,ro4_n_2_2,2,default,6,鸭爵,,1,0,0,{}
+ISW-NO 拆东补西,ro4_n_2_2,2,default,7,高普尼克,,1,0,0,{}
+ISW-NO 拆东补西,ro4_n_2_2,2,default,8,流泪小子,,1,0,0,{}
+ISW-NO 拆东补西,ro4_n_2_2,2,default,9,圆仔,,1,0,0,{}
+ISW-NO 拆东补西,ro4_n_2_2,2,default,10,恐卡兹,,0,,0,{}
+ISW-NO 拆东补西,ro4_n_2_2,2,default,11,年代印痕,,0,,0,{}
+ISW-NO 拆东补西,ro4_n_2_2,2,default,12,“门”,,0,,0,{}
+ISW-NO 拆东补西,ro4_n_2_2,2,default,13,“窗”,,0,,0,{}
+ISW-NO 拆东补西,ro4_n_2_2,2,default,14,迷珍巧械,,0,,0,{}
+ISW-NO 拆东补西,ro4_n_2_2,2,default,15,迷珍飞械,,0,,0,{}
+ISW-NO 拆东补西,ro4_n_2_2,2,default,16,终曲合声,,0,,0,{}
+ISW-NO 排风口,ro4_n_2_3,2,default,1,破阵者,,13,,0,{}
+ISW-NO 排风口,ro4_n_2_3,2,default,2,破阵者组长,,5,,0,{}
+ISW-NO 排风口,ro4_n_2_3,2,default,3,萨卡兹穿刺手,,2,,0,{}
+ISW-NO 排风口,ro4_n_2_3,2,default,4,弧光突击队,,5,,0,{}
+ISW-NO 排风口,ro4_n_2_3,2,default,5,鸭爵,,1,0,0,{}
+ISW-NO 排风口,ro4_n_2_3,2,default,6,高普尼克,,1,0,0,{}
+ISW-NO 排风口,ro4_n_2_3,2,default,7,流泪小子,,1,0,0,{}
+ISW-NO 排风口,ro4_n_2_3,2,default,8,圆仔,,1,0,0,{}
+ISW-NO 排风口,ro4_n_2_3,2,default,9,恐卡兹,,0,,0,{}
+ISW-NO 排风口,ro4_n_2_3,2,default,10,年代印痕,,0,,0,{}
+ISW-NO 排风口,ro4_n_2_3,2,default,11,“门”,,0,,0,{}
+ISW-NO 排风口,ro4_n_2_3,2,default,12,“窗”,,0,,0,{}
+ISW-NO 排风口,ro4_n_2_3,2,default,13,迷珍巧械,,0,,0,{}
+ISW-NO 排风口,ro4_n_2_3,2,default,14,迷珍飞械,,0,,0,{}
+ISW-NO 排风口,ro4_n_2_3,2,default,15,终曲合声,,0,,0,{}
+ISW-NO 炉工志愿队,ro4_n_2_4,2,default,1,萨卡兹大剑手,,2,,0,"{""生命值"": ""2500""}"
+ISW-NO 炉工志愿队,ro4_n_2_4,2,default,2,萨卡兹刀兵,,68,,0,"{""生命值"": ""1200""}"
+ISW-NO 炉工志愿队,ro4_n_2_4,2,default,3,游击队传令兵,,3,,0,"{""生命值"": ""3000""}"
+ISW-NO 炉工志愿队,ro4_n_2_4,2,default,4,游击队萨卡兹战士,,2,,0,"{""生命值"": ""3000""}"
+ISW-NO 炉工志愿队,ro4_n_2_4,2,default,5,游击队萨卡兹战士组长,,0,,0,"{""生命值"": ""5000""}"
+ISW-NO 炉工志愿队,ro4_n_2_4,2,default,6,鸭爵,,1,0,0,{}
+ISW-NO 炉工志愿队,ro4_n_2_4,2,default,7,高普尼克,,1,0,0,{}
+ISW-NO 炉工志愿队,ro4_n_2_4,2,default,8,流泪小子,,1,0,0,{}
+ISW-NO 炉工志愿队,ro4_n_2_4,2,default,9,圆仔,,1,0,0,{}
+ISW-NO 炉工志愿队,ro4_n_2_4,2,default,10,恐卡兹,,0,,0,{}
+ISW-NO 炉工志愿队,ro4_n_2_4,2,default,11,年代印痕,,0,,0,{}
+ISW-NO 炉工志愿队,ro4_n_2_4,2,default,12,“门”,,0,,0,{}
+ISW-NO 炉工志愿队,ro4_n_2_4,2,default,13,“窗”,,0,,0,{}
+ISW-NO 炉工志愿队,ro4_n_2_4,2,default,14,迷珍巧械,,0,,0,{}
+ISW-NO 炉工志愿队,ro4_n_2_4,2,default,15,迷珍飞械,,0,,0,{}
+ISW-NO 炉工志愿队,ro4_n_2_4,2,default,16,终曲合声,,0,,0,{}
+ISW-NO 有序清场,ro4_n_2_5,2,default,1,技术侦察兵,,2,1,0,"{""生命值"": ""5000""}"
+ISW-NO 有序清场,ro4_n_2_5,2,default,2,萨卡兹狙击手,,8,,0,"{""生命值"": ""1400""}"
+ISW-NO 有序清场,ro4_n_2_5,2,default,3,萨卡兹刀兵,,8,,0,"{""生命值"": ""2300""}"
+ISW-NO 有序清场,ro4_n_2_5,2,default,4,萨卡兹哨兵,,1,,0,{}
+ISW-NO 有序清场,ro4_n_2_5,2,default,5,萨卡兹魔剑士,,4,,0,"{""生命值"": ""8000"", ""攻击力"": ""400""}"
+ISW-NO 有序清场,ro4_n_2_5,2,default,6,鸭爵,,1,0,0,{}
+ISW-NO 有序清场,ro4_n_2_5,2,default,7,高普尼克,,1,0,0,{}
+ISW-NO 有序清场,ro4_n_2_5,2,default,8,流泪小子,,1,0,0,{}
+ISW-NO 有序清场,ro4_n_2_5,2,default,9,圆仔,,1,0,0,{}
+ISW-NO 有序清场,ro4_n_2_5,2,default,10,恐卡兹,,0,,0,{}
+ISW-NO 有序清场,ro4_n_2_5,2,default,11,年代印痕,,0,,0,{}
+ISW-NO 有序清场,ro4_n_2_5,2,default,12,“门”,,0,,0,{}
+ISW-NO 有序清场,ro4_n_2_5,2,default,13,“窗”,,0,,0,{}
+ISW-NO 有序清场,ro4_n_2_5,2,default,14,迷珍巧械,,0,,0,{}
+ISW-NO 有序清场,ro4_n_2_5,2,default,15,迷珍飞械,,0,,0,{}
+ISW-NO 有序清场,ro4_n_2_5,2,default,16,终曲合声,,0,,0,{}
+ISW-NO 见闻峰会,ro4_n_2_1,2,default,1,萨卡兹刀兵,,11,,0,{}
+ISW-NO 见闻峰会,ro4_n_2_1,2,default,2,萨卡兹枯朽战士,,3,,0,{}
+ISW-NO 见闻峰会,ro4_n_2_1,2,default,3,萨卡兹枯朽战车,,1,,0,{}
+ISW-NO 见闻峰会,ro4_n_2_1,2,default,4,萨卡兹迷宫劝导者,,5,,0,{}
+ISW-NO 见闻峰会,ro4_n_2_1,2,default,5,鸭爵,,1,0,0,{}
+ISW-NO 见闻峰会,ro4_n_2_1,2,default,6,高普尼克,,1,0,0,{}
+ISW-NO 见闻峰会,ro4_n_2_1,2,default,7,流泪小子,,1,0,0,{}
+ISW-NO 见闻峰会,ro4_n_2_1,2,default,8,圆仔,,1,0,0,{}
+ISW-NO 见闻峰会,ro4_n_2_1,2,default,9,恐卡兹,,0,,0,{}
+ISW-NO 见闻峰会,ro4_n_2_1,2,default,10,年代印痕,,0,,0,{}
+ISW-NO 见闻峰会,ro4_n_2_1,2,default,11,“门”,,0,,0,{}
+ISW-NO 见闻峰会,ro4_n_2_1,2,default,12,“窗”,,0,,0,{}
+ISW-NO 见闻峰会,ro4_n_2_1,2,default,13,迷珍巧械,,0,,0,{}
+ISW-NO 见闻峰会,ro4_n_2_1,2,default,14,迷珍飞械,,0,,0,{}
+ISW-NO 见闻峰会,ro4_n_2_1,2,default,15,终曲合声,,0,,0,{}
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,1,狙击步兵,,3,0,0,{}
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,2,萨卡兹刀兵,,11,,0,{}
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,3,变异巨岩蛛,,2,,0,{}
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,4,畸变赘生物,畸变赘生物,0,,0,{}
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,5,“红标”渗透者,,1,0,0,{}
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,6,全息幻影,,0,,0,{}
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,7,萨卡兹迷宫归乡者,,2,,0,{}
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,8,圣卫自动机,,0,,0,"{""生命值"": ""7000"", ""攻击力"": ""660""}"
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,9,鸭爵,,1,0,0,{}
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,10,高普尼克,,1,0,0,{}
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,11,流泪小子,,1,0,0,{}
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,12,圆仔,,1,0,0,{}
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,13,恐卡兹,,0,,0,{}
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,14,年代印痕,,0,,0,{}
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,15,“门”,,0,,0,{}
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,16,“窗”,,0,,0,{}
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,17,迷珍巧械,,0,,0,{}
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,18,迷珍飞械,,0,,0,{}
+ISW-NO 卡兹瀑布,ro4_n_2_6,2,default,19,终曲合声,,0,,0,{}
+ISW-NO 丛林密布,ro4_n_2_7,2,default,1,萨卡兹刀兵,,8,,0,{}
+ISW-NO 丛林密布,ro4_n_2_7,2,default,2,暴走食虫花,,10,7,0,"{""生命值"": ""8000""}"
+ISW-NO 丛林密布,ro4_n_2_7,2,default,3,暴走食人花,,0,,0,{}
+ISW-NO 丛林密布,ro4_n_2_7,2,default,4,鸭爵,,1,0,0,{}
+ISW-NO 丛林密布,ro4_n_2_7,2,default,5,高普尼克,,1,0,0,{}
+ISW-NO 丛林密布,ro4_n_2_7,2,default,6,流泪小子,,1,0,0,{}
+ISW-NO 丛林密布,ro4_n_2_7,2,default,7,圆仔,,1,0,0,{}
+ISW-NO 丛林密布,ro4_n_2_7,2,default,8,恐卡兹,,0,,0,{}
+ISW-NO 丛林密布,ro4_n_2_7,2,default,9,年代印痕,,0,,0,{}
+ISW-NO 丛林密布,ro4_n_2_7,2,default,10,“门”,,0,,0,{}
+ISW-NO 丛林密布,ro4_n_2_7,2,default,11,“窗”,,0,,0,{}
+ISW-NO 丛林密布,ro4_n_2_7,2,default,12,迷珍巧械,,0,,0,{}
+ISW-NO 丛林密布,ro4_n_2_7,2,default,13,迷珍飞械,,0,,0,{}
+ISW-NO 丛林密布,ro4_n_2_7,2,default,14,终曲合声,,0,,0,{}
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,1,源石虫·β,,6,,0,{}
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,2,游击队迫击炮兵,游击队迫击炮兵,2,,0,"{""攻击力"": ""410""}"
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,3,大君之触,,10,,0,{}
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,4,萨卡兹子裔战士,,2,,0,{}
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,5,萨卡兹子裔工匠,,4,,0,{}
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,6,萨卡兹子裔补给车,,2,,0,{}
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,7,渴血的子裔,,2,,0,{}
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,8,鸭爵,,1,0,1,{}
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,9,高普尼克,,1,0,1,{}
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,10,流泪小子,,1,0,1,{}
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,11,圆仔,,1,0,1,{}
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,12,恐卡兹,,0,,0,{}
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,13,年代印痕,,0,,0,{}
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,14,“门”,,0,,0,{}
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,15,“窗”,,0,,0,{}
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,16,迷珍巧械,,0,,1,{}
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,17,迷珍飞械,,0,,1,{}
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,18,终曲合声,,0,,0,{}
+ISW-NO 大棋一盘,ro4_n_3_1,3,default,19,特雷西斯,,1,,0,{}
+ISW-NO 血脉之辩,ro4_n_3_2,3,default,1,高能源石虫,,6,,0,{}
+ISW-NO 血脉之辩,ro4_n_3_2,3,default,2,萨卡兹枯朽战士,,10,,0,{}
+ISW-NO 血脉之辩,ro4_n_3_2,3,default,3,萨卡兹枯朽吞噬者,,5,,0,{}
+ISW-NO 血脉之辩,ro4_n_3_2,3,default,4,萨卡兹迷宫劝导者,,2,,0,{}
+ISW-NO 血脉之辩,ro4_n_3_2,3,default,5,鸭爵,,1,0,1,{}
+ISW-NO 血脉之辩,ro4_n_3_2,3,default,6,高普尼克,,1,0,1,{}
+ISW-NO 血脉之辩,ro4_n_3_2,3,default,7,流泪小子,,1,0,1,{}
+ISW-NO 血脉之辩,ro4_n_3_2,3,default,8,圆仔,,1,0,1,{}
+ISW-NO 血脉之辩,ro4_n_3_2,3,default,9,恐卡兹,,0,,0,{}
+ISW-NO 血脉之辩,ro4_n_3_2,3,default,10,年代印痕,,0,,0,{}
+ISW-NO 血脉之辩,ro4_n_3_2,3,default,11,“门”,,0,,0,{}
+ISW-NO 血脉之辩,ro4_n_3_2,3,default,12,“窗”,,0,,0,{}
+ISW-NO 血脉之辩,ro4_n_3_2,3,default,13,迷珍巧械,,0,,1,{}
+ISW-NO 血脉之辩,ro4_n_3_2,3,default,14,迷珍飞械,,0,,1,{}
+ISW-NO 血脉之辩,ro4_n_3_2,3,default,15,终曲合声,,0,,0,{}
+ISW-NO 遮天蔽日,ro4_n_3_3,3,default,1,狙击步兵,,5,,0,{}
+ISW-NO 遮天蔽日,ro4_n_3_3,3,default,2,萨卡兹枯朽战士,,13,,0,{}
+ISW-NO 遮天蔽日,ro4_n_3_3,3,default,3,枯朽之种,,84,57,0,"{""攻击力"": ""375""}"
+ISW-NO 遮天蔽日,ro4_n_3_3,3,default,4,温顺的武装驮兽,,1,,0,{}
+ISW-NO 遮天蔽日,ro4_n_3_3,3,default,5,鸭爵,,1,0,0,{}
+ISW-NO 遮天蔽日,ro4_n_3_3,3,default,6,高普尼克,,1,0,0,{}
+ISW-NO 遮天蔽日,ro4_n_3_3,3,default,7,流泪小子,,1,0,0,{}
+ISW-NO 遮天蔽日,ro4_n_3_3,3,default,8,圆仔,,1,0,0,{}
+ISW-NO 遮天蔽日,ro4_n_3_3,3,default,9,恐卡兹,,0,,0,{}
+ISW-NO 遮天蔽日,ro4_n_3_3,3,default,10,年代印痕,,0,,0,{}
+ISW-NO 遮天蔽日,ro4_n_3_3,3,default,11,“门”,,0,,0,{}
+ISW-NO 遮天蔽日,ro4_n_3_3,3,default,12,“窗”,,0,,0,{}
+ISW-NO 遮天蔽日,ro4_n_3_3,3,default,13,迷珍巧械,,0,,0,{}
+ISW-NO 遮天蔽日,ro4_n_3_3,3,default,14,迷珍飞械,,2,0,0,{}
+ISW-NO 遮天蔽日,ro4_n_3_3,3,default,15,终曲合声,,0,,0,{}
+ISW-NO 劳作的清晨,ro4_n_3_4,3,default,1,潜伏者,,7,6,0,{}
+ISW-NO 劳作的清晨,ro4_n_3_4,3,default,2,萨卡兹大剑手,,2,1,0,{}
+ISW-NO 劳作的清晨,ro4_n_3_4,3,default,3,萨卡兹刀兵,,7,,0,{}
+ISW-NO 劳作的清晨,ro4_n_3_4,3,default,4,萨卡兹穿刺手,,9,,0,{}
+ISW-NO 劳作的清晨,ro4_n_3_4,3,default,5,鸭爵,,1,0,0,{}
+ISW-NO 劳作的清晨,ro4_n_3_4,3,default,6,高普尼克,,1,0,0,{}
+ISW-NO 劳作的清晨,ro4_n_3_4,3,default,7,流泪小子,,1,0,0,{}
+ISW-NO 劳作的清晨,ro4_n_3_4,3,default,8,圆仔,,1,0,0,{}
+ISW-NO 劳作的清晨,ro4_n_3_4,3,default,9,恐卡兹,,0,,0,{}
+ISW-NO 劳作的清晨,ro4_n_3_4,3,default,10,年代印痕,,0,,0,{}
+ISW-NO 劳作的清晨,ro4_n_3_4,3,default,11,“门”,,0,,0,{}
+ISW-NO 劳作的清晨,ro4_n_3_4,3,default,12,“窗”,,0,,0,{}
+ISW-NO 劳作的清晨,ro4_n_3_4,3,default,13,迷珍巧械,,0,,0,{}
+ISW-NO 劳作的清晨,ro4_n_3_4,3,default,14,迷珍飞械,,0,,0,{}
+ISW-NO 劳作的清晨,ro4_n_3_4,3,default,15,终曲合声,,0,,0,{}
+ISW-NO 溃乱魔典,ro4_n_3_5,3,default,1,游击队萨卡兹术师,,5,,0,"{""生命值"": ""4000""}"
+ISW-NO 溃乱魔典,ro4_n_3_5,3,default,2,大君之触,,34,,0,"{""生命值"": ""2300""}"
+ISW-NO 溃乱魔典,ro4_n_3_5,3,default,3,大君之赐,,6,,0,"{""生命值"": ""3800"", ""攻击力"": ""400""}"
+ISW-NO 溃乱魔典,ro4_n_3_5,3,default,4,大君之赐,大君之赐,5,,0,"{""生命值"": ""3800"", ""攻击力"": ""400""}"
+ISW-NO 溃乱魔典,ro4_n_3_5,3,default,5,鸭爵,,1,0,0,{}
+ISW-NO 溃乱魔典,ro4_n_3_5,3,default,6,高普尼克,,1,0,0,{}
+ISW-NO 溃乱魔典,ro4_n_3_5,3,default,7,流泪小子,,1,0,0,{}
+ISW-NO 溃乱魔典,ro4_n_3_5,3,default,8,圆仔,,1,0,0,{}
+ISW-NO 溃乱魔典,ro4_n_3_5,3,default,9,恐卡兹,,0,,0,"{""生命值"": ""4000"", ""攻击力"": ""300"", ""防御力"": ""200""}"
+ISW-NO 溃乱魔典,ro4_n_3_5,3,default,10,年代印痕,,0,,0,{}
+ISW-NO 溃乱魔典,ro4_n_3_5,3,default,11,“门”,,0,,0,{}
+ISW-NO 溃乱魔典,ro4_n_3_5,3,default,12,“窗”,,0,,0,{}
+ISW-NO 溃乱魔典,ro4_n_3_5,3,default,13,迷珍巧械,,0,,0,{}
+ISW-NO 溃乱魔典,ro4_n_3_5,3,default,14,迷珍飞械,,0,,0,{}
+ISW-NO 溃乱魔典,ro4_n_3_5,3,default,15,终曲合声,,0,,0,{}
+ISW-NO 盲盒商场,ro4_n_3_6,3,default,1,冰原战士,,16,,0,{}
+ISW-NO 盲盒商场,ro4_n_3_6,3,default,2,冰原卫法者,,3,0,0,{}
+ISW-NO 盲盒商场,ro4_n_3_6,3,default,3,冰原术师队长,,3,0,0,{}
+ISW-NO 盲盒商场,ro4_n_3_6,3,default,4,“灰礼帽”,,1,,0,"{""生命值"": ""30000""}"
+ISW-NO 盲盒商场,ro4_n_3_6,3,default,5,封冻高山驮兽,,1,,0,{}
+ISW-NO 盲盒商场,ro4_n_3_6,3,default,6,“投石机”,,2,,0,"{""攻击力"": ""700"", ""防御力"": ""500""}"
+ISW-NO 盲盒商场,ro4_n_3_6,3,default,7,鸭爵,,1,0,0,{}
+ISW-NO 盲盒商场,ro4_n_3_6,3,default,8,高普尼克,,1,0,0,{}
+ISW-NO 盲盒商场,ro4_n_3_6,3,default,9,流泪小子,,1,0,0,{}
+ISW-NO 盲盒商场,ro4_n_3_6,3,default,10,圆仔,,1,0,0,{}
+ISW-NO 盲盒商场,ro4_n_3_6,3,default,11,恐卡兹,,0,,0,{}
+ISW-NO 盲盒商场,ro4_n_3_6,3,default,12,年代印痕,,0,,0,{}
+ISW-NO 盲盒商场,ro4_n_3_6,3,default,13,“门”,,0,,0,{}
+ISW-NO 盲盒商场,ro4_n_3_6,3,default,14,“窗”,,0,,0,{}
+ISW-NO 盲盒商场,ro4_n_3_6,3,default,15,迷珍巧械,,0,,0,{}
+ISW-NO 盲盒商场,ro4_n_3_6,3,default,16,迷珍飞械,,0,,0,{}
+ISW-NO 盲盒商场,ro4_n_3_6,3,default,17,终曲合声,,0,,0,{}
+ISW-NO 火力小队,ro4_n_3_7,3,default,1,暴鸰,,5,,0,{}
+ISW-NO 火力小队,ro4_n_3_7,3,default,2,反装甲步兵,,16,11,0,{}
+ISW-NO 火力小队,ro4_n_3_7,3,default,3,战争幽灵,,3,0,0,{}
+ISW-NO 火力小队,ro4_n_3_7,3,default,4,破片,,0,,0,{}
+ISW-NO 火力小队,ro4_n_3_7,3,default,5,铁砧,,0,,0,{}
+ISW-NO 火力小队,ro4_n_3_7,3,default,6,深池飞行兵,,4,0,0,{}
+ISW-NO 火力小队,ro4_n_3_7,3,default,7,鸭爵,,1,0,0,{}
+ISW-NO 火力小队,ro4_n_3_7,3,default,8,高普尼克,,1,0,0,{}
+ISW-NO 火力小队,ro4_n_3_7,3,default,9,流泪小子,,1,0,0,{}
+ISW-NO 火力小队,ro4_n_3_7,3,default,10,圆仔,,1,0,0,{}
+ISW-NO 火力小队,ro4_n_3_7,3,default,11,恐卡兹,,0,,0,{}
+ISW-NO 火力小队,ro4_n_3_7,3,default,12,年代印痕,,0,,0,{}
+ISW-NO 火力小队,ro4_n_3_7,3,default,13,“门”,,0,,0,{}
+ISW-NO 火力小队,ro4_n_3_7,3,default,14,“窗”,,0,,0,{}
+ISW-NO 火力小队,ro4_n_3_7,3,default,15,迷珍巧械,,0,,0,{}
+ISW-NO 火力小队,ro4_n_3_7,3,default,16,迷珍飞械,,0,,0,{}
+ISW-NO 火力小队,ro4_n_3_7,3,default,17,终曲合声,,0,,0,{}
+ISW-NO 机动队,ro4_n_3_8,3,default,1,游击队迫击炮兵,,2,,0,{}
+ISW-NO 机动队,ro4_n_3_8,3,default,2,游击队迫击炮兵组长,,2,,0,{}
+ISW-NO 机动队,ro4_n_3_8,3,default,3,深池飞行兵,,3,,0,{}
+ISW-NO 机动队,ro4_n_3_8,3,default,4,流浪工匠“修补工”,,1,,0,{}
+ISW-NO 机动队,ro4_n_3_8,3,default,5,萨卡兹迷宫归乡者,,12,,0,{}
+ISW-NO 机动队,ro4_n_3_8,3,default,6,萨卡兹迷宫归乡者,萨卡兹迷宫归乡者,0,,0,{}
+ISW-NO 机动队,ro4_n_3_8,3,default,7,鸭爵,,1,0,0,{}
+ISW-NO 机动队,ro4_n_3_8,3,default,8,高普尼克,,1,0,0,{}
+ISW-NO 机动队,ro4_n_3_8,3,default,9,流泪小子,,1,0,0,{}
+ISW-NO 机动队,ro4_n_3_8,3,default,10,圆仔,,1,0,0,{}
+ISW-NO 机动队,ro4_n_3_8,3,default,11,恐卡兹,,0,,0,{}
+ISW-NO 机动队,ro4_n_3_8,3,default,12,年代印痕,,0,,0,{}
+ISW-NO 机动队,ro4_n_3_8,3,default,13,“门”,,0,,0,{}
+ISW-NO 机动队,ro4_n_3_8,3,default,14,“窗”,,0,,0,{}
+ISW-NO 机动队,ro4_n_3_8,3,default,15,迷珍巧械,,0,,0,{}
+ISW-NO 机动队,ro4_n_3_8,3,default,16,迷珍飞械,,0,,0,{}
+ISW-NO 机动队,ro4_n_3_8,3,default,17,终曲合声,,0,,0,{}
+ISW-NO 年代断层,ro4_n_4_1,4,default,1,萨卡兹刀兵,,4,,0,{}
+ISW-NO 年代断层,ro4_n_4_1,4,default,2,诺伯特平民,,12,,0,{}
+ISW-NO 年代断层,ro4_n_4_1,4,default,3,武装密探,武装密探,3,,0,{}
+ISW-NO 年代断层,ro4_n_4_1,4,default,4,萨卡兹悖谬谍报长,,3,,0,{}
+ISW-NO 年代断层,ro4_n_4_1,4,default,5,萨卡兹悖谬暴虐兵长,,1,,0,{}
+ISW-NO 年代断层,ro4_n_4_1,4,default,6,萨卡兹迷宫归乡者,,12,,0,{}
+ISW-NO 年代断层,ro4_n_4_1,4,default,7,鸭爵,,1,0,0,{}
+ISW-NO 年代断层,ro4_n_4_1,4,default,8,高普尼克,,1,0,0,{}
+ISW-NO 年代断层,ro4_n_4_1,4,default,9,流泪小子,,1,0,0,{}
+ISW-NO 年代断层,ro4_n_4_1,4,default,10,圆仔,,1,0,0,{}
+ISW-NO 年代断层,ro4_n_4_1,4,default,11,恐卡兹,,0,,0,{}
+ISW-NO 年代断层,ro4_n_4_1,4,default,12,年代印痕,,0,,0,{}
+ISW-NO 年代断层,ro4_n_4_1,4,default,13,“门”,,0,,0,{}
+ISW-NO 年代断层,ro4_n_4_1,4,default,14,“窗”,,0,,0,{}
+ISW-NO 年代断层,ro4_n_4_1,4,default,15,迷珍巧械,,0,,1,{}
+ISW-NO 年代断层,ro4_n_4_1,4,default,16,迷珍飞械,,0,,0,{}
+ISW-NO 年代断层,ro4_n_4_1,4,default,17,终曲合声,,0,,0,{}
+ISW-NO 朽败考察,ro4_n_4_2,4,default,1,粉碎攻坚手,,2,0,0,{}
+ISW-NO 朽败考察,ro4_n_4_2,4,default,2,萨卡兹王庭军战士,,15,,0,{}
+ISW-NO 朽败考察,ro4_n_4_2,4,default,3,萨卡兹迷宫劝导者,,13,,0,{}
+ISW-NO 朽败考察,ro4_n_4_2,4,default,4,萨卡兹迷宫归乡者,,2,0,0,{}
+ISW-NO 朽败考察,ro4_n_4_2,4,default,5,萨卡兹迷宫织咒者,,2,,0,{}
+ISW-NO 朽败考察,ro4_n_4_2,4,default,6,鸭爵,,1,0,0,{}
+ISW-NO 朽败考察,ro4_n_4_2,4,default,7,高普尼克,,1,0,0,{}
+ISW-NO 朽败考察,ro4_n_4_2,4,default,8,流泪小子,,1,0,0,{}
+ISW-NO 朽败考察,ro4_n_4_2,4,default,9,圆仔,,1,0,0,{}
+ISW-NO 朽败考察,ro4_n_4_2,4,default,10,恐卡兹,,0,,0,{}
+ISW-NO 朽败考察,ro4_n_4_2,4,default,11,年代印痕,,0,,0,{}
+ISW-NO 朽败考察,ro4_n_4_2,4,default,12,“门”,,0,,0,{}
+ISW-NO 朽败考察,ro4_n_4_2,4,default,13,“窗”,,0,,0,{}
+ISW-NO 朽败考察,ro4_n_4_2,4,default,14,迷珍巧械,,0,,0,{}
+ISW-NO 朽败考察,ro4_n_4_2,4,default,15,迷珍飞械,,0,,0,{}
+ISW-NO 朽败考察,ro4_n_4_2,4,default,16,终曲合声,,0,,0,{}
+ISW-NO 飞越大水坑,ro4_n_4_3,4,default,1,破烂拼凑者,,34,28,0,{}
+ISW-NO 飞越大水坑,ro4_n_4_3,4,default,2,萨卡兹迷宫归乡者,,3,,0,{}
+ISW-NO 飞越大水坑,ro4_n_4_3,4,default,3,鸭爵,,1,0,1,{}
+ISW-NO 飞越大水坑,ro4_n_4_3,4,default,4,高普尼克,,1,0,1,{}
+ISW-NO 飞越大水坑,ro4_n_4_3,4,default,5,流泪小子,,1,0,1,{}
+ISW-NO 飞越大水坑,ro4_n_4_3,4,default,6,圆仔,,1,0,1,{}
+ISW-NO 飞越大水坑,ro4_n_4_3,4,default,7,恐卡兹,,0,,0,{}
+ISW-NO 飞越大水坑,ro4_n_4_3,4,default,8,年代印痕,,0,,0,{}
+ISW-NO 飞越大水坑,ro4_n_4_3,4,default,9,“门”,,0,,0,{}
+ISW-NO 飞越大水坑,ro4_n_4_3,4,default,10,“窗”,,0,,0,{}
+ISW-NO 飞越大水坑,ro4_n_4_3,4,default,11,迷珍巧械,,0,,1,{}
+ISW-NO 飞越大水坑,ro4_n_4_3,4,default,12,迷珍飞械,,6,0,0,{}
+ISW-NO 飞越大水坑,ro4_n_4_3,4,default,13,终曲合声,,0,,0,{}
+ISW-NO 现代战争法则,ro4_n_4_5,4,default,1,莱塔尼亚轻语者,,0,,0,{}
+ISW-NO 现代战争法则,ro4_n_4_5,4,default,2,莱茵生命防卫科成员,,9,,0,{}
+ISW-NO 现代战争法则,ro4_n_4_5,4,default,3,莱茵生命工程科成员,,3,,0,{}
+ISW-NO 现代战争法则,ro4_n_4_5,4,default,4,Dor-1号失败品,,13,,0,{}
+ISW-NO 现代战争法则,ro4_n_4_5,4,default,5,R-31a重型动力装甲,,4,,0,{}
+ISW-NO 现代战争法则,ro4_n_4_5,4,default,6,R-11突击动力装甲,,0,,0,{}
+ISW-NO 现代战争法则,ro4_n_4_5,4,default,7,鸭爵,,1,0,0,{}
+ISW-NO 现代战争法则,ro4_n_4_5,4,default,8,高普尼克,,1,0,0,{}
+ISW-NO 现代战争法则,ro4_n_4_5,4,default,9,流泪小子,,1,0,0,{}
+ISW-NO 现代战争法则,ro4_n_4_5,4,default,10,圆仔,,1,0,0,{}
+ISW-NO 现代战争法则,ro4_n_4_5,4,default,11,恐卡兹,,0,,0,{}
+ISW-NO 现代战争法则,ro4_n_4_5,4,default,12,年代印痕,,0,,0,{}
+ISW-NO 现代战争法则,ro4_n_4_5,4,default,13,“门”,,0,,0,{}
+ISW-NO 现代战争法则,ro4_n_4_5,4,default,14,“窗”,,0,,0,{}
+ISW-NO 现代战争法则,ro4_n_4_5,4,default,15,迷珍巧械,,0,,1,{}
+ISW-NO 现代战争法则,ro4_n_4_5,4,default,16,迷珍飞械,,0,,0,{}
+ISW-NO 现代战争法则,ro4_n_4_5,4,default,17,终曲合声,,0,,0,{}
+ISW-NO 假想对冲,ro4_n_4_6,4,default,1,萨卡兹恶咒者,,4,,0,{}
+ISW-NO 假想对冲,ro4_n_4_6,4,default,2,萨卡兹迷宫劝导者,,11,,0,{}
+ISW-NO 假想对冲,ro4_n_4_6,4,default,3,萨卡兹迷宫归乡者,,10,,0,{}
+ISW-NO 假想对冲,ro4_n_4_6,4,default,4,圣卫自动机,,6,,0,{}
+ISW-NO 假想对冲,ro4_n_4_6,4,default,5,圣卫自动机,圣卫自动机,0,,0,"{""攻击力"": ""600"", ""防御力"": ""600""}"
+ISW-NO 假想对冲,ro4_n_4_6,4,default,6,鸭爵,,1,0,1,{}
+ISW-NO 假想对冲,ro4_n_4_6,4,default,7,高普尼克,,1,0,1,{}
+ISW-NO 假想对冲,ro4_n_4_6,4,default,8,流泪小子,,1,0,1,{}
+ISW-NO 假想对冲,ro4_n_4_6,4,default,9,圆仔,,1,0,1,{}
+ISW-NO 假想对冲,ro4_n_4_6,4,default,10,恐卡兹,,0,,0,{}
+ISW-NO 假想对冲,ro4_n_4_6,4,default,11,年代印痕,,0,,0,{}
+ISW-NO 假想对冲,ro4_n_4_6,4,default,12,“门”,,0,,0,{}
+ISW-NO 假想对冲,ro4_n_4_6,4,default,13,“窗”,,0,,0,{}
+ISW-NO 假想对冲,ro4_n_4_6,4,default,14,迷珍巧械,,0,,0,{}
+ISW-NO 假想对冲,ro4_n_4_6,4,default,15,迷珍飞械,,0,,0,{}
+ISW-NO 假想对冲,ro4_n_4_6,4,default,16,终曲合声,,0,,0,{}
+ISW-NO 幽灵城,ro4_n_4_7,4,default,1,大君之触,,28,8,0,{}
+ISW-NO 幽灵城,ro4_n_4_7,4,default,2,大君之赐,,27,7,0,{}
+ISW-NO 幽灵城,ro4_n_4_7,4,default,3,食腐使徒,,0,,0,"{""生命值"": ""28000"", ""攻击力"": ""1500""}"
+ISW-NO 幽灵城,ro4_n_4_7,4,default,4,伏翼兽,,5,,0,{}
+ISW-NO 幽灵城,ro4_n_4_7,4,default,5,鸭爵,,1,0,1,{}
+ISW-NO 幽灵城,ro4_n_4_7,4,default,6,高普尼克,,1,0,1,{}
+ISW-NO 幽灵城,ro4_n_4_7,4,default,7,流泪小子,,1,0,1,{}
+ISW-NO 幽灵城,ro4_n_4_7,4,default,8,圆仔,,1,0,1,{}
+ISW-NO 幽灵城,ro4_n_4_7,4,default,9,恐卡兹,,0,,0,{}
+ISW-NO 幽灵城,ro4_n_4_7,4,default,10,年代印痕,,0,,0,{}
+ISW-NO 幽灵城,ro4_n_4_7,4,default,11,“门”,,0,,0,{}
+ISW-NO 幽灵城,ro4_n_4_7,4,default,12,“窗”,,0,,0,{}
+ISW-NO 幽灵城,ro4_n_4_7,4,default,13,迷珍巧械,,0,,1,{}
+ISW-NO 幽灵城,ro4_n_4_7,4,default,14,迷珍飞械,,0,,0,{}
+ISW-NO 幽灵城,ro4_n_4_7,4,default,15,终曲合声,,0,,0,{}
+ISW-NO 猩红甬道,ro4_n_4_4,4,default,1,大君之触,,87,,0,{}
+ISW-NO 猩红甬道,ro4_n_4_4,4,default,2,大君之赐,,6,,0,{}
+ISW-NO 猩红甬道,ro4_n_4_4,4,default,3,萨卡兹子裔补给车,,0,,0,{}
+ISW-NO 猩红甬道,ro4_n_4_4,4,default,4,萨卡兹子裔补给车,萨卡兹子裔补给车,3,,0,{}
+ISW-NO 猩红甬道,ro4_n_4_4,4,default,5,萨卡兹子裔集恨者,,2,,0,"{""生命值"": ""12000"", ""攻击力"": ""1000""}"
+ISW-NO 猩红甬道,ro4_n_4_4,4,default,6,鸭爵,,1,0,0,{}
+ISW-NO 猩红甬道,ro4_n_4_4,4,default,7,高普尼克,,1,0,0,{}
+ISW-NO 猩红甬道,ro4_n_4_4,4,default,8,流泪小子,,1,0,0,{}
+ISW-NO 猩红甬道,ro4_n_4_4,4,default,9,圆仔,,1,0,0,{}
+ISW-NO 猩红甬道,ro4_n_4_4,4,default,10,恐卡兹,,0,,0,{}
+ISW-NO 猩红甬道,ro4_n_4_4,4,default,11,年代印痕,,0,,0,{}
+ISW-NO 猩红甬道,ro4_n_4_4,4,default,12,“门”,,0,,0,{}
+ISW-NO 猩红甬道,ro4_n_4_4,4,default,13,“窗”,,0,,0,{}
+ISW-NO 猩红甬道,ro4_n_4_4,4,default,14,迷珍巧械,,0,,0,{}
+ISW-NO 猩红甬道,ro4_n_4_4,4,default,15,迷珍飞械,,0,,0,{}
+ISW-NO 猩红甬道,ro4_n_4_4,4,default,16,终曲合声,,0,,0,{}
+ISW-NO 神出鬼没,ro4_n_4_8,4,default,1,W(敌方),W,1,,0,"{""生命值"": ""80000"", ""攻击力"": ""1500"", ""防御力"": ""400""}"
+ISW-NO 神出鬼没,ro4_n_4_8,4,default,2,寒霜,,2,,0,{}
+ISW-NO 神出鬼没,ro4_n_4_8,4,default,3,泥岩小队掷能者组长,,6,,0,"{""攻击力"": ""600""}"
+ISW-NO 神出鬼没,ro4_n_4_8,4,default,4,深池逐火战士,,13,,0,{}
+ISW-NO 神出鬼没,ro4_n_4_8,4,default,5,萨卡兹迷宫归乡者,,7,,0,{}
+ISW-NO 神出鬼没,ro4_n_4_8,4,default,6,萨卡兹迷宫织咒者,,3,,0,{}
+ISW-NO 神出鬼没,ro4_n_4_8,4,default,7,鸭爵,,1,0,1,{}
+ISW-NO 神出鬼没,ro4_n_4_8,4,default,8,高普尼克,,1,0,1,{}
+ISW-NO 神出鬼没,ro4_n_4_8,4,default,9,流泪小子,,1,0,1,{}
+ISW-NO 神出鬼没,ro4_n_4_8,4,default,10,圆仔,,1,0,1,{}
+ISW-NO 神出鬼没,ro4_n_4_8,4,default,11,恐卡兹,,0,,0,{}
+ISW-NO 神出鬼没,ro4_n_4_8,4,default,12,年代印痕,,0,,0,{}
+ISW-NO 神出鬼没,ro4_n_4_8,4,default,13,“门”,,0,,0,{}
+ISW-NO 神出鬼没,ro4_n_4_8,4,default,14,“窗”,,0,,0,{}
+ISW-NO 神出鬼没,ro4_n_4_8,4,default,15,迷珍巧械,,0,,1,{}
+ISW-NO 神出鬼没,ro4_n_4_8,4,default,16,迷珍飞械,,0,,1,{}
+ISW-NO 神出鬼没,ro4_n_4_8,4,default,17,终曲合声,,0,,0,{}
+ISW-NO 混沌,ro4_n_4_9,4,default,1,萨卡兹大剑手,萨卡兹大剑手,7,5,0,"{""生命值"": ""8000""}"
+ISW-NO 混沌,ro4_n_4_9,4,default,2,萨卡兹狙击手,萨卡兹狙击手,9,,0,"{""生命值"": ""6500""}"
+ISW-NO 混沌,ro4_n_4_9,4,default,3,萨卡兹枯朽战士,,21,17,0,{}
+ISW-NO 混沌,ro4_n_4_9,4,default,4,逐腐兽,,6,5,0,{}
+ISW-NO 混沌,ro4_n_4_9,4,default,5,萨卡兹迷宫劝导者,,6,4,0,{}
+ISW-NO 混沌,ro4_n_4_9,4,default,6,萨卡兹迷宫归乡者,,6,,0,{}
+ISW-NO 混沌,ro4_n_4_9,4,default,7,萨卡兹迷宫织咒者,,6,4,0,{}
+ISW-NO 混沌,ro4_n_4_9,4,default,8,鸭爵,,1,0,2,{}
+ISW-NO 混沌,ro4_n_4_9,4,default,9,高普尼克,,1,0,2,{}
+ISW-NO 混沌,ro4_n_4_9,4,default,10,流泪小子,,1,0,2,{}
+ISW-NO 混沌,ro4_n_4_9,4,default,11,圆仔,,1,0,2,{}
+ISW-NO 混沌,ro4_n_4_9,4,default,12,恐卡兹,,0,,0,{}
+ISW-NO 混沌,ro4_n_4_9,4,default,13,年代印痕,,0,,0,{}
+ISW-NO 混沌,ro4_n_4_9,4,default,14,“门”,,0,,0,{}
+ISW-NO 混沌,ro4_n_4_9,4,default,15,“窗”,,0,,0,{}
+ISW-NO 混沌,ro4_n_4_9,4,default,16,迷珍巧械,,0,,2,{}
+ISW-NO 混沌,ro4_n_4_9,4,default,17,迷珍飞械,,0,,2,{}
+ISW-NO 混沌,ro4_n_4_9,4,default,18,终曲合声,,0,,0,{}
+ISW-NO 争议频发,ro4_n_4_10,4,default,1,爆破攻坚手组长,,4,,0,{}
+ISW-NO 争议频发,ro4_n_4_10,4,default,2,深池飞行大队队长,深池飞行大队队长,16,,0,{}
+ISW-NO 争议频发,ro4_n_4_10,4,default,3,深池伙友影刃精英,,6,,0,{}
+ISW-NO 争议频发,ro4_n_4_10,4,default,4,深池伙友卫队精英,,6,,0,{}
+ISW-NO 争议频发,ro4_n_4_10,4,default,5,萨卡兹迷宫归乡者,,10,,0,{}
+ISW-NO 争议频发,ro4_n_4_10,4,default,6,鸭爵,,1,0,1,{}
+ISW-NO 争议频发,ro4_n_4_10,4,default,7,高普尼克,,1,0,1,{}
+ISW-NO 争议频发,ro4_n_4_10,4,default,8,流泪小子,,1,0,1,{}
+ISW-NO 争议频发,ro4_n_4_10,4,default,9,圆仔,,1,0,1,{}
+ISW-NO 争议频发,ro4_n_4_10,4,default,10,恐卡兹,,0,,0,{}
+ISW-NO 争议频发,ro4_n_4_10,4,default,11,年代印痕,,0,,0,{}
+ISW-NO 争议频发,ro4_n_4_10,4,default,12,“门”,,0,,0,{}
+ISW-NO 争议频发,ro4_n_4_10,4,default,13,“窗”,,0,,0,{}
+ISW-NO 争议频发,ro4_n_4_10,4,default,14,迷珍巧械,,0,,1,{}
+ISW-NO 争议频发,ro4_n_4_10,4,default,15,迷珍飞械,,0,,1,{}
+ISW-NO 争议频发,ro4_n_4_10,4,default,16,终曲合声,,0,,0,{}
+ISW-NO 争议频发,ro4_n_4_10,4,default,17,饮泣之刺,,1,0,0,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,1,泥岩(敌方),泥岩,1,,1,"{""生命值"": ""30000""}"
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,2,乌萨斯平民,乌萨斯平民,6,,0,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,3,大君之触,,18,,0,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,4,大君之赐,,0,,0,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,5,萨卡兹子裔战士,,5,,0,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,6,萨卡兹子裔工匠,,18,,0,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,7,萨卡兹子裔补给车,,2,,0,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,8,萨卡兹子裔集恨者,,3,,0,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,9,萨卡兹王庭军战士,,11,,0,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,10,萨卡兹王庭军术师,,6,,0,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,11,鸭爵,,1,0,2,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,12,高普尼克,,1,0,2,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,13,流泪小子,,1,0,2,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,14,圆仔,,1,0,2,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,15,恐卡兹,,0,,0,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,16,年代印痕,,0,,0,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,17,“门”,,0,,0,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,18,“窗”,,0,,0,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,19,迷珍巧械,,0,,2,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,20,迷珍飞械,,0,,2,{}
+ISW-NO 寄人城池下,ro4_n_5_1,5,default,21,终曲合声,,0,,0,{}
+ISW-NO 计划耕种,ro4_n_5_2,5,default,1,萨卡兹刀兵,,15,,0,{}
+ISW-NO 计划耕种,ro4_n_5_2,5,default,2,萨卡兹枯朽战士组长,,18,,0,{}
+ISW-NO 计划耕种,ro4_n_5_2,5,default,3,萨卡兹枯朽战车,,6,,0,{}
+ISW-NO 计划耕种,ro4_n_5_2,5,default,4,伦蒂尼姆城防自行炮,,8,,0,{}
+ISW-NO 计划耕种,ro4_n_5_2,5,default,5,蒸汽战车,,3,,0,{}
+ISW-NO 计划耕种,ro4_n_5_2,5,default,6,鸭爵,,1,0,2,{}
+ISW-NO 计划耕种,ro4_n_5_2,5,default,7,高普尼克,,1,0,2,{}
+ISW-NO 计划耕种,ro4_n_5_2,5,default,8,流泪小子,,1,0,2,{}
+ISW-NO 计划耕种,ro4_n_5_2,5,default,9,圆仔,,1,0,2,{}
+ISW-NO 计划耕种,ro4_n_5_2,5,default,10,恐卡兹,,0,,0,{}
+ISW-NO 计划耕种,ro4_n_5_2,5,default,11,年代印痕,,0,,0,{}
+ISW-NO 计划耕种,ro4_n_5_2,5,default,12,“门”,,0,,0,{}
+ISW-NO 计划耕种,ro4_n_5_2,5,default,13,“窗”,,0,,0,{}
+ISW-NO 计划耕种,ro4_n_5_2,5,default,14,迷珍巧械,,0,,2,{}
+ISW-NO 计划耕种,ro4_n_5_2,5,default,15,迷珍飞械,,0,,2,{}
+ISW-NO 计划耕种,ro4_n_5_2,5,default,16,终曲合声,,0,,0,{}
+ISW-NO 巫咒同盟,ro4_n_5_3,5,default,1,萨卡兹枯朽吸纳者,,10,,0,{}
+ISW-NO 巫咒同盟,ro4_n_5_3,5,default,2,残党乐团长笛手,,8,,0,{}
+ISW-NO 巫咒同盟,ro4_n_5_3,5,default,3,残党乐团管乐家,,5,,0,{}
+ISW-NO 巫咒同盟,ro4_n_5_3,5,default,4,残党乐团大提琴家,,17,,0,{}
+ISW-NO 巫咒同盟,ro4_n_5_3,5,default,5,鸭爵,,1,0,2,{}
+ISW-NO 巫咒同盟,ro4_n_5_3,5,default,6,高普尼克,,1,0,2,{}
+ISW-NO 巫咒同盟,ro4_n_5_3,5,default,7,流泪小子,,1,0,2,{}
+ISW-NO 巫咒同盟,ro4_n_5_3,5,default,8,圆仔,,1,0,2,{}
+ISW-NO 巫咒同盟,ro4_n_5_3,5,default,9,恐卡兹,,0,,0,{}
+ISW-NO 巫咒同盟,ro4_n_5_3,5,default,10,年代印痕,,0,,0,{}
+ISW-NO 巫咒同盟,ro4_n_5_3,5,default,11,“门”,,0,,0,{}
+ISW-NO 巫咒同盟,ro4_n_5_3,5,default,12,“窗”,,0,,0,{}
+ISW-NO 巫咒同盟,ro4_n_5_3,5,default,13,迷珍巧械,,0,,2,{}
+ISW-NO 巫咒同盟,ro4_n_5_3,5,default,14,迷珍飞械,,0,,2,{}
+ISW-NO 巫咒同盟,ro4_n_5_3,5,default,15,终曲合声,,0,,0,{}
+ISW-NO 通道封锁,ro4_n_5_4,5,default,1,腐败骑士,,1,,1,{}
+ISW-NO 通道封锁,ro4_n_5_4,5,default,2,凋零骑士,,1,,1,{}
+ISW-NO 通道封锁,ro4_n_5_4,5,default,3,萨卡兹王庭军战士,,11,,0,{}
+ISW-NO 通道封锁,ro4_n_5_4,5,default,4,萨卡兹迷宫劝导者,萨卡兹迷宫劝导者,7,,0,{}
+ISW-NO 通道封锁,ro4_n_5_4,5,default,5,萨卡兹迷宫归乡者,,16,,0,{}
+ISW-NO 通道封锁,ro4_n_5_4,5,default,6,萨卡兹迷宫织咒者,,2,,0,{}
+ISW-NO 通道封锁,ro4_n_5_4,5,default,7,鸭爵,,1,0,2,{}
+ISW-NO 通道封锁,ro4_n_5_4,5,default,8,高普尼克,,1,0,2,{}
+ISW-NO 通道封锁,ro4_n_5_4,5,default,9,流泪小子,,1,0,2,{}
+ISW-NO 通道封锁,ro4_n_5_4,5,default,10,圆仔,,1,0,2,{}
+ISW-NO 通道封锁,ro4_n_5_4,5,default,11,恐卡兹,,0,,0,{}
+ISW-NO 通道封锁,ro4_n_5_4,5,default,12,年代印痕,,0,,0,{}
+ISW-NO 通道封锁,ro4_n_5_4,5,default,13,“门”,,0,,0,{}
+ISW-NO 通道封锁,ro4_n_5_4,5,default,14,“窗”,,0,,0,{}
+ISW-NO 通道封锁,ro4_n_5_4,5,default,15,迷珍巧械,,0,,2,{}
+ISW-NO 通道封锁,ro4_n_5_4,5,default,16,迷珍飞械,,0,,2,{}
+ISW-NO 通道封锁,ro4_n_5_4,5,default,17,终曲合声,,0,,0,{}
+ISW-NO 无罪净土,ro4_n_5_5,5,default,1,萨卡兹大剑组长,,6,,0,{}
+ISW-NO 无罪净土,ro4_n_5_5,5,default,2,萨卡兹刀术师,,21,,0,{}
+ISW-NO 无罪净土,ro4_n_5_5,5,default,3,萨卡兹恶咒者,,0,,0,{}
+ISW-NO 无罪净土,ro4_n_5_5,5,default,4,恶尘源石虫,,2,,0,{}
+ISW-NO 无罪净土,ro4_n_5_5,5,default,5,孽罪奇美拉,,4,4,0,{}
+ISW-NO 无罪净土,ro4_n_5_5,5,default,6,渎罪奇美拉,,5,,0,{}
+ISW-NO 无罪净土,ro4_n_5_5,5,default,7,“慰朽灵幛”,,3,,0,{}
+ISW-NO 无罪净土,ro4_n_5_5,5,default,8,鸭爵,,1,0,2,{}
+ISW-NO 无罪净土,ro4_n_5_5,5,default,9,高普尼克,,1,0,2,{}
+ISW-NO 无罪净土,ro4_n_5_5,5,default,10,流泪小子,,1,0,2,{}
+ISW-NO 无罪净土,ro4_n_5_5,5,default,11,圆仔,,1,0,2,{}
+ISW-NO 无罪净土,ro4_n_5_5,5,default,12,恐卡兹,,0,,0,{}
+ISW-NO 无罪净土,ro4_n_5_5,5,default,13,年代印痕,,0,,0,{}
+ISW-NO 无罪净土,ro4_n_5_5,5,default,14,“门”,,0,,0,{}
+ISW-NO 无罪净土,ro4_n_5_5,5,default,15,“窗”,,0,,0,{}
+ISW-NO 无罪净土,ro4_n_5_5,5,default,16,迷珍巧械,,0,,2,{}
+ISW-NO 无罪净土,ro4_n_5_5,5,default,17,迷珍飞械,,0,,2,{}
+ISW-NO 无罪净土,ro4_n_5_5,5,default,18,终曲合声,,0,,0,{}
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,1,妖怪,,35,,1,"{""生命值"": ""1500""}"
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,2,威龙,,4,,0,"{""生命值"": ""25000""}"
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,3,枯朽之种,,38,,0,{}
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,4,腐败之种,,0,,0,"{""攻击力"": ""1000""}"
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,5,萨卡兹悖谬暴虐兵长,,5,,0,{}
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,6,枯朽萃聚使徒,,2,,0,{}
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,7,联合政府军犬,,22,,0,{}
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,8,速射劲弩手,,6,,0,"{""攻击力"": ""350""}"
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,9,鸭爵,,1,0,2,{}
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,10,高普尼克,,1,0,2,{}
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,11,流泪小子,,1,0,2,{}
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,12,圆仔,,1,0,2,{}
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,13,恐卡兹,,0,,0,{}
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,14,年代印痕,,0,,0,{}
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,15,“门”,,0,,0,{}
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,16,“窗”,,0,,0,{}
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,17,迷珍巧械,,0,,2,{}
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,18,迷珍飞械,,0,,2,{}
+ISW-NO 浮空城接舷战,ro4_n_5_6,5,default,19,终曲合声,,0,,0,{}
+ISW-NO 残损学院,ro4_n_5_7,5,default,1,魂灵涡流,,12,,0,{}
+ISW-NO 残损学院,ro4_n_5_7,5,default,2,聚焦魂灵残迹,,4,,0,{}
+ISW-NO 残损学院,ro4_n_5_7,5,default,3,萨卡兹迷宫劝导者,,15,,0,{}
+ISW-NO 残损学院,ro4_n_5_7,5,default,4,萨卡兹迷宫归乡者,,11,,0,{}
+ISW-NO 残损学院,ro4_n_5_7,5,default,5,萨卡兹迷宫织咒者,,4,,0,{}
+ISW-NO 残损学院,ro4_n_5_7,5,default,6,鸭爵,,1,0,2,{}
+ISW-NO 残损学院,ro4_n_5_7,5,default,7,高普尼克,,1,0,2,{}
+ISW-NO 残损学院,ro4_n_5_7,5,default,8,流泪小子,,1,0,2,{}
+ISW-NO 残损学院,ro4_n_5_7,5,default,9,圆仔,,1,0,2,{}
+ISW-NO 残损学院,ro4_n_5_7,5,default,10,恐卡兹,,0,,0,{}
+ISW-NO 残损学院,ro4_n_5_7,5,default,11,年代印痕,,0,,0,{}
+ISW-NO 残损学院,ro4_n_5_7,5,default,12,“门”,,0,,0,{}
+ISW-NO 残损学院,ro4_n_5_7,5,default,13,“窗”,,0,,0,{}
+ISW-NO 残损学院,ro4_n_5_7,5,default,14,迷珍巧械,,0,,2,{}
+ISW-NO 残损学院,ro4_n_5_7,5,default,15,迷珍飞械,,0,,2,{}
+ISW-NO 残损学院,ro4_n_5_7,5,default,16,终曲合声,,0,,0,{}
+ISW-NO 建制,ro4_n_5_8,5,default,1,碎骨,,2,0,2,"{""攻击力"": ""2200"", ""防御力"": ""500""}"
+ISW-NO 建制,ro4_n_5_8,5,default,2,弑君者(敌方),弑君者,1,0,2,"{""生命值"": ""50000"", ""攻击力"": ""1000"", ""移动速度"": ""0.6""}"
+ISW-NO 建制,ro4_n_5_8,5,default,3,W(敌方),W,1,,0,"{""生命值"": ""100000"", ""攻击力"": ""1750"", ""防御力"": ""500"", ""移动速度"": ""1.0""}"
+ISW-NO 建制,ro4_n_5_8,5,default,4,狙击步兵组长,,7,,0,{}
+ISW-NO 建制,ro4_n_5_8,5,default,5,帝国炮火中枢先兆者,,6,,0,{}
+ISW-NO 建制,ro4_n_5_8,5,default,6,沼泽探照车,,4,2,0,"{""移动速度"": ""1.0""}"
+ISW-NO 建制,ro4_n_5_8,5,default,7,裹骸死士,,4,2,0,"{""生命值"": ""20000"", ""攻击力"": ""1200"", ""移动速度"": ""0.6""}"
+ISW-NO 建制,ro4_n_5_8,5,default,8,萨卡兹迷宫归乡者,,15,,0,{}
+ISW-NO 建制,ro4_n_5_8,5,default,9,鸭爵,,1,0,2,{}
+ISW-NO 建制,ro4_n_5_8,5,default,10,高普尼克,,1,0,2,{}
+ISW-NO 建制,ro4_n_5_8,5,default,11,流泪小子,,1,0,2,{}
+ISW-NO 建制,ro4_n_5_8,5,default,12,圆仔,,1,0,2,{}
+ISW-NO 建制,ro4_n_5_8,5,default,13,恐卡兹,,0,,0,{}
+ISW-NO 建制,ro4_n_5_8,5,default,14,年代印痕,,0,,0,{}
+ISW-NO 建制,ro4_n_5_8,5,default,15,“门”,,0,,0,{}
+ISW-NO 建制,ro4_n_5_8,5,default,16,“窗”,,0,,0,{}
+ISW-NO 建制,ro4_n_5_8,5,default,17,迷珍巧械,,0,,2,{}
+ISW-NO 建制,ro4_n_5_8,5,default,18,迷珍飞械,,0,,2,{}
+ISW-NO 建制,ro4_n_5_8,5,default,19,终曲合声,,0,,0,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,1,高级军用猎狗,,17,,0,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,2,弧光突击队队长,,16,,0,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,3,“肇事者”试做型,,3,,0,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,4,“十字路口”试做型,,2,,0,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,5,“交通亭”试做型,“交通亭”试做型,5,0,0,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,6,“交通警长”,“交通警长”,0,,0,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,7,“交通亭”试做型,,5,0,0,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,8,R-11a突击动力装甲,,0,,0,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,9,鸭爵,,1,0,2,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,10,高普尼克,,1,0,2,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,11,流泪小子,,1,0,2,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,12,圆仔,,1,0,2,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,13,恐卡兹,,0,,0,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,14,年代印痕,,0,,0,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,15,“门”,,0,,0,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,16,“窗”,,0,,0,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,17,迷珍巧械,,0,,2,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,18,迷珍飞械,,0,,2,{}
+ISW-NO 莱茵卫士,ro4_n_5_9,5,default,19,终曲合声,,0,,0,{}
+ISW-NO 谋求共识,ro4_n_6_1,6,default,1,萨卡兹枯朽不屈宿卫,,11,,0,{}
+ISW-NO 谋求共识,ro4_n_6_1,6,default,2,魂灵涡流,,59,,0,{}
+ISW-NO 谋求共识,ro4_n_6_1,6,default,3,棱镜魂灵残迹,,6,,0,{}
+ISW-NO 谋求共识,ro4_n_6_1,6,default,4,殉亡魂灵圣杯,,7,,0,{}
+ISW-NO 谋求共识,ro4_n_6_1,6,default,5,粹影魂灵法骸,,5,,0,{}
+ISW-NO 谋求共识,ro4_n_6_1,6,default,6,圣卫自动机,圣卫自动机,5,,0,{}
+ISW-NO 谋求共识,ro4_n_6_1,6,default,7,鸭爵,,1,0,2,{}
+ISW-NO 谋求共识,ro4_n_6_1,6,default,8,高普尼克,,1,0,2,{}
+ISW-NO 谋求共识,ro4_n_6_1,6,default,9,流泪小子,,1,0,2,{}
+ISW-NO 谋求共识,ro4_n_6_1,6,default,10,圆仔,,1,0,2,{}
+ISW-NO 谋求共识,ro4_n_6_1,6,default,11,恐卡兹,,0,,0,{}
+ISW-NO 谋求共识,ro4_n_6_1,6,default,12,年代印痕,,0,,0,{}
+ISW-NO 谋求共识,ro4_n_6_1,6,default,13,“门”,,0,,0,{}
+ISW-NO 谋求共识,ro4_n_6_1,6,default,14,“窗”,,0,,0,{}
+ISW-NO 谋求共识,ro4_n_6_1,6,default,15,迷珍巧械,,0,,2,{}
+ISW-NO 谋求共识,ro4_n_6_1,6,default,16,迷珍飞械,,0,,2,{}
+ISW-NO 谋求共识,ro4_n_6_1,6,default,17,终曲合声,,0,,0,{}
+ISW-NO 神圣的渴求,ro4_n_6_2,6,default,1,寻路者精锐战士,,18,,0,{}
+ISW-NO 神圣的渴求,ro4_n_6_2,6,default,2,寻路者精锐狙击手,,17,,0,{}
+ISW-NO 神圣的渴求,ro4_n_6_2,6,default,3,寻路者阵地破坏者,,0,,0,{}
+ISW-NO 神圣的渴求,ro4_n_6_2,6,default,4,寻路者阵地撕裂者,,7,,0,{}
+ISW-NO 神圣的渴求,ro4_n_6_2,6,default,5,寻路者信使,,3,,0,{}
+ISW-NO 神圣的渴求,ro4_n_6_2,6,default,6,鸭爵,,1,0,2,{}
+ISW-NO 神圣的渴求,ro4_n_6_2,6,default,7,高普尼克,,1,0,2,{}
+ISW-NO 神圣的渴求,ro4_n_6_2,6,default,8,流泪小子,,1,0,2,{}
+ISW-NO 神圣的渴求,ro4_n_6_2,6,default,9,圆仔,,1,0,2,{}
+ISW-NO 神圣的渴求,ro4_n_6_2,6,default,10,恐卡兹,,0,,0,{}
+ISW-NO 神圣的渴求,ro4_n_6_2,6,default,11,年代印痕,,0,,0,{}
+ISW-NO 神圣的渴求,ro4_n_6_2,6,default,12,“门”,,0,,0,{}
+ISW-NO 神圣的渴求,ro4_n_6_2,6,default,13,“窗”,,0,,0,{}
+ISW-NO 神圣的渴求,ro4_n_6_2,6,default,14,迷珍巧械,,0,,2,{}
+ISW-NO 神圣的渴求,ro4_n_6_2,6,default,15,迷珍飞械,,0,,2,{}
+ISW-NO 神圣的渴求,ro4_n_6_2,6,default,16,终曲合声,,0,,0,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,1,明鉴,,19,,0,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,2,红木瑞印,,0,,0,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,3,言省,,3,,0,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,4,黄铜镜,,0,,0,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,5,心涛,心涛,16,,0,"{""生命值"": ""15000"", ""攻击力"": ""800"", ""防御力"": ""850""}"
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,6,红木镇纸,,0,,0,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,7,新硎,,9,,0,"{""生命值"": ""22000"", ""防御力"": ""1050"", ""法术抗性"": ""40""}"
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,8,铁矛头,,0,,0,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,9,堂皇,,5,,0,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,10,铁灯盘,,0,,0,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,11,鸭爵,,1,0,2,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,12,高普尼克,,1,0,2,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,13,流泪小子,,1,0,2,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,14,圆仔,,1,0,2,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,15,恐卡兹,,0,,0,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,16,年代印痕,,0,,0,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,17,“门”,,0,,0,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,18,“窗”,,0,,0,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,19,迷珍巧械,,0,,2,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,20,迷珍飞械,,0,,2,{}
+ISW-NO 洞天福地,ro4_n_7_1,6b,default,21,终曲合声,,0,,0,{}
+ISW-NO “外道”,ro4_n_7_2,6b,default,1,新硎,,19,8,0,"{""生命值"": ""22000"", ""防御力"": ""1050"", ""法术抗性"": ""40""}"
+ISW-NO “外道”,ro4_n_7_2,6b,default,2,铁矛头,,0,,0,{}
+ISW-NO “外道”,ro4_n_7_2,6b,default,3,大君之触,,24,,0,{}
+ISW-NO “外道”,ro4_n_7_2,6b,default,4,竞赛级沙滩车,,22,,0,"{""生命值"": ""40000"", ""移动速度"": ""0.8""}"
+ISW-NO “外道”,ro4_n_7_2,6b,default,5,山海众秘使,,20,9,0,"{""生命值"": ""14000""}"
+ISW-NO “外道”,ro4_n_7_2,6b,default,6,山海众司魅人,,10,,0,"{""生命值"": ""16000""}"
+ISW-NO “外道”,ro4_n_7_2,6b,default,7,萨卡兹枯朽辟路前锋,,11,,0,"{""生命值"": ""8500"", ""防御力"": ""250""}"
+ISW-NO “外道”,ro4_n_7_2,6b,default,8,鸭爵,,1,0,2,{}
+ISW-NO “外道”,ro4_n_7_2,6b,default,9,高普尼克,,1,0,2,{}
+ISW-NO “外道”,ro4_n_7_2,6b,default,10,流泪小子,,1,0,2,{}
+ISW-NO “外道”,ro4_n_7_2,6b,default,11,圆仔,,1,0,2,{}
+ISW-NO “外道”,ro4_n_7_2,6b,default,12,恐卡兹,,0,,0,{}
+ISW-NO “外道”,ro4_n_7_2,6b,default,13,年代印痕,,0,,0,{}
+ISW-NO “外道”,ro4_n_7_2,6b,default,14,“门”,,0,,0,{}
+ISW-NO “外道”,ro4_n_7_2,6b,default,15,“窗”,,0,,0,{}
+ISW-NO “外道”,ro4_n_7_2,6b,default,16,迷珍巧械,,0,,2,{}
+ISW-NO “外道”,ro4_n_7_2,6b,default,17,迷珍飞械,,0,,2,{}
+ISW-NO “外道”,ro4_n_7_2,6b,default,18,终曲合声,,0,,0,{}
+ISW-NO 守望的河水,ro4_b_1,3,default,1,菈玛莲,,1,,0,{}
+ISW-NO 守望的河水,ro4_b_1,3,default,2,饮泣之刺,,0,,0,{}
+ISW-NO 守望的河水,ro4_b_1,3,default,3,“街头闲汉”,,27,,0,"{""生命值"": ""3000"", ""攻击力"": ""300""}"
+ISW-NO 守望的河水,ro4_b_1,3,default,4,残党萨克斯手,,4,,0,"{""生命值"": ""15000"", ""攻击力"": ""700""}"
+ISW-NO 守望的河水,ro4_b_1,3,default,5,萨卡兹迷宫劝导者,,5,,0,{}
+ISW-NO 守望的河水,ro4_b_1,3,default,6,萨卡兹迷宫织咒者,,2,,0,{}
+ISW-NO 守望的河水,ro4_b_1,3,default,7,恐卡兹,,0,,0,{}
+ISW-NO 守望的河水,ro4_b_1,3,default,8,年代印痕,,0,,0,{}
+ISW-NO 守望的河水,ro4_b_1,3,default,9,“门”,,0,,0,{}
+ISW-NO 守望的河水,ro4_b_1,3,default,10,“窗”,,0,,0,{}
+ISW-NO 守望的河水,ro4_b_1,3,default,11,迷珍飞械,,0,,1,{}
+ISW-NO 或然面纱,ro4_b_1_b,3,default,1,编织泪水的术师,,1,,0,{}
+ISW-NO 或然面纱,ro4_b_1_b,3,default,2,饮泣之刺,,0,,0,{}
+ISW-NO 或然面纱,ro4_b_1_b,3,default,3,食腐使徒,,0,,0,{}
+ISW-NO 或然面纱,ro4_b_1_b,3,default,4,“街头闲汉”,,27,,0,"{""生命值"": ""3000"", ""攻击力"": ""300""}"
+ISW-NO 或然面纱,ro4_b_1_b,3,default,5,萨卡兹迷宫劝导者,,5,,0,{}
+ISW-NO 或然面纱,ro4_b_1_b,3,default,6,萨卡兹迷宫织咒者,,3,,0,{}
+ISW-NO 或然面纱,ro4_b_1_b,3,default,7,恐卡兹,,0,,0,{}
+ISW-NO 或然面纱,ro4_b_1_b,3,default,8,年代印痕,,0,,0,{}
+ISW-NO 或然面纱,ro4_b_1_b,3,default,9,“门”,,0,,0,{}
+ISW-NO 或然面纱,ro4_b_1_b,3,default,10,“窗”,,0,,0,{}
+ISW-NO 或然面纱,ro4_b_1_b,3,default,11,迷珍飞械,,0,,1,{}
+ISW-NO 离歌的庭院,ro4_b_1_c,3,default,1,编织泪水的术师,,1,,0,{}
+ISW-NO 离歌的庭院,ro4_b_1_c,3,default,2,饮泣之刺,,0,,0,{}
+ISW-NO 离歌的庭院,ro4_b_1_c,3,default,3,萨卡兹王庭军战士,,31,,0,"{""防御力"": ""180""}"
+ISW-NO 离歌的庭院,ro4_b_1_c,3,default,4,食腐使徒,,0,,0,{}
+ISW-NO 离歌的庭院,ro4_b_1_c,3,default,5,恐卡兹,,0,,0,{}
+ISW-NO 离歌的庭院,ro4_b_1_c,3,default,6,年代印痕,,0,,0,{}
+ISW-NO 离歌的庭院,ro4_b_1_c,3,default,7,“门”,,0,,0,{}
+ISW-NO 离歌的庭院,ro4_b_1_c,3,default,8,“窗”,,0,,0,{}
+ISW-NO 离歌的庭院,ro4_b_1_c,3,default,9,迷珍飞械,,0,,1,{}
+ISW-NO 卫士不语功,ro4_b_2,3,default,1,歌利亚,,1,,0,{}
+ISW-NO 卫士不语功,ro4_b_2,3,default,2,萨卡兹刀兵,,24,,0,{}
+ISW-NO 卫士不语功,ro4_b_2,3,default,3,萨卡兹狙击组长,,5,,0,{}
+ISW-NO 卫士不语功,ro4_b_2,3,default,4,萨卡兹迷宫归乡者,,8,,0,{}
+ISW-NO 卫士不语功,ro4_b_2,3,default,5,恐卡兹,,0,,0,{}
+ISW-NO 卫士不语功,ro4_b_2,3,default,6,年代印痕,,0,,0,{}
+ISW-NO 卫士不语功,ro4_b_2,3,default,7,“门”,,0,,0,{}
+ISW-NO 卫士不语功,ro4_b_2,3,default,8,“窗”,,0,,0,{}
+ISW-NO 卫士不语功,ro4_b_2,3,default,9,迷珍飞械,,0,,1,{}
+ISW-NO 奉献,ro4_b_2_b,3,default,1,遗忘创伤的战士,,1,,0,{}
+ISW-NO 奉献,ro4_b_2_b,3,default,2,萨卡兹刀兵,,20,,0,{}
+ISW-NO 奉献,ro4_b_2_b,3,default,3,萨卡兹悖谬谍报官,,10,,0,{}
+ISW-NO 奉献,ro4_b_2_b,3,default,4,萨卡兹迷宫归乡者,,8,,0,{}
+ISW-NO 奉献,ro4_b_2_b,3,default,5,恐卡兹,,0,,0,{}
+ISW-NO 奉献,ro4_b_2_b,3,default,6,年代印痕,,0,,0,{}
+ISW-NO 奉献,ro4_b_2_b,3,default,7,“门”,,0,,0,{}
+ISW-NO 奉献,ro4_b_2_b,3,default,8,“窗”,,0,,0,{}
+ISW-NO 奉献,ro4_b_2_b,3,default,9,迷珍飞械,,0,,1,{}
+ISW-NO 赴敌者,ro4_b_2_c,3,default,1,遗忘创伤的战士,,1,,0,{}
+ISW-NO 赴敌者,ro4_b_2_c,3,default,2,萨卡兹枯朽战士,,26,,0,{}
+ISW-NO 赴敌者,ro4_b_2_c,3,default,3,萨卡兹王庭军术师,,4,,0,{}
+ISW-NO 赴敌者,ro4_b_2_c,3,default,4,流浪工匠“修补工头”,流浪工匠“修补工头”,5,,0,{}
+ISW-NO 赴敌者,ro4_b_2_c,3,default,5,萨卡兹迷宫归乡者,,3,,0,{}
+ISW-NO 赴敌者,ro4_b_2_c,3,default,6,恐卡兹,,0,,0,{}
+ISW-NO 赴敌者,ro4_b_2_c,3,default,7,年代印痕,,0,,0,{}
+ISW-NO 赴敌者,ro4_b_2_c,3,default,8,“门”,,0,,0,{}
+ISW-NO 赴敌者,ro4_b_2_c,3,default,9,“窗”,,0,,0,{}
+ISW-NO 赴敌者,ro4_b_2_c,3,default,10,迷珍飞械,,0,,1,{}
+ISW-NO 存亡之战,ro4_b_3,3,default,1,凯尔希(敌方),凯尔希,1,,0,{}
+ISW-NO 存亡之战,ro4_b_3,3,default,2,Mon2tr,,1,,0,{}
+ISW-NO 存亡之战,ro4_b_3,3,default,3,暴徒,,13,,0,{}
+ISW-NO 存亡之战,ro4_b_3,3,default,4,游击队传令兵,,5,,0,{}
+ISW-NO 存亡之战,ro4_b_3,3,default,5,战术弩手,,5,,0,{}
+ISW-NO 存亡之战,ro4_b_3,3,default,6,破片,,0,,0,{}
+ISW-NO 存亡之战,ro4_b_3,3,default,7,恐卡兹,,0,,0,{}
+ISW-NO 存亡之战,ro4_b_3,3,default,8,年代印痕,,0,,0,{}
+ISW-NO 存亡之战,ro4_b_3,3,default,9,“门”,,0,,0,{}
+ISW-NO 存亡之战,ro4_b_3,3,default,10,“窗”,,0,,0,{}
+ISW-NO 存亡之战,ro4_b_3,3,default,11,迷珍飞械,,0,,1,{}
+ISW-NO 斩首,ro4_b_3_b,3,default,1,预见末日的贤人,,1,,0,{}
+ISW-NO 斩首,ro4_b_3_b,3,default,2,迭代的怪物,,1,,0,{}
+ISW-NO 斩首,ro4_b_3_b,3,default,3,暴徒,,13,,0,{}
+ISW-NO 斩首,ro4_b_3_b,3,default,4,游击队传令兵,,5,,0,{}
+ISW-NO 斩首,ro4_b_3_b,3,default,5,战术弩手,,5,,0,{}
+ISW-NO 斩首,ro4_b_3_b,3,default,6,破片,,0,,0,{}
+ISW-NO 斩首,ro4_b_3_b,3,default,7,恐卡兹,,0,,0,{}
+ISW-NO 斩首,ro4_b_3_b,3,default,8,年代印痕,,0,,0,{}
+ISW-NO 斩首,ro4_b_3_b,3,default,9,“门”,,0,,0,{}
+ISW-NO 斩首,ro4_b_3_b,3,default,10,“窗”,,0,,0,{}
+ISW-NO 斩首,ro4_b_3_b,3,default,11,迷珍飞械,,0,,1,{}
+ISW-NO 王冠之下,ro4_b_3_c,3,default,1,预见末日的贤人,,1,,0,{}
+ISW-NO 王冠之下,ro4_b_3_c,3,default,2,迭代的怪物,,1,,0,{}
+ISW-NO 王冠之下,ro4_b_3_c,3,default,3,游击队盾卫,,3,,0,{}
+ISW-NO 王冠之下,ro4_b_3_c,3,default,4,感染者纠察官,,16,,0,{}
+ISW-NO 王冠之下,ro4_b_3_c,3,default,5,乌萨斯裂兽,,7,,0,{}
+ISW-NO 王冠之下,ro4_b_3_c,3,default,6,乌萨斯着铠术师,,7,,0,{}
+ISW-NO 王冠之下,ro4_b_3_c,3,default,7,帝国前锋百战精锐,,5,,0,{}
+ISW-NO 王冠之下,ro4_b_3_c,3,default,8,恐卡兹,,0,,0,{}
+ISW-NO 王冠之下,ro4_b_3_c,3,default,9,年代印痕,,0,,0,{}
+ISW-NO 王冠之下,ro4_b_3_c,3,default,10,“门”,,0,,0,{}
+ISW-NO 王冠之下,ro4_b_3_c,3,default,11,“窗”,,0,,0,{}
+ISW-NO 王冠之下,ro4_b_3_c,3,default,12,迷珍飞械,,0,,0,{}
+ISW-DF 紧急授课,ro4_b_4,5,default,1,弗莱蒙特，诸思之解答,,1,,0,{}
+ISW-DF 紧急授课,ro4_b_4,5,default,2,“放逐的黑棺”,,0,,0,{}
+ISW-DF 紧急授课,ro4_b_4,5,default,3,泥岩巨像,,2,,0,{}
+ISW-DF 紧急授课,ro4_b_4,5,default,4,残党小提琴家,,7,,0,{}
+ISW-DF 紧急授课,ro4_b_4,5,default,5,残党萨克斯手,,7,,0,{}
+ISW-DF 紧急授课,ro4_b_4,5,default,6,残党乐团长笛手,,20,,0,{}
+ISW-DF 紧急授课,ro4_b_4,5,default,7,残党乐团小号手,,3,,0,{}
+ISW-DF 紧急授课,ro4_b_4,5,default,8,残党乐团圆号手,,1,,0,{}
+ISW-DF 紧急授课,ro4_b_4,5,default,9,巫王乐团鼓手,,3,,0,{}
+ISW-DF 紧急授课,ro4_b_4,5,default,10,残党乐团大提琴家,,5,,0,{}
+ISW-DF 紧急授课,ro4_b_4,5,default,11,萨卡兹迷宫归乡者,,12,,0,{}
+ISW-DF 紧急授课,ro4_b_4,5,default,12,萨卡兹迷宫归乡者,萨卡兹迷宫归乡者,6,,0,{}
+ISW-DF 紧急授课,ro4_b_4,5,default,13,萨卡兹迷宫织咒者,,3,,0,{}
+ISW-DF 紧急授课,ro4_b_4,5,default,14,恐卡兹,,0,,0,{}
+ISW-DF 紧急授课,ro4_b_4,5,default,15,年代印痕,,0,,0,{}
+ISW-DF 紧急授课,ro4_b_4,5,default,16,“门”,,0,,0,{}
+ISW-DF 紧急授课,ro4_b_4,5,default,17,“窗”,,0,,0,{}
+ISW-DF 紧急授课,ro4_b_4,5,default,18,迷珍飞械,,0,,2,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,1,弗莱蒙特，诸思之解答,,1,,0,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,2,“放逐的黑棺”,,0,,0,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,3,泥岩巨像,,2,,0,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,4,残党小提琴家,,7,,0,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,5,残党萨克斯手,,7,,0,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,6,残党乐团长笛手,,20,,0,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,7,残党乐团小号手,,3,,0,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,8,残党乐团圆号手,,1,,0,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,9,巫王乐团鼓手,,3,,0,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,10,残党乐团大提琴家,,5,,0,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,11,萨卡兹迷宫归乡者,,12,,0,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,12,萨卡兹迷宫归乡者,萨卡兹迷宫归乡者,6,,0,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,13,萨卡兹迷宫织咒者,,3,,0,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,14,恐卡兹,,0,,0,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,15,年代印痕,,0,,0,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,16,“门”,,0,,0,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,17,“窗”,,0,,0,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,18,迷珍飞械,,0,,2,{}
+ISW-DF 紧急授课(阿纳萨羯磨),ro4_b_4_c,5,default,19,托生莲座,,5,,0,{}
+ISW-DF 朝谒,ro4_b_5,5,default,1,特雷西斯，黑冠尊主,,1,,0,{}
+ISW-DF 朝谒,ro4_b_5,5,default,2,仁慈之触,,54,,0,{}
+ISW-DF 朝谒,ro4_b_5,5,default,3,仁慈之触,仁慈之触,8,,0,{}
+ISW-DF 朝谒,ro4_b_5,5,default,4,萨卡兹子裔补给车,,2,,0,{}
+ISW-DF 朝谒,ro4_b_5,5,default,5,萨卡兹枯朽吞噬者,,0,,0,{}
+ISW-DF 朝谒,ro4_b_5,5,default,6,萨卡兹枯朽吸纳者,,0,,0,{}
+ISW-DF 朝谒,ro4_b_5,5,default,7,萨卡兹枯朽吸纳者,萨卡兹枯朽吸纳者,0,,0,{}
+ISW-DF 朝谒,ro4_b_5,5,default,8,裹骸死士,,0,,0,{}
+ISW-DF 朝谒,ro4_b_5,5,default,9,恐卡兹,,0,,0,{}
+ISW-DF 朝谒,ro4_b_5,5,default,10,年代印痕,,0,,0,{}
+ISW-DF 朝谒,ro4_b_5,5,default,11,“门”,,0,,0,{}
+ISW-DF 朝谒,ro4_b_5,5,default,12,“窗”,,0,,0,{}
+ISW-DF 朝谒,ro4_b_5,5,default,13,迷珍飞械,,0,,2,{}
+ISW-DF 朝谒(阿纳萨羯磨),ro4_b_5_c,5,default,1,特雷西斯，黑冠尊主,,1,,0,{}
+ISW-DF 朝谒(阿纳萨羯磨),ro4_b_5_c,5,default,2,仁慈之触,,36,,0,{}
+ISW-DF 朝谒(阿纳萨羯磨),ro4_b_5_c,5,default,3,仁慈之触,仁慈之触,26,,0,{}
+ISW-DF 朝谒(阿纳萨羯磨),ro4_b_5_c,5,default,4,萨卡兹子裔补给车,,2,,0,{}
+ISW-DF 朝谒(阿纳萨羯磨),ro4_b_5_c,5,default,5,萨卡兹枯朽吞噬者,,0,,0,{}
+ISW-DF 朝谒(阿纳萨羯磨),ro4_b_5_c,5,default,6,萨卡兹枯朽吸纳者,,0,,0,{}
+ISW-DF 朝谒(阿纳萨羯磨),ro4_b_5_c,5,default,7,萨卡兹枯朽吸纳者,萨卡兹枯朽吸纳者,0,,0,{}
+ISW-DF 朝谒(阿纳萨羯磨),ro4_b_5_c,5,default,8,裹骸死士,,0,,0,{}
+ISW-DF 朝谒(阿纳萨羯磨),ro4_b_5_c,5,default,9,恐卡兹,,0,,0,{}
+ISW-DF 朝谒(阿纳萨羯磨),ro4_b_5_c,5,default,10,年代印痕,,0,,0,{}
+ISW-DF 朝谒(阿纳萨羯磨),ro4_b_5_c,5,default,11,“门”,,0,,0,{}
+ISW-DF 朝谒(阿纳萨羯磨),ro4_b_5_c,5,default,12,“窗”,,0,,0,{}
+ISW-DF 朝谒(阿纳萨羯磨),ro4_b_5_c,5,default,13,迷珍飞械,,0,,2,{}
+ISW-DF 朝谒(阿纳萨羯磨),ro4_b_5_c,5,default,14,托生莲座,,2,,0,{}
+ISW-DF 思维矫正,ro4_b_4_b,5,default,1,弗莱蒙特，诸思之解答,,1,,0,{}
+ISW-DF 思维矫正,ro4_b_4_b,5,default,2,“放逐的黑棺”,,0,,0,{}
+ISW-DF 思维矫正,ro4_b_4_b,5,default,3,萨卡兹术师组长,,14,,0,{}
+ISW-DF 思维矫正,ro4_b_4_b,5,default,4,萨卡兹恶咒者,,14,,0,{}
+ISW-DF 思维矫正,ro4_b_4_b,5,default,5,守墓石像,,9,,0,{}
+ISW-DF 思维矫正,ro4_b_4_b,5,default,6,萨卡兹悖谬裂变学徒,,4,,0,{}
+ISW-DF 思维矫正,ro4_b_4_b,5,default,7,萨卡兹悖谬裂变学徒(虚像),,0,,0,{}
+ISW-DF 思维矫正,ro4_b_4_b,5,default,8,萨卡兹迷宫归乡者,,15,,0,{}
+ISW-DF 思维矫正,ro4_b_4_b,5,default,9,萨卡兹迷宫织咒者,萨卡兹迷宫织咒者,12,,0,{}
+ISW-DF 思维矫正,ro4_b_4_b,5,default,10,恐卡兹,,0,,0,{}
+ISW-DF 思维矫正,ro4_b_4_b,5,default,11,年代印痕,,0,,0,{}
+ISW-DF 思维矫正,ro4_b_4_b,5,default,12,“门”,,0,,0,{}
+ISW-DF 思维矫正,ro4_b_4_b,5,default,13,“窗”,,0,,0,{}
+ISW-DF 思维矫正,ro4_b_4_b,5,default,14,迷珍飞械,,0,,2,{}
+ISW-DF 思维矫正(阿纳萨羯磨),ro4_b_4_d,5,default,1,弗莱蒙特，诸思之解答,,1,,0,{}
+ISW-DF 思维矫正(阿纳萨羯磨),ro4_b_4_d,5,default,2,“放逐的黑棺”,,0,,0,{}
+ISW-DF 思维矫正(阿纳萨羯磨),ro4_b_4_d,5,default,3,萨卡兹术师组长,,14,,0,{}
+ISW-DF 思维矫正(阿纳萨羯磨),ro4_b_4_d,5,default,4,萨卡兹恶咒者,,14,,0,{}
+ISW-DF 思维矫正(阿纳萨羯磨),ro4_b_4_d,5,default,5,守墓石像,,9,,0,{}
+ISW-DF 思维矫正(阿纳萨羯磨),ro4_b_4_d,5,default,6,萨卡兹悖谬裂变学徒,,4,,0,{}
+ISW-DF 思维矫正(阿纳萨羯磨),ro4_b_4_d,5,default,7,萨卡兹悖谬裂变学徒(虚像),,0,,0,{}
+ISW-DF 思维矫正(阿纳萨羯磨),ro4_b_4_d,5,default,8,萨卡兹迷宫归乡者,,15,,0,{}
+ISW-DF 思维矫正(阿纳萨羯磨),ro4_b_4_d,5,default,9,萨卡兹迷宫织咒者,萨卡兹迷宫织咒者,12,,0,{}
+ISW-DF 思维矫正(阿纳萨羯磨),ro4_b_4_d,5,default,10,恐卡兹,,0,,0,{}
+ISW-DF 思维矫正(阿纳萨羯磨),ro4_b_4_d,5,default,11,年代印痕,,0,,0,{}
+ISW-DF 思维矫正(阿纳萨羯磨),ro4_b_4_d,5,default,12,“门”,,0,,0,{}
+ISW-DF 思维矫正(阿纳萨羯磨),ro4_b_4_d,5,default,13,“窗”,,0,,0,{}
+ISW-DF 思维矫正(阿纳萨羯磨),ro4_b_4_d,5,default,14,迷珍飞械,,0,,2,{}
+ISW-DF 思维矫正(阿纳萨羯磨),ro4_b_4_d,5,default,15,托生莲座,,5,,0,{}
+ISW-DF 魂灵朝谒,ro4_b_5_b,5,default,1,特雷西斯，黑冠尊主,,1,,0,{}
+ISW-DF 魂灵朝谒,ro4_b_5_b,5,default,2,萨卡兹王庭军战士,,20,,0,{}
+ISW-DF 魂灵朝谒,ro4_b_5_b,5,default,3,萨卡兹王庭军精锐战士,,0,,0,{}
+ISW-DF 魂灵朝谒,ro4_b_5_b,5,default,4,萨卡兹王庭军术师,,5,,0,{}
+ISW-DF 魂灵朝谒,ro4_b_5_b,5,default,5,魂灵涡流,,48,,0,{}
+ISW-DF 魂灵朝谒,ro4_b_5_b,5,default,6,魂灵涡流,魂灵涡流,24,,0,{}
+ISW-DF 魂灵朝谒,ro4_b_5_b,5,default,7,裹骸死士,,0,,0,{}
+ISW-DF 魂灵朝谒,ro4_b_5_b,5,default,8,棱镜魂灵残迹,,0,,0,{}
+ISW-DF 魂灵朝谒,ro4_b_5_b,5,default,9,殉亡魂灵圣杯,,0,,0,{}
+ISW-DF 魂灵朝谒,ro4_b_5_b,5,default,10,粹影魂灵法骸,,0,,0,{}
+ISW-DF 魂灵朝谒,ro4_b_5_b,5,default,11,恐卡兹,,0,,0,{}
+ISW-DF 魂灵朝谒,ro4_b_5_b,5,default,12,年代印痕,,0,,0,{}
+ISW-DF 魂灵朝谒,ro4_b_5_b,5,default,13,“门”,,0,,0,{}
+ISW-DF 魂灵朝谒,ro4_b_5_b,5,default,14,“窗”,,0,,0,{}
+ISW-DF 魂灵朝谒,ro4_b_5_b,5,default,15,迷珍飞械,,0,,2,{}
+ISW-DF 魂灵朝谒(阿纳萨羯磨),ro4_b_5_d,5,default,1,特雷西斯，黑冠尊主,,1,,0,{}
+ISW-DF 魂灵朝谒(阿纳萨羯磨),ro4_b_5_d,5,default,2,萨卡兹王庭军战士,萨卡兹王庭军战士,20,,0,{}
+ISW-DF 魂灵朝谒(阿纳萨羯磨),ro4_b_5_d,5,default,3,萨卡兹王庭军精锐战士,,0,,0,{}
+ISW-DF 魂灵朝谒(阿纳萨羯磨),ro4_b_5_d,5,default,4,萨卡兹王庭军术师,,5,,0,{}
+ISW-DF 魂灵朝谒(阿纳萨羯磨),ro4_b_5_d,5,default,5,魂灵涡流,,24,,0,{}
+ISW-DF 魂灵朝谒(阿纳萨羯磨),ro4_b_5_d,5,default,6,魂灵涡流,魂灵涡流,48,,0,{}
+ISW-DF 魂灵朝谒(阿纳萨羯磨),ro4_b_5_d,5,default,7,裹骸死士,,0,,0,{}
+ISW-DF 魂灵朝谒(阿纳萨羯磨),ro4_b_5_d,5,default,8,棱镜魂灵残迹,,0,,0,{}
+ISW-DF 魂灵朝谒(阿纳萨羯磨),ro4_b_5_d,5,default,9,殉亡魂灵圣杯,,0,,0,{}
+ISW-DF 魂灵朝谒(阿纳萨羯磨),ro4_b_5_d,5,default,10,粹影魂灵法骸,,0,,0,{}
+ISW-DF 魂灵朝谒(阿纳萨羯磨),ro4_b_5_d,5,default,11,恐卡兹,,0,,0,{}
+ISW-DF 魂灵朝谒(阿纳萨羯磨),ro4_b_5_d,5,default,12,年代印痕,,0,,0,{}
+ISW-DF 魂灵朝谒(阿纳萨羯磨),ro4_b_5_d,5,default,13,“门”,,0,,0,{}
+ISW-DF 魂灵朝谒(阿纳萨羯磨),ro4_b_5_d,5,default,14,“窗”,,0,,0,{}
+ISW-DF 魂灵朝谒(阿纳萨羯磨),ro4_b_5_d,5,default,15,迷珍飞械,,0,,2,{}
+ISW-DF 魂灵朝谒(阿纳萨羯磨),ro4_b_5_d,5,default,16,托生莲座,,2,,0,{}
+ISW-DF 时光凯旋,ro4_t_7,未知,default,1,霜星，“冬痕”,,1,,1,"{""目标价值"": ""5""}"
+ISW-DF 时光凯旋,ro4_t_7,未知,default,2,爱国者,,1,,1,"{""目标价值"": ""5""}"
+ISW-DF 时光凯旋,ro4_t_7,未知,default,3,雪怪小队,,5,,0,{}
+ISW-DF 时光凯旋,ro4_t_7,未知,default,4,冰爆源石虫,,11,,0,{}
+ISW-DF 时光凯旋,ro4_t_7,未知,default,5,雪怪术师组长,,6,,0,{}
+ISW-DF 时光凯旋,ro4_t_7,未知,default,6,雪怪小队破冰者,,5,,0,{}
+ISW-DF 时光凯旋,ro4_t_7,未知,default,7,游击队萨卡兹术师,游击队萨卡兹术师,5,,0,{}
+ISW-DF 时光凯旋,ro4_t_7,未知,default,8,萨卡兹迷宫归乡者,,17,,0,"{""移动速度"": ""0.4""}"
+ISW-DF 时光凯旋,ro4_t_7,未知,default,9,恐卡兹,,0,,0,{}
+ISW-DF 时光凯旋,ro4_t_7,未知,default,10,年代印痕,,0,,0,{}
+ISW-DF 时光凯旋,ro4_t_7,未知,default,11,“门”,,0,,0,{}
+ISW-DF 时光凯旋,ro4_t_7,未知,default,12,“窗”,,0,,0,{}
+ISW-DF 时光凯旋,ro4_t_7,未知,default,13,迷珍巧械,,0,,2,{}
+ISW-DF 时光凯旋,ro4_t_7,未知,default,14,迷珍飞械,,0,,2,{}
+ISW-DF 圣城,ro4_b_6,6,default,1,博卓卡斯替，圣卫铳骑,,1,,0,{}
+ISW-DF 圣城,ro4_b_6,6,default,2,圣卫自动机,,14,,0,"{""攻击力"": ""2000""}"
+ISW-DF 圣城,ro4_b_6,6,default,3,萨卡兹大剑手,萨卡兹大剑手,18,,0,{}
+ISW-DF 圣城,ro4_b_6,6,default,4,萨卡兹狙击手,萨卡兹狙击手,5,,0,{}
+ISW-DF 圣城,ro4_b_6,6,default,5,深池飞行大队队长,,15,,0,{}
+ISW-DF 圣城,ro4_b_6,6,default,6,寻路者阵地撕裂者,,24,,0,"{""生命值"": ""20000"", ""移动速度"": ""0.35""}"
+ISW-DF 圣城,ro4_b_6,6,default,7,仁慈之触,,12,,0,{}
+ISW-DF 圣城,ro4_b_6,6,default,8,“门”,,2,,0,"{""移动速度"": ""0.35""}"
+ISW-DF 圣城,ro4_b_6,6,default,9,恐卡兹,,0,,0,{}
+ISW-DF 圣城,ro4_b_6,6,default,10,年代印痕,,0,,0,{}
+ISW-DF 圣城,ro4_b_6,6,default,11,“窗”,,0,,0,{}
+ISW-DF 圣城,ro4_b_6,6,default,12,迷珍飞械,,0,,2,{}
+ISW-DF 授法,ro4_b_7,6b,default,1,奎隆，摩诃萨埵权化,,1,,0,{}
+ISW-DF 授法,ro4_b_7,6b,default,2,托生莲座,,0,,0,"{""生命值"": ""100000""}"
+ISW-DF 授法,ro4_b_7,6b,default,3,认真的“阿咬”,,18,,0,"{""生命值"": ""8000"", ""攻击力"": ""500""}"
+ISW-DF 授法,ro4_b_7,6b,default,4,恍惚的“得意”,,0,,0,{}
+ISW-DF 授法,ro4_b_7,6b,default,5,复杂的“妒”,,10,,0,"{""生命值"": ""25000"", ""攻击力"": ""1200""}"
+ISW-DF 授法,ro4_b_7,6b,default,6,无羁的“盛怒”,,0,,0,"{""生命值"": ""30000"", ""攻击力"": ""2200""}"
+ISW-DF 授法,ro4_b_7,6b,default,7,新硎,,0,,0,"{""生命值"": ""20000""}"
+ISW-DF 授法,ro4_b_7,6b,default,8,铁矛头,铁矛头,0,,0,{}
+ISW-DF 授法,ro4_b_7,6b,default,9,堂皇,,0,,0,{}
+ISW-DF 授法,ro4_b_7,6b,default,10,铁灯盘,,0,,0,{}
+ISW-DF 授法,ro4_b_7,6b,default,11,愧悔魂灵圣杯,,2,,0,{}
+ISW-DF 授法,ro4_b_7,6b,default,12,恐卡兹,,0,,0,{}
+ISW-DF 授法,ro4_b_7,6b,default,13,年代印痕,,0,,0,{}
+ISW-DF 授法,ro4_b_7,6b,default,14,“门”,,0,,0,{}
+ISW-DF 授法,ro4_b_7,6b,default,15,“窗”,,0,,0,{}
+ISW-DF 授法,ro4_b_7,6b,default,16,迷珍飞械,,0,,0,{}
+ISW-DF 不容拒绝,ro4_b_8,7,default,1,“阿米娅”，炉芯终曲,,1,,0,{}
+ISW-DF 不容拒绝,ro4_b_8,7,default,2,仅剩的创意,仅剩的创意(左右),15,,0,"{""目标价值"": ""0""}"
+ISW-DF 不容拒绝,ro4_b_8,7,default,3,仅剩的创意,仅剩的创意(上下),5,,0,{}
+ISW-DF 不容拒绝,ro4_b_8,7,default,4,昔日道标,,57,44,0,{}
+ISW-DF 不容拒绝,ro4_b_8,7,default,5,昔日道标,昔日道标(领袖),7,5,1,"{""目标价值"": ""5""}"
+ISW-DF 不容拒绝,ro4_b_8,7,default,6,博卓卡斯替，圣卫铳骑,,1,,0,"{""生命值"": ""100000"", ""攻击力"": ""3500"", ""法术抗性"": ""70"", ""攻击间隔"": ""6"", ""重量等级"": ""8"", ""目标价值"": ""5""}"
+ISW-DF 不容拒绝,ro4_b_8,7,default,7,奎隆，摩诃萨埵权化,,1,0,0,"{""生命值"": ""250000"", ""攻击力"": ""3000"", ""防御力"": ""1500"", ""法术抗性"": ""70"", ""攻击间隔"": ""6"", ""重量等级"": ""8"", ""移动速度"": ""0.35"", ""目标价值"": ""5""}"
+ISW-DF 不容拒绝,ro4_b_8,7,default,8,特雷西斯，黑冠尊主,,1,,0,"{""生命值"": ""150000"", ""攻击力"": ""3000"", ""法术抗性"": ""50"", ""攻击间隔"": ""6"", ""重量等级"": ""6"", ""目标价值"": ""5""}"
+ISW-DF 不容拒绝,ro4_b_8,7,default,9,曼弗雷德,,1,0,0,"{""生命值"": ""150000"", ""防御力"": ""800"", ""法术抗性"": ""50"", ""重量等级"": ""10"", ""目标价值"": ""5""}"
+ISW-DF 不容拒绝,ro4_b_8,7,default,10,菈玛莲,,1,,0,"{""生命值"": ""150000"", ""攻击力"": ""1200""}"
+ISW-DF 不容拒绝,ro4_b_8,7,default,11,歌利亚,,1,,0,"{""生命值"": ""250000"", ""攻击力"": ""3350"", ""防御力"": ""2000""}"
+ISW-DF 不容拒绝,ro4_b_8,7,default,12,凯尔希(敌方),凯尔希,1,,0,"{""生命值"": ""150000"", ""攻击力"": ""2000""}"
+ISW-DF 不容拒绝,ro4_b_8,7,default,13,高阶术师,,7,,0,"{""生命值"": ""15000"", ""攻击力"": ""350""}"
+ISW-DF 不容拒绝,ro4_b_8,7,default,14,萨卡兹术师组长,,14,7,0,{}
+ISW-DF 不容拒绝,ro4_b_8,7,default,15,萨卡兹恶咒者,,19,12,0,"{""生命值"": ""30000""}"
+ISW-DF 不容拒绝,ro4_b_8,7,default,16,终曲合声,,10,4,0,"{""地位级别"": ""普通"", ""生命值"": ""150000"", ""攻击力"": ""500"", ""防御力"": ""500"", ""法术抗性"": ""20"", ""重量等级"": ""1"", ""移动速度"": ""0.8"", ""攻击范围半径"": ""5.0""}"
+ISW-DF 不容拒绝,ro4_b_8,7,default,17,托生莲座,,4,0,0,{}
+ISW-DF 不容拒绝,ro4_b_8,7,default,18,帝国前锋百战精锐,,5,0,0,{}
+ISW-DF 不容拒绝,ro4_b_8,7,default,19,乌萨斯平民,,5,0,0,"{""生命值"": ""20000"", ""防御力"": ""250"", ""法术抗性"": ""20""}"
+ISW-DF 不容拒绝,ro4_b_8,7,default,20,饮泣之刺,,0,,0,{}
+ISW-DF 不容拒绝,ro4_b_8,7,default,21,恐卡兹,恐卡兹,0,,0,"{""目标价值"": ""0""}"
+ISW-DF 不容拒绝,ro4_b_8,7,default,22,年代印痕,,0,,0,{}
+ISW-SP 失败的试胆,ro4_t_1,,default,1,流泪小子,,1,,0,{}
+ISW-SP 失败的试胆,ro4_t_1,,default,2,家族士兵,,12,,0,"{""移动速度"": ""0.8""}"
+ISW-SP 失败的试胆,ro4_t_1,,default,3,家族专用轿车,,4,,0,{}
+ISW-SP 失败的试胆,ro4_t_1,,default,4,叙拉古平民,,3,,0,"{""移动速度"": ""0.8""}"
+ISW-SP 失败的试胆,ro4_t_1,,default,5,恐卡兹,,0,,0,{}
+ISW-SP 失败的试胆,ro4_t_1,,default,6,年代印痕,,0,,0,{}
+ISW-SP 失败的试胆,ro4_t_1,,default,7,“门”,,0,,0,{}
+ISW-SP 失败的试胆,ro4_t_1,,default,8,“窗”,,0,,0,{}
+ISW-SP 失败的试胆,ro4_t_1,,default,9,迷珍飞械,,0,,0,{}
+ISW-SP 信号灯,ro4_t_2,,普通作战,1,鸭爵,,1,,1,{}
+ISW-SP 信号灯,ro4_t_2,,普通作战,2,家族士兵,,2,,0,{}
+ISW-SP 信号灯,ro4_t_2,,普通作战,3,家族弩手,,3,,0,{}
+ISW-SP 信号灯,ro4_t_2,,普通作战,4,家族恫吓者,,1,,0,{}
+ISW-SP 信号灯,ro4_t_2,,普通作战,5,家族专用轿车,,4,,0,{}
+ISW-SP 信号灯,ro4_t_2,,普通作战,6,“履平沙”,,1,,0,"{""移动速度"": ""0.55""}"
+ISW-SP 信号灯,ro4_t_2,,普通作战,7,修道院居民,,2,,0,{}
+ISW-SP 信号灯,ro4_t_2,,普通作战,8,恐卡兹,,0,,0,{}
+ISW-SP 信号灯,ro4_t_2,,普通作战,9,年代印痕,,0,,0,{}
+ISW-SP 信号灯,ro4_t_2,,普通作战,10,“门”,,0,,0,{}
+ISW-SP 信号灯,ro4_t_2,,普通作战,11,“窗”,,0,,0,{}
+ISW-SP 信号灯,ro4_t_2,,普通作战,12,迷珍飞械,,0,,1,{}
+ISW-SP 信号灯,ro4_t_2,,紧急作战,1,鸭爵,,1,,1,{}
+ISW-SP 信号灯,ro4_t_2,,紧急作战,2,高普尼克,,1,,2,{}
+ISW-SP 信号灯,ro4_t_2,,紧急作战,3,家族精英士兵,,0,,0,{}
+ISW-SP 信号灯,ro4_t_2,,紧急作战,4,家族精英弩手,,3,,0,{}
+ISW-SP 信号灯,ro4_t_2,,紧急作战,5,家族强暴恫吓者,,7,,0,{}
+ISW-SP 信号灯,ro4_t_2,,紧急作战,6,家族精英术师,,3,,0,{}
+ISW-SP 信号灯,ro4_t_2,,紧急作战,7,家族豪华轿车,,7,,0,{}
+ISW-SP 信号灯,ro4_t_2,,紧急作战,8,“越长尘”,,4,,0,"{""移动速度"": ""0.55""}"
+ISW-SP 信号灯,ro4_t_2,,紧急作战,9,修道院居民,,10,,0,{}
+ISW-SP 信号灯,ro4_t_2,,紧急作战,10,恐卡兹,,0,,0,{}
+ISW-SP 信号灯,ro4_t_2,,紧急作战,11,年代印痕,,0,,0,{}
+ISW-SP 信号灯,ro4_t_2,,紧急作战,12,“门”,,0,,0,{}
+ISW-SP 信号灯,ro4_t_2,,紧急作战,13,“窗”,,0,,0,{}
+ISW-SP 信号灯,ro4_t_2,,紧急作战,14,迷珍飞械,,0,,1,{}
+ISW-SP 劫虚济实,ro4_t_3,,default,1,鸭爵,,0,,1,{}
+ISW-SP 劫虚济实,ro4_t_3,,default,2,高普尼克,,1,,1,{}
+ISW-SP 劫虚济实,ro4_t_3,,default,3,锋盔骑士团学徒,,1,,0,{}
+ISW-SP 劫虚济实,ro4_t_3,,default,4,变异巨岩蛛,,2,,0,{}
+ISW-SP 劫虚济实,ro4_t_3,,default,5,源石畸变体,,2,,0,{}
+ISW-SP 劫虚济实,ro4_t_3,,default,6,畸变赘生物,,0,,0,{}
+ISW-SP 劫虚济实,ro4_t_3,,default,7,恐卡兹,,0,,0,{}
+ISW-SP 劫虚济实,ro4_t_3,,default,8,年代印痕,,0,,0,{}
+ISW-SP 劫虚济实,ro4_t_3,,default,9,“门”,,0,,0,{}
+ISW-SP 劫虚济实,ro4_t_3,,default,10,“窗”,,0,,0,{}
+ISW-SP 劫虚济实,ro4_t_3,,default,11,迷珍飞械,,0,,1,{}
+ISW-SP 鸭速公路,ro4_t_4,,default,1,鸭爵,,1,,2,{}
+ISW-SP 鸭速公路,ro4_t_4,,default,2,木裂战士,,11,,0,{}
+ISW-SP 鸭速公路,ro4_t_4,,default,3,高普尼克,,1,0,2,{}
+ISW-SP 鸭速公路,ro4_t_4,,default,4,泥岩巨像,,6,0,0,{}
+ISW-SP 鸭速公路,ro4_t_4,,default,5,流泪小子,,1,0,2,{}
+ISW-SP 鸭速公路,ro4_t_4,,default,6,家族暗影灭迹人,,8,0,0,{}
+ISW-SP 鸭速公路,ro4_t_4,,default,7,圆仔,,1,0,2,{}
+ISW-SP 鸭速公路,ro4_t_4,,default,8,恶狡兽,恶狡兽(附带甲壳),7,0,0,{}
+ISW-SP 鸭速公路,ro4_t_4,,default,9,全封闭沙滩车,,39,,0,{}
+ISW-SP 鸭速公路,ro4_t_4,,default,10,恐卡兹,,0,,0,{}
+ISW-SP 鸭速公路,ro4_t_4,,default,11,年代印痕,,0,,0,{}
+ISW-SP 鸭速公路,ro4_t_4,,default,12,“门”,,0,,0,{}
+ISW-SP 鸭速公路,ro4_t_4,,default,13,“窗”,,0,,0,{}
+ISW-SP 鸭速公路,ro4_t_4,,default,14,迷珍飞械,,6,,2,{}
+ISW-SP 玩具的报复,ro4_t_8,,default,1,圆仔,,1,,2,{}
+ISW-SP 玩具的报复,ro4_t_8,,default,2,迷珍飞械,,10,4,2,{}
+ISW-SP 玩具的报复,ro4_t_8,,default,3,妖怪,,63,,0,{}
+ISW-SP 玩具的报复,ro4_t_8,,default,4,御4,,7,,0,{}
+ISW-SP 玩具的报复,ro4_t_8,,default,5,恐卡兹,,0,,0,{}
+ISW-SP 玩具的报复,ro4_t_8,,default,6,年代印痕,,0,,0,{}
+ISW-SP 玩具的报复,ro4_t_8,,default,7,“门”,,0,,0,{}
+ISW-SP 玩具的报复,ro4_t_8,,default,8,“窗”,,0,,0,{}
+ISW-NO 以血还血,ro4_duel_1,,简单,1,工蚁组长,,1,,0,"{""生命值"": ""5000"", ""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,简单,2,萨卡兹大剑手,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,简单,3,源石畸变体,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,简单,4,拳手囚犯,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,简单,5,提亚卡乌好战者,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,简单,6,湖畔志愿者,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,普通,1,萨卡兹百夫长,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,普通,2,“锈铜”奥尔默·英格拉,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,普通,3,蜜酿级醒酒助手,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,普通,4,Mon2tr,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,普通,5,万国信使，奥伦,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,普通,6,烛骑士薇薇安娜,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,普通,7,木裂战士,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,普通,8,复仇者,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,普通,9,弧光锋卫,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,普通,10,迷珍飞械,,1,,0,{}
+ISW-NO 以血还血,ro4_duel_1,,普通,11,流泪小子,,1,,2,{}
+ISW-NO 以血还血,ro4_duel_1,,普通,12,弧光镜卫长,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,困难,1,R-31a重型动力装甲,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,困难,2,杰斯顿·威廉姆斯,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,困难,3,提亚卡乌冠军,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,困难,4,“左手”泰特斯·白杨,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,困难,5,“校官”,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,困难,6,“复仇者”,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,困难,7,狂暴宿主组长,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,困难,8,堕天使福尔图娜,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,困难,9,萨卡兹术师组长,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,困难,10,高普尼克,,1,,2,{}
+ISW-NO 以血还血,ro4_duel_1,,困难,11,圆仔,,1,,2,{}
+ISW-NO 以血还血,ro4_duel_1,,困难,12,鸭爵,,1,,2,{}
+ISW-NO 以血还血,ro4_duel_1,,困难,13,愤怒的守墓石像,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 以血还血,ro4_duel_1,,其他,1,恐卡兹,,0,,0,{}
+ISW-NO 以血还血,ro4_duel_1,,其他,2,年代印痕,,0,,0,{}
+ISW-NO 善恶同道,ro4_duel_2,,简单,1,湖畔志愿者,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,简单,2,提亚卡乌好战者,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,简单,3,幽灵,,1,,0,"{""生命值"": ""3000"", ""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,简单,4,潜伏者,,1,,0,"{""生命值"": ""3000"", ""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,简单,5,萨卡兹大剑手,,1,,0,"{""生命值"": ""8000"", ""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,简单,6,萨卡兹狙击手,,1,,0,"{""生命值"": ""7500"", ""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,简单,7,炮手,,1,,0,"{""生命值"": ""5000"", ""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,简单,8,重装防御组长,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,简单,9,码头水手,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,简单,10,控潮术师,,1,,0,"{""生命值"": ""7500"", ""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,简单,11,游击队传令兵,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,简单,12,游击队萨卡兹战士,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,普通,1,狙击步兵组长,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,普通,2,欺凌者,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,普通,3,特工组长,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,普通,4,欺凌者,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,普通,5,乌萨斯平民,,1,,0,{}
+ISW-NO 善恶同道,ro4_duel_2,,普通,6,帝国前锋百战精锐,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,普通,7,领潮员,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,普通,8,码头水手长,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,普通,9,萨卡兹枯朽吞噬者,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,普通,10,萨卡兹枯朽吞噬者,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,普通,11,雪怪小队凿冰人,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,普通,12,复仇者,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,普通,13,提亚卡乌好战者,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,普通,14,提亚卡乌勇士,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,普通,15,迷珍巧械,,1,,2,{}
+ISW-NO 善恶同道,ro4_duel_2,,普通,16,迷珍飞械,,1,,2,{}
+ISW-NO 善恶同道,ro4_duel_2,,困难,1,水手长重艇,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,困难,2,领潮员快艇,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,困难,3,“庞贝”,,1,,0,"{""生命值"": ""70000"", ""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,困难,4,霜星,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,困难,5,青金，莫妮克,,1,,1,"{""生命值"": ""50000"", ""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,困难,6,青金，罗伊,,1,,1,"{""生命值"": ""50000"", ""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,困难,7,R-31重型动力装甲,,1,,0,"{""生命值"": ""35000"", ""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,困难,8,R-11突击动力装甲,,1,,0,"{""生命值"": ""35000"", ""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,困难,9,“雪牝”,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,困难,10,“霜牡”,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,困难,11,高普尼克,,1,,2,{}
+ISW-NO 善恶同道,ro4_duel_2,,困难,12,圆仔,,1,,2,{}
+ISW-NO 善恶同道,ro4_duel_2,,困难,13,接潮主教,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,困难,14,接潮蔑死体,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,困难,15,凯尔希(敌方),凯尔希,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,困难,16,Mon2tr,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,困难,17,碎骨,,1,,2,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,困难,18,弑君者(敌方),弑君者,1,,2,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,困难,19,鸭爵,,1,,1,{}
+ISW-NO 善恶同道,ro4_duel_2,,困难,20,迷路的巨像,,1,,0,"{""生命值"": ""50000"", ""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,困难,21,鸭爵,,1,,1,{}
+ISW-NO 善恶同道,ro4_duel_2,,困难,22,高普尼克,,1,,2,{}
+ISW-NO 善恶同道,ro4_duel_2,,困难,23,杰斯顿·威廉姆斯,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,困难,24,R-31重型动力装甲,,1,,0,"{""生命值"": ""35000"", ""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,其他,1,恐卡兹,,0,,0,"{""目标价值"": ""0""}"
+ISW-NO 善恶同道,ro4_duel_2,,其他,2,年代印痕,,0,,0,{}
+ISW-NO 石心双子,ro4_duel_3,,简单,1,拳师囚犯,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,简单,2,湖畔救生员,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,简单,3,萨卡兹大剑组长,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,简单,4,萨卡兹狙击组长,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,简单,5,炮击组长,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,简单,6,重装五十夫长,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,简单,7,狙击步兵组长,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,简单,8,工蚁组长,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,简单,9,“街头醉汉”,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,简单,10,酒类协会会员,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,简单,11,山海众司魅人,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,简单,12,山海众秘使,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,简单,13,游击队传令兵组长,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,简单,14,游击队萨卡兹战士组长,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,简单,15,迷珍巧械,,1,,2,{}
+ISW-NO 石心双子,ro4_duel_3,,简单,16,迷珍飞械,,1,,2,{}
+ISW-NO 石心双子,ro4_duel_3,,普通,1,青金，莫妮克,,1,,0,"{""目标价值"": ""0"", ""生命值"": ""30000""}"
+ISW-NO 石心双子,ro4_duel_3,,普通,2,青金，罗伊,,1,,0,"{""目标价值"": ""0"", ""生命值"": ""30000""}"
+ISW-NO 石心双子,ro4_duel_3,,普通,3,竞赛级沙滩车,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,普通,4,家族豪华轿车,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,普通,5,狂暴宿主组长,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,普通,6,狂暴宿主掷骨手,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,普通,7,复仇者,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,普通,8,弑君者(敌方),弑君者,1,,2,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,普通,9,接潮主教,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,普通,10,接潮蔑死体,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,普通,11,乌萨斯平民,,1,,0,"{""生命值"": ""5000""}"
+ISW-NO 石心双子,ro4_duel_3,,普通,12,帝国前锋百战精锐,,1,,0,"{""攻击力"": ""1800"", ""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,普通,13,恶狡兽,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,普通,14,刚甲爪兽,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,普通,15,深池伙友影刃精英,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,普通,16,深池伙友卫队精英,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,普通,17,狂暴凶豕兽,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,普通,18,萨卡兹穿刺手组长,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,1,腐败骑士,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,2,凋零骑士,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,3,“左手”泰特斯·白杨,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,4,“锈铜”奥尔默·英格拉,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,5,R-11a突击动力装甲,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,6,R-31a重型动力装甲,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,7,杰斯顿·威廉姆斯,,1,,1,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,8,测试用动力装甲,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,9,“雪牝”,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,10,“霜牡”,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,11,霜星，“冬痕”,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,12,雪怪小队破冰者,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,13,“鼠王”,,1,,0,"{""目标价值"": ""0"", ""生命值"": ""30000""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,14,灰尾香主,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,15,大鲍勃,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,16,大亚当,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,17,改进型量产巨像,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,18,愤怒的守墓石像,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,19,鸭爵,,1,,2,{}
+ISW-NO 石心双子,ro4_duel_3,,困难,20,高普尼克,,1,,2,{}
+ISW-NO 石心双子,ro4_duel_3,,困难,21,圣徒卡门,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,困难,22,圣徒伊比利亚,,1,,0,"{""目标价值"": ""0""}"
+ISW-NO 石心双子,ro4_duel_3,,其他,1,恐卡兹,,0,,0,{}
+ISW-NO 石心双子,ro4_duel_3,,其他,2,年代印痕,,0,,0,{}
+ISW-NO 石心双子,ro4_duel_3,,其他,3,家族精英士兵,,0,,0,"{""目标价值"": ""0""}"
+ISW-NO 轻舟共渡,ro4_duel_b,,简单,1,妖怪MKII,,1,,0,{}
+ISW-NO 轻舟共渡,ro4_duel_b,,简单,2,法术大师A1,,1,,0,{}
+ISW-NO 轻舟共渡,ro4_duel_b,,简单,3,虚幻,,1,,0,{}
+ISW-NO 轻舟共渡,ro4_duel_b,,简单,4,暴鸰,,1,,0,{}
+ISW-NO 轻舟共渡,ro4_duel_b,,简单,5,御4,,1,,0,{}
+ISW-NO 轻舟共渡,ro4_duel_b,,简单,6,寒霜,,1,,0,{}
+ISW-NO 轻舟共渡,ro4_duel_b,,普通,1,威龙,,1,,0,{}
+ISW-NO 轻舟共渡,ro4_duel_b,,普通,2,威龙,,1,,0,{}
+ISW-NO 轻舟共渡,ro4_duel_b,,普通,3,帝国炮火先兆者,,1,,0,{}
+ISW-NO 轻舟共渡,ro4_duel_b,,普通,4,帝国炮火先兆者,,1,,0,{}
+ISW-NO 轻舟共渡,ro4_duel_b,,普通,5,腐败萃聚使徒,,1,,0,{}
+ISW-NO 轻舟共渡,ro4_duel_b,,普通,6,腐败萃聚使徒,,1,,0,{}
+ISW-NO 轻舟共渡,ro4_duel_b,,困难,1,托生莲座,,1,,0,{}
+ISW-NO 轻舟共渡,ro4_duel_b,,困难,2,托生莲座,,1,,0,{}
+ISW-NO 轻舟共渡,ro4_duel_b,,其他,1,恐卡兹,,0,,0,{}
+ISW-NO 轻舟共渡,ro4_duel_b,,其他,2,年代印痕,,0,,0,{}
+ISW-NO 轻舟共渡,ro4_duel_b,,其他,3,腐败之种,,0,,0,{}
+ISW-SP 战场侧面,ro4_t_5,,default,1,寻路者知名甜品商,,2,,0,{}
+ISW-SP 战场侧面,ro4_t_5,,default,2,精致糖果车,,15,,0,"{""攻击力"": ""200""}"
+ISW-SP 战场侧面,ro4_t_5,,default,3,精致糖果车,精致糖果车,0,,0,"{""攻击力"": ""200""}"
+ISW-SP 战场侧面,ro4_t_5,,default,4,堕天使福尔图娜,,1,,0,"{""攻击力"": ""550"", ""目标价值"": ""0""}"
+ISW-SP 战场侧面,ro4_t_5,,default,5,恐卡兹,,0,,0,{}
+ISW-SP 战场侧面,ro4_t_5,,default,6,年代印痕,,0,,0,{}
+ISW-SP 战场侧面,ro4_t_5,,default,7,“门”,,0,,0,{}
+ISW-SP 战场侧面,ro4_t_5,,default,8,“窗”,,0,,0,{}
+ISW-SP 战场侧面,ro4_t_5,,default,9,迷珍飞械,,0,,0,{}
+ISW-SP 继承,ro4_t_6,,default,1,“门”,,1,,0,{}
+ISW-SP 继承,ro4_t_6,,default,2,高能源石虫,,5,0,0,{}
+ISW-SP 继承,ro4_t_6,,default,3,幽灵,,5,0,0,{}
+ISW-SP 继承,ro4_t_6,,default,4,枯朽之种,,6,0,0,{}
+ISW-SP 继承,ro4_t_6,,default,5,萨卡兹术师,,3,0,0,{}
+ISW-SP 继承,ro4_t_6,,default,6,狙击步兵组长,,5,0,0,{}
+ISW-SP 继承,ro4_t_6,,default,7,萨卡兹悖谬谍报官,,5,0,0,{}
+ISW-SP 继承,ro4_t_6,,default,8,萨卡兹迷宫归乡者,,3,0,0,{}
+ISW-SP 继承,ro4_t_6,,default,9,萨卡兹枯朽吞噬者,,2,0,0,"{""生命值"": ""25000""}"
+ISW-SP 继承,ro4_t_6,,default,10,萨卡兹迷宫织咒者,,2,0,0,{}
+ISW-SP 继承,ro4_t_6,,default,11,食腐使徒,,0,,0,"{""生命值"": ""27000"", ""攻击力"": ""1500""}"
+ISW-SP 继承,ro4_t_6,,default,12,恐卡兹,,0,,0,{}
+ISW-SP 继承,ro4_t_6,,default,13,年代印痕,,0,,0,{}
+ISW-SP 继承,ro4_t_6,,default,14,“窗”,,0,,0,{}
+ISW-SP 继承,ro4_t_6,,default,15,迷珍飞械,,0,,1,{}
+ISW-SP 物权纠纷,ro4_ev_1,,default,1,古德因纳夫先生,,1,,0,{}
+ISW-SP 物权纠纷,ro4_ev_1,,default,2,迷珍巧械,,0,,0,{}
+ISW-SP 物权纠纷,ro4_ev_1,,default,3,迷珍飞械,,6,,0,{}
+ISW-SP 物权纠纷,ro4_ev_1,,default,4,御4,,1,,0,"{""生命值"": ""10000"", ""移动速度"": ""0.2""}"
+ISW-SP 物权纠纷,ro4_ev_1,,default,5,护障·P,,1,,0,"{""移动速度"": ""0.2""}"
+ISW-SP 物权纠纷,ro4_ev_1,,default,6,寒霜,,1,,0,"{""生命值"": ""10000"", ""移动速度"": ""0.2""}"
+ISW-SP 物权纠纷,ro4_ev_1,,default,7,斗志昂扬无人机,,2,,0,{}
+ISW-SP 物权纠纷,ro4_ev_1,,default,8,精干打手,,15,,0,{}
+ISW-SP 物权纠纷,ro4_ev_1,,default,9,“红标”精英渗透者,“红标”精英渗透者,5,,0,{}
+ISW-SP 物权纠纷,ro4_ev_1,,default,10,全息幻影MK2,,0,,0,{}
+ISW-SP 物权纠纷,ro4_ev_1,,default,11,深池飞行大队队长,,8,,0,{}
+ISW-SP 物权纠纷,ro4_ev_1,,default,12,恐卡兹,,0,,0,{}
+ISW-SP 物权纠纷,ro4_ev_1,,default,13,年代印痕,,0,,0,{}
+ISW-SP 物权纠纷,ro4_ev_1,,default,14,“门”,,0,,0,{}
+ISW-SP 物权纠纷,ro4_ev_1,,default,15,“窗”,,0,,0,{}
+ISW-SP 叙事要约,ro4_ev_2,,default,1,古德因纳夫先生,,1,,1,{}
+ISW-SP 叙事要约,ro4_ev_2,,default,2,迷珍巧械,,0,,2,{}
+ISW-SP 叙事要约,ro4_ev_2,,default,3,迷珍飞械,,10,,2,{}
+ISW-SP 叙事要约,ro4_ev_2,,default,4,打手,,12,,0,"{""生命值"": ""6000"", ""攻击力"": ""380""}"
+ISW-SP 叙事要约,ro4_ev_2,,default,5,家族精英士兵,,0,,0,{}
+ISW-SP 叙事要约,ro4_ev_2,,default,6,家族豪华轿车,,10,4,0,{}
+ISW-SP 叙事要约,ro4_ev_2,,default,7,“与我无关”,,2,,0,{}
+ISW-SP 叙事要约,ro4_ev_2,,default,8,萨卡兹迷宫归乡者,,8,0,0,{}
+ISW-SP 叙事要约,ro4_ev_2,,default,9,圣卫自动机,圣卫自动机,26,,0,"{""攻击力"": ""600"", ""防御力"": ""600""}"
+ISW-SP 叙事要约,ro4_ev_2,,default,10,恐卡兹,,0,,0,{}
+ISW-SP 叙事要约,ro4_ev_2,,default,11,年代印痕,,0,,0,{}
+ISW-SP 叙事要约,ro4_ev_2,,default,12,“门”,,0,,0,{}
+ISW-SP 叙事要约,ro4_ev_2,,default,13,“窗”,,0,,0,{}

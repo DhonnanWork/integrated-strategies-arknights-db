@@ -1,0 +1,142 @@
+[
+ {
+  "name": "古堡观光",
+  "mode": "progression",
+  "level": "N/A",
+  "modifier": "“静音小队”全程保驾护航",
+  "score_multiplier": "-50%"
+ },
+ {
+  "name": "正式调查",
+  "mode": "progression",
+  "level": "0",
+  "modifier": "古堡的威胁不容小觑",
+  "score_multiplier": "±0%"
+ },
+ {
+  "name": "正式调查·1",
+  "mode": "progression",
+  "level": "1",
+  "modifier": "古堡中会出现幻觉",
+  "score_multiplier": "+5%"
+ },
+ {
+  "name": "正式调查·2",
+  "mode": "progression",
+  "level": "2",
+  "modifier": "可能同时出现2种幻觉",
+  "score_multiplier": "+10%"
+ },
+ {
+  "name": "正式调查·3",
+  "mode": "progression",
+  "level": "3",
+  "modifier": "初始随机获得一份剧作家手稿和一个正面效果收藏品",
+  "score_multiplier": "+15%"
+ },
+ {
+  "name": "正式调查·4",
+  "mode": "progression",
+  "level": "4",
+  "modifier": "初始改为随机获得一个负面效果收藏品 和一个正面效果收藏品",
+  "score_multiplier": "+20%"
+ },
+ {
+  "name": "正式调查·5",
+  "mode": "progression",
+  "level": "5",
+  "modifier": "所有精英和领袖敌人的生命值+20%",
+  "score_multiplier": "+30%"
+ },
+ {
+  "name": "正式调查·6",
+  "mode": "progression",
+  "level": "6",
+  "modifier": "古堡中会上演猩红剧目",
+  "score_multiplier": "+40%"
+ },
+ {
+  "name": "正式调查·7",
+  "mode": "progression",
+  "level": "7",
+  "modifier": "进入【故土残躯】时，随机获得一份剧作家手稿",
+  "score_multiplier": "+50%"
+ },
+ {
+  "name": "正式调查·8",
+  "mode": "progression",
+  "level": "8",
+  "modifier": "古堡中出现了新的幻觉 ，同时出现2种幻觉的概率提升",
+  "score_multiplier": "+50%"
+ },
+ {
+  "name": "正式调查·9",
+  "mode": "progression",
+  "level": "9",
+  "modifier": "在【噩梦之始】及后续区域招募6星干员时希望消耗+1",
+  "score_multiplier": "+50%"
+ },
+ {
+  "name": "正式调查·10",
+  "mode": "progression",
+  "level": "10",
+  "modifier": "紧急作战和险路恶敌中，敌人的攻击力和生命+15%\n使探索走向不同结局的事件出现概率大幅度提升",
+  "score_multiplier": "+50%"
+ },
+ {
+  "name": "正式调查·11",
+  "mode": "progression",
+  "level": "11",
+  "modifier": "出现特定幻觉组合时，会触发幻觉融合效果",
+  "score_multiplier": "+50%"
+ },
+ {
+  "name": "正式调查·12",
+  "mode": "progression",
+  "level": "12",
+  "modifier": "结局战斗的难度提升",
+  "score_multiplier": "+50%"
+ },
+ {
+  "name": "正式调查·13",
+  "mode": "progression",
+  "level": "13",
+  "modifier": "初始改为随机获得一个重铸的负面效果收藏品和一个正面效果收藏品",
+  "score_multiplier": "+50%"
+ },
+ {
+  "name": "正式调查·14",
+  "mode": "progression",
+  "level": "14",
+  "modifier": "所有精英和领袖单位登场后20秒内受到的物理与法术伤害-50%，攻击力+30%",
+  "score_multiplier": "+50%"
+ },
+ {
+  "name": "正式调查·15",
+  "mode": "progression",
+  "level": "15",
+  "modifier": "进入【血月长廊】时，随机获得一个负面效果收藏品 和一个特殊的正面效果收藏品",
+  "score_multiplier": "+50%"
+ },
+ {
+  "name": "古堡观光",
+  "mode": "legacy",
+  "level": "N/A",
+  "modifier": "“静音小队”全程保驾护航",
+  "score_multiplier": "×0.5"
+ },
+ {
+  "name": "正式调查",
+  "mode": "legacy",
+  "level": "N/A",
+  "modifier": "无初始收藏品",
+  "score_multiplier": "×1.0"
+ },
+ {
+  "name": "直面灾厄",
+  "mode": "legacy",
+  "level": "N/A",
+  "modifier": "随机一个负面效果收藏品和一个正面效果收藏品",
+  "score_multiplier": "×1.2"
+ }
+]

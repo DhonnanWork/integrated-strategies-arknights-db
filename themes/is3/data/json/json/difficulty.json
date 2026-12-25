@@ -1,0 +1,164 @@
+[
+  {
+    "name": "浪静风平",
+    "subtitle": "愿大海永远如此温柔",
+    "level": "N/A",
+    "condition": "“静音小队”全程保驾护航",
+    "enemy_difficulty": "-",
+    "score_multiplier": "-50%"
+  },
+  {
+    "name": "波涛迭起",
+    "subtitle": "海洋的真容逐渐显现",
+    "level": "0",
+    "condition": "深入海洋将面临更严峻的考验",
+    "enemy_difficulty": "-",
+    "score_multiplier": "±0%"
+  },
+  {
+    "name": "波涛迭起·1",
+    "subtitle": "",
+    "level": "1",
+    "condition": "受到的元素损伤提高15%",
+    "enemy_difficulty": "+1",
+    "score_multiplier": "+5%"
+  },
+  {
+    "name": "波涛迭起·2",
+    "subtitle": "",
+    "level": "2",
+    "condition": "第三层初始随机获得1个诅咒收藏品",
+    "enemy_difficulty": "+2",
+    "score_multiplier": "+10%"
+  },
+  {
+    "name": "波涛迭起·3",
+    "subtitle": "",
+    "level": "3",
+    "condition": "所有敌人法术抗性+10",
+    "enemy_difficulty": "+3",
+    "score_multiplier": "+15%"
+  },
+  {
+    "name": "波涛迭起·4",
+    "subtitle": "",
+    "level": "4",
+    "condition": "招募3星及以上干员时希望消耗+1",
+    "enemy_difficulty": "+4",
+    "score_multiplier": "+20%"
+  },
+  {
+    "name": "波涛迭起·5",
+    "subtitle": "",
+    "level": "5",
+    "condition": "所有领袖单位攻击力和防御力额外+15%",
+    "enemy_difficulty": "+5",
+    "score_multiplier": "+30%"
+  },
+  {
+    "name": "波涛迭起·6",
+    "subtitle": "",
+    "level": "6",
+    "condition": "初始灯火-15",
+    "enemy_difficulty": "+6",
+    "score_multiplier": "+40%"
+  },
+  {
+    "name": "波涛迭起·7",
+    "subtitle": "",
+    "level": "7",
+    "condition": "所有敌人的移动速度+15%",
+    "enemy_difficulty": "+7",
+    "score_multiplier": "+50%"
+  },
+  {
+    "name": "波涛迭起·8",
+    "subtitle": "",
+    "level": "8",
+    "condition": "受到的元素损伤提高15%",
+    "enemy_difficulty": "+8",
+    "score_multiplier": "+50%"
+  },
+  {
+    "name": "波涛迭起·9",
+    "subtitle": "",
+    "level": "9",
+    "condition": "所有敌人的攻击速度+15",
+    "enemy_difficulty": "+9",
+    "score_multiplier": "+50%"
+  },
+  {
+    "name": "波涛迭起·10",
+    "subtitle": "",
+    "level": "10",
+    "condition": "初始灯火-15",
+    "enemy_difficulty": "+10",
+    "score_multiplier": "+50%"
+  },
+  {
+    "name": "波涛迭起·11",
+    "subtitle": "",
+    "level": "11",
+    "condition": "所有精英和领袖单位生命值+20%",
+    "enemy_difficulty": "+11",
+    "score_multiplier": "+50%"
+  },
+  {
+    "name": "波涛迭起·12",
+    "subtitle": "",
+    "level": "12",
+    "condition": "所有敌人法术抗性+10",
+    "enemy_difficulty": "+12",
+    "score_multiplier": "+50%"
+  },
+  {
+    "name": "波涛迭起·13",
+    "subtitle": "",
+    "level": "13",
+    "condition": "受到的元素损伤提高15%",
+    "enemy_difficulty": "+13",
+    "score_multiplier": "+50%"
+  },
+  {
+    "name": "波涛迭起·14",
+    "subtitle": "",
+    "level": "14",
+    "condition": "可同时部署人数-1",
+    "enemy_difficulty": "+14",
+    "score_multiplier": "+50%"
+  },
+  {
+    "name": "波涛迭起·15",
+    "subtitle": "",
+    "level": "15",
+    "condition": "所有精英和领袖单位攻击力、防御力和生命值额外+20%",
+    "enemy_difficulty": "+15",
+    "score_multiplier": "+50%"
+  },
+  {
+    "name": "波涛迭起·16",
+    "subtitle": "",
+    "level": "16",
+    "condition": "获得收藏品【养育者基因种】\n战斗结束后有概率掉落改良基因和改良基因组",
+    "enemy_difficulty": "+20",
+    "score_multiplier": "+50%"
+  },
+  {
+    "name": "波涛迭起·17",
+    "subtitle": "",
+    "level": "17",
+    "condition": "组合排异反应将取代基础排异反应",
+    "enemy_difficulty": "+20",
+    "score_multiplier": "+50%",
+    "enemy_difficulty_upgrade": "+25"
+  },
+  {
+    "name": "波涛迭起·18",
+    "subtitle": "",
+    "level": "18",
+    "condition": "所有精英和领袖单位登场后20秒内受到的物理与法术伤害-50%，攻击力+30%",
+    "enemy_difficulty": "+20",
+    "score_multiplier": "+50%",
+    "enemy_difficulty_upgrade": "+30"
+  }
+]

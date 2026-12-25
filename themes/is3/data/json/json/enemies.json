@@ -1,0 +1,3346 @@
+[
+  {
+    "name": "“与我无关”",
+    "stages": [
+      "ISW-NO 铳与秩序"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "“偏执泡影”",
+    "stages": [
+      "ISW-DF 认知即重担"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "“墓碑”",
+    "stages": [
+      "ISW-DF 险路勿近"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "“寒灾”",
+    "stages": [
+      "ISW-DF 寒灾之咒"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "“庞贝”",
+    "stages": [
+      "ISW-NO 领地意识",
+      "ISW-NO 水火相容"
+    ],
+    "max_count": 2,
+    "min_occurs": [],
+    "levels": [
+      "1"
+    ]
+  },
+  {
+    "name": "“街头醉汉”",
+    "stages": [
+      "ISW-DF “命运的宠儿”"
+    ],
+    "max_count": 20,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "“鼠王”",
+    "stages": [
+      "ISW-NO 海窟沙暴"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "不法分子",
+    "stages": [
+      "ISW-NO 蓄水池",
+      "ISW-SP 竭泽而渔"
+    ],
+    "max_count": 7,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 蓄水池",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "不法分子头目",
+    "stages": [
+      "ISW-SP 竭泽而渔"
+    ],
+    "max_count": 20,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "乌萨斯平民",
+    "stages": [
+      "ISW-SP 真相"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "伊祖米克的子代",
+    "stages": [
+      "ISW-DF 人之光辉"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "伊祖米克，生态泉源",
+    "stages": [
+      "ISW-DF 人之光辉"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "伊莎玛拉之泪",
+    "stages": [
+      "ISW-DF 大群所向"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "伊莎玛拉，腐化之心",
+    "stages": [
+      "ISW-DF 大群所向"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "传奇战争幽灵",
+    "stages": [
+      "ISW-NO 教徒居所"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "倾轧者",
+    "stages": [
+      "ISW-NO 海窟沙暴"
+    ],
+    "max_count": 6,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 海窟沙暴",
+        "min": "1"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "冰原猎人",
+    "stages": [
+      "ISW-NO 海神的信者"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "冰爆源石虫",
+    "stages": [
+      "ISW-NO 海神的信者",
+      "ISW-NO 失控"
+    ],
+    "max_count": 6,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "冰爆源石虫·α",
+    "stages": [
+      "ISW-DF 人之光辉"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "净浊之焰",
+    "stages": [
+      "ISW-SP 狂信如火"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "双持剑士组长",
+    "stages": [
+      "ISW-NO 永恒安息",
+      "ISW-NO 永恒愤怒"
+    ],
+    "max_count": 14,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "变异岩蛛",
+    "stages": [
+      "ISW-NO 病症"
+    ],
+    "max_count": 2,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "合金冲浪教练",
+    "stages": [
+      "ISW-SP 竭泽而渔"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "呼啸骑士团学徒",
+    "stages": [
+      "ISW-DF 人之光辉"
+    ],
+    "max_count": 3,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "囊海爬行者",
+    "stages": [
+      "ISW-NO 精酿杀手",
+      "ISW-NO 溟痕乐园"
+    ],
+    "max_count": 4,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "固海凿石者",
+    "stages": [
+      "ISW-NO 无声呼号",
+      "ISW-NO 回溯",
+      "ISW-NO 巢穴",
+      "ISW-NO 地下天途",
+      "ISW-NO 狩猎场",
+      "ISW-NO 育生池",
+      "ISW-NO 水火相容",
+      "ISW-NO 分离与统一",
+      "ISW-NO 异体同心",
+      "ISW-DF 认知即重担",
+      "ISW-DF 大群所向"
+    ],
+    "max_count": 26,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 分离与统一",
+        "min": "3"
+      },
+      {
+        "stage": "ISW-NO 异体同心",
+        "min": "3"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "圆仔",
+    "stages": [
+      "ISW-NO 蓄水池",
+      "ISW-NO 虫群横行",
+      "ISW-NO 射手部队",
+      "ISW-NO 共生",
+      "ISW-NO 互助",
+      "ISW-NO 无声呼号",
+      "ISW-NO 海神的信者",
+      "ISW-NO 病症",
+      "ISW-NO 征兆",
+      "ISW-NO 除暴安良",
+      "ISW-NO 回溯",
+      "ISW-NO 饥渴",
+      "ISW-NO 原始部落",
+      "ISW-NO 精酿杀手",
+      "ISW-NO 据险固守",
+      "ISW-NO 巢穴",
+      "ISW-NO 漩涡",
+      "ISW-NO 大君遗脉",
+      "ISW-NO 瞻前顾后",
+      "ISW-NO 地下天途",
+      "ISW-NO 火之骄子",
+      "ISW-NO 领地意识",
+      "ISW-NO 海窟沙暴",
+      "ISW-NO 溟痕乐园",
+      "ISW-NO 狩猎场",
+      "ISW-NO 崇敬深海",
+      "ISW-NO 铳与秩序",
+      "ISW-NO 机械之灾",
+      "ISW-NO 教徒居所",
+      "ISW-NO 失控",
+      "ISW-NO 吹笛人的号召",
+      "ISW-NO 好梦在何方",
+      "ISW-NO 育生池",
+      "ISW-NO 蔓延",
+      "ISW-NO 余烬方阵",
+      "ISW-NO 水火相容",
+      "ISW-NO 深度认知"
+    ],
+    "max_count": 1,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 蓄水池",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 虫群横行",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 射手部队",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 共生",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 互助",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 无声呼号",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 海神的信者",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 病症",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 征兆",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 除暴安良",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 回溯",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 饥渴",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 原始部落",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 精酿杀手",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 据险固守",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 巢穴",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 漩涡",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 大君遗脉",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 瞻前顾后",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 地下天途",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 火之骄子",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 领地意识",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 海窟沙暴",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 溟痕乐园",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 狩猎场",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 崇敬深海",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 铳与秩序",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 机械之灾",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 教徒居所",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 失控",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 吹笛人的号召",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 好梦在何方",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 育生池",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 蔓延",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 余烬方阵",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 水火相容",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 深度认知",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0",
+      "1",
+      "2"
+    ]
+  },
+  {
+    "name": "圣徒伊比利亚",
+    "stages": [
+      "ISW-NO 永恒愤怒"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "圣徒卡门",
+    "stages": [
+      "ISW-NO 永恒安息"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "坎诺特",
+    "stages": [
+      "ISW-SP 竭泽而渔",
+      "ISW-SP 图穷匕见"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "塑路者",
+    "stages": [
+      "ISW-NO 纠错"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "塑路者分形",
+    "stages": [
+      "ISW-NO 纠错",
+      "ISW-NO 订正"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "士兵",
+    "stages": [
+      "ISW-NO 征兆",
+      "ISW-DF 荒地群猎",
+      "ISW-DF 险路勿近"
+    ],
+    "max_count": 85,
+    "min_occurs": [],
+    "levels": [
+      "1"
+    ]
+  },
+  {
+    "name": "壳海狂奔者",
+    "stages": [
+      "ISW-NO 共生",
+      "ISW-NO 互助",
+      "ISW-NO 精酿杀手",
+      "ISW-NO 巢穴",
+      "ISW-NO 溟痕乐园",
+      "ISW-NO 蔓延",
+      "ISW-NO 纠错",
+      "ISW-NO 订正"
+    ],
+    "max_count": 35,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "大亚当",
+    "stages": [
+      "ISW-NO 精酿杀手"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "大君之触",
+    "stages": [
+      "ISW-NO 大君遗脉"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "大君之赐",
+    "stages": [
+      "ISW-NO 大君遗脉"
+    ],
+    "max_count": 4,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "妖怪",
+    "stages": [
+      "ISW-NO 教徒居所"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "1"
+    ]
+  },
+  {
+    "name": "妖怪MKII",
+    "stages": [
+      "ISW-NO 机械之灾"
+    ],
+    "max_count": 6,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "始海穿刺者",
+    "stages": [
+      "ISW-DF 大群所向"
+    ],
+    "max_count": 5,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "富营养的喷溅者",
+    "stages": [
+      "ISW-NO 蔓延"
+    ],
+    "max_count": 4,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "富营养的巢涌者",
+    "stages": [
+      "ISW-NO 好梦在何方"
+    ],
+    "max_count": 2,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 好梦在何方",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "富营养的引痕者",
+    "stages": [
+      "ISW-NO 蔓延"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "富营养的收割者",
+    "stages": [
+      "ISW-NO 溟痕乐园",
+      "ISW-NO 好梦在何方"
+    ],
+    "max_count": 10,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 好梦在何方",
+        "min": "8"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "富营养的滑动者",
+    "stages": [
+      "ISW-NO 互助",
+      "ISW-NO 精酿杀手"
+    ],
+    "max_count": 10,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 互助",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 精酿杀手",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "富营养的狂奔者",
+    "stages": [
+      "ISW-NO 好梦在何方",
+      "ISW-NO 育生池"
+    ],
+    "max_count": 24,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "富营养的穿刺者",
+    "stages": [
+      "ISW-NO 好梦在何方",
+      "ISW-DF 大群所向"
+    ],
+    "max_count": 6,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "富营养的飘航者",
+    "stages": [
+      "ISW-NO 好梦在何方"
+    ],
+    "max_count": 4,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "寒霜",
+    "stages": [
+      "ISW-NO 机械之灾",
+      "ISW-DF 荒地群猎"
+    ],
+    "max_count": 4,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "寻路者战士",
+    "stages": [
+      "ISW-NO 铳与秩序"
+    ],
+    "max_count": 18,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "寻路者突击手",
+    "stages": [
+      "ISW-NO 铳与秩序"
+    ],
+    "max_count": 6,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "寻路者阵地破坏者",
+    "stages": [
+      "ISW-NO 铳与秩序"
+    ],
+    "max_count": 5,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "帝国前锋百战精锐",
+    "stages": [
+      "ISW-NO 瞻前顾后"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "帝国前锋精锐",
+    "stages": [
+      "ISW-NO 瞻前顾后",
+      "ISW-DF 人之光辉"
+    ],
+    "max_count": 6,
+    "min_occurs": [
+      {
+        "stage": "ISW-DF 人之光辉",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "帝国炮火中枢先兆者",
+    "stages": [
+      "ISW-NO 机械之灾"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "帝国炮火先兆者",
+    "stages": [
+      "ISW-NO 机械之灾"
+    ],
+    "max_count": 3,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "幽灵",
+    "stages": [
+      "ISW-NO 据险固守",
+      "ISW-DU 鸭本运作"
+    ],
+    "max_count": 15,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "幽灵组长",
+    "stages": [
+      "ISW-NO 据险固守",
+      "ISW-DU 鸭本运作"
+    ],
+    "max_count": 8,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "底海滑动者",
+    "stages": [
+      "ISW-NO 精酿杀手"
+    ],
+    "max_count": 2,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 精酿杀手",
+        "min": "1"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "延命塑路者",
+    "stages": [
+      "ISW-NO 订正"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "弩手组长",
+    "stages": [
+      "ISW-DF 险路勿近"
+    ],
+    "max_count": 12,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "感染者高级纠察官",
+    "stages": [
+      "ISW-SP 真相"
+    ],
+    "max_count": 10,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "慷慨之赐",
+    "stages": [
+      "ISW-NO 大君遗脉"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "战术弩手组长",
+    "stages": [
+      "ISW-NO 崇敬深海",
+      "ISW-NO 教徒居所"
+    ],
+    "max_count": 7,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "战术猎犬",
+    "stages": [
+      "ISW-NO 崇敬深海"
+    ],
+    "max_count": 5,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "战术猎犬pro",
+    "stages": [
+      "ISW-NO 教徒居所"
+    ],
+    "max_count": 10,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "战术防御者组长",
+    "stages": [
+      "ISW-NO 教徒居所"
+    ],
+    "max_count": 2,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "打手",
+    "stages": [
+      "ISW-NO 海窟沙暴"
+    ],
+    "max_count": 12,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "技术侦察兵",
+    "stages": [
+      "ISW-NO 永恒安息",
+      "ISW-NO 永恒愤怒"
+    ],
+    "max_count": 2,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "投嗣育母",
+    "stages": [
+      "ISW-NO 征兆",
+      "ISW-NO 巢穴",
+      "ISW-NO 漩涡",
+      "ISW-NO 狩猎场",
+      "ISW-NO 吹笛人的号召",
+      "ISW-NO 育生池",
+      "ISW-NO 水火相容",
+      "ISW-NO 纠错",
+      "ISW-NO 订正",
+      "ISW-DF 认知即重担",
+      "ISW-DF “命运的宠儿”",
+      "ISW-DF 大群所向",
+      "ISW-DU 拳拳到肉",
+      "ISW-SP 竭泽而渔"
+    ],
+    "max_count": 8,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "掠海漂移体",
+    "stages": [
+      "ISW-NO 地下天途",
+      "ISW-NO 崇敬深海",
+      "ISW-NO 教徒居所",
+      "ISW-NO 育生池",
+      "ISW-NO 余烬方阵",
+      "ISW-NO 深度认知",
+      "ISW-DF 认知即重担",
+      "ISW-DF 人之光辉"
+    ],
+    "max_count": 10,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "接潮主教",
+    "stages": [
+      "ISW-NO 分离与统一",
+      "ISW-NO 异体同心"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "接潮斥亡体",
+    "stages": [
+      "ISW-NO 异体同心"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "接潮蔑死体",
+    "stages": [
+      "ISW-NO 分离与统一"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "控潮术师",
+    "stages": [
+      "ISW-NO 漩涡"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "提亚卡乌冠军",
+    "stages": [
+      "ISW-NO 原始部落",
+      "ISW-SP 图穷匕见"
+    ],
+    "max_count": 8,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "提亚卡乌卫士",
+    "stages": [
+      "ISW-NO 原始部落",
+      "ISW-SP 图穷匕见"
+    ],
+    "max_count": 17,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "提亚卡乌巫术师",
+    "stages": [
+      "ISW-NO 原始部落"
+    ],
+    "max_count": 4,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "提亚卡乌撕裂者",
+    "stages": [
+      "ISW-NO 共生",
+      "ISW-NO 领地意识",
+      "ISW-SP 图穷匕见"
+    ],
+    "max_count": 9,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 共生",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "提亚卡乌神投手",
+    "stages": [
+      "ISW-SP 图穷匕见"
+    ],
+    "max_count": 10,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "散华骑士团学徒",
+    "stages": [
+      "ISW-SP 狂信如火"
+    ],
+    "max_count": 2,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "散华骑士团精锐",
+    "stages": [
+      "ISW-SP 狂信如火"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "无名精锐骑士",
+    "stages": [
+      "ISW-DF “命运的宠儿”"
+    ],
+    "max_count": 23,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "暴徒",
+    "stages": [
+      "ISW-NO 病症"
+    ],
+    "max_count": 4,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "暴鸰",
+    "stages": [
+      "ISW-NO 领地意识"
+    ],
+    "max_count": 6,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 领地意识",
+        "min": "4"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "暴鸰·G",
+    "stages": [
+      "ISW-NO 领地意识",
+      "ISW-NO 机械之灾"
+    ],
+    "max_count": 8,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 领地意识",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "最后的骑士",
+    "stages": [
+      "ISW-DF “命运的宠儿”"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "末路狂徒",
+    "stages": [
+      "ISW-NO 海窟沙暴"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "术师快艇",
+    "stages": [
+      "ISW-NO 漩涡"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "枯朽之种",
+    "stages": [
+      "ISW-NO 饥渴"
+    ],
+    "max_count": 15,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "欺凌者",
+    "stages": [
+      "ISW-NO 海窟沙暴"
+    ],
+    "max_count": 5,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 海窟沙暴",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "武装人员",
+    "stages": [
+      "ISW-NO 征兆"
+    ],
+    "max_count": 1,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 征兆",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "残党正式萨克斯手",
+    "stages": [
+      "ISW-NO 吹笛人的号召"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "残党萨克斯手",
+    "stages": [
+      "ISW-NO 吹笛人的号召"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "残党首席小提琴家",
+    "stages": [
+      "ISW-DF “命运的宠儿”"
+    ],
+    "max_count": 5,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "沸血骑士团学徒",
+    "stages": [
+      "ISW-NO 吹笛人的号召"
+    ],
+    "max_count": 17,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "沸血骑士团精锐",
+    "stages": [
+      "ISW-NO 吹笛人的号召",
+      "ISW-DF “命运的宠儿”",
+      "ISW-SP 真相"
+    ],
+    "max_count": 5,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "法术大师A2",
+    "stages": [
+      "ISW-NO 机械之灾"
+    ],
+    "max_count": 3,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "法术近卫",
+    "stages": [
+      "ISW-NO 机械之灾"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "法术近卫组长",
+    "stages": [
+      "ISW-NO 机械之灾",
+      "ISW-DF 人之光辉"
+    ],
+    "max_count": 4,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "泥岩巨像",
+    "stages": [
+      "ISW-NO 原始部落"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "注亡拟嗣",
+    "stages": [
+      "ISW-NO 征兆",
+      "ISW-NO 巢穴",
+      "ISW-NO 漩涡",
+      "ISW-NO 狩猎场",
+      "ISW-NO 吹笛人的号召",
+      "ISW-NO 育生池",
+      "ISW-NO 水火相容",
+      "ISW-NO 纠错",
+      "ISW-NO 订正",
+      "ISW-DF 认知即重担",
+      "ISW-DF “命运的宠儿”",
+      "ISW-DF 大群所向",
+      "ISW-DU 拳拳到肉",
+      "ISW-SP 竭泽而渔"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "流泪小子",
+    "stages": [
+      "ISW-NO 蓄水池",
+      "ISW-NO 虫群横行",
+      "ISW-NO 射手部队",
+      "ISW-NO 共生",
+      "ISW-NO 互助",
+      "ISW-NO 无声呼号",
+      "ISW-NO 海神的信者",
+      "ISW-NO 病症",
+      "ISW-NO 征兆",
+      "ISW-NO 除暴安良",
+      "ISW-NO 回溯",
+      "ISW-NO 饥渴",
+      "ISW-NO 原始部落",
+      "ISW-NO 精酿杀手",
+      "ISW-NO 据险固守",
+      "ISW-NO 巢穴",
+      "ISW-NO 漩涡",
+      "ISW-NO 大君遗脉",
+      "ISW-NO 瞻前顾后",
+      "ISW-NO 地下天途",
+      "ISW-NO 火之骄子",
+      "ISW-NO 领地意识",
+      "ISW-NO 海窟沙暴",
+      "ISW-NO 溟痕乐园",
+      "ISW-NO 狩猎场",
+      "ISW-NO 崇敬深海",
+      "ISW-NO 铳与秩序",
+      "ISW-NO 机械之灾",
+      "ISW-NO 教徒居所",
+      "ISW-NO 失控",
+      "ISW-NO 吹笛人的号召",
+      "ISW-NO 好梦在何方",
+      "ISW-NO 育生池",
+      "ISW-NO 蔓延",
+      "ISW-NO 余烬方阵",
+      "ISW-NO 水火相容",
+      "ISW-NO 深度认知",
+      "ISW-DU 犹豫不决",
+      "ISW-DU 抱头狗窜",
+      "ISW-DU 鸭本运作"
+    ],
+    "max_count": 1,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 蓄水池",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 虫群横行",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 射手部队",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 共生",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 互助",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 无声呼号",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 海神的信者",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 病症",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 征兆",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 除暴安良",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 回溯",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 饥渴",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 原始部落",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 精酿杀手",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 据险固守",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 巢穴",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 漩涡",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 大君遗脉",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 瞻前顾后",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 地下天途",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 火之骄子",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 领地意识",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 海窟沙暴",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 溟痕乐园",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 狩猎场",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 崇敬深海",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 铳与秩序",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 机械之灾",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 教徒居所",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 失控",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 吹笛人的号召",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 好梦在何方",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 育生池",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 蔓延",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 余烬方阵",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 水火相容",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 深度认知",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0",
+      "1",
+      "2"
+    ]
+  },
+  {
+    "name": "浮海飘航者",
+    "stages": [
+      "ISW-NO 精酿杀手"
+    ],
+    "max_count": 2,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "深池伙友卫队精英",
+    "stages": [
+      "ISW-NO 火之骄子",
+      "ISW-NO 余烬方阵",
+      "ISW-NO 深度认知"
+    ],
+    "max_count": 11,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 深度认知",
+        "min": "6"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "深池伙友影刃精英",
+    "stages": [
+      "ISW-NO 火之骄子",
+      "ISW-NO 余烬方阵",
+      "ISW-NO 深度认知"
+    ],
+    "max_count": 11,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 深度认知",
+        "min": "6"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "深池侦察队长",
+    "stages": [
+      "ISW-NO 火之骄子"
+    ],
+    "max_count": 6,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "深池塑能术师",
+    "stages": [
+      "ISW-SP 狂信如火"
+    ],
+    "max_count": 3,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "深池方阵指挥官",
+    "stages": [
+      "ISW-NO 火之骄子"
+    ],
+    "max_count": 12,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "深池狙击队长",
+    "stages": [
+      "ISW-NO 火之骄子"
+    ],
+    "max_count": 3,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "深池逐火精锐战士",
+    "stages": [
+      "ISW-NO 余烬方阵"
+    ],
+    "max_count": 13,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "深池重甲卫士队长",
+    "stages": [
+      "ISW-DF 人之光辉"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "深池飞行兵",
+    "stages": [
+      "ISW-NO 互助"
+    ],
+    "max_count": 2,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "深池飞行大队队长",
+    "stages": [
+      "ISW-NO 教徒居所"
+    ],
+    "max_count": 9,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "深溟猎食者",
+    "stages": [
+      "ISW-NO 溟痕乐园",
+      "ISW-NO 蔓延"
+    ],
+    "max_count": 12,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "游击队传令兵",
+    "stages": [
+      "ISW-NO 无声呼号",
+      "ISW-NO 除暴安良"
+    ],
+    "max_count": 2,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 除暴安良",
+        "min": "1"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "游击队战士",
+    "stages": [
+      "ISW-NO 除暴安良"
+    ],
+    "max_count": 13,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "游击队狙击手",
+    "stages": [
+      "ISW-NO 除暴安良"
+    ],
+    "max_count": 3,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 除暴安良",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "游击队突袭战士",
+    "stages": [
+      "ISW-NO 无声呼号",
+      "ISW-NO 除暴安良"
+    ],
+    "max_count": 7,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "游击队突袭战士组长",
+    "stages": [
+      "ISW-NO 除暴安良"
+    ],
+    "max_count": 3,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "游击队萨卡兹术师组长",
+    "stages": [
+      "ISW-DF 人之光辉"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "游击队迫击炮兵",
+    "stages": [
+      "ISW-NO 除暴安良",
+      "ISW-DF 人之光辉"
+    ],
+    "max_count": 1,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 除暴安良",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "湖畔志愿者",
+    "stages": [
+      "ISW-SP 竭泽而渔"
+    ],
+    "max_count": 3,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "湖畔救生员",
+    "stages": [
+      "ISW-SP 竭泽而渔"
+    ],
+    "max_count": 6,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "源石畸变体α",
+    "stages": [
+      "ISW-NO 好梦在何方"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "源石虫",
+    "stages": [
+      "ISW-NO 蓄水池",
+      "ISW-NO 虫群横行"
+    ],
+    "max_count": 17,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 蓄水池",
+        "min": "9"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "源石虫·α",
+    "stages": [
+      "ISW-NO 蓄水池",
+      "ISW-NO 虫群横行",
+      "ISW-NO 射手部队",
+      "ISW-NO 除暴安良"
+    ],
+    "max_count": 22,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 蓄水池",
+        "min": "8"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "源石虫·β",
+    "stages": [
+      "ISW-NO 无声呼号",
+      "ISW-DU 犹豫不决"
+    ],
+    "max_count": 20,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "潜伏者",
+    "stages": [
+      "ISW-NO 征兆",
+      "ISW-NO 机械之灾"
+    ],
+    "max_count": 12,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "潜水员",
+    "stages": [
+      "ISW-NO 蓄水池"
+    ],
+    "max_count": 4,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 蓄水池",
+        "min": "3"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "灰尾",
+    "stages": [
+      "ISW-NO 海窟沙暴"
+    ],
+    "max_count": 4,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 海窟沙暴",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "灰尾香主",
+    "stages": [
+      "ISW-NO 海窟沙暴"
+    ],
+    "max_count": 2,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 海窟沙暴",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "炮手",
+    "stages": [
+      "ISW-NO 分离与统一",
+      "ISW-NO 异体同心"
+    ],
+    "max_count": 3,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "爆破攻坚手",
+    "stages": [
+      "ISW-NO 巢穴",
+      "ISW-DF 人之光辉",
+      "ISW-DF 荒地群猎",
+      "ISW-DU 监工现场"
+    ],
+    "max_count": 10,
+    "min_occurs": [
+      {
+        "stage": "ISW-DF 人之光辉",
+        "min": "4"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "爆破攻坚手组长",
+    "stages": [
+      "ISW-NO 狩猎场"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "爪兽",
+    "stages": [
+      "ISW-NO 海神的信者"
+    ],
+    "max_count": 10,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "特工",
+    "stages": [
+      "ISW-NO 病症",
+      "ISW-NO 瞻前顾后"
+    ],
+    "max_count": 3,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "特战术师",
+    "stages": [
+      "ISW-NO 瞻前顾后"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "特战术师组长",
+    "stages": [
+      "ISW-NO 瞻前顾后",
+      "ISW-DF 荒地群猎"
+    ],
+    "max_count": 4,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "狂暴宿主士兵",
+    "stages": [
+      "ISW-NO 据险固守"
+    ],
+    "max_count": 4,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "狂暴宿主投掷手",
+    "stages": [
+      "ISW-NO 据险固守"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "狂暴宿主掷骨手",
+    "stages": [
+      "ISW-NO 失控"
+    ],
+    "max_count": 8,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "狂暴宿主组长",
+    "stages": [
+      "ISW-NO 失控",
+      "ISW-SP 图穷匕见"
+    ],
+    "max_count": 9,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 失控",
+        "min": "6"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "狂暴的猎狗pro",
+    "stages": [
+      "ISW-NO 据险固守",
+      "ISW-NO 瞻前顾后"
+    ],
+    "max_count": 12,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "狙击步兵",
+    "stages": [
+      "ISW-NO 射手部队"
+    ],
+    "max_count": 2,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "狙击步兵组长",
+    "stages": [
+      "ISW-DU 鸭本运作"
+    ],
+    "max_count": 8,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "畸变体傀儡",
+    "stages": [
+      "ISW-NO 病症"
+    ],
+    "max_count": 6,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "畸变赘生物",
+    "stages": [
+      "ISW-NO 病症"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "破片U型",
+    "stages": [
+      "ISW-NO 崇敬深海",
+      "ISW-NO 教徒居所"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "碎岩者组长",
+    "stages": [
+      "ISW-DF 人之光辉"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "磐蟹",
+    "stages": [
+      "ISW-NO 虫群横行",
+      "ISW-NO 除暴安良"
+    ],
+    "max_count": 3,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 除暴安良",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "空降组长",
+    "stages": [
+      "ISW-NO 除暴安良"
+    ],
+    "max_count": 5,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "箱形恐鱼",
+    "stages": [
+      "ISW-NO 蓄水池",
+      "ISW-NO 虫群横行",
+      "ISW-NO 射手部队",
+      "ISW-NO 共生",
+      "ISW-NO 互助",
+      "ISW-NO 无声呼号",
+      "ISW-NO 海神的信者",
+      "ISW-NO 病症",
+      "ISW-NO 征兆",
+      "ISW-NO 除暴安良",
+      "ISW-NO 回溯",
+      "ISW-NO 饥渴",
+      "ISW-NO 原始部落",
+      "ISW-NO 精酿杀手",
+      "ISW-NO 据险固守",
+      "ISW-NO 巢穴",
+      "ISW-NO 漩涡",
+      "ISW-NO 大君遗脉",
+      "ISW-NO 瞻前顾后",
+      "ISW-NO 地下天途",
+      "ISW-NO 火之骄子",
+      "ISW-NO 领地意识",
+      "ISW-NO 海窟沙暴",
+      "ISW-NO 溟痕乐园",
+      "ISW-NO 狩猎场",
+      "ISW-NO 崇敬深海",
+      "ISW-NO 铳与秩序",
+      "ISW-NO 机械之灾",
+      "ISW-NO 教徒居所",
+      "ISW-NO 失控",
+      "ISW-NO 吹笛人的号召",
+      "ISW-NO 好梦在何方",
+      "ISW-NO 育生池",
+      "ISW-NO 蔓延",
+      "ISW-NO 余烬方阵",
+      "ISW-NO 水火相容",
+      "ISW-NO 深度认知",
+      "ISW-SP “喜”从箱来"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0",
+      "1",
+      "2"
+    ]
+  },
+  {
+    "name": "粉碎攻坚手",
+    "stages": [
+      "ISW-NO 狩猎场"
+    ],
+    "max_count": 4,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "精干打手",
+    "stages": [
+      "ISW-NO 海窟沙暴",
+      "ISW-DF 人之光辉"
+    ],
+    "max_count": 4,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "精锐西西里人",
+    "stages": [
+      "ISW-NO 海窟沙暴"
+    ],
+    "max_count": 4,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 海窟沙暴",
+        "min": "2"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "莱塔尼亚吟唱者",
+    "stages": [
+      "ISW-DF “命运的宠儿”"
+    ],
+    "max_count": 8,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "萨卡兹刀术师",
+    "stages": [
+      "ISW-DU 抱头狗窜"
+    ],
+    "max_count": 28,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "萨卡兹哨兵",
+    "stages": [
+      "ISW-DU 抱头狗窜",
+      "ISW-SP “喜”从箱来"
+    ],
+    "max_count": 6,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "萨卡兹哨兵组长",
+    "stages": [
+      "ISW-SP “喜”从箱来"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "萨卡兹大剑手",
+    "stages": [
+      "ISW-NO 共生",
+      "ISW-NO 互助",
+      "ISW-DF 人之光辉",
+      "ISW-DF 荒地群猎",
+      "ISW-DF 险路勿近"
+    ],
+    "max_count": 6,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 共生",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-DF 险路勿近",
+        "min": "2"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "萨卡兹大剑组长",
+    "stages": [
+      "ISW-NO 永恒安息",
+      "ISW-NO 永恒愤怒",
+      "ISW-DF 荒地群猎"
+    ],
+    "max_count": 7,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "萨卡兹子裔战士",
+    "stages": [
+      "ISW-NO 大君遗脉"
+    ],
+    "max_count": 26,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "萨卡兹子裔改装补给车",
+    "stages": [
+      "ISW-NO 大君遗脉"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "萨卡兹恶咒者",
+    "stages": [
+      "ISW-SP “喜”从箱来"
+    ],
+    "max_count": 10,
+    "min_occurs": [
+      {
+        "stage": "ISW-SP “喜”从箱来",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "萨卡兹术师",
+    "stages": [
+      "ISW-DF 人之光辉"
+    ],
+    "max_count": 4,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "萨卡兹枯朽吞噬者",
+    "stages": [
+      "ISW-NO 饥渴"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "萨卡兹枯朽战士",
+    "stages": [
+      "ISW-NO 饥渴"
+    ],
+    "max_count": 5,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "萨卡兹狙击手",
+    "stages": [
+      "ISW-NO 永恒安息",
+      "ISW-NO 永恒愤怒"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "萨卡兹狙击组长",
+    "stages": [
+      "ISW-NO 永恒安息",
+      "ISW-NO 永恒愤怒"
+    ],
+    "max_count": 5,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "萨卡兹积怨者",
+    "stages": [
+      "ISW-SP “喜”从箱来"
+    ],
+    "max_count": 10,
+    "min_occurs": [
+      {
+        "stage": "ISW-SP “喜”从箱来",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "萨卡兹穿刺手",
+    "stages": [
+      "ISW-DU 拳拳到肉"
+    ],
+    "max_count": 4,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "萨卡兹穿刺手组长",
+    "stages": [
+      "ISW-DF 险路勿近",
+      "ISW-DU 拳拳到肉"
+    ],
+    "max_count": 4,
+    "min_occurs": [
+      {
+        "stage": "ISW-DF 险路勿近",
+        "min": "2"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "西西里人",
+    "stages": [
+      "ISW-NO 海窟沙暴"
+    ],
+    "max_count": 6,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "训练用钳兽",
+    "stages": [
+      "ISW-NO 虫群横行"
+    ],
+    "max_count": 3,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "轻甲卫兵组长",
+    "stages": [
+      "ISW-DF 险路勿近"
+    ],
+    "max_count": 12,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "逐腐兽",
+    "stages": [
+      "ISW-NO 饥渴"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "酸液源石虫",
+    "stages": [
+      "ISW-NO 虫群横行",
+      "ISW-DU 犹豫不决"
+    ],
+    "max_count": 10,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "酸液源石虫·α",
+    "stages": [
+      "ISW-NO 领地意识"
+    ],
+    "max_count": 8,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "重装防御组长",
+    "stages": [
+      "ISW-NO 征兆"
+    ],
+    "max_count": 1,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 征兆",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "钢铁冲浪教练",
+    "stages": [
+      "ISW-SP 竭泽而渔"
+    ],
+    "max_count": 3,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "铁砧B型",
+    "stages": [
+      "ISW-NO 教徒居所"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "锈锤战士",
+    "stages": [
+      "ISW-DF 荒地群猎"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "锋盔骑士团精锐",
+    "stages": [
+      "ISW-SP 真相"
+    ],
+    "max_count": 3,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "阿格尼尔神父",
+    "stages": [
+      "ISW-NO 铳与秩序"
+    ],
+    "max_count": 1,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "隐形弩手",
+    "stages": [
+      "ISW-NO 射手部队"
+    ],
+    "max_count": 4,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "隐形弩手组长",
+    "stages": [
+      "ISW-NO 机械之灾"
+    ],
+    "max_count": 2,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "隐形术师组长",
+    "stages": [
+      "ISW-NO 机械之灾"
+    ],
+    "max_count": 2,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "雪怪小队",
+    "stages": [
+      "ISW-NO 海神的信者",
+      "ISW-NO 失控",
+      "ISW-DF 寒灾之咒"
+    ],
+    "max_count": 23,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "雪怪小队凿冰人",
+    "stages": [
+      "ISW-DF 寒灾之咒"
+    ],
+    "max_count": 2,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "雪怪小队破冰者",
+    "stages": [
+      "ISW-DF 寒灾之咒"
+    ],
+    "max_count": 6,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "雪怪术师",
+    "stages": [
+      "ISW-NO 海神的信者"
+    ],
+    "max_count": 2,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "雪怪术师组长",
+    "stages": [
+      "ISW-DF 寒灾之咒"
+    ],
+    "max_count": 15,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "雪怪狙击手组长",
+    "stages": [
+      "ISW-DF 寒灾之咒"
+    ],
+    "max_count": 4,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "霜牙",
+    "stages": [
+      "ISW-NO 失控"
+    ],
+    "max_count": 8,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "领潮员",
+    "stages": [
+      "ISW-DF 人之光辉"
+    ],
+    "max_count": 0,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "骑士领蛰伏者",
+    "stages": [
+      "ISW-DU 鸭本运作"
+    ],
+    "max_count": 13,
+    "min_occurs": [],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "骨海漂流体",
+    "stages": [
+      "ISW-NO 共生",
+      "ISW-NO 互助",
+      "ISW-NO 回溯",
+      "ISW-NO 漩涡",
+      "ISW-NO 地下天途",
+      "ISW-NO 狩猎场",
+      "ISW-NO 崇敬深海",
+      "ISW-NO 水火相容",
+      "ISW-NO 深度认知",
+      "ISW-NO 分离与统一",
+      "ISW-NO 异体同心",
+      "ISW-DF 认知即重担",
+      "ISW-DF 人之光辉"
+    ],
+    "max_count": 61,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 互助",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 分离与统一",
+        "min": "11"
+      },
+      {
+        "stage": "ISW-NO 异体同心",
+        "min": "11"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "高普尼克",
+    "stages": [
+      "ISW-NO 蓄水池",
+      "ISW-NO 虫群横行",
+      "ISW-NO 射手部队",
+      "ISW-NO 共生",
+      "ISW-NO 互助",
+      "ISW-NO 无声呼号",
+      "ISW-NO 海神的信者",
+      "ISW-NO 病症",
+      "ISW-NO 征兆",
+      "ISW-NO 除暴安良",
+      "ISW-NO 回溯",
+      "ISW-NO 饥渴",
+      "ISW-NO 原始部落",
+      "ISW-NO 精酿杀手",
+      "ISW-NO 据险固守",
+      "ISW-NO 巢穴",
+      "ISW-NO 漩涡",
+      "ISW-NO 大君遗脉",
+      "ISW-NO 瞻前顾后",
+      "ISW-NO 地下天途",
+      "ISW-NO 火之骄子",
+      "ISW-NO 领地意识",
+      "ISW-NO 海窟沙暴",
+      "ISW-NO 溟痕乐园",
+      "ISW-NO 狩猎场",
+      "ISW-NO 崇敬深海",
+      "ISW-NO 铳与秩序",
+      "ISW-NO 机械之灾",
+      "ISW-NO 教徒居所",
+      "ISW-NO 失控",
+      "ISW-NO 吹笛人的号召",
+      "ISW-NO 好梦在何方",
+      "ISW-NO 育生池",
+      "ISW-NO 蔓延",
+      "ISW-NO 余烬方阵",
+      "ISW-NO 水火相容",
+      "ISW-NO 深度认知",
+      "ISW-DU 拳拳到肉",
+      "ISW-DU 鸭本运作"
+    ],
+    "max_count": 1,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 蓄水池",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 虫群横行",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 射手部队",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 共生",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 互助",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 无声呼号",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 海神的信者",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 病症",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 征兆",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 除暴安良",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 回溯",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 饥渴",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 原始部落",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 精酿杀手",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 据险固守",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 巢穴",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 漩涡",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 大君遗脉",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 瞻前顾后",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 地下天途",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 火之骄子",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 领地意识",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 海窟沙暴",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 溟痕乐园",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 狩猎场",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 崇敬深海",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 铳与秩序",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 机械之灾",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 教徒居所",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 失控",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 吹笛人的号召",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 好梦在何方",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 育生池",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 蔓延",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 余烬方阵",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 水火相容",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 深度认知",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0",
+      "1",
+      "2"
+    ]
+  },
+  {
+    "name": "高能源石虫",
+    "stages": [
+      "ISW-NO 虫群横行",
+      "ISW-NO 据险固守",
+      "ISW-NO 领地意识",
+      "ISW-NO 水火相容"
+    ],
+    "max_count": 35,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 水火相容",
+        "min": "15"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "高能源石虫·α",
+    "stages": [
+      "ISW-NO 据险固守",
+      "ISW-NO 领地意识",
+      "ISW-NO 水火相容"
+    ],
+    "max_count": 29,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 水火相容",
+        "min": "9"
+      }
+    ],
+    "levels": [
+      "0"
+    ]
+  },
+  {
+    "name": "鸭爵",
+    "stages": [
+      "ISW-NO 蓄水池",
+      "ISW-NO 虫群横行",
+      "ISW-NO 射手部队",
+      "ISW-NO 共生",
+      "ISW-NO 互助",
+      "ISW-NO 无声呼号",
+      "ISW-NO 海神的信者",
+      "ISW-NO 病症",
+      "ISW-NO 征兆",
+      "ISW-NO 除暴安良",
+      "ISW-NO 回溯",
+      "ISW-NO 饥渴",
+      "ISW-NO 原始部落",
+      "ISW-NO 精酿杀手",
+      "ISW-NO 据险固守",
+      "ISW-NO 巢穴",
+      "ISW-NO 漩涡",
+      "ISW-NO 大君遗脉",
+      "ISW-NO 瞻前顾后",
+      "ISW-NO 地下天途",
+      "ISW-NO 火之骄子",
+      "ISW-NO 领地意识",
+      "ISW-NO 海窟沙暴",
+      "ISW-NO 溟痕乐园",
+      "ISW-NO 狩猎场",
+      "ISW-NO 崇敬深海",
+      "ISW-NO 铳与秩序",
+      "ISW-NO 机械之灾",
+      "ISW-NO 教徒居所",
+      "ISW-NO 失控",
+      "ISW-NO 吹笛人的号召",
+      "ISW-NO 好梦在何方",
+      "ISW-NO 育生池",
+      "ISW-NO 蔓延",
+      "ISW-NO 余烬方阵",
+      "ISW-NO 水火相容",
+      "ISW-NO 深度认知",
+      "ISW-DU 监工现场",
+      "ISW-DU 鸭本运作"
+    ],
+    "max_count": 1,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 蓄水池",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 虫群横行",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 射手部队",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 共生",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 互助",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 无声呼号",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 海神的信者",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 病症",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 征兆",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 除暴安良",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 回溯",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 饥渴",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 原始部落",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 精酿杀手",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 据险固守",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 巢穴",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 漩涡",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 大君遗脉",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 瞻前顾后",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 地下天途",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 火之骄子",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 领地意识",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 海窟沙暴",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 溟痕乐园",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 狩猎场",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 崇敬深海",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 铳与秩序",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 机械之灾",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 教徒居所",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 失控",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 吹笛人的号召",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 好梦在何方",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 育生池",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 蔓延",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 余烬方阵",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 水火相容",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 深度认知",
+        "min": "0"
+      }
+    ],
+    "levels": [
+      "0",
+      "1",
+      "2"
+    ]
+  }
+]

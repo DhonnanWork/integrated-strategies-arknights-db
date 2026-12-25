@@ -1,0 +1,169 @@
+数字表示不遭遇鸭爵/高普尼克/流泪小子/圆仔时作战的基础敌人数量。普通与紧急作战基础敌人数量不同时用黑色/红色表示。<br>
+在险路恶敌，鸭爵与雇员和特殊挑战类关卡中，不会随机刷新鸭爵/高普尼克/流泪小子/圆仔。
+
+{{#widget:style|style=
+.is4-enemy-toggle {
+  display:inline-flex;
+  align-items:center;
+  gap:0.35em;
+  margin-left:0.65em;
+  padding:0.18em 0.75em;
+  border:0;
+  border-radius:3px;
+  background:#36c;
+  color:#fff;
+  font-size:12px;
+  font-weight:normal;
+  line-height:1.45;
+  cursor:pointer;
+  user-select:none;
+}
+.is4-enemy-toggle-roadnet {
+  background:#54595d;
+  color:#fff;
+}
+.is4-enemy-table-title {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:0.35em;
+  flex-wrap:wrap;
+}
+}}
+<div class="mw-collapsible" id="mw-customcollapsible-is4EnemyBase">
+{| class="wikitable" style="text-align:center;width:100%;display:table;margin:0;table-layout:fixed;white-space:normal;overflow-wrap:anywhere;word-break:break-word;"
+!colspan=13 |<span class="is4-enemy-table-title"><span>ISW-NO<br>一般作战 & 紧急作战</span><span class="mw-customtoggle-is4EnemyBase mw-customtoggle-is4EnemyRoadnet is4-enemy-toggle ">显示路网额外敌人</span></span>
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_4_层级_1.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 死囚之夜|死囚之夜]]：15
+|colspan=4 width="30.0%"|[[ISW-NO 度假村冤魂|度假村冤魂]]：31
+|colspan=4 width="30.0%"|[[ISW-NO 苔手|苔手]]：20-21
+|-
+|colspan=6 width="45.0%"|[[ISW-NO 待宰的兽群|待宰的兽群]]：21/{{color|darkred|25}}
+|colspan=6 width="45.0%"|[[ISW-NO 事不过四|事不过四]]：12
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_4_层级_2.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 没有尽头的路|没有尽头的路]]：24-32
+|colspan=4 width="30.0%"|[[ISW-NO 低空机动|低空机动]]：22
+|colspan=4 width="30.0%"|[[ISW-NO 幽影与鬼魅|幽影与鬼魅]]：27-29/{{color|darkred|28-30}}
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 违和|违和]]：49/{{color|darkred|48}}
+|colspan=4 width="30.0%"|[[ISW-NO 虫虫别回头|虫虫别回头]]：18-19
+|colspan=4 width="30.0%"|[[ISW-NO 还之彼身|还之彼身]]：18
+|-
+|rowspan=3 style="background: #343434; color:white;" width=10%|[[文件:集成战略_4_层级_3.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 弄假成真|弄假成真]]：29
+|colspan=4 width="30.0%"|[[ISW-NO 饥渴祭坛|饥渴祭坛]]：36-37
+|colspan=4 width="30.0%"|[[ISW-NO 狡兽九窟|狡兽九窟]]：56
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 冰海疑影|冰海疑影]]：48-49
+|colspan=4 width="30.0%"|[[ISW-NO 咫尺天涯|咫尺天涯]]：31
+|colspan=4 width="30.0%"|[[ISW-NO 思维折断|思维折断]]：17
+|-
+|colspan=12 width="90.0%"|[[ISW-NO 恃强凌弱|恃强凌弱]]：37-39
+|-
+|rowspan=3 style="background: #343434; color:white;" width=10%|[[文件:集成战略_4_层级_4.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 公司纠葛|公司纠葛]]：36-39
+|colspan=4 width="30.0%"|[[ISW-NO 应用测试|应用测试]]：36或45/{{color|darkred|35或44}}
+|colspan=4 width="30.0%"|[[ISW-NO 坍缩体的午后|坍缩体的午后]]：49-50
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 大迁徙|大迁徙]]：24/{{color|darkred|25}}
+|colspan=4 width="30.0%"|[[ISW-NO 以守代攻|以守代攻]]：33-36/{{color|darkred|35-38}}
+|colspan=4 width="30.0%"|[[ISW-NO 杂音干扰|杂音干扰]]：28
+|-
+|colspan=6 width="45.0%"|[[ISW-NO 禁区|禁区]]：20/{{color|darkred|22}}
+|colspan=6 width="45.0%"|[[ISW-NO 冰凝之所|冰凝之所]]：24-25
+|-
+|rowspan=3 style="background: #343434; color:white;" width=10%|[[文件:集成战略_4_层级_5.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 乐理之灾|乐理之灾]]：18-20
+|colspan=4 width="30.0%"|[[ISW-NO 生人勿近|生人勿近]]：43
+|colspan=4 width="30.0%"|[[ISW-NO 混乱的表象|混乱的表象]]：24/{{color|darkred|25}}
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 求敌得敌|求敌得敌]]：43
+|colspan=4 width="30.0%"|[[ISW-NO 亡者行军|亡者行军]]：32
+|colspan=4 width="30.0%"|[[ISW-NO 何处无山海|何处无山海]]：32
+|-
+|colspan=6 width="45.0%"|[[ISW-NO 本能污染|本能污染]]：45-48
+|colspan=6 width="45.0%"|[[ISW-NO 人造物狂欢节|人造物狂欢节]]：25-27
+|-
+|rowspan=1 style="background: #343434; color:white;" width=10%|[[文件:集成战略_4_层级_6.png|x25px|link=]]
+|colspan=6 width="45.0%"|[[ISW-NO 霜与沙|霜与沙]]：77-78
+|colspan=6 width="45.0%"|[[ISW-NO 生灵的终点|生灵的终点]]：39
+|}
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-is4EnemyRoadnet">
+{| class="wikitable" style="text-align:center;width:100%;display:table;margin:0;table-layout:fixed;white-space:normal;overflow-wrap:anywhere;word-break:break-word;"
+!colspan=13 |<span class="is4-enemy-table-title"><span>ISW-NO<br>一般作战 & 紧急作战</span><span class="mw-customtoggle-is4EnemyBase mw-customtoggle-is4EnemyRoadnet is4-enemy-toggle is4-enemy-toggle-roadnet">隐藏路网额外敌人</span></span>
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_4_层级_1.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 死囚之夜|死囚之夜]]：18
+|colspan=4 width="30.0%"|[[ISW-NO 度假村冤魂|度假村冤魂]]：37
+|colspan=4 width="30.0%"|[[ISW-NO 苔手|苔手]]：22-23
+|-
+|colspan=6 width="45.0%"|[[ISW-NO 待宰的兽群|待宰的兽群]]：22/{{color|darkred|26}}
+|colspan=6 width="45.0%"|[[ISW-NO 事不过四|事不过四]]：14
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_4_层级_2.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 没有尽头的路|没有尽头的路]]：29-37
+|colspan=4 width="30.0%"|[[ISW-NO 低空机动|低空机动]]：24
+|colspan=4 width="30.0%"|[[ISW-NO 幽影与鬼魅|幽影与鬼魅]]：31-33/{{color|darkred|32-34}}
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 违和|违和]]：50/{{color|darkred|49}}
+|colspan=4 width="30.0%"|[[ISW-NO 虫虫别回头|虫虫别回头]]：19-20
+|colspan=4 width="30.0%"|[[ISW-NO 还之彼身|还之彼身]]：20
+|-
+|rowspan=3 style="background: #343434; color:white;" width=10%|[[文件:集成战略_4_层级_3.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 弄假成真|弄假成真]]：31
+|colspan=4 width="30.0%"|[[ISW-NO 饥渴祭坛|饥渴祭坛]]：37-38
+|colspan=4 width="30.0%"|[[ISW-NO 狡兽九窟|狡兽九窟]]：57
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 冰海疑影|冰海疑影]]：50-51
+|colspan=4 width="30.0%"|[[ISW-NO 咫尺天涯|咫尺天涯]]：33
+|colspan=4 width="30.0%"|[[ISW-NO 思维折断|思维折断]]：18
+|-
+|colspan=12 width="90.0%"|[[ISW-NO 恃强凌弱|恃强凌弱]]：39-41
+|-
+|rowspan=3 style="background: #343434; color:white;" width=10%|[[文件:集成战略_4_层级_4.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 公司纠葛|公司纠葛]]：37-40
+|colspan=4 width="30.0%"|[[ISW-NO 应用测试|应用测试]]：37或46/{{color|darkred|36或45}}
+|colspan=4 width="30.0%"|[[ISW-NO 坍缩体的午后|坍缩体的午后]]：51-52
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 大迁徙|大迁徙]]：25/{{color|darkred|26}}
+|colspan=4 width="30.0%"|[[ISW-NO 以守代攻|以守代攻]]：34-37/{{color|darkred|36-39}}
+|colspan=4 width="30.0%"|[[ISW-NO 杂音干扰|杂音干扰]]：30
+|-
+|colspan=6 width="45.0%"|[[ISW-NO 禁区|禁区]]：21/{{color|darkred|23}}
+|colspan=6 width="45.0%"|[[ISW-NO 冰凝之所|冰凝之所]]：27-28
+|-
+|rowspan=3 style="background: #343434; color:white;" width=10%|[[文件:集成战略_4_层级_5.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 乐理之灾|乐理之灾]]：20-22
+|colspan=4 width="30.0%"|[[ISW-NO 生人勿近|生人勿近]]：47
+|colspan=4 width="30.0%"|[[ISW-NO 混乱的表象|混乱的表象]]：26/{{color|darkred|27}}
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 求敌得敌|求敌得敌]]：45
+|colspan=4 width="30.0%"|[[ISW-NO 亡者行军|亡者行军]]：33
+|colspan=4 width="30.0%"|[[ISW-NO 何处无山海|何处无山海]]：33
+|-
+|colspan=6 width="45.0%"|[[ISW-NO 本能污染|本能污染]]：55-58
+|colspan=6 width="45.0%"|[[ISW-NO 人造物狂欢节|人造物狂欢节]]：27-29
+|-
+|rowspan=1 style="background: #343434; color:white;" width=10%|[[文件:集成战略_4_层级_6.png|x25px|link=]]
+|colspan=6 width="45.0%"|[[ISW-NO 霜与沙|霜与沙]]：77-78
+|colspan=6 width="45.0%"|[[ISW-NO 生灵的终点|生灵的终点]]：39
+|}
+</div>
+[[分类:集成战略速查表]]<noinclude>{{#widget:style|style=
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:darkred;" i] {
+  color: #e57667 !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:darkred;" i] {
+    color: #e57667 !important;
+  }
+}
+/* theme-os:end */
+}}</noinclude>

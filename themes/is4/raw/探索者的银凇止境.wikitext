@@ -1,0 +1,2334 @@
+{{活动信息
+|类型=集成战略
+|隐藏=是
+|直链官网=
+|名称=集成战略「探索者的银凇止境」
+|名称缩短=探索者的银凇止境
+|副标题=EXPEDITIONER'S JǪKLUMARKAR
+|活动开始时间=2023-07-13 16:00:00
+|活动结束时间=2024-03-01 03:59:59
+|兑换结束时间=2024-03-01 03:59:59
+|标题图文件名=主题图 探索者的银凇止境.png
+|官网链接=
+}}
+{{#vardefine:prts-info|<span style="color: #090809; background: #FFB425; padding: 4px 8px; width: fit-content; border-radius: 2px; box-shadow: 0 2px 6px 0px black;">{{fa|info-circle}} 在PRTS中查看</span>}}{{#vardefine:prts-info-red|<span style="color: white; background: #ff2525; padding: 4px 8px; width: fit-content; border-radius: 2px; box-shadow: 0 2px 6px 0px black;">{{fa|times}} 暂无信息</span>}}
+<center>{{集成战略导航}}</center><div style="text-align: center; white-space: pre;">
+[[File:主题图 探索者的银凇止境.png|800px|link=]]
+</div>
+{{Cquote|<poem>物资准备齐整，人员集结完毕。
+你与探险者们离开萨米南疆的城市，向北方进发。
+行过萨米，穿过冰原，未知的面纱终将被揭开。</poem>}}
+<center>[https://www.bilibili.com/video/BV1Qh4y1Z7jV 主题宣传PV]<br>[https://ak.hypergryph.com/is/samiexpedition 官方主题专题页] {{popup|内容=在官方主题专题页'''缔铃记事'''或'''探明去路'''处登录账号以解锁和使用此两项功能：
+* '''缔铃记事：'''查询本主题的数据统计，包括全服“概览”和“个人”数据
+* '''探明去路：'''在哥伦比亚的巴斯克星象进行一次占卜（本地时间每日0点重置）
+此外无需登录即可体验：
+* '''觅见来处：'''查看本主题相关的影像信息
+* '''挽弓射影：'''查阅本主题的部分敌方单位信息
+* '''冰凌藏羽：'''查阅本主题的收藏品信息
+* '''群山自言：'''解读探索结束后“数据回溯”部分结尾的六条萨米文字
+}}</center>
+{{Cbox2|lv=1|mdi=true|icon=checkbox-marked|iconcolor=white|bgleft=#aec5d7|bg=#536d7e|title={{color|white|本主题已完结。}}|text={{color|white|已完结的主题依旧能够游玩，您可以在此查阅本主题的相关资料，但一部分内容已下线。}}}}
+{{Cbox2|mdi=true|icon=lock-open-variant|title=解锁条件：通关[[3-8|主线关卡3-8]]}}
+==本主题下的独特机制与机制调整==
+{{#widget:AKCollapse}}{{#widget:style|style=.AKCollapse.is4 .AKCollapse-title {background:linear-gradient(90deg,#536d7e,#aec5d7);}
+
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#b97132;" i] {
+  background: #814810 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#67912c;" i] {
+  background: #43640b !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#317cb9;" i] {
+  background: #1e5c8d !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="background: linear-gradient(90deg, #aec5d7, #d6e0ea);" i] {
+  background: linear-gradient(90deg, #32424f, #2d333a) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output tr[style^="background:#b4f7ff;" i],
+html.skin-theme-clientpref-night .mw-parser-output tr[style*="background: rgb(180, 247, 255)"] {
+  background: #003439 !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output tr[style^="background:linear-gradient(90deg, #b4f7ff, #62c1ff);" i],
+html.skin-theme-clientpref-night .mw-parser-output tr[style*="background: linear-gradient(90deg, rgb(180, 247, 255), rgb(98, 193, 255))"] {
+  background: linear-gradient(90deg, #003439, #03496d) !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output table[style*="background:white;" i] {
+  background: #1a1b1c !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style$="background:#748c9f" i],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#748c9f;" i] {
+  background: #485b6a !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#ced4e2;" i] {
+  background: #343741 !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="background: #00acd7;" i] {
+  background: #08627b !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#aec5d7;" i],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: #aec5d7;" i] {
+  background: #32424f !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style*="background: linear-gradient(90deg, transparent, #00ffc4 50%);" i] {
+  background: linear-gradient(90deg, transparent, #033f2e 50%) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#bdbdbd;" i] {
+  background: #414141 !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style$="background:#bdbdbd" i],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#bdbdbd;" i] {
+  background: #414141 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#e9d102;" i] {
+  background: #423a02 !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:linear-gradient(90deg,#f9e002,#f9a700);" i] {
+  background: linear-gradient(90deg,#3a3400,#5c3b02) !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: linear-gradient(90deg,#b2f7ff,#bfb0f9);" i] {
+  background: linear-gradient(90deg,#003439,#44376c) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: #747577;" i] {
+  background: #57585a !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: radial-gradient(#f7ed67de, transparent 60%);" i] {
+  background: radial-gradient(#332f01de, transparent 60%) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: radial-gradient(#ffed0078, transparent 60%);" i] {
+  background: radial-gradient(#332f0178, transparent 60%) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: radial-gradient(#f7ed67a8, transparent 60%);" i] {
+  background: radial-gradient(#332f01a8, transparent 60%) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background:#8fa9c1;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(143, 169, 193)"],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#8fa9c1;" i] {
+  background: #3a4d5f !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output tr[style^="background:#ffdfdf;" i],
+html.skin-theme-clientpref-night .mw-parser-output tr[style*="background: rgb(255, 223, 223)"] {
+  background: #3c2828 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background:#ad7d57;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(173, 125, 87)"],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#ad7d57;" i] {
+  background: #744e30 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background:#de914b;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(222, 145, 75)"],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#de914b;" i] {
+  background: #6f3d01 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style^="background: white;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: white"],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: #fff;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(255, 255, 255)"] {
+  background: #1a1b1c !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:linear-gradient(90deg,#fff,#cbcbcb,#fff);" i] {
+  background: linear-gradient(90deg,#1a1b1c,#3b3b3b,#1a1b1c) !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: #ba8f27;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(186, 143, 39)"] {
+  background: #705300 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: #fbfbfb;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(251, 251, 251)"] {
+  background: #232425 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#f2c90b;" i] {
+  background: #473a02 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background:#19a99d;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(25, 169, 157)"],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#19a99d;" i] {
+  background: #05665e !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background:#e251ad;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(226, 81, 173)"],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#e251ad;" i] {
+  background: #883468 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background:#da3780;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(218, 55, 128)"],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#da3780;" i] {
+  background: #8e3257 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#34847c;" i] {
+  background: #22645e !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#77a3bd;" i] {
+  background: #3a5d71 !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: lightgrey;" i] {
+  background: #383838 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color:#373b48;" i]:not([style*="background" i]) {
+  color: #9296a3 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*=";color: #384950;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*=" color: #384950;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="; color: #384950;" i]:not([style*="background" i]) {
+  color: #8999a0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*=";color: black;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style*=" color: black;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style*="; color: black;" i]:not([style*="background" i]) {
+  color: var(--prts-page-text) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style*=";color:#731e19;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color:#731e19;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*="; color:#731e19;" i]:not([style*="background" i]) {
+  color: #d18076 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style$=";color:#f3586c" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style$=" color:#f3586c" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style$="; color:#f3586c" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style*=";color:#f3586c;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style*=" color:#f3586c;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style*="; color:#f3586c;" i]:not([style*="background" i]) {
+  color: #ee6c79 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#c17504;" i] {
+  color: #ca8840 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#6f45c3;" i] {
+  color: #a184f2 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#574fb8;" i] {
+  color: #8d8deb !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#1d7767;" i] {
+  color: #5fa293 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#0c493d;" i] {
+  color: #719f92 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:grey;" i] {
+  color: #959595 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#383637;" i],
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#3e3e3e;" i] {
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#E66B7B;" i] {
+  color: #df7782 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#a53900;" i] {
+  color: #dc7c58 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#9a290e;" i] {
+  color: #df7a63 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#85171a;" i] {
+  color: #da7971 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#575554;" i] {
+  color: #979594 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #008bff;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #008bff;" i]:not([style*="background" i]) {
+  color: #4397f4 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #002a4e;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #002a4e;" i]:not([style*="background" i]) {
+  color: #7699be !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #281c58;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #281c58;" i]:not([style*="background" i]) {
+  color: #9490cc !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #B52711;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #B52711;" i]:not([style*="background" i]) {
+  color: #ed745e !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #72a;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #72a;" i]:not([style*="background" i]) {
+  color: #b67ce5 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #2f6f4e;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #2f6f4e;" i]:not([style*="background" i]) {
+  color: #6ba082 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #8a6f00;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #8a6f00;" i]:not([style*="background" i]) {
+  color: #ab944c !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#7d0022;" i] {
+  color: #dd777d !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#b97132;" i] {
+    background: #814810 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#67912c;" i] {
+    background: #43640b !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#317cb9;" i] {
+    background: #1e5c8d !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="background: linear-gradient(90deg, #aec5d7, #d6e0ea);" i] {
+    background: linear-gradient(90deg, #32424f, #2d333a) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output tr[style^="background:#b4f7ff;" i],
+  html.skin-theme-clientpref-os .mw-parser-output tr[style*="background: rgb(180, 247, 255)"] {
+    background: #003439 !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output tr[style^="background:linear-gradient(90deg, #b4f7ff, #62c1ff);" i],
+  html.skin-theme-clientpref-os .mw-parser-output tr[style*="background: linear-gradient(90deg, rgb(180, 247, 255), rgb(98, 193, 255))"] {
+    background: linear-gradient(90deg, #003439, #03496d) !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output table[style*="background:white;" i] {
+    background: #1a1b1c !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style$="background:#748c9f" i],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#748c9f;" i] {
+    background: #485b6a !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#ced4e2;" i] {
+    background: #343741 !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="background: #00acd7;" i] {
+    background: #08627b !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#aec5d7;" i],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: #aec5d7;" i] {
+    background: #32424f !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style*="background: linear-gradient(90deg, transparent, #00ffc4 50%);" i] {
+    background: linear-gradient(90deg, transparent, #033f2e 50%) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#bdbdbd;" i] {
+    background: #414141 !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style$="background:#bdbdbd" i],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#bdbdbd;" i] {
+    background: #414141 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#e9d102;" i] {
+    background: #423a02 !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:linear-gradient(90deg,#f9e002,#f9a700);" i] {
+    background: linear-gradient(90deg,#3a3400,#5c3b02) !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: linear-gradient(90deg,#b2f7ff,#bfb0f9);" i] {
+    background: linear-gradient(90deg,#003439,#44376c) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: #747577;" i] {
+    background: #57585a !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: radial-gradient(#f7ed67de, transparent 60%);" i] {
+    background: radial-gradient(#332f01de, transparent 60%) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: radial-gradient(#ffed0078, transparent 60%);" i] {
+    background: radial-gradient(#332f0178, transparent 60%) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: radial-gradient(#f7ed67a8, transparent 60%);" i] {
+    background: radial-gradient(#332f01a8, transparent 60%) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background:#8fa9c1;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(143, 169, 193)"],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#8fa9c1;" i] {
+    background: #3a4d5f !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output tr[style^="background:#ffdfdf;" i],
+  html.skin-theme-clientpref-os .mw-parser-output tr[style*="background: rgb(255, 223, 223)"] {
+    background: #3c2828 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background:#ad7d57;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(173, 125, 87)"],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#ad7d57;" i] {
+    background: #744e30 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background:#de914b;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(222, 145, 75)"],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#de914b;" i] {
+    background: #6f3d01 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style^="background: white;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: white"],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: #fff;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(255, 255, 255)"] {
+    background: #1a1b1c !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:linear-gradient(90deg,#fff,#cbcbcb,#fff);" i] {
+    background: linear-gradient(90deg,#1a1b1c,#3b3b3b,#1a1b1c) !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: #ba8f27;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(186, 143, 39)"] {
+    background: #705300 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: #fbfbfb;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(251, 251, 251)"] {
+    background: #232425 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#f2c90b;" i] {
+    background: #473a02 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background:#19a99d;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(25, 169, 157)"],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#19a99d;" i] {
+    background: #05665e !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background:#e251ad;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(226, 81, 173)"],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#e251ad;" i] {
+    background: #883468 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background:#da3780;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(218, 55, 128)"],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#da3780;" i] {
+    background: #8e3257 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#34847c;" i] {
+    background: #22645e !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#77a3bd;" i] {
+    background: #3a5d71 !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: lightgrey;" i] {
+    background: #383838 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color:#373b48;" i]:not([style*="background" i]) {
+    color: #9296a3 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*=";color: #384950;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*=" color: #384950;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="; color: #384950;" i]:not([style*="background" i]) {
+    color: #8999a0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*=";color: black;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style*=" color: black;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="; color: black;" i]:not([style*="background" i]) {
+    color: var(--prts-page-text) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=";color:#731e19;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color:#731e19;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*="; color:#731e19;" i]:not([style*="background" i]) {
+    color: #d18076 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style$=";color:#f3586c" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style$=" color:#f3586c" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style$="; color:#f3586c" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style*=";color:#f3586c;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style*=" color:#f3586c;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="; color:#f3586c;" i]:not([style*="background" i]) {
+    color: #ee6c79 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#c17504;" i] {
+    color: #ca8840 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#6f45c3;" i] {
+    color: #a184f2 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#574fb8;" i] {
+    color: #8d8deb !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#1d7767;" i] {
+    color: #5fa293 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#0c493d;" i] {
+    color: #719f92 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:grey;" i] {
+    color: #959595 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#383637;" i],
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#3e3e3e;" i] {
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#E66B7B;" i] {
+    color: #df7782 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#a53900;" i] {
+    color: #dc7c58 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#9a290e;" i] {
+    color: #df7a63 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#85171a;" i] {
+    color: #da7971 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#575554;" i] {
+    color: #979594 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #008bff;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #008bff;" i]:not([style*="background" i]) {
+    color: #4397f4 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #002a4e;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #002a4e;" i]:not([style*="background" i]) {
+    color: #7699be !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #281c58;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #281c58;" i]:not([style*="background" i]) {
+    color: #9490cc !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #B52711;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #B52711;" i]:not([style*="background" i]) {
+    color: #ed745e !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #72a;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #72a;" i]:not([style*="background" i]) {
+    color: #b67ce5 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #2f6f4e;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #2f6f4e;" i]:not([style*="background" i]) {
+    color: #6ba082 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #8a6f00;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #8a6f00;" i]:not([style*="background" i]) {
+    color: #ab944c !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#7d0022;" i] {
+    color: #dd777d !important;
+  }
+}
+/* theme-os:end */
+}}
+{{AKCollapse|showall=yes|class=is4|css=max-width:750px;}}
+{{AKCollapse/title|{{mdi|stairs}} 扩展难度}}
+<div class="AKCollapse-content">
+本次主题依旧继承了进阶式难度等级，每增加1个难度等级都会叠加难度附加条件，同时增加得分倍率，但有以下调整：
+* 不再拥有简单难度，初始0级难度得分即-40%，且不再有辅助增强收藏品；
+* 新增与挑战难度相关的“探索者增益”，通过强化收藏品、增加【文化比较】节点加成等助力探索。
+※关于难度等级的详细信息参见[[#开始探索|开始探索]]一节。
+</div>
+{{AKCollapse/title|{{mdi|cog}} 抗干扰指数与节点勘察}}
+<div class="AKCollapse-content">
+冰原的恶劣环境将会影响节点的勘察状态：
+* <span style="text-shadow: 0 0 3px black;">模糊的预感</span>：只能粗略分辨是否存在战斗；
+** 在替换为UNKNOWN FOG的基础上：
+***非战斗节点会被标记为“诡秘的预感”。<br/> ''寒冷会让旧伤疼痛，但至少此刻，风没有刮过出鞘的锋刃。''
+***战斗节点会被标记为“凶戾的预感”。<br/> ''猎人总有直觉，猎物也能听见弓弦声，你只是不知道自己是哪一者。''
+** 请注意，直到正式进入节点前，模糊的节点将无法确认任何信息，包括战斗节点的战斗关卡名称等。不得已将要进入此类节点时需要慎重考虑编队与技能的携带情况。
+** 若进入的模糊战斗节点为紧急作战，在作战开始后会在右上角出现弹窗提示“{{mdi|alert-outline|color=red}}本场战斗为'''{{color|red|紧急作战}}'''”。
+* 标准勘察状态：可分辨其节点类型的，与以往相同的状态；
+* <span style="color: #e1f5fe;text-shadow: 0 0 3px #03a9f4, 0 0 5px black, 0 0 5px black;">全面勘察状态</span>：在标准勘察状态的基础上，还会显示部分详细信息的状态。
+携带的勘察设备拥有抗干扰指数，其刻度数值显示于画面顶部，将会影响对后续节点的观测，同时可作为一项消耗性资源供使用。
+
+通常情况下抗干扰指数的初始值为3。
+{| class="wikitable" style="text-align:center;white-space:normal;display:table;"
+!style="width:6em;"|抗干扰指数
+!style="width:6em;"|设备状态
+!勘察效果
+|-
+|style="background:#a73035;color:white;"|MIN<br>'''0'''
+| {{mdi|close-octagon}}'''设备失效'''
+|style="text-align:left;"|{{color|red|下一步及之后的所有节点类型都只有}}<span style="text-shadow: 0 0 3px black;">模糊的预感</span><br>''只能使用人力进行最低限度侦察''
+|-
+| style="background:#b97132;color:white;"|'''1'''
+| rowspan=2|{{mdi|alert}}'''设备破损'''
+| rowspan=2 style="text-align:left;"|{{color|#c17504|仅下一步节点处于标准勘察状态，之后的节点显示为}}<span style="text-shadow: 0 0 3px black;">模糊的预感</span><br>''勘察范围急剧收缩''
+|-
+| style="background:#b97132;color:white;"|'''2'''
+|-
+| style="background:#67912c;color:white;"|'''3'''
+| {{mdi|sync-circle|rotate=45}}'''正常运作'''
+| style="text-align:left;"|下一步及之后1个节点处于标准勘察状态，之后的节点显示为<span style="text-shadow: 0 0 3px black;">模糊的预感</span><br>''平稳接收周边信息''
+|-
+| style="background:#26726d;color:white;"|'''4'''
+| rowspan=2|{{mdi|check-circle}}'''运行良好'''
+| rowspan=2 style="text-align:left;"|下一步及之后2个节点处于标准勘察状态，之后的节点显示为<span style="text-shadow: 0 0 3px black;">模糊的预感</span><br>''已自动整合该区域信息''
+|-
+| style="background:#26726d;color:white;"|'''5'''
+|-
+| style="background:#317cb9;color:white;"|'''6'''<br>MAX
+| rowspan=2|{{mdi|cog}}'''专业改装'''
+| style="text-align:left;"|当前区域所有节点均处于标准勘察状态，下一步节点还可被<span style="color: #e1f5fe;text-shadow: 0 0 3px #03a9f4, 0 0 5px black, 0 0 5px black;">全面勘察</span><br>''全域信息实时更新''
+|}
+※部分节点不受上述影响始终处于标准勘察状态。
+
+※当抗干扰指数低于3时，画面周围出现黑色丝状物；高于3时出现白色亮光和刻度环。
+
+通过消耗1点抗干扰指数，玩家可移动至侧方通路，或是在【树篱之途】中进入神秘空间。
+
+抗干扰指数同时也会影响部分事件中的可选行动。
+</div>
+{{AKCollapse/title|{{mdi|snowflake-alert}} 坍缩值、坍缩等级、坍缩范式}}
+<div class="AKCollapse-content">
+随着探索深入，现实环境向亚空间坍缩，产生种种危机。
+
+初始坍缩值为0，但会在以下情况下会累积：
+* 遭遇某些事件；
+* 战斗中目标生命值受损（+1/场战斗，可受部分效果改变）；
+* 深入冰原时（自第二层起每层+3，不包括深埋迷境，可受部分效果改变）。
+当坍缩值累积到一定程度时，坍缩等级会提升，将会触发一种负面“{{color|#6f45c3|'''坍缩范式'''}}”或加深（增强）已有的坍缩范式。
+{| class="wikitable" style="text-align:center;white-space:normal;display:table;"
+!rowspan=2|坍缩等级
+!colspan=2|累计坍缩值(+升级所需值)
+|-
+!挑战自然·0
+!挑战自然·1+
+|-
+| 0 || 0 (+4) || 0 (+4)
+|-
+| 1 || 4 (+4) || 4 (+4)
+|-
+| 2 || 8 (+4) || 8 (+4)
+|-
+| 3 || 12 (+4) || 12 {{color|#6f45c3|'''(+3)'''}}
+|-
+| 4 || 16 (+4) || {{color|#6f45c3|'''15 (+3)'''}}
+|-
+| 5 || 20 (+4) || {{color|#6f45c3|'''18 (+3)'''}}
+|-
+| 6 || 24 (+4) || {{color|#6f45c3|'''21 (+2)'''}}
+|-
+| 7 || 28 (+4) || {{color|#6f45c3|'''23 (+2)'''}}
+|-
+| 8 || 32+ || {{color|#6f45c3|'''25+'''}}
+|}
+抗干扰指数下的黑色烟环将显示当前的坍缩等级。
+
+※随着坍缩等级的提升，画面将出现逐渐明显的扭曲波纹特效。
+
+※最多同时存在4个生效的坍缩范式，也即坍缩等级满时将会同时存在4种各加深过的坍缩范式。
+
+※通过部分事件或收藏品降低坍缩值来降低坍缩等级，可以消退坍缩范式。消退时随机弱化或去除一个坍缩范式。
+
+※所有触发过的坍缩范式会收入冬夜展览馆的“[[探索者的银凇止境/冬夜展览馆#坍缩范式辑录|坍缩范式辑录]]”。
+</div>
+{{AKCollapse/title|{{mdi|rhombus-outline}} 密文板}}
+<div class="AKCollapse-content">
+收集萨米留给萨米人的密文板，窥探萨米的意志。遵循古老仪式进行密文宣告，更改你的未来。
+
+玩家可在探索中收集密文板，分为“布局”（艾塔布局）和“本因”（法玛谋篇）两大类。
+* '''布局'''将会指定目标节点，可以是相对当前位置的某个节点，或是当前层级中的特定节点。
+* '''本因'''将会施行特殊效果。
+单块密文板无法产生任何效果。在节点地图界面点击密文板按钮，选择一块布局和一块本因组合成完整密文宣告后，将可以：
+* 改变布局所指定的节点，或是在进入/经过对应节点时获得额外的增益。
+** 如果布局要求选择节点，玩家需要手动在画面中选择符合布局要求的对象节点。<br>※以当前节点为准，所有后方理论可抵达的可选节点均可以成为密文板的选择与生效对象。<br>※仅在本层剩余的节点中至少存在1个节点满足布局要求时，该布局密文板可用。<br>※对于要求手动选择并再随机指定的布局，只需要满足手动选择部分的节点要求即可使用该布局密文板。
+** 多个增益可叠加，单个节点的可用增益无上限，按添加顺序逐个应用生效，其中生成有利单位的同名效果最多生效1个。增益效果绑定于当前节点位置，绝大部分情况下不会因节点改变而消失。
+** 非战斗节点的资源类增益在进入该节点后立刻获得，战斗节点的资源类增益则在战斗结算后以“密文遗赠”的形式投放，可以选择不获取。
+** 因此效果改变的节点将提升至标准勘察状态。无法将命运所指、险路恶敌和最终战斗节点变更为其它节点。
+* 减少1点坍缩值。
+* '''消耗被宣告的密文板。'''
+除此以外，密文板还具有如下额外效果：
+* 柯瓦狄'''协语：'''在同种密文板（同色的/同一分类）组合宣告时，可触发的密文板自有的增强效果；
+* 凯宁嘉'''修辞：'''在一定难度环境中，可触发的附加于任意密文板的额外效果。
+※所有获得的密文板会收入冬夜展览馆的“[[探索者的银凇止境/密文板研究|密文板研究]]”。
+</div>
+{{AKCollapse/title|{{mdi|eye}} 远见}}
+<div class="AKCollapse-content">
+独眼巨人会在科考队深入冰原时提供帮助。
+
+当进入新的一层时，在通常情况下，独眼巨人将会根据当前坍缩等级给予远见：
+* 坍缩等级<3时：获得一块密文板（在到达下一层之后才可使用）。<br>''执着的眼穿过当下，朦胧的未来被刹那照亮''<br>※直到抵达下一层前，该远见获得的密文板仍旧视为未获得，因此无法被使用或于【失与得】交换，也不会被计入最终结算时获得的密文板当中。
+* 坍缩等级≥3时：下一个将被触发或加深的坍缩范式。<br>''悲哀的眼窥视厄运，扭曲的未来正吞噬辉光''<br>※若远见到的坍缩范式为加深后的高级范式，而后在本层将其低级范式消退的场合，该远见将自动变为该范式的低级范式。<br>※坍缩等级达到8时不再进行远见检定。
+</div>
+{{AKCollapse/title|{{mdi|treasure-chest}} 宝箱}}
+<div class="AKCollapse-content">
+在作战节点的战场上会随机出现各种宝箱，'''击破'''它们将会带来额外的奖励，分为三类：
+* '''宝箱'''：普通的宝箱，击破后将额外带来2源石锭的奖励。
+* '''尖刺宝箱'''：受到攻击时会反弹部分伤害。击破后将额外带来4源石锭的奖励。
+* '''巨壳藤蔓'''：通常拟态成[[巨壳藤蔓(装置)|宝箱]]模样，受到攻击时将会[[巨壳藤蔓|移动]]。击破后将额外带来10源石锭的奖励。
+所有的额外源石锭奖励在合计后以“无主的财富”方式与通关奖励的源石锭分开结算。
+{{参阅|宝箱(萨米);尖刺宝箱(萨米);巨壳藤蔓(装置);巨壳藤蔓|各种宝箱}}
+</div>
+{{AKCollapse/title|<span style{{=}}"background: linear-gradient(90deg, #aec5d7, #d6e0ea); color: #31363e; padding: 0px 5px; border-radius: 2px;">MORE UPDATE</span> '''其他新增与调整'''}}
+<div class="AKCollapse-content">
+* 地图结构出现了全面的变化（详见：区域），有更多的节点拥有纵向通路。第一层的第一个节点处固定出现2场不同的战斗。
+* 增加了新的探索分队，并调整了部分原有探索分队的效果。
+* 新增新的节点，一些节点也存在调整，详见[[#事件节点|事件节点]]一节。
+* 前瞻性投资系统更新：不同主题中前瞻性投资系统的余额不互通，投资奖赏变化，余额提取模式变化，货柜刷新改为在【文化比较】中解锁。
+* 在本主题中，目标生命值仍然存在上限，且不会超过上限；探索中能获得消耗性的“护盾值”避免目标生命值降低。指挥等级提升将额外提升目标生命上限。
+** 提升/降低生命值上限会获得/扣除等量的目标生命值（扣除生命值上限时，目标生命值不会低于1），单纯获得目标生命值将会受到上限制约。
+* 即使奖励里程碑【科考记录】等级达到当前上限，探索仍然能够获得能力提升道具【理性视阈】。
+* 能力提升系统【文化比较】的加成对本主题的所有模式生效。
+</div>
+</div>
+
+==活动专属道具==
+* '''奖励道具：'''[[文件:道具 带框 生态标本.png|40px|link=生态标本]][[生态标本]]
+: 收集生态标本以提升【[[#科考记录|科考记录]]】等级，获取奖励。<br>※【科考记录】等级达到最大值时，将无法获得生态标本。
+* '''能力提升道具：'''<div style="background: #2b2b2b; border-radius: 4px; display: inline-block;">[[文件:集成战略 4 道具 理性视阈.png|40px|link=理性视阈]]</div>[[理性视阈]]
+: 在【[[#文化比较|文化比较]]】中消耗以获得永久性探索增益。<br>'''在【常规行动】中'''，'''每累计获得200点得分'''可获得1点理性视阈，即使【科考记录】等级达到最大值也依旧可获取。<br>※因此理性视阈的获取效率仅受难度倍率影响。<br>※未获得理性视阈的得分将被保留到后续探索累加。<br>※当获得的理性视阈能够升级所有【文化比较】节点时，将不再可获得理性视阈。
+
+==主题更新记录==
+{| class="wikitable mw-collapsible mw-collapsed" style="display:table;text-align:center;width:min(900px, 100%);white-space:normal;"
+! colspan=3 | 主题更新记录
+|-
+! style="width:6em;" |更新时间
+! style="width:10em;"| 大型更新内容
+!详细信息
+|-
+| 2024/3/1 || —— || 3:59停止更新（完结）
+|-
+| 2024/2/1 || <span style="background: linear-gradient(90deg, #aec5d7, #d6e0ea); padding: 0px 5px; border-radius: 2px;">最终更新</span>
+| 开放[[#科考记录|科考记录]]等级至Lv155，包含稀有奖励：首页主题场景“始发”<br>开放探索者档案“[[探索者的银凇止境/探索者档案#2024年2月_恒在|恒在]]”——[[安洁莉娜]]
+|-
+| 2024/1/1 || ——
+| 开放[[#科考记录|科考记录]]等级至Lv140，包含稀有奖励：主题头像“终古”<br>开放探索者档案“[[探索者的银凇止境/探索者档案#2024年1月_使命|使命]]”——[[凯尔希]]
+|-
+| 2023/12/28 || 内容拓展Ⅱ：终始
+| 追加12个主题关卡：普通关卡5个<br>险路恶敌5个（含1个新最终Boss关卡、4个最终Boss关卡升级版）<br>特殊挑战2个<br>追加1个游戏结局<br>新增3个结局相关事件（1个不期而遇、2个命运所指）<br>新增27个顺位编号收藏品，5个密文板（2个布局、3个本因）<br><挑战自然·12>难度追加“有概率出现不同的险路恶敌战斗”环境条件，并更新通关标记样式<br>[[/冬夜展览馆#边缘历史集|边缘历史集]]记录追加<br>[[#科考记录|科考记录]]等级开放购买
+|-
+|2023/12/1 || ——
+| 开放[[#科考记录|科考记录]]等级至Lv125，包含稀有奖励：主题家具“前景”、寒檀形象时装“珊瑚海岸 - 悠然假日 HD71”<br>开放探索者档案“[[探索者的银凇止境/探索者档案#2023年12月_血脉|血脉]]”——[[缪尔赛思]]
+|-
+|2023/11/1 || ——
+| 开放[[#科考记录|科考记录]]等级至Lv110，包含稀有奖励：萨米印象家具收藏包二、模组数据整合箱<br>开放探索者档案“[[探索者的银凇止境/探索者档案#2023年11月_没有终点的小径|没有终点的小径]]”——[[史尔特尔]]
+|-
+| 2023/10/22 || 内容拓展Ⅰ：深入调查
+| 新增游戏模式：深入调查<br>新增6个调查装备<br>（从No.220开始，原No.220开始的收藏品顺延编号）
+|-
+| 2023/10/1 || ——
+| 开放[[#科考记录|科考记录]]等级至Lv95，包含稀有奖励：界面主题“银凇”<br>开放探索者档案“[[探索者的银凇止境/探索者档案#2023年10月_未见终局|未见终局]]”——[[凛视]]
+|-
+| 2023/9/1 || ——
+| 开放[[#科考记录|科考记录]]等级至Lv80，包含稀有奖励：萨米印象家具收藏包一、提丰形象时装“生命之地 - 北地引路人”<br>开放探索者档案“[[探索者的银凇止境/探索者档案#2023年9月_告别|告别]]”——[[寒檀]]
+|-
+| 2023/8/1 || ——
+| 开放[[#科考记录|科考记录]]等级至Lv65，包含稀有奖励：主题头像“安玛的慈悲”<br>开放探索者档案“[[探索者的银凇止境/探索者档案#2023年8月_直视|直视]]”——[[提丰]]
+|-
+| 2023/7/13 || 正式上线
+| 开放[[#科考记录|科考记录]]等级至Lv50，包含稀有奖励：干员凛视及其信物<br>开放探索者档案“[[探索者的银凇止境/探索者档案#2023年7月_探足|探足]]”——[[麦哲伦]]<br>新增49个主题关卡：普通关卡29个<br>险路恶敌9个（含3个中层Boss关卡及其升级版、3个最终Boss关卡）<br>鸭爵与雇员4个，特殊挑战7个<br>共3个游戏结局<br>新增41个不期而遇事件<br>新增230个收藏品
+|}
+
+==开始探索==
+{{UnlockMobileImg|.is-init-values}}
+{| class="wikitable is-init-values prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|compass-outline}} 抗干扰指数
+| {{color|white|3}}
+! style="background: #000;" |  密文板数量
+| {{color|dodgerblue|0}}
+|}
+开始探索前，你需要选择一个游戏模式，它将决定最最基础的游玩方式。
+{{cbox2|lv=3|text=无论使用何种游戏模式游玩，开始探索后都会有一分钟的“科考队重建时间”，在此期间内结束探索无法立刻开始下一次探索。}}
+=== 常规行动 ===
+标准的集成战略游戏模式。在此模式下，还需要选择一个'''游戏难度'''。
+
+本主题的难度为进阶式扩展难度。玩家将可在重重条件的制约下逐级挑战增加的难度，并以此获得追加的探索得分。
+
+从<挑战自然>难度开始，通关一个难度等级即可解锁其下一级的难度等级。
+
+{| class="wikitable" style="text-align:center;"
+! 
+! 难度
+! 等级 {{popup|内容=按叠加方向叠加后的'''最终值'''<br>加粗等级为触发探索者增益的等级阈值，详见后述}}
+! 追加条件 {{popup|内容=按叠加方向'''逐个应用生效'''；此类条件中，同类百分比效果叠加计算<br>此处移除了探索者增益信息，详见后述}}
+! 得分效率 {{popup|内容=按叠加方向叠加后的'''最终值'''}}
+! 敌人难度 {{popup|内容=每进入一个新的区域时（含第1层，不含深埋迷境），敌方单位的'''攻击力'''和'''生命值{{color|red|提升至(1+敌人难度%）倍}}'''，与追加条件、收藏品、紧急难度加成等作叠乘计算。<br/>例：<挑战自然·12>难度的敌人难度为+10，位于第4层时所有敌人的攻击力和生命值提升至初始值的(1+10%)^4=1.4641倍}}
+! 密文修饰概率
+|- style="background:#b4f7ff; color:#132229;"
+| {{mdi|rhombus}}
+| style="text-align:left;" | '''挑战自然'''<br>''冰原侵蚀冻土，阴影不见尽头''
+| 0 
+| style="text-align:left;" | 初始目标生命上限较高，坍缩范式加深较为缓慢
+| -40%
+| —
+| —
+|- style="background:#b4f7ff; color:#132229;"
+| {{mdi|arrow-down}}
+| style="text-align:left;" | '''挑战自然·1'''
+| 1
+| style="text-align:left;" | 坍缩值12以上时坍缩范式更容易加深
+| -20%
+| —
+| —
+|- style="background:#b4f7ff; color:#132229;"
+| 
+| style="text-align:left;" | '''挑战自然·2'''
+| 2
+| style="text-align:left;" | 初始生命上限-4
+| ±0%
+| —
+| —
+|- style="background:linear-gradient(90deg, #b4f7ff, #62c1ff); color:#132229;"
+|
+| style="text-align:left;" | '''挑战自然·3'''
+| <span style="color: #e8f6ff; text-shadow: -2px -2px 3px #0e6289, 0 -2px 3px #0e6289, 2px -2px 3px #0e6289, -2px 0px 3px #0e6289, 2px 0px 3px #0e6289, -2px 2px 3px #0e6289, 0px 2px 3px #0e6289, 2px 2px 3px #0e6289;
+">'''3'''</span>
+| style="text-align:left;" | 非完美作战额外增加1点坍缩值
+| +10%
+| —
+| 5% 
+|- style="background:#b4f7ff; color:#132229;"
+| 
+| style="text-align:left;" | '''挑战自然·4'''
+| 4
+| style="text-align:left;" |精英敌人的攻击力+10%
+| +20%
+| —
+| 7.5% 
+|- style="background:#b4f7ff; color:#132229;"
+|
+| style="text-align:left;" | '''挑战自然·5'''
+| 5
+| style="text-align:left;" | 所有敌人的攻击力+5%，生命值+5%
+| +25%
+| +1
+| 10% 
+|- style="background:linear-gradient(90deg, #b4f7ff, #62c1ff); color:#132229;"
+|
+| style="text-align:left;" | '''挑战自然·6'''
+| <span style="color: #e8f6ff; text-shadow: -2px -2px 3px #0e6289, 0 -2px 3px #0e6289, 2px -2px 3px #0e6289, -2px 0px 3px #0e6289, 2px 0px 3px #0e6289, -2px 2px 3px #0e6289, 0px 2px 3px #0e6289, 2px 2px 3px #0e6289;
+">'''6'''</span>
+| style="text-align:left;" | 招募4星及以上干员时希望消耗+1
+| +30%
+| +2
+| 12.5% 
+|- style="background:#b4f7ff; color:#132229;"
+|
+| style="text-align:left;" | '''挑战自然·7'''
+| 7
+| style="text-align:left;" |所有敌人的防御力+10%
+| +35%
+| +3
+| 15% 
+|- style="background:#b4f7ff; color:#132229;"
+|
+| style="text-align:left;" | '''挑战自然·8'''
+| 8
+| style="text-align:left;" | 所有敌人受到的物理和法术伤害-5%
+| +40%
+| +4
+| 17.5% 
+|- style="background:linear-gradient(90deg, #b4f7ff, #62c1ff); color:#132229;"
+|
+| style="text-align:left;" | '''挑战自然·9'''
+| <span style="color: #e8f6ff; text-shadow: -2px -2px 3px #0e6289, 0 -2px 3px #0e6289, 2px -2px 3px #0e6289, -2px 0px 3px #0e6289, 2px 0px 3px #0e6289, -2px 2px 3px #0e6289, 0px 2px 3px #0e6289, 2px 2px 3px #0e6289;
+">'''9'''</span>
+| style="text-align:left;" | 可同时部署人数-1
+| +45%
+| +5
+| 20% 
+|- style="background:#b4f7ff; color:#132229;"
+|
+| style="text-align:left;" | '''挑战自然·10'''
+| 10
+| style="text-align:left;" | 所有敌人的攻击力+10%
+| +50%
+| +6
+| 20% 
+|- style="background:linear-gradient(180deg, #b4f7ff, #536d7e); color:white;"
+| {{mdi|alert}}
+| colspan=6 | {{mdi|chevron-down}} '''—— 以下难度较大，请谨慎选择 ——''' {{mdi|chevron-down}}
+|- style="background:#536d7e; color:white;"
+|
+| style="text-align:left;" | '''挑战自然·11'''
+| 11
+| style="text-align:left;" | 领袖敌人受到的物理和法术伤害-5%
+| +50%
+| +8
+| 20% 
+|- style="background:#536d7e; color:white;"
+|
+| style="text-align:left;" | '''挑战自然·12'''
+| 12
+| style="text-align:left;" | 进入第一、三、五层时抗干扰指数-1<br/><div style="background: #281c58;padding-inline: 2px;border-radius: 2px;box-shadow: 0 0 5px #bbaaff, 0 0 5px #bbaaff;">{{color|#bbaaff|扩展Ⅱ追加 {{!}}}} 且有概率出现不同的险路恶敌战斗 {{popup|内容=位于第Ⅴ层及之后层级的险路恶敌关卡将有35%的概率出现变化|颜色=#bbaaff}}</div>
+| +50%
+| +10
+| 20% 
+|- style="background:#536d7e; color:white;"
+|
+| style="text-align:left;" | '''挑战自然·13'''
+| 13
+| style="text-align:left;" | 精英和领袖敌人受到的物理和法术伤害-5%
+| +50%
+| +12
+| 20% 
+|- style="background:#536d7e; color:white;"
+|
+| style="text-align:left;" | '''挑战自然·14'''
+| 14
+| style="text-align:left;" | 所有敌人的防御力+5%，生命值+5%
+| +50%
+| +14
+| 20% 
+|- style="background:#536d7e; color:white;"
+|
+| style="text-align:left;" | '''挑战自然·15'''
+| 15
+| style="text-align:left;" | 所有敌人的攻击力、防御力、生命值+10%<br>进入新层增长的坍缩值递增1点 {{popup|内容=即每当进入新的一层触发坍缩值增加时，改为增加（上一层增加量+1）的坍缩值|颜色=white}}
+| +50%
+| +16
+| 20% 
+|}
+在本主题中，当玩家挑战特定难度时，还会获得不同的探索者增益：
+* '''密文修饰'''
+: 当玩家挑战3或以上难度等级时，密文板将有概率获得修辞修饰。
+* '''多元化展现'''
+: 当玩家挑战3~5、6~8、9~15难度等级时，【[[探索者的银凇止境/仪式用品索引#No.001-018 多元奇物|多元奇物]]】类别收藏品的效果将会分别从常态化获得'''高寒化'''、'''冻土化'''和'''极地化'''强化。
+* '''大自然的怜悯'''
+: 当玩家挑战3或以上难度等级时，若已在【文化比较】中点亮了对应节点，将会自动生效对应增益：
+:* 难度等级在3或以上时，<鼷兽囤积的收藏>生效；
+:* 难度等级在6或以上时，<羽兽衔来的琥珀>生效；
+:* 难度等级在9或以上时，<角兽踏出的小径>生效。
+: 关于这些节点的信息请参阅“[[#文化比较|文化比较]]”一节。
+
+选择难度并开始后将位于'''小镇炉火'''并开始探索准备阶段。此阶段放弃探索将无法结算和获取奖励。
+
+'''1. 选择分队'''
+
+选择具有全局效果的分队。
+
+※本次主题新增若干分队，之前的分队效果亦有所调整
+
+※部分分队可在【[[#文化比较|文化比较]]】中解锁
+{{#vardefine:newbadge|<span style="background: linear-gradient(90deg, #4a7aad, #91dded); color: white; padding: 0px 5px; border-radius: 2px;">NEW</span>}}
+{| class="wikitable" style="text-align:center;white-space:normal"
+|-
+! 分队 !! 效果 !! 解锁条件
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 14.png|50px|link=]]<br>{{#var:newbadge}} 永恒狩猎分队
+|目标生命上限+2，非完美作战使坍缩值额外+1，完美作战后坍缩值-2 || 文化比较中解锁【阈限认知】
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 15.png|50px|link=]]<br>{{#var:newbadge}} 生活至上分队
+|初始携带3个随机密文板，远见预知时总会预知密文板 || 文化比较中解锁【交往范式】
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 16.png|50px|link=]]<br>{{#var:newbadge}} 科学主义分队
+|{{修正|进入第一层【初霜湖泽】时抗干扰指数重设为0|原因=6|原文=初始勘察设备抗干扰指数为0}}，每进入新的一层抗干扰指数+2 || 文化比较中解锁【工具理性】
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 17.png|50px|link=]]<br>{{#var:newbadge}} 特训分队
+|初始护盾值+3，进阶干员不消耗希望 || 在多局游戏中累计获得1000指挥经验
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 1.png|50px|link=]]<br>指挥分队
+|目标生命上限+2，每次战斗结束后额外回复1目标生命 || ''初始解锁''
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 2.png|50px|link=]]<br>集群分队 
+|可携带干员+2，可同时部署人数+2 || 通过第三层【昧明冻土】
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 3.png|50px|link=]]<br>后勤分队
+|初始源石锭+20，初始希望+2 || 在多局游戏中累计获得200源石锭
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 4.png|50px|link=]]<br>矛头分队
+|初始目标生命值变为1，所有干员的攻击力+15%，生命值+15% || 剩余10点以上目标生命时完成游戏结局
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 5.png|50px|link=]]<br>突击战术分队
+|招募和进阶4星以上的【近卫】【先锋】干员时希望降低2点和1点，随机直升概率大幅提升{{popup|内容=分队直升效果与其他随机直升判定相互独立，具体效果如下：<br>对分队对应的各'''单个'''职业中非临时/助战招募的干员进行如下三次独立判定：<br>①选择所有持有且满足条件的4星干员共2名，每名干员各有80%的概率直升<br>②选择所有持有且满足条件的5星干员共3名，每名干员各有80%的概率直升<br>③选择所有持有且满足条件的6星干员共6名，有35%的概率令这6名干员同时直升}} || 拥有合计至少5名先锋或近卫干员完成游戏结局
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 6.png|50px|link=]]<br>堡垒战术分队
+|招募和进阶4星以上的【重装】【辅助】干员时希望降低2点和1点，随机直升概率大幅提升 || 拥有合计至少5名重装或辅助干员完成游戏结局
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 7.png|50px|link=]]<br>远程战术分队
+|招募和进阶4星以上的【医疗】【狙击】干员时希望降低2点和1点，随机直升概率大幅提升 || 拥有合计至少5名医疗或狙击干员完成游戏结局
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 8.png|50px|link=]]<br>破坏战术分队
+|招募和进阶4星以上的【术师】【特种】干员时希望降低2点和1点，随机直升概率大幅提升 || 拥有合计至少5名术师或特种干员完成游戏结局
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 10.png|50px|link=]]<br>高规格分队
+|初始招募时额外获得1张随机精锐招募券，5星干员随机直升概率大幅提升{{popup|内容=每次招募时有80%的概率出现1名5星干员的直升}} || 拥有不小于15名干员时完成游戏结局
+|}
+<references />
+当玩家使用某一分队通关后，在分队选择界面该分队的左上角会显示该次通关结局的“结局勋章”。
+
+同一结局的标记图案样式相同，但会因通关过的最高难度显示不同的视觉效果：
+{|class="wikitable logo" style="display:table;white-space:normal;width:min(500px, 100%);"
+!0~3||4~9||10~11||12~15||结局条件
+|-
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 4 complete 1-1.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 4 complete 1-2.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 4 complete 1-3.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 4 complete 1-4.png|25px|link=]]
+|玩家使用该分队达成了 '''越过群山''' 结局
+|-
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 4 complete 2-1.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 4 complete 2-2.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 4 complete 2-3.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 4 complete 2-4.png|25px|link=]]
+|玩家使用该分队达成了 '''直至冬夜降临''' 结局
+|-
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 4 complete 3-1.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 4 complete 3-2.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 4 complete 3-3.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 4 complete 3-4.png|25px|link=]]
+|玩家使用该分队达成了 '''自深处的一瞥''' 结局
+|-
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 4 complete 4-1.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 4 complete 4-2.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 4 complete 4-3.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 4 complete 4-4.png|25px|link=]]
+|style="background: linear-gradient(270deg,#6b59b3,transparent 2em);"|玩家使用该分队达成了 '''终始''' 结局
+|}
+若玩家使用同一分队在<挑战自然·10+>难度完成了至少三个结局，则还会附加特殊边框。
+
+※12+的样式于【内容扩展Ⅱ】引入，在【内容扩展Ⅱ】上线之前已通关过最高<挑战自然·12+>的记录会自动追溯并更新图标。
+
+'''2. 选择行动奖励'''
+
+若上一次行动至少通过两层，则会触发本阶段，玩家可选择一个行动奖励，否则跳过本阶段进入第三阶段。
+
+※以下6个选项中随机出现3个，再选择其一。
+{{#invoke:ISEvent|list
+|theme=探索者的银凇止境
+|collectionLink=仪式用品索引
+|eventId=choice_ro3_startbuff
+|scene1=;;你的上一次探索突破了至少两层困难，这一次可以获得更多支援。;;collapsed
+|item1=simple;;更多补给品;;shield;;获得{{color|#59DDDC|3}}护盾值;;
+simple;;出发前演讲;;population;;获得{{color|#59DDDC|2}}希望;;
+simple;;储备金支援;;gold;;获得{{color|#59DDDC|5}}源石锭;;
+simple;;购买收藏品;;relic;;消耗{{color|#FF6237|所有}}源石锭，获得一件随机收藏品;;
+simple;;回收战利品;;relic;;消耗{{color|#FF6237|1}}希望及等量上限，获得一件随机收藏品;;
+collection;;随手拿点啥;;033;;获得收藏品<br>[[探索者的银凇止境/仪式用品索引#热水壶|{{color|#59DDDC|热水壶}}]];;
+|scene2=;;
+|item2=home;;;;;;;;}}
+
+'''3. 选择招募组合'''
+
+选择一组三张招募券职业组合。包括：
+:* '''先手必胜'''：获得先锋、狙击、特种招募券各一张
+:* '''稳扎稳打'''：获得重装、术师、狙击招募券各一张
+:* '''取长补短'''：获得近卫、辅助、医疗招募券各一张
+:* '''随心所欲'''：获得随机三张招募券（不会出现三张相同职业），但其中必然有一张包含4星临时招募的高级招募券。<br>需使用其它招募组合进行一次探索后才能解锁。<br>※第一张为4星临时招募券，第二张仅可能出现先锋、近卫、重装、特种职业的招募券，第三张仅可能出现狙击、术师、医疗、辅助职业的招募券。
+
+'''4. 进行初始招募'''
+
+开始招募本次探索所需的初始干员，最多3~4名。初始干员可以使用好友的助战干员（高规格分队的额外高级招募券不可使用助战）。
+
+此时选择招募券进入干员选择页后，可点击右上角“选择助战”按钮招募助战干员（包括好友和系统助战），消耗的希望正常计算，被招募的助战干员将带有{{:集成战略/招募标签|助战招募|color=orange}}标志。需要对所有的初始招募券进行招募（或放弃招募）后方可进行下一步。
+
+完成以上步骤后，探索准备阶段结束，探索正式开始。
+
+=== 探索者档案 ===
+需在【常规行动】模式下探索一次后解锁。
+
+在此模式下，玩家将自动携带一名访谈对象，配合通过两张招募券所招募的初始阵容，以开局获得某个固定收藏品、初始拥有一定量的目标生命值上限、希望、源石锭和编队上限的状态开始探索。
+
+访谈对象不受玩家的持有状态和养成情况所影响固定可用。为区分干员，编队内的访谈对象将会带上{{:集成战略/招募标签|访谈对象|color=#77a3bd|icon=月度}}标记<!--（该标记的背景颜色会随小队主题色改变）-->。
+
+每名访谈对象拥有“队员访谈录”和“委托报酬”，其中：
+* '''队员访谈录'''记录了该名访谈对象的访谈记录，可通过游玩该访谈对象并推进探索进程解锁。
+* '''委托报酬'''记录了该访谈对象的委托任务，完成任务可获得一次性奖励，包括生态标本和各类材料。
+
+{{cbox2|lv=3|title=注意！使用此模式游玩时：|text=* 探索环境、探索者增益等与常规行动'''<挑战自然·0>'''相同。
+* '''委托报酬的任务进度可以跨局累计。'''即在此对象的可游玩期间可通过进行多次探索者档案游玩累积任务进度直至完成任务。
+* 在本模式的探索中，玩家会遇到与访谈对象相关的专属【命运所指】节点，其中的事件基于已有事件增加了一个特殊选项。
+* 不进行探索分数结算，也即'''无法通过结算获得生态标本'''。
+* 无法解锁新的收藏品（但能够获得在【常规行动】模式中已解锁的收藏品）和完成月度委托任务。
+* 一些在【常规行动】模式中解锁和使用的系统无法在此模式下生效（包含：前瞻性投资系统等）。
+* 【[[#文化比较|文化比较]]】的加成在本模式中依然有效。}}
+
+主题更新期间，访谈对象将在每月初刷新变动，玩家在每月可以使用不同的访谈对象进行探索并解锁不同访谈对象的访谈记录。
+
+主题更新结束后，所有访谈对象将回归常驻并保留奖励领取状态。玩家可自选访谈对象游玩以解锁访谈记录和获得委托报酬，'''但无法再获得报酬中的生态标本或是领取过的奖励'''。
+
+{{参阅|探索者的银凇止境/探索者档案|本主题访谈对象的更新记录，访谈记录及委托报酬}}
+
+=== 深入调查 ===
+需在【常规行动】模式下'''完成一次游戏结局'''后解锁。
+
+在此模式下，玩家需要选择一个预设探索条目，以该条目提供的初始参数等调查条件开始探索。在探索条目的制约下，冰原环境会有所变化，整体环境的倾向性也会出现差异。
+
+每个探索条目均附带一个或若干个“探索目标”，完成目标可获得一次性奖励，并解锁该条目的“迷途所见”。
+* 本主题的探索条目分为四类，共计13个探索条目。初始仅开放“歧途之始”分类，达成特定目标以解锁后续分类。
+: 已达成调查目标的条目，其图像上会带有 <span style="background: linear-gradient(180deg, #a8cfdb, #70a5bf); padding: 0px 5px; color: white; border-radius: 3px; font-variant: petite-caps;">Investigation Completed</span>（调查完成）标志。
+图像下方的页面指示器会显示当前调查条目的状态：
+* 相连的指示器：表示同类条目；
+* 实心圆：该条目已完成调查目标；
+* 半空心圆：该条目暂未完成调查目标；
+* 空心圆：未解锁的调查条目，玩家需完成最近一个同类的、未完成调查目标的条目以解锁。
+* 若当前探索中的条目未完成探索目标，则位于非战斗界面（招募干员界面、战斗结算界面除外）时，可随时通过左侧按钮查看探索目标完成状态。
+
+{{cbox2|lv=3|title=注意！使用此模式游玩时：|text=* 一般情况下，探索环境、探索者增益等与常规行动'''<挑战自然·0>'''相同。
+* 不进行探索分数结算，也即'''无法通过结算获得生态标本'''；无法完成月度委托任务。
+* 无法解锁新的收藏品，也无法更新【冬夜展览馆】中的收藏品获得状态。<br>同时该模式下可能出现的收藏品、事件等也不受当前【冬夜展览馆】的解锁状态影响。
+* 不更新光荣之路【探索者的银凇止境蚀刻章套组】的完成情况计数。
+* 一些在【常规行动】模式中解锁和使用的系统无法在此模式下生效（包含：前瞻性投资系统等）。
+* 【[[#文化比较|文化比较]]】的加成在本模式中依然有效。
+此外，'''本主题的深入调查模式存在特殊的游戏规则：'''
+{{#lst:探索者的银凇止境/深入调查|集成战略4深入调查特殊规则}}}}
+
+{{参阅|探索者的银凇止境/深入调查|本主题深入调查的特殊规则及各个条目的详细信息}}
+
+==区域==
+本主题共有五个常规区域和若干个隐藏区域。
+{{#widget:style|style=
+.AKCollapse.is6_area > .AKCollapse-title {text-align:center;padding:0 0.5em;font-weight: bold;}
+.AKCollapse.is6_area > hr.area_divider {width: 70%;margin: 1em auto 0.8em;background: linear-gradient(90deg, #0000, #735490, #0000);height: 0.2em;}
+.AKCollapse.is6_area > .AKCollapse-title .img1 {display:inline-block;background:linear-gradient(90deg, transparent, #434e60, transparent)}
+.AKCollapse.is6_area > .AKCollapse-title .img5 {display:inline-block;background:linear-gradient(90deg, transparent, #174074, transparent)}
+.AKCollapse.is6_area > .AKCollapse-title .img6 {display:inline-block;background:linear-gradient(90deg, transparent, #174074, transparent)}
+.end_text.lose {background:#383838;color:#fff;}
+.end_text {text-align:center;}
+.end_title {}
+.end_title .big {display:inline-block;font-size: 1.5em;font-weight: bold;}
+.end_text.end1 {color:#fff;background:#666E78;}
+.end_text.end2 {color:#fff;background:#748C9F;}
+.end_text.end3 {color:#fff;background:#2F3C6B;}
+.end_text.end4 {color:#fff;background:#B1423B;}
+.end_btn {color: #fff;background: #15463b;padding-inline: 1em;border-radius: 50px;box-shadow: 0 2px 5px #15463b96;} }}
+
+{{cbox2|lv=4|mdi=true|icon=eye-circle|title=以下内容可能包含剧透。|text=如果您希望完整地体验游戏的所有内容，请勿展开隐藏内容。}}
+{{参阅|集成战略/招募券掉落类型速查|各区域及事件掉落的招募券类型}}
+{{AKCollapse|class=is6_area|css=max-width:750px;}}
+<hr class="area_divider">
+{{AKCollapse/title|<span class{{=}}"img1">[[文件:集成战略_4_层级_1.png|25px|link=]]</span> 初霜湖泽|css=color:#434E60;background:#CED4E2;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''从这里踏入自然，洁白的新雪落在水面，冷冽的风吹送船只，游荡总使人忘记时间。''
+
+节点长度：4  最大分支数：3<br/>节点排布：<br/>【2个战斗节点】→【？个？？？？】→【？个？？？？】→【2个诡意行商】
+</div>
+{{ISArea/end|class=lose
+|联系中断
+|<span class{{=}}"big">Trapped in the White Walls<br>风雪蔽目</span>
+|<div style{{=}}"padding: 0.5em 0;">''巨木的根系挽成严酷的暗示，你已经漂流得太远，而自然还未成为你的友人。''</div>
+}}
+</div>
+{{AKCollapse/title|[[文件:集成战略_4_层级_2.png|25px|link=]] 密静林地|css=color:#fff;background:#5F98C9;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''密林中的角兽伏下身体，邀请访客与它们一同休憩。漆黑树影无声无息地濡染雪地，猎物却还浑然未觉。''
+
+节点长度：4  最大分支数：3<br/>节点排布：<br/>【2个战斗节点/不期而遇】→【？个？？？？】→【？个？？？？】→【2个得偿所愿】
+</div>
+{{ISArea/end|class=lose
+|联系中断
+|<span class{{=}}"big">Trapped in the White Walls<br>风雪蔽目</span>
+|<div style{{=}}"padding: 0.5em 0;">''迷路的探险者撞入无光的丛林深处，指南针再也不能指明前行的方向。''</div>
+}}
+</div>
+{{AKCollapse/title|[[文件:集成战略_4_层级_3.png|25px|link=]] 昧明冻土|css=color:#fff;background:#6880A7;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''严寒刺入骨髓，林木逐渐稀疏，黑色的苔原析出星星点点的虹光。路线图已是一片空白，谁的指引可以信任？''
+
+节点长度：5  最大分支数：4<br/>节点排布：<br/>【3个战斗节点/不期而遇】→【？个？？？？】→【？个？？？？】→【？个？？？？】→【险路恶敌】
+</div>
+{{ISArea/end|class=lose
+|联系中断
+|<span class{{=}}"big">Trapped in the White Walls<br>风雪蔽目</span>
+|<div style{{=}}"padding: 0.5em 0;">''探索者曾行走在昏昧之中，而现在跌向冻土。萨米说出关于你的，唯一和最后的谶语。''</div>
+}}
+</div>
+{{AKCollapse/title|[[文件:集成战略_4_层级_4.png|25px|link=]] 积冰岩骸|css=color:#fff;background:#4D6785;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''探索者投向晦暗北方的视线被阻隔，坚韧的萨米抬起山脉，冷酷如岩的战士筑起高墙。还要继续向前走吗？''
+
+节点长度：5  最大分支数：4<br/>节点排布：<br/>【3个战斗节点/不期而遇】→【？个？？？？】→【？个？？？？】→【？个？？？？】→【3个得偿所愿】
+</div>
+{{ISArea/end|class=lose
+|联系中断
+|<span class{{=}}"big">Trapped in the White Walls<br>风雪蔽目</span>
+|<div style{{=}}"padding: 0.5em 0;">''越过边界的勇气或许会被常人斥为鲁莽，但自然从来一言不发，无论它收留了什么。''</div>
+}}
+</div>
+{{AKCollapse/title|<span class{{=}}"img5">[[文件:集成战略_4_层级_5.png|25px|link=]]</span> 无瑕花园|css=color:#174074;background:#acc7db;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''跨过群山，生命再无声息。从远古直至此刻，坚冰封存无数生灵，繁育出形如花簇的结晶。''
+
+节点长度：6  最大分支数：4<br/>节点排布：<br/>【3个战斗节点/不期而遇】→【？个？？？？】→【？个？？？？】→【？个？？？？】→【？个命运所指】→【险路恶敌】
+</div>
+{{ISArea/end|class=lose
+|联系中断
+|<span class{{=}}"big">Trapped in the White Walls<br>风雪蔽目</span>
+|<div style{{=}}"padding: 0.5em 0;">''不必再用冰杖敲敲打打，你沉入其中，和过往的时间一同被影子覆盖，而冰原永无尽头。''</div>
+}}
+<!--ED1+2--->
+{{AKCollapse|css=max-width:750px;margin-top:0.5em;}}
+{{AKCollapse/title|若成功完成结局|css=text-align:center;}}
+<div class="AKCollapse-content">
+{{ISArea/end|class=end1
+|<span class{{=}}"big">TO TALK WITH THE MOUNTAINS<br>越过群山</span>
+}}
+'''进入方式'''
+* 第5层的倒数第2个节点固定为【命运所指】，事件固定为[[探索者的银凇止境/事件一览#走过萨米的臂膀|'''走过萨米的臂膀''']]。
+* （非必须）[[探索者的银凇止境/事件一览#走过萨米的臂膀|'''走过萨米的臂膀''']]：在该事件中选择【前进】。
+* 以不持有【无垠赠礼】或【维度流质】的状态通过第5层【[[ISW-DF 巍峨银凇|巍峨银凇]]】（挑战自然·12+难度可能为【[[ISW-DF 深寒造像|深寒造像]]】），即可完成游戏结局。
+</div>
+<!---ED2--->
+{{AKCollapse/title|或者完成另一游戏结局|css=text-align:center;}}
+<div class="AKCollapse-content">
+{{ISArea/end|class=end2
+|<span class{{=}}"big">WINTERFALL<br>直至冬夜降临</span>
+}}
+'''进入方式'''
+* 完成游戏结局【越过群山】，解锁本结局的相关选项和密文板。
+* 在【失与得】节点中选择会导致【坍缩值+4】的选项，获取【空无】【伤痕】两块密文板。
+** 任意失与得事件均存在该选项。
+** 【失与得】节点可以通过点亮【文化比较】的相应节点后，从第2层起自然生成，或通过密文板生成。
+* 在抵达第5层倒数第3个节点前进行一次组合【空无】与【伤痕】的密文宣告。这会将其右侧的一个节点变为【命运所指】，事件固定为[[探索者的银凇止境/事件一览#木裂前兆|木裂前兆]]。
+* [[探索者的银凇止境/事件一览#木裂前兆|'''木裂前兆''']]：在该事件中选择【搜寻营地】，获得收藏品【树痕之盔】。
+* [[探索者的银凇止境/事件一览#走过萨米的臂膀|'''走过萨米的臂膀''']]：在该事件中选择【戴上头盔】，第5层险路恶敌变更为【[[ISW-DF 萨米之熵|萨米之熵]]】（挑战自然·12+难度可能为【[[ISW-DF 虚无之偶|虚无之偶]]】），最终BOSS替换为【[[“木裂”埃克提尔尼尔]]】。
+** '''此情况下选择【前进】将失去本结局。'''
+* 以不持有【无垠赠礼】或【维度流质】的状态通过第5层，即可完成游戏结局。
+</div>
+</div>
+<!--ED1+2--->
+</div>
+{{AKCollapse/title|<span class{{=}}"img6">[[文件:集成战略_4_层级_6.png|25px|link=]]</span> 远见之构|css=color:#174074;background:linear-gradient(90deg, #acc7db, #57b0c1);}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''无法回避的命运伫立在冰原的尽头，<br>此刻，所有人都能看见它。''
+
+节点长度：4  最大分支数：2<br/>节点排布：<br/>【诡意行商】→【2个非战斗节点】→【2个战斗节点】→【险路恶敌】
+</div>
+{{ISArea/end|class=lose
+|联系中断
+|<span class{{=}}"big">Trapped in the White Walls<br>风雪蔽目</span>
+|<div style{{=}}"padding: 0.5em 0;">''那远见于你而言仍是未来。''</div>
+}}
+<!--ED3--->
+{{AKCollapse|css=max-width:750px;margin-top:0.5em;}}
+{{AKCollapse/title|若成功完成结局|css=text-align:center;}}
+<div class="AKCollapse-content">
+{{ISArea/end|class=end3
+|<span class{{=}}"big">LONG INTO AN ABYSS<br>自深处的一瞥</span>
+}}
+'''进入方式'''
+* 完成游戏结局【直至冬夜降临】，解锁本结局的相关选项和收藏品。
+* 在【先行一步】节点中选择【听取凛视的意见】，获得收藏品【路网】。
+** 【先行一步】节点可以通过点亮【文化比较】的相应节点后，从第2层起自然生成，或通过密文板生成。
+** 获得【路网】后，除第6层外的所有普通战斗和紧急战斗将出现额外的敌人。<br>可在各个关卡页面查阅受【路网】影响在每个战斗生成的额外敌人。
+* 获得【路网】后，凛视会在下一层的最下方通路的某处画出如下'''无纵向通路'''的序列：【-紧急作战-命运所指-】，该命运所指的事件固定为[[探索者的银凇止境/事件一览#悲观者囚笼|悲观者囚笼]]。前往这条道路继续后续流程。
+** 该【命运所指】可能会覆盖第5层倒数第2个节点处、原为[[探索者的银凇止境/事件一览#走过萨米的臂膀|'''走过萨米的臂膀''']]的【命运所指】。
+** '''若未能前往此道路，则本次探索永久失去本结局。'''
+* [[探索者的银凇止境/事件一览#悲观者囚笼|'''悲观者囚笼''']]：在该事件中选择【捧起祭坛上的花】，获得收藏品【无垠赠礼】。
+* 以持有【无垠赠礼】，但不持有【维度流质】的状态下通过第5层，进入第6层。最终BOSS关为[[ISW-DF 园丁|园丁]]（挑战自然·12+难度可能为【[[ISW-DF 哨兵|哨兵]]】），最终BOSS为[[无垠回荡克雷松]]。
+*以不持有【维度流质】的状态通过第6层即完成结局。
+</div>
+</div>
+<!--ED3--->
+</div>
+{{AKCollapse/title|[[文件:集成战略_4_层级_7.png|25px|link=]] 永恒之尘|css=color:white;background:linear-gradient(90deg, #cfbfff, #605892);}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''无始无终的时间被有限的生命度量，探索者的脚步扬起亘古之中的沙尘。''
+
+节点长度：5  最大分支数：1<br/>节点排布：<br/>【诡意行商】→【[[探索者的银凇止境/事件一览#重构|命运所指（重构）]]】→【战斗节点（第6层）】→【[[探索者的银凇止境/事件一览#探索者的一小步|命运所指（探索者的一小步）]]】→【险路恶敌】
+</div>
+{{ISArea/end|class=lose
+|联系中断
+|<span class{{=}}"big">Trapped in the White Walls<br>风雪蔽目</span>
+|<div style{{=}}"padding: 0.5em 0;">''一粒沙尘仍然太过沉重，你不曾预期，也不曾后悔。''</div>
+}}
+<!--ED4--->
+{{AKCollapse|css=max-width:750px;margin-top:0.5em;}}
+{{AKCollapse/title|若成功完成结局|css=text-align:center;}}
+<div class="AKCollapse-content">
+{{ISArea/end|class=end4
+|<span class{{=}}"big">WHAT BEGINS FOLLOWS WHAT ENDS<br>终始</span>
+}}
+'''进入方式'''
+* 在本主题【内容拓展·Ⅱ】上线后完成任一可用的游戏结局，解锁本结局的相关事件和收藏品；
+* 在探索中获取收藏品【视界邀约】（可在所有常规入手方式中获取，在【诡意行商】处会以原价1源石锭的价格大概率出售）。<br>获得【视界邀约】后，在不期而遇节点遭遇事件[[探索者的银凇止境/事件一览#变化|'''变化''']]（获得后进入【深埋迷境】外的不期而遇时大概率遭遇，不期而遇节点没有处于全面勘察状态时更有可能遭遇）。
+* [[探索者的银凇止境/事件一览#变化|'''变化''']]：选择【出示视界邀约】，进入战斗【[[ISW-SP 黄沙幻境|黄沙幻境]]】。<br>完成战斗后选择获取【维度流质】。
+* 以持有【维度流质】的状态通过第5层后可进入该层（温标¬ΔS）。<br>若获取【维度流质】时在第6层【远见之构】（温标-89），则还需要通过【远见之构】才会进入该层。<br> 该层具有多种特殊性质：
+** 最终BOSS关为[[ISW-DF 时光之沙|时光之沙]]（挑战自然·12+难度可能为【[[ISW-DF 迈入永恒|迈入永恒]]】），最终BOSS为[[路加萨尔古斯，历法之王]]与[[哈兰杜汗，大地之鞭]]。
+** 视为独立的一层，会叠加挑战自然中的敌人难度（于第5层后进入时叠加至6层，于第6层后进入时叠加至7层）。
+** '''进入该层时坍缩值不会增加。'''使用科学主义分队时亦不会增加抗干扰指数。
+*[[探索者的银凇止境/事件一览#重构|'''重构''']]：选择强行介入（获得负面收藏品）、支付高额资源或消耗特殊收藏品中的一个方式来进行连续三个阶段的修复工作：
+**阶段1：清除坍缩污染<br>无视坍缩：获得【坍缩之种】（所有我方单位攻击力与生命值-15%）<br>或 消耗3抗干扰指数 / 失去【安玛的爱】
+**阶段2：修复破损设施<br>强行修复：获得【空间碎片】（可携带干员-4）<br>或 消耗50源石锭 / 失去【树痕之盔】/ 失去【安玛的爱】
+**阶段3：解决供能问题<br>粗暴解决：获得【深度灼痕】（目标生命上限-12）<br>或 消耗20希望 / 失去【无垠赠礼】/ 失去【安玛的爱】
+*[[探索者的银凇止境/事件一览#探索者的一小步|'''探索者的一小步''']]：随机遭遇 获得5护盾 / 获得1个收藏品 / 进阶2名干员但增加2坍缩值 / 招募任意一个干员但增加2坍缩值 / 遭遇1场[[ISW-SP 亘古仇敌|特殊战斗]] 中的一个结果
+*通过本层即完成结局。
+</div>
+</div>
+<!--ED4--->
+</div>
+{{AKCollapse/title|[[文件:集成战略_4_层级_未知.png|25px|link=]] 深埋迷境|css=color:#fff;background:linear-gradient(90deg, #5b636b, #a1b9c2);}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''人迹罕至的深林一隅，迎来了又一批新的客人。大自然从不欢迎，也从不拒绝。''
+
+节点长度：？  最大分支数：？<br/>可能的节点排布：<br/>①【3个诡意行商】→【3个诡意行商】<br/>②【2个不期而遇/失与得】→【2个不期而遇/失与得】<br/>③【2个非战斗节点】→【2个非战斗节点】→【2个非战斗节点】<br/>④【2个战斗节点】→【3个非战斗节点】→【不期而遇/兴致盎然】<br/>⑤【2个战斗节点】→【2个非战斗节点】→【不期而遇/兴致盎然】<br/>⑥【2个战斗节点】→【2~3个战斗节点】→【2个不期而遇】<br/>⑦【3个战斗节点】→【1个得偿所愿】<br/>⑧【3个战斗节点】→【2个战斗节点】<br/>⑨【2个战斗节点】→【3个战斗节点】
+</div>
+{{ISArea/end|class=lose
+|联系中断
+|<span class{{=}}"big">Trapped in the White Walls<br>风雪蔽目</span>
+|<div style{{=}}"padding: 0.5em 0;">''因此，当你倒在土壤中，当你化作养料时，大自然仍选择袖手旁观。''</div>
+}}
+'''进入方式'''<br>
+此层级为隐藏层。在遭遇并进入“树篱之途”节点后：
+* 遭遇事件[[探索者的银凇止境/事件一览#前行的林地|前行的林地]]，选择“树上就不能走吗？”，消耗1抗干扰指数后进入该层。
+* 该层具有多种固定的节点布局。出现战斗节点的场合生成的地图与进入该区域时的层级可能出现的地图一致，但存在下列例外：
+** 于第1层进入时改为出现第2层的地图。
+** 于第6层或第7层进入时还可能生成第5层的地图。
+* 进入该层不进行【远见】判定，在该层时环境会发生变化，其具体变化会在进入该区域时显示。有可能会出现以下节点排布与环境效果：
+** 立即获得一笔资金（15源石锭），诡意行商暗藏了低价（售价-50%）的商品：固定使用排布①
+** 每前进一步都能获得希望（每步+2希望）：使用排布②或③
+** 我方单位生命值和攻击力上升（各+30%)，战场中出现大量【国度】(最多12个可部署位)：使用包含战斗节点的排布
+** 我方单位攻击力下降（-40%)，但对距离2格或以上的敌人伤害大幅提升（+100%）：使用包含战斗节点的排布
+** 我方可同时部署人数大幅减少（-4，不会低于2），但干员再部署时间大幅缩短（-80%）：使用包含战斗节点的排布
+** 所有干员的技力消耗降低（-30%），技能变为自动开启：使用包含战斗节点的排布
+** 所有敌人移动速度下降（-50%），但重量（+1）、防御力（+800）、法术抗性提升（+30）：使用包含战斗节点的排布
+** 目标生命上限提升（永久+3），但此处敌方会减少更多目标生命（减少量+1）：使用包含战斗节点的排布
+* 通过该层后将会返回进入“树篱之途”节点时的区域。
+</div>
+</div>
+
+'''本主题中指挥等级提升效果存在差异：'''
+* 因本主题中目标生命值存在上限，因此在指挥等级升至3、6、9、10级时将各自增加1目标生命值上限。
+{| class="wikitable mw-collapsible mw-collapsed" style="text-align:center;white-space:normal"
+|-
+! 指挥等级 !! 升级需求经验值 !! 等级效果 !! 携带干员数量 !! 生命值上限
+|-
+| 1 || 10 || —— || —— || ——
+|-
+| 2 || 24 || 希望+4/+4 || —— || ——
+|-
+| 3 || 36 || 希望+4/+4 || —— || +1
+|-
+| 4 || 40 || 希望+5/+5 || —— || ——
+|-
+| 5 || 55 || 希望+6/+6 || —— || ——
+|-
+| 6 || 65 || 希望+6/+6 || 数量+1 || +1
+|-
+| 7 || 70 || 希望+6/+6 || —— || ——
+|-
+| 8 || 75 || 希望+7/+7 || —— || ——
+|-
+| 9 || 80 || 希望+8/+8 || 数量+1 || +1
+|-
+| 10|| —— || 希望+8/+8 || 数量+1 || +1
+|-
+|}
+
+不同区域中作战获得的指挥经验和源石锭有所不同，具体如下：
+<!-- 请后来的各位在填写数据时注意一下认知塑造的指挥经验加成和完美的战术加成，倒推计算后填写 -->
+{{#widget:style|style=
+.is4-exp-toggle {
+  display:inline-flex;
+  align-items:center;
+  gap:0.35em;
+  margin-left:0.65em;
+  padding:0.18em 0.75em;
+  border:0;
+  border-radius:3px;
+  background:#36c;
+  color:#fff;
+  font-size:12px;
+  font-weight:normal;
+  line-height:1.45;
+  cursor:pointer;
+  user-select:none;
+}
+.is4-exp-toggle-full {
+  background:#54595d;
+  color:#fff;
+}
+.is4-exp.is-fulltech {
+  color:#36c;
+  font-weight:bold;
+}
+.is4-exp-table-title {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:0.35em;
+  flex-wrap:wrap;
+}
+}}
+{{#vardefine:exp10|<span class="mw-collapsible is4-exp" id="mw-customcollapsible-is4ExpFullTech">10</span><span class="mw-collapsible mw-collapsed is4-exp is-fulltech" id="mw-customcollapsible-is4ExpFullTech">13</span>}}{{#vardefine:exp12|<span class="mw-collapsible is4-exp" id="mw-customcollapsible-is4ExpFullTech">12</span><span class="mw-collapsible mw-collapsed is4-exp is-fulltech" id="mw-customcollapsible-is4ExpFullTech">15</span>}}{{#vardefine:exp14|<span class="mw-collapsible is4-exp" id="mw-customcollapsible-is4ExpFullTech">14</span><span class="mw-collapsible mw-collapsed is4-exp is-fulltech" id="mw-customcollapsible-is4ExpFullTech">18</span>}}{{#vardefine:exp15|<span class="mw-collapsible is4-exp" id="mw-customcollapsible-is4ExpFullTech">15</span><span class="mw-collapsible mw-collapsed is4-exp is-fulltech" id="mw-customcollapsible-is4ExpFullTech">19</span>}}{{#vardefine:exp16|<span class="mw-collapsible is4-exp" id="mw-customcollapsible-is4ExpFullTech">16</span><span class="mw-collapsible mw-collapsed is4-exp is-fulltech" id="mw-customcollapsible-is4ExpFullTech">21</span>}}{{#vardefine:exp18|<span class="mw-collapsible is4-exp" id="mw-customcollapsible-is4ExpFullTech">18</span><span class="mw-collapsible mw-collapsed is4-exp is-fulltech" id="mw-customcollapsible-is4ExpFullTech">23</span>}}{{#vardefine:exp20|<span class="mw-collapsible is4-exp" id="mw-customcollapsible-is4ExpFullTech">20</span><span class="mw-collapsible mw-collapsed is4-exp is-fulltech" id="mw-customcollapsible-is4ExpFullTech">26</span>}}{{#vardefine:exp24|<span class="mw-collapsible is4-exp" id="mw-customcollapsible-is4ExpFullTech">24</span><span class="mw-collapsible mw-collapsed is4-exp is-fulltech" id="mw-customcollapsible-is4ExpFullTech">31</span>}}{{#vardefine:exp30|<span class="mw-collapsible is4-exp" id="mw-customcollapsible-is4ExpFullTech">30</span><span class="mw-collapsible mw-collapsed is4-exp is-fulltech" id="mw-customcollapsible-is4ExpFullTech">39</span>}}{{#vardefine:exp32_36|<span class="mw-collapsible is4-exp" id="mw-customcollapsible-is4ExpFullTech">32/36</span><span class="mw-collapsible mw-collapsed is4-exp is-fulltech" id="mw-customcollapsible-is4ExpFullTech">42/47</span>}}{{#vardefine:exp50_50|<span class="mw-collapsible is4-exp" id="mw-customcollapsible-is4ExpFullTech">50/50</span><span class="mw-collapsible mw-collapsed is4-exp is-fulltech" id="mw-customcollapsible-is4ExpFullTech">66/66</span>}}{{#vardefine:exp70_70|<span class="mw-collapsible is4-exp" id="mw-customcollapsible-is4ExpFullTech">70/70</span><span class="mw-collapsible mw-collapsed is4-exp is-fulltech" id="mw-customcollapsible-is4ExpFullTech">93/93</span>}}
+{| class="wikitable mw-collapsible mw-collapsed logo" style="text-align:center;width:min(600px, 100%);white-space:normal"
+|-
+! colspan=7 | <span class="is4-exp-table-title"><span>作战指挥经验值及源石锭数量{{popup|内容=此处基础数值表示不受战斗经验加成（包括文化研究、收藏品）/源石锭加成影响时，能获取的基础指挥经验值和基础源石锭数量。多个指挥经验加成之间乘算叠加，最终结果向下取整}}</span><span class="mw-customtoggle-is4ExpFullTech mw-collapsible is4-exp-toggle" id="mw-customcollapsible-is4ExpFullTech">显示满级文化研究加成</span><span class="mw-customtoggle-is4ExpFullTech mw-collapsible mw-collapsed is4-exp-toggle is4-exp-toggle-full" id="mw-customcollapsible-is4ExpFullTech">显示基础数值</span></span>
+|-
+! rowspan=2  width=150px| 作战区域 !! colspan=2 | 普通作战 !! colspan=2 | 紧急作战 !! colspan=2| 险路恶敌{{popup|内容=同种领袖敌人的关卡具有变体，相对更难的关卡获得的指挥经验更多}}
+|-
+! 指挥经验 !! 源石锭 !! 指挥经验 !! 源石锭 !! 指挥经验 !! 源石锭
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_4_层级_1.png|x25px|link=]]
+| {{#var:exp10}} || 2 || {{#var:exp12}} || 3 || —— || ——
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_4_层级_2.png|x25px|link=]]
+| {{#var:exp12}} || 2 || {{#var:exp18}} || 3 || —— || ——
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_4_层级_3.png|x25px|link=]]
+| {{#var:exp14}} || 2 || {{#var:exp24}} || 4 || {{#var:exp32_36}} || 5/6
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_4_层级_4.png|x25px|link=]]
+| {{#var:exp16}} || 3 || {{#var:exp30}} || 4 || —— || ——
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_4_层级_5.png|x25px|link=]]
+| {{#var:exp20}} || 3 || {{#var:exp36}} || 5 || {{#var:exp50_50}} || 7/7
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_4_层级_6.png|x25px|link=]]
+| {{#var:exp20}} || 3 || {{#var:exp36}} || 5 || {{#var:exp70_70}} || 8/8
+|-
+|colspan=7|
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_4_层级_未知.png|x25px|link=]]
+|colspan=7|与战斗节点所属层/特殊战斗一致
+|-
+! colspan=7 | 特殊作战指挥经验值及源石锭数量
+|-
+! colspan=3 | 作战关卡 !! colspan=2 | 指挥经验 !! colspan=2 | 源石锭
+|-
+| colspan=3 | 事件 [[探索者的银凇止境/事件一览#沼泽里的抽泣声|沼泽里的抽泣声]]<br>[[ISW-DF 半吊子之旅]] || colspan=2 | {{#var:exp10}} || colspan=2 | 1
+|-
+| colspan=3 | 事件 [[探索者的银凇止境/事件一览#有利可图|有利可图]]<br>[[ISW-DF 无中生钱]] || colspan=2 | {{#var:exp15}} || colspan=2 | 2
+|-
+| colspan=3 | 事件 [[探索者的银凇止境/事件一览#随行人员|随行人员]]<br>[[ISW-DF 豪华车队]] || colspan=2 | {{#var:exp20}} || colspan=2 | 3
+|-
+| colspan=3 | 事件 [[探索者的银凇止境/事件一览#邪恶计划鸭|邪恶计划鸭]]<br>[[ISW-DF “正义使者”]] || colspan=2 | {{#var:exp30}} || colspan=2 | 5
+|-
+| colspan=3 | 事件 [[探索者的银凇止境/事件一览#百里连营|百里连营]]<br>[[ISW-SP 天途半道]] || colspan=2 | {{#var:exp24}} || colspan=2 | 1
+|-
+| colspan=3 | 事件 [[探索者的银凇止境/事件一览#请君入戏|请君入戏]]<br>[[ISW-SP 夙愿将偿]] || colspan=2 | {{#var:exp16}} || colspan=2 | 4
+|-
+| colspan=3 | 事件 [[探索者的银凇止境/事件一览#北风女巫|北风女巫]]<br>[[ISW-SP 惩罚]] || colspan=2 | {{#var:exp18}} || colspan=2 | 3
+|-
+| colspan=3 | 事件 [[探索者的银凇止境/事件一览#时刻警惕|时刻警惕]]<br>[[ISW-SP 英雄无名]] || colspan=2 | {{#var:exp24}} || colspan=2 | 1
+|-
+| colspan=3 | 事件 [[探索者的银凇止境/事件一览#猜疑链|猜疑链]]<br>[[ISW-SP 腹背受敌]] || colspan=2 | {{#var:exp16}} || colspan=2 | 3
+|-
+| colspan=3 | 事件 [[探索者的银凇止境/事件一览#变化|变化]]<br>[[ISW-SP 黄沙幻境]] || colspan=2 | {{#var:exp16}} || colspan=2 | 4
+|-
+| colspan=3 | 事件 [[探索者的银凇止境/事件一览#探索者的一小步|探索者的一小步]]<br>[[ISW-SP 亘古仇敌]] || colspan=2 | {{#var:exp24}} || colspan=2 | 1
+|-
+| colspan=3 | 商店战斗<br>[[ISW-SP 长期试用]] || colspan=2 | {{#var:exp12}} || colspan=2 | 5
+|-
+| colspan=3 | 商店战斗<br>[[ISW-SP 自然条款]] || colspan=2 | {{#var:exp20}} || colspan=2 | 5
+|-
+|}
+
+==事件节点==
+{{#Widget:Math}}
+{{参阅|探索者的银凇止境/事件一览|本主题的所有事件信息}}
+* {{color|#a29cfe|COMBAT OPS.}}　作战
+: ''大家手里都拿着武器，肯定不是来谈判的。''
+: 遭遇一场随机战斗，不同区域的敌人作战方式会有所不同。战胜敌人可以'''获取随机奖励'''。
+: ※基于侧向道路机制，存在决定暂时避开，而又可以通过侧向道路进入某个作战节点的场合。已生成地图名的作战节点不会产生变动。
+: ※若节点位于区域最终位置，将无法被改变节点类型。
+: ※处于<span style="color: #e1f5fe;text-shadow: 0 0 3px #03a9f4, 0 0 5px black, 0 0 5px black;">全面勘察状态</span>时，将可勘察本次战斗后可获得的密文板。
+: {| class="wikitable mw-collapsible mw-collapsed" style="display:table;"
+! colspan=2 | 全面勘察返回信息
+|-
+| ''（若干密文板图标）''
+| 本次战斗可获得的密文板
+|-
+| 萨米还没有开口向你预示什么
+| 本次战斗不会获得密文板
+|}
+* {{color|#ff6f60|EMERGENCY OPS.}}　紧急作战
+: ''有些暴力可能会超出你的预期，这很常见。''
+: 遭遇一场'''难度更高'''的战斗，相比于普通作战，敌人的强度会显著提升，战胜敌人'''可以获取的奖励也更多'''。
+: ※基于侧向道路机制，存在决定暂时避开，而又可以通过侧向道路进入某个作战节点的场合。已生成地图名的作战节点不会产生变动。
+: ※若节点位于区域最终位置，将无法被改变节点类型。
+: ※处于<span style="color: #e1f5fe;text-shadow: 0 0 3px #03a9f4, 0 0 5px black, 0 0 5px black;">全面勘察状态</span>时，将可勘察本次战斗后可获得的密文板。
+* {{color|#574fb8|THE ROOT}}　险路恶敌
+: ''坏人，恶棍，诅咒之人......你有麻烦了。''
+: 遭遇一场有'''领袖级别敌人'''出没的极难战斗。
+: ※'''固定为'''标准勘察状态，无法被改变节点类型。
+* {{color|#80e2ff|ENCOUNTER}}　不期而遇
+: ''新朋友、老对头......奇遇不会老去，陈旧的只有伤疤。''
+: 遭遇一次随机事件。不同区域的事件内容会有所不同。<br>※某些特殊事件只会在达成特定条件时出现。
+: ※处于<span style="color: #e1f5fe;text-shadow: 0 0 3px #03a9f4, 0 0 5px black, 0 0 5px black;">全面勘察状态</span>时，将可勘察出该节点事件的主要选项。
+: {| class="wikitable mw-collapsible mw-collapsed" 
+! colspan=2 | 全面勘察返回信息
+|-
+| 树影摇曳，似乎有一场狩猎正等待着你入场。{{color|#009eff|与熟悉的对手战斗}}
+| 将遭遇与[[鸭爵]]/[[高普尼克]]/[[流泪小子]]相关的可战斗事件
+|-
+| 树影摇曳，似乎有一场狩猎正等待着你入场。{{color|#009eff|与特殊的敌人战斗}}
+| 将遭遇可进行特殊挑战的可战斗事件
+|-
+| 火光闪烁，或许会有意外的发现。{{color|#009eff|可获得希望/回复生命/提升抗干扰指数/降低坍缩值}}
+| rowspan=3 | 可在事件中获得对应的资源
+|-
+| 火光闪烁，或许会有意外的发现。{{color|#009eff|可获得密文板}}
+|-
+| 火光闪烁，或许会有意外的发现。{{color|#009eff|可招募干员}}
+|-
+| 仪器有所反应，附近也许能发现古怪有用的物件？{{color|#009eff|可获得随机收藏品}}
+| 可获得收藏品
+|-
+| 仪器有所反应，附近也许能发现古怪有用的物件？{{color|#009eff|可获得特殊的收藏品}}
+| 可获得只能通过不期而遇事件获得的收藏品
+|}
+* {{color|#4994ff|SAFE HOUSE}}　安全的角落
+: ''这里不会有人打扰，食物和水也很充足，别一直紧绷着神经了。''
+: 可以临时休息片刻的节点。在此获取可选的随机三个增益中的一个。
+: ※处于<span style="color: #e1f5fe;text-shadow: 0 0 3px #03a9f4, 0 0 5px black, 0 0 5px black;">全面勘察状态</span>时，将可勘察出给出选项中的一种。
+: {| class="wikitable mw-collapsible mw-collapsed" 
+! 全面勘察返回信息
+|-
+| 这座科考站似乎墙壁很坚固，可以安心休息一下了。{{color|#009eff|可提升目标生命上限}}
+|-
+| 这座科考站似乎设施很完善，可以在这里训练一些技巧。{{color|#009eff|可进阶干员}}
+|-
+| 这座科考站似乎留下了一些科考记录，可以将前人的经验分享给你和同行者。{{color|#009eff|可获得希望}}
+|-
+| 这座科考站似乎物资很充足，可以考虑如何分配给更多的人手。{{color|#009eff|可提升携带干员数}}
+|}
+* {{color|#7fe3fe|RECREATION}}　兴致盎然
+: ''靠着些微小的乐趣，对抗漫漫旅程中的琐碎与困苦。''
+: 遭遇一次随机娱乐事件。交换不同种类的资源，或者消耗资源换取随机奖励。
+: ※处于<span style="color: #e1f5fe;text-shadow: 0 0 3px #03a9f4, 0 0 5px black, 0 0 5px black;">全面勘察状态</span>时，将可勘察出该节点事件需要付出的资源。
+: {| class="wikitable mw-collapsible mw-collapsed" 
+! colspan=2 |全面勘察返回信息
+|-
+| 似乎有个萨米人在对你比划，问你有没有多余的硬币。别试图用石子糊弄任何人。{{color|#009eff|付出源石锭抽取奖励}} || [[探索者的银凇止境/事件一览#北地巫师竞技|北地巫师竞技]]
+|-
+| 有些萨米习俗能暂时解忧，也能让外来人水土不服。{{color|#009eff|付出目标生命抽取奖励}} || [[探索者的银凇止境/事件一览#最好的朋友|最好的朋友]]
+|-
+| 自然的奇景值得人们冒险，科技的造物往往为此而生。{{color|#009eff|付出抗干扰指数抽取奖励}} || [[探索者的银凇止境/事件一览#深渊入口|深渊入口]]
+|}
+* {{#var:newbadge}}　{{color|#80e2ff|PROPHECY}}　命运所指
+: ''你的脚踏在路上、泥中还是雪里？''
+: 在这里，你将来到重要的抉择时刻。
+: ※无法作为密文板目标。
+: <span style="color: #e1f5fe;text-shadow: 0 0 3px #03a9f4, 0 0 5px black, 0 0 5px black;">全面勘察状态</span>固定返回信息：''错综的命运在你眼前显出踪迹。''
+* {{#var:newbadge}}　{{color|#1d7767|WISH}}　得偿所愿
+: ''许愿的形式千奇百怪，而愿望本身却大同小异。''
+: 获得一个免费的收藏品。
+: ※默认只有一个可选收藏品，当抗干扰指数大于1和3时将各自增加一个可选的收藏品。
+: ※处于<span style="color: #e1f5fe;text-shadow: 0 0 3px #03a9f4, 0 0 5px black, 0 0 5px black;">全面勘察状态</span>时，将可勘察该节点内“鲍勃杂货店中的滞销产品”。
+* {{#var:newbadge}}　{{color|#0c493d|ROGUE TRADER}}　诡意行商
+: ''不是盟友也不是敌人，有些人喜欢站在中间。''
+: 可以消耗源石锭购买道具（包括招募券和战术道具）、收藏品和密文板的商店。
+: 第一层<初霜湖泽>的商店必定出售1个支援道具，且仅会出现先锋/术师/医疗3种职业的招募券。
+: '''※在【[[#文化比较|文化比较]]】中点亮“表达规则”后，每个诡意行商节点均可提供1次刷新商店的机会。'''
+: ※坎诺特还将提供勘察设备的维护装置：
+: {{集成战略道具|设备维护装置|用途=对勘察设备进行维护升级，抗干扰指数提升1点<br><span style="font-weight: initial;;">''部分诡意行商节点{{popup|颜色=#33A6FF|内容=除一层<初霜湖泽>外的诡意行商节点出售（在一层进入的<深埋迷境>算作第二层，会出售此商品）}}提供此装置''</span>|售价=12}}
+: '''※前瞻性投资系统'''在本主题中仍然有效且不与其他主题互通，但存在以下更新：
+<div style="background: #227c6c; border-radius: 5px; padding: 10px; box-shadow: 0 4px 5px 0px #0000004f; color:white;" class="mw-collapsible" id="mw-customcollapsible-ro2shopinner">
+* 投资奖赏更新：
+: {| class="wikitable mw-collapsible mw-collapsed" style="text-align:center;white-space:normal;display:table;color:black;background:white;"
+! 历史最高投资额 !! 投资奖赏
+|-
+| 25 || 前瞻性投资系统解锁取款功能
+|-
+| 100 || <span style="border-bottom:1px solid black;" class="mw-customtoggle-ro2shopinner">坎诺特向你展示了货柜？{{mdi|chevron-right}}</span>
+|-
+| 200 || 诡意行商中会额外出售一个商品
+|-
+| 325 || 解锁收藏品【[[探索者的银凇止境/仪式用品索引#坎诺特印记|坎诺特印记]]】
+|-
+| 500 || 诡意行商中会额外出售一个商品
+|}
+* '''余额提取'''功能解锁后，无论是否投资受限，都可以消耗和当前节点取款次数相同的余额提取1源石锭（等效于消耗\( \frac{n(n+1)}{2} \)余额提取\( n \)源石锭），单个节点最多提取12次。
+</div>
+<div style="background: linear-gradient(180deg, #227c6c, #481f20); border-radius: 5px; padding: 10px; box-shadow: 0 4px 5px 0px #0000004f; color:white;" class="mw-collapsible mw-collapsed" id="mw-customcollapsible-ro2shopinner">
+<span style="background: #ffffff40; padding: 1px 15px; border-radius: 2px;" class="mw-customtoggle-ro2shopinner">{{mdi|chevron-left}} 返回</span>
+
+当玩家在本主题的最高投资额达到100时，画面左下角将出现“试探性碰碰商品”按钮，连续点击可激怒坎诺特。
+
+此时玩家可以“听坎诺特的”，或者“请”坎诺特“降价”。
+* 选择“听坎诺特的”，则无事发生。
+* 选择“请”坎诺特“降价”，则会进入特殊的商店战斗（到达第4层前进入[[ISW-SP 长期试用|{{color|yellow|长期试用}}]]，第4层及之后进入[[ISW-SP 自然条款|{{color|yellow|自然条款}}]]）。<br>通关后即可洗劫坎诺特的商店（当前商店内所有商品免费购买），但坎诺特会离开，且在本次探索内之后的诡意行商节点将不再提供任何功能（空无一物）。
+: 此时如果处于<span style="color: #e1f5fe;text-shadow: 0 0 3px #03a9f4, 0 0 5px black, 0 0 5px black;">全面勘察状态</span>，将只有提示“这里有什么人停留过的痕迹，还有一只似乎在开口嘲笑的空货箱”。
+</div>
+: ※处于<span style="color: #e1f5fe;text-shadow: 0 0 3px #03a9f4, 0 0 5px black, 0 0 5px black;">全面勘察状态</span>时，将可勘察该节点内“提供的部分商品”。
+{{参阅|探索者的银凇止境/诡意行商|坎诺特的互动记录}}
+<span style="background: linear-gradient(90deg, #4a7aad, #91dded); color: white; padding: 0px 5px; border-radius: 2px;">MORE!</span> '''在文化比较中点亮相关加成后'''，还将可能'''自然出现'''以下新的事件节点：
+* {{color|#7ce5ff|LOST AND FOUND}}　失与得
+: ''失去的空洞与无措，会被获得的满足与喜悦填充。''
+: 可以选择自己持有但不需要的一个收藏品或密文板来交换。
+: ※可交换的物品类型受具体事件制约。交换后可获得的物品/提供的选项受给出的物品稀有度影响。
+: ※结局相关物品不可用于交换，具体可交换情况参见[[探索者的银凇止境/仪式用品索引|仪式用品索引（收藏品一览）]]和[[探索者的银凇止境/密文板研究|密文板研究（密文板一览）]]页面。
+: ※可不选择物品并“确认交换”重新选择选项。
+: ※当触发的坍缩范式较多时将可以进行一场战斗，你可以选择完成这个试炼来获取丰厚的奖励。
+: ※处于<span style="color: #e1f5fe;text-shadow: 0 0 3px #03a9f4, 0 0 5px black, 0 0 5px black;">全面勘察状态</span>时，将可勘察出该节点物品的交换类型。
+: {| class="wikitable mw-collapsible mw-collapsed" 
+! 全面勘察返回信息
+|-
+| 于你无用的物件，有时也是他人渴望的珍宝。{{color|#009eff|可交换收藏品}}
+|-
+| 萨米在等候着与你交谈。{{color|#009eff|可交换密文板}}
+|}
+* {{color|#7ce5ff|SCOUT}}　先行一步
+: ''总有人要走在前头，好为后来的人指明道路。''
+: 可以选择一名当前招募的干员暂时离队。该干员将在下一层开始时归来，受到进阶嘉奖，并提升抗干扰指数。
+: ※进入新的一层并完成【远见】检定（如果有）后干员归队。<br>通过【树篱之途】进入【深埋迷境】也可归队，但在【深埋迷境】中离队后返回原来的区域时不会归队。
+: ※可不选择干员并“确认”重新选择选项；若不派遣干员则可选择获得2希望。
+: <span style="color: #e1f5fe;text-shadow: 0 0 3px #03a9f4, 0 0 5px black, 0 0 5px black;">全面勘察状态</span>固定返回信息：''一条小路隐藏在雪中，或许可以派人去看看。''
+* {{color|#f091f2|BOSKY PASSAGE}}　树篱之途
+: ''枝条旁，叶片外，未探之地就在身边。''
+: '''罕见出现的节点'''，玩家将会进入一整层的额外关卡。
+: ※若不选择进入额外关卡则从2源石锭/1希望/1目标生命值/1个随机收藏品中随机选择一种获得。
+: ※处于<span style="color: #e1f5fe;text-shadow: 0 0 3px #03a9f4, 0 0 5px black, 0 0 5px black;">全面勘察状态</span>时，将可勘察出该节点进入后迷境的可能布局。
+: {| class="wikitable mw-collapsible mw-collapsed" 
+! colspan=2 | 全面勘察返回信息
+|-
+| 尖锐的枝杈拦住你的去路，你隐约听到自然的咆哮声。{{color|#009eff|会遭遇作战}}
+| 此处深埋迷境仅由战斗节点组成
+|-
+| 林木连成怡人的树荫，你隐约听到欢快的人声传来。{{color|#009eff|会遇到各类事件}}
+| 此处深埋迷境仅由非战斗节点组成
+|-
+| 草木丛生，小径模糊不清，但你想去的地点一定就在前方。{{color|#009eff|会到达特殊的场所}}
+| 此处深埋迷境由战斗节点和非战斗节点共同组成
+|}
+
+==结局==
+本主题共有四个结局，其中三个结局需要达成特定条件才可解锁，其解锁方式参见本页面“[[#区域|区域]]”一节。
+{{#widget:style|style=#endding .mw-collapsible-text{color:#fff!important}
+#endding .mw-collapsible-title-center > tbody > tr:first-child > th {position:relative;}
+#endding .mw-collapsible-title-center > tbody > tr:first-child > th .mw-collapsible-toggle {position:absolute;right:.5em;top:.5em;}
+}}
+{{cbox2|lv=4|mdi=true|icon=eye-circle|title=以下内容可能包含剧透。|text=如果您希望完整地体验游戏的所有内容，请勿展开隐藏内容。<br>点击结局名称以观看相应剧情。}}
+{{cbox2|title=通过达成特定条件，还能了解这些结局的后续内容。|text=<span style="background: #ab0000; color: white; padding: 0px 5px; border-radius: 2px;">{{mdi|eye-circle}} 这些内容将不可避免地包含深层剧透</span>，前往[[探索者的银凇止境/冬夜展览馆#边缘历史集|冬夜展览馆 - 边缘历史集]]了解更多信息。}}
+<div id="endding">
+{|class="wikitable logo" style="text-align:center;width:min(600px, 100%);display:table;white-space:normal"
+|style="padding:0"|
+{|class="wikitable mw-collapsible mw-collapsed mw-collapsible-title-center" style="width:100%;margin:0;display:table;font-size:14px;white-space:normal"
+!style="color:#fff;background:#666e78"|[[RO3-END-1/NBT|{{color|#fff|TO TALK WITH THE MOUNTAINS<br>越过群山}}]]
+|-
+|style="color:#fff;background:#383838"|[[文件:Avg pic rogue 3 31.png|600px]]<br>''[[“萨米的意志”| '''<span style="color:#fff; text-decoration:underline;">群山<span>''']]已被越过，无尽冰原已留下探索者的足迹，坼裂的大地与你对话，向你质问，向你应许。求知没有尽头，厄运只是开始。''
+|-
+!达成条件
+|-
+|在任意难度且未持有【无垠赠礼】和【维度流质】的情况下完成关卡 [[ISW-DF 巍峨银凇]] 或 [[ISW-DF 深寒造像]]
+|}
+|-
+|style="padding:0"|
+{|class="wikitable mw-collapsible mw-collapsed mw-collapsible-title-center" style="width:100%;margin:0;display:table;font-size:14px;white-space:normal"
+!style="color:#fff;background:#748c9f"|[[RO3-END-2/NBT|{{color|#fff|WINTERFALL<br>直至冬夜降临}}]]
+|-
+|style="color:#434e60;background:#ced4e2;height:20px;"|<small>探索走向了不同的结局……</small><br>北方筑起的要塞已准许你通行，[[“木裂”埃克提尔尼尔|'''<span style="color:#373b48; text-decoration:underline;">战士</span>''']]将登上高墙，日夜瞭望萨米的边界。
+|-
+|style="color:#fff;background:#383838"|[[文件:Avg pic rogue 3 32.png|600px]]<br>''命运自尽头而来，降下它的帷幕，战士的最后一滴血在流出之前凝结成冰。''
+|-
+!达成条件
+|-
+|在任意难度且未持有【无垠赠礼】和【维度流质】的情况下完成关卡 [[ISW-DF 萨米之熵]] 或 [[ISW-DF 虚无之偶]]
+|}
+|-
+|style="padding:0"|
+{|class="wikitable mw-collapsible mw-collapsed mw-collapsible-title-center" style="width:100%;margin:0;display:table;font-size:14px;white-space:normal"
+!style="color:#fff;background:#2f3c6b"|[[RO3-END-3/NBT|{{color|#fff|LONG INTO AN ABYSS<br>自深处的一瞥}}]]
+|-
+|style="color:#434e60;background:#ced4e2;height:20px;"|<small>探索走向了不同的结局……</small><br>独眼巨人所见的，如今与你分享。于冰原深处，[[无垠回荡克雷松|'''<span style="color:#373b48; text-decoration:underline;">预言的全貌</span>''']]亟待揭露。
+|-
+|style="color:#fff;background:#383838"|[[文件:Avg pic rogue 3 33.png|600px]]<br>''你见过无法逾越的深邃黑暗，你感受过某一片沉甸甸的雪落在你肩头，而现在唯余寂静。''
+|-
+!达成条件
+|-
+|在任意难度且未持有【维度流质】的情况下完成关卡 [[ISW-DF 园丁]] 或 [[ISW-DF 哨兵]]
+|}
+|-
+|style="padding:0"|
+{|class="wikitable mw-collapsible mw-collapsed mw-collapsible-title-center" style="width:100%;margin:0;display:table;font-size:14px;white-space:normal"
+!style="color:#fff;background:#b1423b"|[[RO3-END-4/NBT|{{color|#fff|WHAT BEGINS FOLLOWS WHAT ENDS<br>终始}}]]
+|-
+|style="color:#434e60;background:#ced4e2;height:20px;"|<small>探索走向了不同的结局……</small><br>圆环状的门扉斜卧寒风中，等待着人们再次打开它。
+|-
+|style="color:#fff;background:#383838"|[[文件:Avg pic rogue 3 35.png|600px]]<br>''走过永恒的[[路加萨尔古斯，历法之王|'''<span style="color:#fff; text-decoration:underline;">黄沙</span>''']]与[[哈兰杜汗，大地之鞭|'''<span style="color:#fff; text-decoration:underline;">战争</span>''']]，你回到了巨构脚下。这意味着一场漫长旅途就此落下帷幕，同时，这也是新旅程的开始，跟随你的脚步，一批批探索者将启程探访巨构后的大地，终有一日，他们将寻见真相。''
+|-
+!达成条件
+|-
+|在任意难度下完成关卡 [[ISW-DF 时光之沙]] 或 [[ISW-DF 迈入永恒]]
+|}
+|}</div>
+
+==本月委托栏==
+<div class="mw-customtoggle-ro2task nomobile" style="width: fit-content;">
+{{Cbox2|lv=1|mdi=true|icon=power|iconcolor=white|bgleft=#aec5d7|bg=#536d7e|title={{color|white|本小节内容已随主题的完结而过时。}}|text={{color|white|点击本区域展开/折叠详情。}}}}
+</div>
+<div class="mw-customtoggle-ro2task nodesktop">
+{{Cbox2|lv=1|mdi=true|icon=power|iconcolor=white|bgleft=#aec5d7|bg=#536d7e|title={{color|white|本小节内容已随主题的完结而过时。}}|text={{color|white|点击本区域展开/折叠详情。}}}}
+</div>
+<div id="mw-customcollapsible-ro2task" class="mw-collapsible mw-collapsed">
+主题更新期间每月更新的当月任务。
+* 每月初会覆盖更新新一批委托（随机分配），并丢失上月进度。
+: 每次更新后将会获得4次刷新未完成委托的机会，可消耗1次机会对1个委托进行刷新。刷新出的委托会与被刷新的委托具有相同的等级，被刷新的委托会丢失进度。<br>委托等级分为A、B、C三级，分别奖励500、250、125生态标本。<br>每月必定且只会出现，也只能完成至多一个A级、一个B级和两个C级委托（即每月最多可通过此处委托获得'''1000'''生态标本）。
+* 当该次探索结束后获得的生态标本足以将科考记录的等级提升至当前等级上限时，本月委托栏中的任务将自动结束并无法获取生态标本。
+* 主题更新结束后，本月委托栏也将一并停止更新，不会再在本主题出现。
+{| class="wikitable mw-collapsed mw-collapsible" style="text-align:center; width:min(600px, 100%);"
+! 委托等级 !! 委托名 !! 任务要求
+|-
+|rowspan=6 style="background: #0f2038; color: #e8e8e8; text-shadow: -2px -2px 10px #1d83ab, 0px -2px 10px #1d83ab, 2px -2px 10px #1d83ab, -2px 0 10px #1d83ab, 2px 0 10px #1d83ab, -2px 2px 10px #1d83ab, 0px 2px 10px #1d83ab, 2px 2px 10px #1d83ab; font-size:xx-large;" | '''A'''
+|止啼
+|累计击败了流泪小子3次
+|-
+|净化厄运
+|累计去除或弱化了1个坍缩范式
+|-
+|叮叮当当
+|前瞻性投资系统中累计投资30个源石锭
+|-
+|火眼金睛
+|累计击败了巨壳藤蔓3次
+|-
+|冰雪箴言
+|累计通关1次结局
+|-
+|高普尼克杀手
+|累计击败了高普尼克3次
+|-
+|rowspan=9 style="background: #0f2038; color: #e8e8e8; text-shadow: -2px -2px 10px #1d83ab, 0px -2px 10px #1d83ab, 2px -2px 10px #1d83ab, -2px 0 10px #1d83ab, 2px 0 10px #1d83ab, -2px 2px 10px #1d83ab, 0px 2px 10px #1d83ab, 2px 2px 10px #1d83ab; font-size:xx-large;" | '''B'''
+|惊喜连连
+|累计经过24次不期而遇节点
+|-
+|披荆斩棘
+|累计经过8次紧急作战节点
+|-
+|主动出击
+|累计获得了4次战术道具
+|-
+|呼朋唤友
+|累计助战招募了8次干员
+|-
+|天衣无缝
+|累计完美作战12次
+|-
+|霜雪的欢愉
+|累计经过8次兴致盎然节点
+|-
+|交易能手
+|累计经过1次失与得节点
+|-
+|遁入林野
+|累计进入8次树篱之途
+|-
+|幸存者
+|累计击败过4次领袖
+|-
+|rowspan=14 style="background: #0f2038; color: #e8e8e8; text-shadow: -2px -2px 10px #1d83ab, 0px -2px 10px #1d83ab, 2px -2px 10px #1d83ab, -2px 0 10px #1d83ab, 2px 0 10px #1d83ab, -2px 2px 10px #1d83ab, 0px 2px 10px #1d83ab, 2px 2px 10px #1d83ab; font-size:xx-large;" | '''C'''
+|珍品收藏
+|累计获得过收藏品35次
+|-
+|干员集训
+|累计招募了35次干员
+|-
+|久经战阵
+|累计歼灭了500个敌人
+|-
+|探索爱好者
+|累计经过了50个节点
+|-
+|密文解读者
+|累计宣告了10次密文板
+|-
+|甄选精英
+|累计进阶了10次干员
+|-
+|源石经销商
+|累计消耗了100源石锭
+|-
+|运筹帷幄
+|累计升级过15次指挥等级
+|-
+|拾级而上
+|累计通过15层区域
+|-
+|大买家
+|累计诡意行商处购买过10件商品
+|-
+|分发希望
+|累计招募时消耗过75希望
+|-
+|广袤人脉
+|累计临时招募过10次干员
+|-
+|实地考察
+|累计部署100次干员
+|-
+|}
+</div>
+==科考记录==
+{{#vardefine:prts-info|<span style="color: white; background: #00acd7; padding: 4px 8px; width: fit-content; border-radius: 2px; box-shadow: 0 2px 6px 0px black;">{{mdi|information-variant-circle}} 在PRTS中查看</span>}}
+{{活动里程碑2/style|bg=#2f2f2f|color=white}}
+{{cbox2|lv=0|mdi=true|icon=bookmark|title=本小节奖励常驻获取。|text=在本主题完结后，科考记录进度将会保留，您依然可以通过游玩常规行动模式来提升等级、获取奖励。}}
+{{参阅|表象载体/套组一览#银凇止境主题套组{{!}}表象载体/套组一览#银凇止境主题套组|本集成战略奖励解锁的表象载体套组}}
+通过获取[[文件:道具 带框 生态标本.png|40px|link=生态标本]][[生态标本]]提升等级以逐步获得奖励：
+* '''常驻方式：'''游玩[[#常规行动|常规行动]]模式，根据探索分数获得生态标本：
+{|class="wikitable mw-collapsed mw-collapsible" style="white-space:normal"
+!colspan=2|计算方式
+|-
+|通过层数 '''※1'''||0/30/80/150/270/400/550/650
+|-
+|通过步数||通过步数×1
+|-
+|普通战斗次数||普通战斗次数×10
+|-
+|招募干员次数||招募干员次数×2
+|-
+|获得物品数 '''※2'''||获得物品数×5
+|-
+|领袖战斗次数||领袖战斗次数×30
+|-
+|精英战斗次数||精英战斗次数×20
+|-
+|colspan=2|'''※1''' 每通过1次【深埋迷境】，本次结算通过层数+1，超过7层按通过7层给予分数
+|-
+|colspan=2|'''※2''' 包括收藏品与战术道具，不包含密文板；通过【失与得】节点被交换掉的收藏品以及因事件要求失去的收藏品也会被计入
+|-
+|colspan=2|以上数值求和后乘以难度提供的倍率即为探索分数。<br>默认分数转换生态标本效率为1:1，通过[[#文化比较|文化比较]]可提升转换效率（最大提升20%，即1:1.2）
+|}
+* '''仅限主题更新期间：'''
+** 完成每月的[[#本月委托栏|本月委托栏]]委托获得生态标本；
+** 完成每月的[[#探索者档案|探索者档案]]任务获得生态标本。
+* '''等级开放购买：'''【内容拓展Ⅱ】实装后开放，使用1个[[至纯源石]]直接提升1级科考记录等级。
+** 可提升任意多个等级，最高可提升至当前提供的最高等级，系统将自动计算经过的等级并实时调整支付价格和可获得的奖励。<br>每购买1级等级视为立刻补充等同于当前等级0经验时升级所需的生态标本。
+※每个奖励左侧的大号数字为等级，下方的数字为 累积经验'''(+升至此级所需经验)'''
+<tabber>
+23/7 ▶=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2023/07'''</big> <span style="background: #00acd7; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 1 ~ 50'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''1.3万''' 生态标本'''（+1.3万）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=200|1|龙门币|20000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=200|2|高级作战记录|10|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=200|3|RMA70-12|10|{{道具图标|RMA70-12||48px}}|bg=linear-gradient(90deg, #2196F3, #2f2f2f 30%);}}
+{{活动里程碑2|exp=200|4|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=200|5|改量装置|3|{{道具图标|改量装置||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=200|6|龙门币|20000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=200|7|高级作战记录|10|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=200|8|半自然溶剂|10|{{道具图标|半自然溶剂||48px}}|bg=linear-gradient(90deg, #2196F3, #2f2f2f 30%);}}
+{{活动里程碑2|exp=200|9|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=200|10|五水研磨石|3|{{道具图标|五水研磨石||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=200|11|龙门币|20000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=200|12|高级作战记录|10|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=225|13|糖组|10|{{道具图标|糖组||48px}}|bg=linear-gradient(90deg, #2196F3, #2f2f2f 30%);}}
+{{活动里程碑2|exp=225|14|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=225|15|炽合金块|3|{{道具图标|炽合金块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=225|16|龙门币|20000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=225|17|高级作战记录|10|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=225|18|切削原液|3|{{道具图标|切削原液||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=225|19|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=225|20|D32钢|1|{{道具图标|D32钢||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=250|21|龙门币|30000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=250|22|糖聚块|3|{{道具图标|糖聚块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=250|23|高级作战记录|15|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=250|24|酮阵列|3|{{道具图标|酮阵列||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=250|25<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|凛视|1|{{招聘合同|凛视|48}}|bg=linear-gradient(90deg, #e2e2ea, #afbed6);|color=#3b3b43}}
+<!---->
+{{活动里程碑2|exp=250|26|龙门币|30000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=250|27|晶体电子单元|1|{{道具图标|晶体电子单元||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=250|28|高级作战记录|15|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=275|29|RMA70-24|3|{{道具图标|RMA70-24||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=275|30|凛视的信物|1|{{道具图标|凛视的信物||48px}}|bg=linear-gradient(90deg, #e2e2ea, #afbed6);|color=#3b3b43}}
+<!---->
+{{活动里程碑2|exp=275|31|龙门币|30000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=275|32|精炼溶剂|3|{{道具图标|精炼溶剂||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=275|33|高级作战记录|15|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=275|34|聚酸酯块|3|{{道具图标|聚酸酯块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=275|35|凛视的信物|1|{{道具图标|凛视的信物||48px}}|bg=linear-gradient(90deg, #e2e2ea, #afbed6);|color=#3b3b43}}
+<!---->
+{{活动里程碑2|exp=275|36|龙门币|30000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=300|37|聚合剂|1|{{道具图标|聚合剂||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=300|38|高级作战记录|15|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=300|39|三水锰矿|3|{{道具图标|三水锰矿||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=300|40|凛视的信物|1|{{道具图标|凛视的信物||48px}}|bg=linear-gradient(90deg, #e2e2ea, #afbed6);|color=#3b3b43}}
+<!---->
+{{活动里程碑2|exp=300|41|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=300|42|转质盐聚块|3|{{道具图标|转质盐聚块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=300|43|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=325|44|白马醇|3|{{道具图标|白马醇||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=325|45|凛视的信物|1|{{道具图标|凛视的信物||48px}}|bg=linear-gradient(90deg, #e2e2ea, #afbed6);|color=#3b3b43}}
+<!---->
+{{活动里程碑2|exp=325|46|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=325|47|双极纳米片|1|{{道具图标|双极纳米片||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|48|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|49|提纯源岩|3|{{道具图标|提纯源岩||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|50|凛视的信物|1|{{道具图标|凛视的信物||48px}}|bg=linear-gradient(90deg, #e2e2ea, #afbed6);|color=#3b3b43}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table;"
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 4 稀有奖励 1.png|256px|link=]]
+|-
+| 达到 <span style="color:#00acd7; font-size: x-large;">'''Lv25'''</span> 以获取<br>{{color|#00acd7|主题干员}} <span style="font-size: x-large;">'''凛视'''</span><br><span style="color:#00acd7; font-size: smaller;">累计 '''5450''' 生态标本获得</span><br><div style="margin: 15px 0px;">''守望厄运的族群已在冰原边界栖居千年<br>他们博览命运，他们唯余失望。<br>既然悲剧已经注定一一<br>自迢迢北方而来的凛视，会将你引向何处？''<br><br>[[凛视|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 4 稀有奖励 1.png|256px|link=]]
+|}
+|-|
+23/8 ＋=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2023/08'''</big> <span style="background: #00acd7; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 51 ~ 65'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''1.9万''' 生态标本'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|51|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|52|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|53|晶体电路|3|{{道具图标|晶体电路||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|54|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|55|烧结核凝晶|1|{{道具图标|烧结核凝晶||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|56|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|57|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|58|数据增补条|60|{{道具图标|数据增补条||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|59|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|60|异铁块|3|{{道具图标|异铁块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|61|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|62|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|63|D32钢|1|{{道具图标|D32钢||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|64|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|65<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|“安玛的慈悲”|1|{{名片头像|activity RL3 1|50px|link=个人头像一览#安玛的慈悲}}|bg=linear-gradient(90deg, #e2e2ea, #afbed6);|color=#3b3b43}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table;"
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 4 稀有奖励 2.png|256px|link=]]
+|-
+| 达到 <span style="color:#00acd7; font-size: x-large;">'''Lv65'''</span> 以获取<br>{{color|#00acd7|主题头像}}<br><span style="font-size: x-large;">'''“安玛的慈悲”'''</span><br><span style="color:#00acd7; font-size: smaller;">累计 '''1.9万''' 生态标本获得</span><br><div style="margin: 15px 0px;">''曾浮现于梦中，也曾在冰雪上折射出的形象。<br>祂的视线是银白冻土的祝福，角是万千命运的延伸。<br>林地犹自繁茂，地上的生灵仍记得祂慈爱的眼眸。<br>你仍然记得。''<br><br>[[个人头像一览#安玛的慈悲|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 4 稀有奖励 2.png|256px|link=]]
+|}
+|-|
+23/9 ＋=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2023/09'''</big> <span style="background: #00acd7; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 66 ~ 80'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''2.5万''' 生态标本'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|66|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|67|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|68|聚合凝胶|3|{{道具图标|聚合凝胶||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|69|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|70|晶体电子单元|1|{{道具图标|晶体电子单元||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|71|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|72|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|73<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|萨米印象家具收藏包一|1|{{道具图标|萨米印象家具收藏包一||48px}}|bg=linear-gradient(90deg, #e2e2ea, #afbed6);|color=#3b3b43}}
+{{活动里程碑2|exp=400|74|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|75|改量装置|3|{{道具图标|改量装置||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|76|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|77|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|78|聚合剂|1|{{道具图标|聚合剂||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|79|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|80<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|北地引路人|1|{{皮肤头像|提丰|48px|1}}|bg=linear-gradient(90deg, #e2e2ea, #afbed6);|color=#3b3b43}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table;"
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 4 稀有奖励 3.png|256px|link=]]
+|-
+| 达到 <span style="color:#00acd7; font-size: x-large;">'''Lv73'''</span> 以获取<br>{{color|#00acd7|主题家具包}}<br><span style="font-size: x-large;">'''萨米印象家具收藏包一'''</span><br><span style="color:#00acd7; font-size: smaller;">累计 '''2.22万''' 生态标本获得</span><br><div style="margin: 15px 0px;">''人们用最浪漫的想象对抗着最严酷的冬夜，<br>与自然为伴的生活并不简陋。<br>为自己的梦境点起烛与灯，<br>在林木与土石的庇护中安眠。''<br><br>[[萨米印象家具收藏包一|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 4 稀有奖励 3.png|256px|link=]]
+|-
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 4 稀有奖励 4.png|256px|link=]]
+|-
+| 达到 <span style="color:#00acd7; font-size: x-large;">'''Lv80'''</span> 以获取<br>{{color|#00acd7|提丰形象时装}}<br><span style="font-size: x-large;">'''北地引路人'''</span><br><span style="color:#00acd7; font-size: smaller;">累计 '''2.5万''' 生态标本获得</span><br><div style="margin: 15px 0px;">''冰原科考项目已确认一条稳定的路线，<br>荒野的猎人也成为科考队固定的护卫。<br>只是正式流程的第一步就让她困惑：<br>什么是“萨米生存知识与地域文化讲座”？''<br><br>[[时装回廊/生命之地#北地引路人|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 4 稀有奖励 4.png|256px|link=]]
+|}
+|-|
+23/10 ＋=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2023/10'''</big> <span style="background: #00acd7; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 81 ~ 95'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''3.1万''' 生态标本'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|81|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|82|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|83|五水研磨石|3|{{道具图标|五水研磨石||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|84|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|85|双极纳米片|1|{{道具图标|双极纳米片||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|86|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|87|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|88|炽合金块|3|{{道具图标|炽合金块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|89|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|90|切削原液|3|{{道具图标|切削原液||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|91|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|92|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|93|烧结核凝晶|1|{{道具图标|烧结核凝晶||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|94|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|95<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|银凇|1|[[文件:界面主题 银凇 道具.png|48px|link=界面主题一览#银凇]]|bg=linear-gradient(90deg, #e2e2ea, #afbed6);|color=#3b3b43}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table;"
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 4 稀有奖励 5.png|256px|link=]]
+|-
+| 达到 <span style="color:#00acd7; font-size: x-large;">'''Lv95'''</span> 以获取<br>{{color|#00acd7|界面主题}} <span style="font-size: x-large;">'''银凇'''</span><br><span style="color:#00acd7; font-size: smaller;">累计 '''3.1万''' 生态标本获得</span><br><div style="margin: 15px 0px;">''深化认知极具风险，<br>但你已决定与萨米文明及冰原生态保持接触。<br>一套陌生的符号，一种独特的交流方式。<br>一个关于未来的全新可能。''<br><br>[[界面主题一览#银凇|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 4 稀有奖励 5.png|256px|link=]]
+|}
+|-|
+23/11 ＋=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2023/11'''</big> <span style="background: #00acd7; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 96 ~ 110'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''3.7万''' 生态标本'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|96|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|97|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|98|糖聚块|3|{{道具图标|糖聚块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|99|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|100|D32钢|1|{{道具图标|D32钢||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|101|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|102|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|103|酮阵列|3|{{道具图标|酮阵列||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|104|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|105<sub style{{=}}"font-size: x-small;vertical-align: baseline;">[{{mdi|star}}]</sub>|萨米印象家具收藏包二|1|{{道具图标|萨米印象家具收藏包二||48px}}|bg=linear-gradient(90deg, #e2e2ea, #afbed6);|color=#3b3b43}}
+<!---->
+{{活动里程碑2|exp=400|106|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|107|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|108|晶体电子单元|1|{{道具图标|晶体电子单元||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|109|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|110<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|模组数据整合箱|1|{{道具图标|模组数据整合箱||48px}}|bg=linear-gradient(90deg, #e2e2ea, #afbed6);|color=#3b3b43}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table;"
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 4 稀有奖励 6.png|256px|link=]]
+|-
+| 达到 <span style="color:#00acd7; font-size: x-large;">'''Lv105'''</span> 以获取<br>{{color|#00acd7|主题家具包}}<br><span style="font-size: x-large;">'''萨米印象家具收藏包二'''</span><br><span style="color:#00acd7; font-size: smaller;">累计 '''3.5万''' 生态标本获得</span><br><div style="margin: 15px 0px;">''从一簇火开始，<br>人们逐渐学会在黑森林的严寒中栖居。<br>敬畏自然，隐于自然。<br>悠久的时光里，唯萨米不曾变迁。''<br><br>[[萨米印象家具收藏包二|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 4 稀有奖励 6.png|256px|link=]]
+|-
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 4 稀有奖励 7.png|256px|link=]]
+|-
+| 达到 <span style="color:#00acd7; font-size: x-large;">'''Lv110'''</span> 以获取<br><span style="font-size: x-large;">'''模组数据整合箱'''</span><br><span style="color:#00acd7; font-size: smaller;">累计 '''3.7万''' 生态标本获得</span><br><div style="margin: 15px 0px;">''数据内容的整合，系统工程的结晶。<br>能够增强干员能力，或是辅助调整他们的作战方式。<br>你会现在就思考如何使用它吗？<br>抑或是收入囊中，等待更合适的时机？''<br><br>[[模组数据整合箱|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 4 稀有奖励 7.png|256px|link=]]
+|}
+|-|
+23/12 ＋=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2023/12'''</big> <span style="background: #00acd7; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 111 ~ 125'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''4.3万''' 生态标本'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|111|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|112|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|113|RMA70-24|3|{{道具图标|RMA70-24||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|114|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|115|聚合剂|1|{{道具图标|聚合剂||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|116|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|117|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|118<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|“前景”|1|{{家具|“前景”|px=48<>}}|bg=linear-gradient(90deg, #e2e2ea, #afbed6);|color=#3b3b43}}
+{{活动里程碑2|exp=400|119|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|120|精炼溶剂|3|{{道具图标|精炼溶剂||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|121|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|122|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|123|双极纳米片|1|{{道具图标|双极纳米片||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|124|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|125<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|悠然假日 HD71|1|{{皮肤头像|寒檀|48px|1}}|bg=linear-gradient(90deg, #e2e2ea, #afbed6);|color=#3b3b43}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table;"
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 4 稀有奖励 8.png|256px|link=]]
+|-
+| 达到 <span style="color:#00acd7; font-size: x-large;">'''Lv118'''</span> 以获取<br>{{color|#00acd7|主题家具}}<br><span style="font-size: x-large;">'''“前景”'''</span><br><span style="color:#00acd7; font-size: smaller;">累计 '''4.02万''' 生态标本获得</span><br><div style="margin: 15px 0px;">''自地平线升起的铸物。<br>与深渊相窥探的眼睛。<br>见证长久命运的遗迹。<br>人类前往未来的门扉。''<br><br>[[“前景”|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 4 稀有奖励 8.png|256px|link=]]
+|-
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 4 稀有奖励 9.png|256px|link=]]
+|-
+| 达到 <span style="color:#00acd7; font-size: x-large;">'''Lv125'''</span> 以获取<br>{{color|#00acd7|寒檀形象时装}}<br><span style="font-size: x-large;">'''悠然假日 HD71'''</span><br><span style="color:#00acd7; font-size: smaller;">累计 '''4.3万''' 生态标本获得</span><br><div style="margin: 15px 0px;">''号令风雪的萨满，在南方的日光下只是个普通人。<br>或许，比她的南方朋友们更怕热一些。<br>她接受了友人的劝说，暂时放下自己沉重的思绪。<br>“过去”注定消逝，而这片大地仍在抽枝发芽。''<br><br>[[时装回廊/珊瑚海岸#悠然假日 HD71|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 4 稀有奖励 9.png|256px|link=]]
+|}
+|-|
+24/1 ＋=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2024/01'''</big> <span style="background: #00acd7; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 126 ~ 140'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''4.9万''' 生态标本'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|126|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|127|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|128|聚酸酯块|3|{{道具图标|聚酸酯块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|129|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|130|烧结核凝晶|1|{{道具图标|烧结核凝晶||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|131|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|132|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|133|三水锰矿|3|{{道具图标|三水锰矿||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|134|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|135|转质盐聚块|3|{{道具图标|转质盐聚块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|136|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|137|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|138|D32钢|1|{{道具图标|D32钢||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|139|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|140|终古|1|{{名片头像|activity_RL3_2|48px|link=个人头像一览#终古}}|bg=linear-gradient(90deg, #e2e2ea, #afbed6);|color=#3b3b43}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table;"
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 4 稀有奖励 10.png|256px|link=]]
+|-
+| 达到 <span style="color:#00acd7; font-size: x-large;">'''Lv140'''</span> 以获取<br>{{color|#00acd7|主题头像}} <span style="font-size: x-large;">'''“终古”'''</span><br><span style="color:#00acd7; font-size: smaller;">累计 '''4.9万''' 生态标本获得</span><br><div style="margin: 15px 0px;">''渺小的探索者倾尽全力，<br>推开了通向未来的门。<br>从白银到黄金，<br>今日的人类与万古的神话立于同一战场。''<br><br>[[个人头像一览#终古|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 4 稀有奖励 10.png|256px|link=]]
+|-|
+24/2 ✔=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2024/02'''</big> <span style="background: #00acd7; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 141 ~ 155'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''5.5万''' 生态标本'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|141|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|142|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|143|白马醇|3|{{道具图标|白马醇||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|144|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|145|晶体电子单元|1|{{道具图标|晶体电子单元||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|146|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|147|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|148|提纯源岩|3|{{道具图标|提纯源岩||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|149|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|150|晶体电路|3|{{道具图标|晶体电路||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%);}}
+<!---->
+{{活动里程碑2|exp=400|151|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|152|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|153|聚合剂|1|{{道具图标|聚合剂||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%);}}
+{{活动里程碑2|exp=400|154|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|155|始发|1|[[文件:场景 始发 道具.png|48px|link=首页场景一览#始发]]|bg=linear-gradient(90deg, #e2e2ea, #afbed6);|color=#3b3b43}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table;"
+|class="nodesktop" style="text-align:center;"|[[文件:集成战略 4 稀有奖励 11.png|256px|link=]]
+|-
+| 达到 <span style="color:#00acd7; font-size: x-large;">'''Lv155'''</span> 以获取<br>{{color|#00acd7|首页主题场景}} <span style="font-size: x-large;">'''始发'''</span><br><span style="color:#00acd7; font-size: smaller;">累计 '''5.5万''' 生态标本获得</span><br><div style="margin: 15px 0px;">''银凇之下，命运的种子早已深埋。<br>沉默的圆环已除去冰霜，等待重新望向遥远的彼岸。<br>总有未知，总有可能性，总有一颗星辰的回响。<br>人类的求索永无止境。''<br><br>[[首页场景一览#始发|{{#var:prts-info}}]]</div>
+|class="nomobile" width=260px|[[文件:集成战略 4 稀有奖励 11.png|256px|link=]]
+|}
+</tabber>
+{| class="wikitable" style="text-align:center; display:table; white-space:normal; max-width:815px; width:100%;"
+! 报酬合计
+|-
+| {{名片头像|activity RL3 1|50px|link=个人头像一览#安玛的慈悲}}{{名片头像|activity RL3 2|50px|link=个人头像一览#终古}}{{皮肤头像|提丰|48px|1}}{{皮肤头像|寒檀|48px|1}}{{家具|“前景”|px=48}}{{道具图标|萨米印象家具收藏包一||48px}}{{道具图标|萨米印象家具收藏包二||48px}}[[文件:界面主题 银凇 道具.png|48px|link=界面主题一览#银凇]][[文件:场景 始发 道具.png|48px|link=首页场景一览#始发]]{{招聘合同|凛视|48}}{{道具图标|凛视的信物|5|48px}}{{道具图标|模组数据整合箱|1|48px}}{{道具图标|龙门币|135万|48px}}{{道具图标|高级作战记录|560|48px}}<br>
+{{道具图标|技巧概要·卷3|24|48px}}{{道具图标|技巧概要·卷2|80|48px}}{{道具图标|技巧概要·卷1|270|48px}}{{道具图标|烧结核凝晶|3|48px}}{{道具图标|晶体电子单元|4|48px}}{{道具图标|D32钢|4|48px}}{{道具图标|双极纳米片|3|48px}}{{道具图标|聚合剂|4|48px}}{{道具图标|转质盐聚块|6|48px}}{{道具图标|切削原液|6|48px}}{{道具图标|精炼溶剂|6|48px}}{{道具图标|晶体电路|6|48px}}{{道具图标|炽合金块|6|48px}}<br>{{道具图标|聚合凝胶|3|48px}}{{道具图标|白马醇|6|48px}}{{道具图标|三水锰矿|6|48px}}{{道具图标|五水研磨石|6|48px}}{{道具图标|RMA70-24|6|48px}}{{道具图标|提纯源岩|6|48px}}{{道具图标|改量装置|6|48px}}{{道具图标|聚酸酯块|6|48px}}{{道具图标|糖聚块|6|48px}}{{道具图标|异铁块|3|48px}}{{道具图标|酮阵列|6|48px}}{{道具图标|半自然溶剂|10|48px}}{{道具图标|RMA70-12|10|48px}}{{道具图标|糖组|10|48px}}
+|}
+
+==文化比较==
+* 可在此处消耗[[理性视阈]]为探索提供永久增益。在本主题的任何模式均生效，探索途中无法升级节点。
+* 不同的节点能够带来不同方向上的加成：
+:* 有的节点能拓展探索功能、带来多样化的探索经历；
+:* 有的节点能增强属性或提升转换生态标本的效率；
+:* 有的节点能解锁特殊的分队流派，让探索更加多样。
+:* 此外还有三个特殊的、不需要消耗理性视阈升级的“大自然的怜悯”类节点，其单个节点即拥有多种效果。<br>当玩家点亮其任意一个前置节点后，'''挑战对应难度时'''即自动生效。
+* 当所有节点都已点亮后，主界面入口处及该界面左下角将变为“研究完成”，且不再显示理性视阈数量。同时在游戏结算页面相关信息会显示“MAX”，不再继续获得[[理性视阈]]。
+<tabber>
+PHASE 1=
+[[文件:探索者的银凇止境 文化比较 节点树 1.png|1000px]]
+{| class="wikitable prts-table-dark" style="text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px"
+|colspan=4 style="background:#aec5d7;color:#2f2f2f;text-align:left;width:30%"|'''本节合计加成'''
+|-
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''属性'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''探索'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''分队'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''大自然的怜悯'''
+|-
+|style="text-align:left;"|我方单位攻击力+3%<br>我方单位防御力+3%<br>我方单位生命值+3%<br><br>转换生态标本效率+5%
+|style="text-align:left;"|探索中自然出现“失与得”节点<br>探索中自然出现“树篱之途”节点<br>探索中自然出现“先行一步”节点
+|style="text-align:left;"|——
+|style="text-align:left;"|鼷兽囤积的收藏：<br>{{mdi|circle-small}}我方单位生命值+3%<br>{{mdi|circle-small}}战斗获取指挥经验+5%（叠乘）<br>{{mdi|circle-small}}初始源石锭+2<br>{{color|#aec5d7|<挑战自然·3+>难度自动生效}}
+|}
+|-|
+PHASE 2=
+[[文件:探索者的银凇止境 文化比较 节点树 2.png|1000px]]
+{| class="wikitable prts-table-dark" style="text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px"
+|colspan=4 style="background:#aec5d7;color:#2f2f2f;text-align:left;width:30%"|'''本节合计加成'''
+|-
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''属性'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''探索'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''分队'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''大自然的怜悯'''
+|-
+|rowspan=4 style="text-align:left;"|我方单位攻击力+3%<br>我方单位防御力+3%<br>我方单位生命值+3%<br>战斗获取指挥经验+10%（叠乘）<br>可同时部署人数+1<br><br>初始源石锭+4<br>初始目标生命上限+1<br><br>转换生态标本效率+10%
+|style="text-align:left;"|目标生命不高于1时，完美作战后可回复1目标生命（同类效果不叠加）
+|rowspan=4 style="text-align:left;"|——
+|rowspan=4 style="text-align:left;"|羽兽衔来的琥珀：<br>{{mdi|circle-small}}我方单位攻击力+3%<br>{{mdi|circle-small}}“先行一步”节点派遣的队员可带来2-5源石锭<br>{{mdi|circle-small}}诡意行商中会额外出售两个商品<br>{{color|#aec5d7|<挑战自然·6+>难度自动生效}}
+|-
+|style="text-align:left;"|“诡意行商”节点可以刷新1次商品
+|-
+|style="text-align:left;"|战斗获得的密文板增加1个选项
+|-
+|style="text-align:left;"|进入第三层时，抗干扰指数+1
+|}
+|-|
+PHASE 3=
+[[文件:探索者的银凇止境 文化比较 节点树 3.png|1000px]]
+{| class="wikitable prts-table-dark" style="text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px"
+|colspan=4 style="background:#aec5d7;color:#2f2f2f;text-align:left;width:30%"|'''本节合计加成'''
+|-
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''属性'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''探索'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''分队'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''大自然的怜悯'''
+|-
+|rowspan=3 style="text-align:left;"|我方单位攻击力+8%<br>我方单位防御力+8%<br>我方单位生命值+8%<br>战斗获取指挥经验+10%（叠乘）<br><br>可携带干员数+1<br>初始目标生命上限+1
+|rowspan=3 style="text-align:left;"|{{color|darkgrey|目标生命不高于1时，完美作战后可回复1目标生命（同类效果不叠加）}}<br>{{mdi|share|flip=v|color=#aec5d7}}目标生命不高于2时，完美作战后可回复1目标生命（同类效果不叠加）
+|[[文件:集成战略 分队 14.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#aec5d7}} 解锁永恒狩猎分队
+|rowspan=3 style="text-align:left;"|角兽踏出的小径：<br>{{mdi|circle-small}}我方单位防御力+3%<br>{{mdi|circle-small}}进入“安全的角落”节点回复1目标生命<br>{{mdi|circle-small}}目标生命高于10时，完美作战后可获得1护盾值<br>{{color|#aec5d7|<挑战自然·9+>难度自动生效}}
+|-
+|[[文件:集成战略 分队 15.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#aec5d7}} 解锁生活至上分队
+|-
+|[[文件:集成战略 分队 16.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#aec5d7}} 解锁科学主义分队
+|}
+|-|
+PHASE 4=
+[[文件:探索者的银凇止境 文化比较 节点树 4.png|1000px]]
+{| class="wikitable prts-table-dark" style="text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px"
+|colspan=4 style="background:#aec5d7;color:#2f2f2f;text-align:left;width:30%"|'''本节合计加成'''
+|-
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''属性'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''探索'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''分队'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''大自然的怜悯'''
+|-
+|style="text-align:left;"|我方单位攻击力+6%<br>我方单位防御力+6%<br>我方单位生命值+6%<br>战斗获取指挥经验+10%（叠乘）<br><br>初始源石锭+4<br><br>转换生态标本效率+5%
+|style="text-align:left;"|{{color|darkgrey|目标生命不高于1时，完美作战后可回复1目标生命（同类效果不叠加）}}<br>{{color|darkgrey|{{mdi|share|flip=v}}目标生命不高于2时，完美作战后可回复1目标生命（同类效果不叠加）}}<br>{{mdi|share|flip=v|color=#aec5d7}}目标生命不高于3时，完美作战后可回复1目标生命（同类效果不叠加）
+|rowspan=3 style="text-align:left;"|——
+|rowspan=3 style="text-align:left;"|——
+|}
+</tabber>
+<hr>
+{| class="wikitable prts-table-dark" style="text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px"
+|colspan=4 style="background:#aec5d7;color:#2f2f2f;text-align:left;width:30%"|<big>'''研究完成 TOTAL PREP.'''</big><br>'''合计加成效果''' {{mdi|checkbox-multiple-blank-circle|flip=h}} '''合计消耗：'''100
+|-
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''属性'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''探索'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''分队'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''大自然的怜悯'''
+|-
+|rowspan=5 style="text-align:left;"|我方单位攻击力+20%<br>我方单位防御力+20%<br>我方单位生命值+20%<br>战斗获取指挥经验+33.1%（叠乘）<br>可同时部署人数+1<br><br>初始源石锭+8<br>可携带干员数+1<br>初始目标生命上限+2<br><br>转换生态标本效率+20%
+|style="text-align:left;"|探索中自然出现“失与得”节点<br>探索中自然出现“树篱之途”节点<br>探索中自然出现“先行一步”节点
+|rowspan=2|[[文件:集成战略 分队 14.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#aec5d7}} 解锁永恒狩猎分队
+|rowspan=2 style="text-align:left;"|鼷兽囤积的收藏：<br>{{mdi|circle-small}}我方单位生命值+3%<br>{{mdi|circle-small}}战斗获取指挥经验+5%（叠乘）<br>{{mdi|circle-small}}初始源石锭+2<br>{{color|#aec5d7|<挑战自然·3+>难度自动生效}}
+|-
+|style="text-align:left;"|目标生命不高于1时，完美作战后可回复1目标生命（同类效果不叠加）<br>{{mdi|share|flip=v|color=#aec5d7}}目标生命不高于2时，完美作战后可回复1目标生命（同类效果不叠加）<br>{{mdi|share|flip=v|color=#aec5d7}}目标生命不高于3时，完美作战后可回复1目标生命（同类效果不叠加）
+|-
+|style="text-align:left;"|“诡意行商”节点可以刷新1次商品
+|rowspan=2|[[文件:集成战略 分队 15.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#aec5d7}} 解锁生活至上分队
+|rowspan=2 style="text-align:left;"|羽兽衔来的琥珀：<br>{{mdi|circle-small}}我方单位攻击力+3%<br>{{mdi|circle-small}}“先行一步”节点派遣的队员可带来2-5源石锭<br>{{mdi|circle-small}}诡意行商中会额外出售两个商品<br>{{color|#aec5d7|<挑战自然·6+>难度自动生效}}
+|-
+|style="text-align:left;"|战斗获得的密文板增加1个选项
+|-
+|style="text-align:left;"|进入第三层时，抗干扰指数+1
+|[[文件:集成战略 分队 16.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#aec5d7}} 解锁科学主义分队
+|rowspan=2 style="text-align:left;"|角兽踏出的小径：<br>{{mdi|circle-small}}我方单位防御力+3%<br>{{mdi|circle-small}}进入“安全的角落”节点回复1目标生命<br>{{mdi|circle-small}}目标生命高于10时，完美作战后可获得1护盾值<br>{{color|#aec5d7|<挑战自然·9+>难度自动生效}}
+|}
+
+==冬夜展览馆==
+收录了所有本主题相关的内容详情，包括：
+* '''荒蛮乐谱：'''在本主题中所聆听过的音乐，可以设置心仪的音乐作为主界面背景音乐；
+* '''留影展览：'''本主题探索中经历的精彩瞬间；
+* '''仪式用品索引：'''在本主题中获得过的收藏品；
+* '''密文板研究：'''在本主题中获得过的密文板；
+* '''坍缩范式辑录：'''在本主题中可能出现的{{color|#6f45c3|'''坍缩范式'''}}；
+* '''队员访谈录：'''本主题中探索者档案对象的访谈记录；
+* '''边缘历史集：'''本主题中所有已经触发的结局；完成解锁条件后还可发掘更多的信息。
+另有由PRTS额外整理收录的：
+* '''探索情报板：'''和本主题相关的宣传资料和其它剧情信息。
+
+{{参阅|探索者的银凇止境/冬夜展览馆|冬夜展览馆（仪式用品索引、密文板研究除外）的详细信息}}
+===仪式用品索引（收藏品一览）===
+在本主题中每解锁一个收藏品可获得额外的25生态标本奖励。
+
+※获得的生态标本会因科考记录等级限制而被丢弃。
+
+※战术道具亦收录于此处。
+{{参阅|探索者的银凇止境/仪式用品索引|仪式用品索引（收藏品一览）的详细信息}}
+{{#lsth:探索者的银凇止境/仪式用品索引|收藏品导航}}
+===密文板研究（密文板一览）===
+在本主题中每解锁一个密文板可获得额外的25生态标本奖励。
+
+※获得的生态标本会因科考记录等级限制而被丢弃。
+{{参阅|探索者的银凇止境/密文板研究|密文板研究（密文板一览）的详细信息}}
+{{#lsth:探索者的银凇止境/密文板研究|密文板导航}}
+
+==关卡一览==
+{{#lsth:关卡一览/活动关卡|探索者的银凇止境}}
+{{参阅|探索者的银凇止境/关卡敌人数量速查|当前关卡中是否随机刷新鸭爵/高普尼克/流泪小子/圆仔}}
+
+==蚀刻章套组==
+{{#widget:MedalShowcase}}
+{{蚀刻章展示|medalgroup=medalGroupRogue03}}
+
+==音乐鉴赏==
+{{#invoke:MusicTable|table|表格标题=[[文件:图标_探索者的银凇止境.png|link=]]
+
+|标题1=银凇止境
+|样式1=旧曲
+|资源1=https://static.prts.wiki/music/music/rogue_3/m_sys_rouge3_theme1_combine.mp3
+
+|标题2=因非冰原
+|样式2=
+|资源2=https://static.prts.wiki/music/music/rogue_3/m_sys_rouge3_theme2_combine.mp3
+
+|标题3=远见终界
+|样式3=
+|资源3=https://static.prts.wiki/music/music/rogue_3/m_sys_rouge3_theme_alter_combine.mp3
+
+|标题4=归还荒野
+|样式4=
+|资源4=https://static.prts.wiki/music/music/rogue_3/m_sys_rouge3_theme_distort_loop.mp3
+
+|标题5=猎食
+|样式5=
+|资源5=https://static.prts.wiki/music/music/rogue_3/m_bat_rouge3_1_combine.mp3
+
+|标题6=呼魂
+|样式6=
+|资源6=https://static.prts.wiki/music/music/rogue_3/m_bat_rouge3_2_combine.mp3
+
+|标题7=泯灭
+|样式7=
+|资源7=https://static.prts.wiki/music/music/rogue_3/m_bat_rouge3_3_combine.mp3
+
+|标题8=正当交易
+|样式8=Boss,旧曲
+|资源8=https://static.prts.wiki/music/music/rogue_2/m_sys_rglk2shop_loop.mp3
+
+|标题9=亘古
+|样式9=Boss
+|资源9=https://static.prts.wiki/music/music/rogue_3/m_bat_rouge3boss1_combine.mp3
+
+|标题10=Andarsár
+|样式10=Boss
+|资源10=https://static.prts.wiki/music/music/rogue_3/m_bat_rouge3boss2_combine.mp3
+
+|标题11=维度逃逸
+|样式11=Boss
+|资源11=https://static.prts.wiki/music/music/rogue_3/m_bat_rouge3boss3_combine.mp3
+
+|标题12=主宰
+|样式12=Boss
+|资源12=https://static.prts.wiki/music/music/rogue_3/m_bat_rglk3DLC_combine.mp3
+
+}}<noinclude>{{Navbox 集成战略}}</noinclude>

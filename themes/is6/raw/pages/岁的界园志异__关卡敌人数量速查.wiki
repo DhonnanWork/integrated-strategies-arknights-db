@@ -1,0 +1,171 @@
+数字表示不遭遇鸭爵/高普尼克/流泪小子/圆仔时作战的基础敌人数量。普通与紧急作战基础敌人数量不同时用黑色/红色表示。<br>
+在险路恶敌，鸭爵与雇员和特殊挑战类关卡中，不会随机刷新鸭爵/高普尼克/流泪小子/圆仔。
+
+{{#widget:style|style=
+.is6-enemy-toggle {
+  display:inline-flex;
+  align-items:center;
+  gap:0.35em;
+  margin-left:0.65em;
+  padding:0.18em 0.75em;
+  border:0;
+  border-radius:3px;
+  background:#36c;
+  color:#fff;
+  font-size:12px;
+  font-weight:normal;
+  line-height:1.45;
+  cursor:pointer;
+  user-select:none;
+}
+.is6-enemy-toggle-extra {
+  background:#54595d;
+  color:#fff;
+}
+.is6-enemy-table-title {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:0.35em;
+  flex-wrap:wrap;
+}
+}}
+<div class="mw-collapsible" id="mw-customcollapsible-is6EnemyBase">
+{| class="wikitable" style="text-align:center;width:100%;display:table;margin:0;table-layout:fixed;white-space:normal;overflow-wrap:anywhere;word-break:break-word;"
+!colspan=13 |<span class="is6-enemy-table-title"><span>ISW-NO<br>一般作战 & 紧急作战</span><span class="mw-customtoggle-is6EnemyBase mw-customtoggle-is6EnemyExtra is6-enemy-toggle ">显示请君入园·18额外敌人</span></span>
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_6_层级_1.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 狡鼷三窟|狡鼷三窟]]：38
+|colspan=4 width="30.0%"|[[ISW-NO 赶集|赶集]]：30/{{color|darkred|26}}
+|colspan=4 width="30.0%"|[[ISW-NO 正经生意|正经生意]]：13或15或17或19
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 老戏骨|老戏骨]]：18
+|colspan=4 width="30.0%"|[[ISW-NO 驱虫|驱虫]]：15-16
+|colspan=4 width="30.0%"|[[ISW-NO 凭票入内|凭票入内]]：24
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_6_层级_2.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 有教无类|有教无类]]：17/{{color|darkred|18}}
+|colspan=4 width="30.0%"|[[ISW-NO 飞来横祸|飞来横祸]]：15
+|colspan=4 width="30.0%"|[[ISW-NO 所守者，义|所守者，义]]：20
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 明抢暗偷|明抢暗偷]]：12/{{color|darkred|16}}
+|colspan=4 width="30.0%"|[[ISW-NO 救援行动|救援行动]]：25
+|colspan=4 width="30.0%"|[[ISW-NO 玩具兵将|玩具兵将]]：13/{{color|darkred|12}}
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_6_层级_3.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 啖之以利|啖之以利]]：46
+|colspan=4 width="30.0%"|[[ISW-NO 长驱不复|长驱不复]]：37
+|colspan=4 width="30.0%"|[[ISW-NO 背山面水|背山面水]]：28-32/{{color|darkred|30-34}}
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 去晦|去晦]]：38
+|colspan=4 width="30.0%"|[[ISW-NO 落叶归根|落叶归根]]：24
+|colspan=4 width="30.0%"|[[ISW-NO 御外侮|御外侮]]：34
+|-
+|rowspan=3 style="background: #343434; color:white;" width=10%|[[文件:集成战略_6_层级_4.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 山海必争|山海必争]]：28
+|colspan=4 width="30.0%"|[[ISW-NO 贪饵|贪饵]]：15-16或20
+|colspan=4 width="30.0%"|[[ISW-NO 识文|识文]]：50
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 赶场戏班|赶场戏班]]：52/{{color|darkred|53}}
+|colspan=4 width="30.0%"|[[ISW-NO 峥嵘战功|峥嵘战功]]：25-29
+|colspan=4 width="30.0%"|[[ISW-NO 暗箭难防|暗箭难防]]：23/{{color|darkred|25}}
+|-
+|colspan=12 width="90.0%"|[[ISW-NO 忍气不吞声|忍气不吞声]]：37
+|-
+|rowspan=3 style="background: #343434; color:white;" width=10%|[[文件:集成战略_6_层级_5.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 青山不语|青山不语]]：90
+|colspan=4 width="30.0%"|[[ISW-NO 离域检查|离域检查]]：54
+|colspan=4 width="30.0%"|[[ISW-NO 薄礼一份|薄礼一份]]：32/{{color|darkred|34}}
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 往事喑哑|往事喑哑]]：42-44/{{color|darkred|52-54}}
+|colspan=4 width="30.0%"|[[ISW-NO 邙山镇地方志|邙山镇地方志]]：29/{{color|darkred|32}}
+|colspan=4 width="30.0%"|[[ISW-NO 不成烟火|不成烟火]]：41或43或57/{{color|darkred|51或53或67}}
+|-
+|colspan=12 width="90.0%"|[[ISW-NO 砺锋|砺锋]]：31
+|-
+|rowspan=1 style="background: #343434; color:white;" width=10%|[[文件:集成战略_6_层级_6.png|x25px|link=]]
+|colspan=6 width="45.0%"|[[ISW-NO 炎灼|炎灼]]：58/{{color|darkred|61}}
+|colspan=6 width="45.0%"|[[ISW-NO 人镇|人镇]]：37/{{color|darkred|40}}
+|-
+|rowspan=1 style="background: #343434; color:white;" width=10%|[[文件:集成战略_6_层级_1102.png|x25px|link=]]
+|colspan=6 width="45.0%"|[[ISW-NO 越山海|越山海]]：79/{{color|darkred|87}}
+|colspan=6 width="45.0%"|[[ISW-NO 借力打力|借力打力]]：105/{{color|darkred|108}}
+|}
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-is6EnemyExtra">
+{| class="wikitable" style="text-align:center;width:100%;display:table;margin:0;table-layout:fixed;white-space:normal;overflow-wrap:anywhere;word-break:break-word;"
+!colspan=13 |<span class="is6-enemy-table-title"><span>ISW-NO<br>一般作战 & 紧急作战</span><span class="mw-customtoggle-is6EnemyBase mw-customtoggle-is6EnemyExtra is6-enemy-toggle is6-enemy-toggle-extra">隐藏请君入园·18额外敌人</span></span>
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_6_层级_1.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 狡鼷三窟|狡鼷三窟]]：38
+|colspan=4 width="30.0%"|[[ISW-NO 赶集|赶集]]：30/{{color|darkred|26}}
+|colspan=4 width="30.0%"|[[ISW-NO 正经生意|正经生意]]：13或15或17或19
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 老戏骨|老戏骨]]：18
+|colspan=4 width="30.0%"|[[ISW-NO 驱虫|驱虫]]：15-16
+|colspan=4 width="30.0%"|[[ISW-NO 凭票入内|凭票入内]]：24
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_6_层级_2.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 有教无类|有教无类]]：17/{{color|darkred|18}}
+|colspan=4 width="30.0%"|[[ISW-NO 飞来横祸|飞来横祸]]：15
+|colspan=4 width="30.0%"|[[ISW-NO 所守者，义|所守者，义]]：20
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 明抢暗偷|明抢暗偷]]：12/{{color|darkred|16}}
+|colspan=4 width="30.0%"|[[ISW-NO 救援行动|救援行动]]：25
+|colspan=4 width="30.0%"|[[ISW-NO 玩具兵将|玩具兵将]]：13/{{color|darkred|12}}
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_6_层级_3.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 啖之以利|啖之以利]]：46
+|colspan=4 width="30.0%"|[[ISW-NO 长驱不复|长驱不复]]：37
+|colspan=4 width="30.0%"|[[ISW-NO 背山面水|背山面水]]：28-32/{{color|darkred|30-34}}
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 去晦|去晦]]：38
+|colspan=4 width="30.0%"|[[ISW-NO 落叶归根|落叶归根]]：24
+|colspan=4 width="30.0%"|[[ISW-NO 御外侮|御外侮]]：34
+|-
+|rowspan=3 style="background: #343434; color:white;" width=10%|[[文件:集成战略_6_层级_4.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 山海必争|山海必争]]：43
+|colspan=4 width="30.0%"|[[ISW-NO 贪饵|贪饵]]：27-28或32
+|colspan=4 width="30.0%"|[[ISW-NO 识文|识文]]：66
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 赶场戏班|赶场戏班]]：67/{{color|darkred|68}}
+|colspan=4 width="30.0%"|[[ISW-NO 峥嵘战功|峥嵘战功]]：36-40
+|colspan=4 width="30.0%"|[[ISW-NO 暗箭难防|暗箭难防]]：36/{{color|darkred|38}}
+|-
+|colspan=12 width="90.0%"|[[ISW-NO 忍气不吞声|忍气不吞声]]：42
+|-
+|rowspan=3 style="background: #343434; color:white;" width=10%|[[文件:集成战略_6_层级_5.png|x25px|link=]]
+|colspan=4 width="30.0%"|[[ISW-NO 青山不语|青山不语]]：108
+|colspan=4 width="30.0%"|[[ISW-NO 离域检查|离域检查]]：59
+|colspan=4 width="30.0%"|[[ISW-NO 薄礼一份|薄礼一份]]：38/{{color|darkred|40}}
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 往事喑哑|往事喑哑]]：88-90/{{color|darkred|98-100}}
+|colspan=4 width="30.0%"|[[ISW-NO 邙山镇地方志|邙山镇地方志]]：34/{{color|darkred|37}}
+|colspan=4 width="30.0%"|[[ISW-NO 不成烟火|不成烟火]]：70或72或86/{{color|darkred|80或82或96}}
+|-
+|colspan=12 width="90.0%"|[[ISW-NO 砺锋|砺锋]]：46
+|-
+|rowspan=1 style="background: #343434; color:white;" width=10%|[[文件:集成战略_6_层级_6.png|x25px|link=]]
+|colspan=6 width="45.0%"|[[ISW-NO 炎灼|炎灼]]：65/{{color|darkred|68}}
+|colspan=6 width="45.0%"|[[ISW-NO 人镇|人镇]]：43/{{color|darkred|46}}
+|-
+|rowspan=1 style="background: #343434; color:white;" width=10%|[[文件:集成战略_6_层级_1102.png|x25px|link=]]
+|colspan=6 width="45.0%"|[[ISW-NO 越山海|越山海]]：80/{{color|darkred|88}}
+|colspan=6 width="45.0%"|[[ISW-NO 借力打力|借力打力]]：151/{{color|darkred|154}}
+|}
+</div>
+[[分类:集成战略速查表]]<noinclude>{{#widget:style|style=
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:darkred;" i] {
+  color: #e57667 !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:darkred;" i] {
+    color: #e57667 !important;
+  }
+}
+/* theme-os:end */
+}}</noinclude>

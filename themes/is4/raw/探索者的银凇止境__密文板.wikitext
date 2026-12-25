@@ -1,0 +1,93 @@
+<includeonly>{{锚点|{{{名称}}}}}
+{| class="wikitable logo prts-table-dark" style="width:100%;max-width:800px;text-align:center;white-space:normal;background:#7F8082;--color-base:#fff"
+|-
+!style="background:{{#switch:{{{类型|0}}}|族群|RED|1=<nowiki>#</nowiki>b83f38|自然|GREEN|2=<nowiki>#</nowiki>34847c|灵魂|BLUE|3=<nowiki>#</nowiki>3473ab|视相|ALL|4=conic-gradient(#c14141, #2a5778, #1e9782, #c14141)|<nowiki>#</nowiki>6e6d6e}};"|{{#switch:{{{稀有度|0}}}|NORMAL={{mdi|star-four-points}}|稀有|RARE|1={{mdi|star}}|超稀有|SUPER_RARE|2={{mdi|hexagram}}|{{mdi|rhombus-outline}}}}
+!style="width:100px;background:#{{#switch:{{{类型|0}}}|族群|RED|1=9f2c2c|自然|GREEN|2=1f6458|灵魂|BLUE|3=214d6e|视相|ALL|4=b10021|464646}};"|{{#switch:{{{类型|0}}}|族群|RED=族群|自然|GREEN=自然|灵魂|BLUE=灵魂|视相|ALL=视相|NONE=世相|修辞}}
+!colspan=2 style="background:{{#switch:{{{类型|0}}}|族群|RED|1=<nowiki>#</nowiki>9f2c2c|自然|GREEN|2=<nowiki>#</nowiki>1f6458|灵魂|BLUE|3=<nowiki>#</nowiki>214d6e|视相|ALL|4=linear-gradient(90deg, #b10021, #2a5778, #1e9782)|<nowiki>#</nowiki>464646}};position:relative;"|{{{名称}}}{{#if:{{{角标|}}}|<div style="position: absolute; top: 0.2em; right: 0.5em;">{{{角标|}}}</div>}}{{#if:{{{唱词中文|}}}|<div style="position: absolute;top: 0.1em;left: 0.1em;background: linear-gradient(45deg, #121c24, #5fb4cf);color: #bcedf5;padding-left: 5px;padding-right: 5px;text-shadow: #9ad3e5 0px 0px 3px;box-shadow: #66daff94 0px 2px 4px 1px;" class="mw-customtoggle-totem-{{{唱词外文}}}">{{{唱词中文}}} {{font|font=FarNorthRunes-Heavy|{{{唱词外文}}}}} {{mdi|magnify}}</div>}}
+|-
+{{!}}colspan=2 rowspan={{#if:<!--
+-->{{{条件|}}}|{{#if:<!--
+-->{{{获取|}}}|{{#if:<!--
+-->{{{备注|}}}|5|4}}|{{#if:<!--
+-->{{{备注|}}}|4|3}}}}|{{#if:<!--
+-->{{{获取|}}}|{{#if:<!--
+-->{{{备注|}}}|4|3}}|{{#if:<!--
+-->{{{备注|}}}|3|2}}}}}} style="width:15%;height:100px;background:#464646;"{{!}}[[文件:密文板 {{{名称}}}.png|100x100px]]
+{{#if:{{{售价|}}}|!style="height:16px;background:#686868"{{!}}售价}}
+!colspan=2 style="height:16px;background:#676767"|效果
+|-
+{{#if:{{{售价|}}}|{{!}}style="width:100px"{{!}}{{数量|icon=集成战略 道具 {{{货币|源石锭}}}.png|num={{{售价|}}}}}
+{{!}}|{{!}}colspan=2 wdith=100px }}style="background:#7F8082;"|'''{{{效果}}}'''{{#if:{{{描述|}}}|<br>''{{{描述}}}''}}{{#if:{{{条件|}}}|<nowiki/>
+{{!}}-
+!style="width:100px;color:orange;background:#313131;height:16px"{{!}}解锁条件
+{{!}}style="background:#464646;"{{!}}{{{条件}}}|}}{{#if:{{{获取|}}}|<nowiki/>
+{{!}}-
+!style="width:100px;color:orange;background:#313131;height:16px"{{!}}获取方式
+{{!}}style="background:#464646;"{{!}}{{{获取}}}|}}
+{{#if:{{{备注|}}}|{{!}}-
+!style="width:100px;color:orange;background:#313131;height:16px"{{!}}备注
+{{!}}style="background:#464646;"{{!}}{{{备注}}}|}}
+|}{{#if:{{{占卜|}}}|<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-totem-{{{唱词外文}}}" style="width: 100%; max-width: 790px; background: linear-gradient(45deg, #121c24, #5fb4cf); color: #bcedf5; padding: 5px; text-shadow: 0 0 3px #9ad3e5; text-align: center; border-radius: 2px; box-shadow: 0 2px 4px 1px #28a7cf94;">{{{占卜|}}}</div>}}</includeonly>
+<noinclude>基于[[模板:收藏品]]修改
+{{code|<nowiki>
+{{:探索者的银凇止境/密文板
+|名称=黜人
+|唱词中文=锡克菈
+|唱词外文=Sekrar
+|类型=RED
+|稀有度=NORMAL
+|效果=选择所有右侧邻近的战斗节点
+|描述=万钧罪责无可赦，再无相聚时
+|占卜=锡克菈的姐妹关注您的命运。<br>她环游大地，欣赏自我的完善，远离固定不变的环境。<br>在她看来，运用变化的方法将成为您命运的关键所在。<br>她也请您留意灰色的事物。
+|售价=8
+|条件=A
+|获取=B
+|备注=C
+}}
+{{:探索者的银凇止境/密文板
+|名称=广阔
+|类型=修辞
+|效果=额外对随机一处节点生效
+|条件=A
+|获取=B
+|备注=C
+}}</nowiki>}}
+{{:探索者的银凇止境/密文板
+|名称=黜人
+|唱词中文=锡克菈
+|唱词外文=Sekrar
+|类型=RED
+|稀有度=NORMAL
+|效果=选择所有右侧邻近的战斗节点
+|描述=万钧罪责无可赦，再无相聚时
+|占卜=锡克菈的姐妹关注您的命运。<br>她环游大地，欣赏自我的完善，远离固定不变的环境。<br>在她看来，运用变化的方法将成为您命运的关键所在。<br>她也请您留意灰色的事物。
+|售价=8
+|条件=A
+|获取=B
+|备注=C
+}}
+{{:探索者的银凇止境/密文板
+|名称=广阔
+|类型=修辞
+|效果=额外对随机一处节点生效
+|条件=A
+|获取=B
+|备注=C
+}}
+</noinclude><noinclude>{{#widget:style|style=
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output table[style*="background:#7F8082;" i],
+html.skin-theme-clientpref-night .mw-parser-output [style^="background:#7F8082;" i] {
+  background: #57585a !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output table[style*="background:#7F8082;" i],
+  html.skin-theme-clientpref-os .mw-parser-output [style^="background:#7F8082;" i] {
+    background: #57585a !important;
+  }
+}
+/* theme-os:end */
+}}</noinclude>

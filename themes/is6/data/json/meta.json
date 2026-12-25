@@ -1,0 +1,127 @@
+{
+  "theme_cn": "岁的界园志异",
+  "theme_en": "Sui's Garden of Grotesqueries",
+  "theme_en_wiki_subtitle": "SUI'S GARDEN OF GROTESQUERIES",
+  "abbrev": "IS6 / IS#6",
+  "game_asset_prefix": "rogue_5",
+  "cn_release": "2025-07-15 16:00:00",
+  "cn_end": "2026-03-10 16:00:00",
+  "updates": [
+    {
+      "date": "2025-07-15",
+      "label": "正式上线"
+    },
+    {
+      "date": "2025-10-16",
+      "label": "内容拓展·Ⅰ：无中生有"
+    },
+    {
+      "date": "2026-01-24",
+      "label": "内容拓展·Ⅱ：落子无悔"
+    },
+    {
+      "date": "2026-03-10",
+      "label": "最终更新 / 内容拓展Ⅲ：深入探索（结局与主题完结）"
+    }
+  ],
+  "unlock": "通关主线关卡 3-8",
+  "sources": {
+    "primary": "PRTS Wiki 中文 (https://prts.wiki)",
+    "api": "https://prts.wiki/api.php (action=parse&prop=wikitext|text, action=query&list=allpages)",
+    "pages": [
+      "https://prts.wiki/w/岁的界园志异",
+      "https://prts.wiki/w/岁的界园志异/事件一览",
+      "https://prts.wiki/w/岁的界园志异/事件一览/代理人",
+      "https://prts.wiki/w/岁的界园志异/珍玩集册",
+      "https://prts.wiki/w/岁的界园志异/藏钱木盒",
+      "https://prts.wiki/w/岁的界园志异/见字图册",
+      "https://prts.wiki/w/岁的界园志异/深入探索",
+      "https://prts.wiki/w/岁的界园志异/游览者列表",
+      "https://prts.wiki/w/岁的界园志异/易与",
+      "https://prts.wiki/w/岁的界园志异/诡意行商",
+      "https://prts.wiki/w/岁的界园志异/雕伥速查",
+      "https://prts.wiki/w/岁的界园志异/关卡敌人数量速查",
+      "https://prts.wiki/w/关卡一览/活动关卡"
+    ]
+  },
+  "counts": {
+    "events": 63,
+    "events_main": 62,
+    "agent_event_pages": 1,
+    "events_by_type": {
+      "不期而遇": 25,
+      "传说": 14,
+      "常乐": 3,
+      "故肆": 2,
+      "先行一步": 1,
+      "失与得": 1,
+      "筹谋": 1,
+      "得偿所愿": 1,
+      "拾遗": 1,
+      "指点迷津": 1,
+      "误入奇境": 2,
+      "狭路相逢": 2,
+      "命运所指": 4,
+      "安全的角落": 1,
+      "杂疑": 3,
+      "代理人": 1
+    },
+    "event_scenes": 518,
+    "event_options": 801,
+    "collectibles": 294,
+    "coins": 106,
+    "coin_qualities": 10,
+    "coin_types": 3,
+    "stages": 97,
+    "stage_categories": {
+      "险路恶敌": 16,
+      "特殊挑战": 10,
+      "一般作战/紧急作战": 36,
+      "祸乱": 15,
+      "狭路相逢": 4,
+      "明烛试炼": 10,
+      "坎诺特的挑战": 2,
+      "鸭爵与雇员": 4
+    },
+    "stage_floors": {
+      "见字祠": 11,
+      "来去处": 4,
+      "无层级（特殊关卡表）": 30,
+      "明灭顶": 1,
+      "始末陵": 5,
+      "今昔境/是非境（岁兽残识）": 15,
+      "云瓦亭": 12,
+      "洪陆楼": 6,
+      "汝吾门": 7,
+      "山水阁": 6
+    },
+    "stage_dlc": {
+      "内容拓展·I（无中生有）": 13,
+      "内容拓展·II（落子无悔）": 11,
+      "基础": 73
+    },
+    "stage_enemy_rows": 1527,
+    "unique_enemies": 399,
+    "stage_devices": 123,
+    "endings": 5,
+    "ending_story_parts": 20,
+    "presences": 12,
+    "squads": 19,
+    "regions": 10,
+    "deep_exploration_entries": 10,
+    "visitors": 8,
+    "images_manifest": 514,
+    "images_ok": 514,
+    "images_by_type": {
+      "collectible": 294,
+      "coin": 106,
+      "stage": 97,
+      "ending": 5,
+      "presence": 12
+    }
+  },
+  "snapshot_date": "2026-12-26",
+  "notes": "以 PRTS Wiki 2026-12-26 抓取版本为准；主题已完结更新，但 PRTS 页面仍可能有编辑修正。岁时「卯律」「申铸」等中文数值以 PRTS 当前显示为准。",
+  "raw_archive": "raw/pages/ (key pages and templates), raw/stages/ (all 97 stage pages)",
+  "image_manifest": "assets/images/manifest.json"
+}

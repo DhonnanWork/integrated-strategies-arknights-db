@@ -1,0 +1,203 @@
+name,stage_count,stages,max_count,min_occurs,levels
+“与我无关”,1,ISW-NO 铳与秩序,0,,0
+“偏执泡影”,1,ISW-DF 认知即重担,1,,0
+“墓碑”,1,ISW-DF 险路勿近,1,,0
+“寒灾”,1,ISW-DF 寒灾之咒,1,,0
+“庞贝”,2,ISW-NO 领地意识 | ISW-NO 水火相容,2,,1
+“街头醉汉”,1,ISW-DF “命运的宠儿”,20,,0
+“鼠王”,1,ISW-NO 海窟沙暴,1,,0
+不法分子,2,ISW-NO 蓄水池 | ISW-SP 竭泽而渔,7,ISW-NO 蓄水池 (min 0),0
+不法分子头目,1,ISW-SP 竭泽而渔,20,,0
+乌萨斯平民,1,ISW-SP 真相,1,,0
+伊祖米克的子代,1,ISW-DF 人之光辉,0,,0
+伊祖米克，生态泉源,1,ISW-DF 人之光辉,1,,0
+伊莎玛拉之泪,1,ISW-DF 大群所向,0,,0
+伊莎玛拉，腐化之心,1,ISW-DF 大群所向,1,,0
+传奇战争幽灵,1,ISW-NO 教徒居所,0,,0
+倾轧者,1,ISW-NO 海窟沙暴,6,ISW-NO 海窟沙暴 (min 1),0
+冰原猎人,1,ISW-NO 海神的信者,1,,0
+冰爆源石虫,2,ISW-NO 海神的信者 | ISW-NO 失控,6,,0
+冰爆源石虫·α,1,ISW-DF 人之光辉,0,,0
+净浊之焰,1,ISW-SP 狂信如火,0,,0
+双持剑士组长,2,ISW-NO 永恒安息 | ISW-NO 永恒愤怒,14,,0
+变异岩蛛,1,ISW-NO 病症,2,,0
+合金冲浪教练,1,ISW-SP 竭泽而渔,0,,0
+呼啸骑士团学徒,1,ISW-DF 人之光辉,3,,0
+囊海爬行者,2,ISW-NO 精酿杀手 | ISW-NO 溟痕乐园,4,,0
+固海凿石者,11,ISW-NO 无声呼号 | ISW-NO 回溯 | ISW-NO 巢穴 | ISW-NO 地下天途 | ISW-NO 狩猎场 | ISW-NO 育生池 | ISW-NO 水火相容 | ISW-NO 分离与统一 | ISW-NO 异体同心 | ISW-DF 认知即重担 | ISW-DF 大群所向,26,ISW-NO 分离与统一 (min 3) | ISW-NO 异体同心 (min 3),0
+圆仔,37,ISW-NO 蓄水池 | ISW-NO 虫群横行 | ISW-NO 射手部队 | ISW-NO 共生 | ISW-NO 互助 | ISW-NO 无声呼号 | ISW-NO 海神的信者 | ISW-NO 病症 | ISW-NO 征兆 | ISW-NO 除暴安良 | ISW-NO 回溯 | ISW-NO 饥渴 | ISW-NO 原始部落 | ISW-NO 精酿杀手 | ISW-NO 据险固守 | ISW-NO 巢穴 | ISW-NO 漩涡 | ISW-NO 大君遗脉 | ISW-NO 瞻前顾后 | ISW-NO 地下天途 | ISW-NO 火之骄子 | ISW-NO 领地意识 | ISW-NO 海窟沙暴 | ISW-NO 溟痕乐园 | ISW-NO 狩猎场 | ISW-NO 崇敬深海 | ISW-NO 铳与秩序 | ISW-NO 机械之灾 | ISW-NO 教徒居所 | ISW-NO 失控 | ISW-NO 吹笛人的号召 | ISW-NO 好梦在何方 | ISW-NO 育生池 | ISW-NO 蔓延 | ISW-NO 余烬方阵 | ISW-NO 水火相容 | ISW-NO 深度认知,1,ISW-NO 蓄水池 (min 0) | ISW-NO 虫群横行 (min 0) | ISW-NO 射手部队 (min 0) | ISW-NO 共生 (min 0) | ISW-NO 互助 (min 0) | ISW-NO 无声呼号 (min 0) | ISW-NO 海神的信者 (min 0) | ISW-NO 病症 (min 0) | ISW-NO 征兆 (min 0) | ISW-NO 除暴安良 (min 0) | ISW-NO 回溯 (min 0) | ISW-NO 饥渴 (min 0) | ISW-NO 原始部落 (min 0) | ISW-NO 精酿杀手 (min 0) | ISW-NO 据险固守 (min 0) | ISW-NO 巢穴 (min 0) | ISW-NO 漩涡 (min 0) | ISW-NO 大君遗脉 (min 0) | ISW-NO 瞻前顾后 (min 0) | ISW-NO 地下天途 (min 0) | ISW-NO 火之骄子 (min 0) | ISW-NO 领地意识 (min 0) | ISW-NO 海窟沙暴 (min 0) | ISW-NO 溟痕乐园 (min 0) | ISW-NO 狩猎场 (min 0) | ISW-NO 崇敬深海 (min 0) | ISW-NO 铳与秩序 (min 0) | ISW-NO 机械之灾 (min 0) | ISW-NO 教徒居所 (min 0) | ISW-NO 失控 (min 0) | ISW-NO 吹笛人的号召 (min 0) | ISW-NO 好梦在何方 (min 0) | ISW-NO 育生池 (min 0) | ISW-NO 蔓延 (min 0) | ISW-NO 余烬方阵 (min 0) | ISW-NO 水火相容 (min 0) | ISW-NO 深度认知 (min 0),"0,1,2"
+圣徒伊比利亚,1,ISW-NO 永恒愤怒,1,,0
+圣徒卡门,1,ISW-NO 永恒安息,1,,0
+坎诺特,2,ISW-SP 竭泽而渔 | ISW-SP 图穷匕见,1,,0
+塑路者,1,ISW-NO 纠错,1,,0
+塑路者分形,2,ISW-NO 纠错 | ISW-NO 订正,0,,0
+士兵,3,ISW-NO 征兆 | ISW-DF 荒地群猎 | ISW-DF 险路勿近,85,,1
+壳海狂奔者,8,ISW-NO 共生 | ISW-NO 互助 | ISW-NO 精酿杀手 | ISW-NO 巢穴 | ISW-NO 溟痕乐园 | ISW-NO 蔓延 | ISW-NO 纠错 | ISW-NO 订正,35,,0
+大亚当,1,ISW-NO 精酿杀手,1,,0
+大君之触,1,ISW-NO 大君遗脉,0,,0
+大君之赐,1,ISW-NO 大君遗脉,4,,0
+妖怪,1,ISW-NO 教徒居所,1,,1
+妖怪MKII,1,ISW-NO 机械之灾,6,,0
+始海穿刺者,1,ISW-DF 大群所向,5,,0
+富营养的喷溅者,1,ISW-NO 蔓延,4,,0
+富营养的巢涌者,1,ISW-NO 好梦在何方,2,ISW-NO 好梦在何方 (min 0),0
+富营养的引痕者,1,ISW-NO 蔓延,1,,0
+富营养的收割者,2,ISW-NO 溟痕乐园 | ISW-NO 好梦在何方,10,ISW-NO 好梦在何方 (min 8),0
+富营养的滑动者,2,ISW-NO 互助 | ISW-NO 精酿杀手,10,ISW-NO 互助 (min 0) | ISW-NO 精酿杀手 (min 0),0
+富营养的狂奔者,2,ISW-NO 好梦在何方 | ISW-NO 育生池,24,,0
+富营养的穿刺者,2,ISW-NO 好梦在何方 | ISW-DF 大群所向,6,,0
+富营养的飘航者,1,ISW-NO 好梦在何方,4,,0
+寒霜,2,ISW-NO 机械之灾 | ISW-DF 荒地群猎,4,,0
+寻路者战士,1,ISW-NO 铳与秩序,18,,0
+寻路者突击手,1,ISW-NO 铳与秩序,6,,0
+寻路者阵地破坏者,1,ISW-NO 铳与秩序,5,,0
+帝国前锋百战精锐,1,ISW-NO 瞻前顾后,1,,0
+帝国前锋精锐,2,ISW-NO 瞻前顾后 | ISW-DF 人之光辉,6,ISW-DF 人之光辉 (min 0),0
+帝国炮火中枢先兆者,1,ISW-NO 机械之灾,0,,0
+帝国炮火先兆者,1,ISW-NO 机械之灾,3,,0
+幽灵,2,ISW-NO 据险固守 | ISW-DU 鸭本运作,15,,0
+幽灵组长,2,ISW-NO 据险固守 | ISW-DU 鸭本运作,8,,0
+底海滑动者,1,ISW-NO 精酿杀手,2,ISW-NO 精酿杀手 (min 1),0
+延命塑路者,1,ISW-NO 订正,1,,0
+弩手组长,1,ISW-DF 险路勿近,12,,0
+感染者高级纠察官,1,ISW-SP 真相,10,,0
+慷慨之赐,1,ISW-NO 大君遗脉,0,,0
+战术弩手组长,2,ISW-NO 崇敬深海 | ISW-NO 教徒居所,7,,0
+战术猎犬,1,ISW-NO 崇敬深海,5,,0
+战术猎犬pro,1,ISW-NO 教徒居所,10,,0
+战术防御者组长,1,ISW-NO 教徒居所,2,,0
+打手,1,ISW-NO 海窟沙暴,12,,0
+技术侦察兵,2,ISW-NO 永恒安息 | ISW-NO 永恒愤怒,2,,0
+投嗣育母,14,ISW-NO 征兆 | ISW-NO 巢穴 | ISW-NO 漩涡 | ISW-NO 狩猎场 | ISW-NO 吹笛人的号召 | ISW-NO 育生池 | ISW-NO 水火相容 | ISW-NO 纠错 | ISW-NO 订正 | ISW-DF 认知即重担 | ISW-DF “命运的宠儿” | ISW-DF 大群所向 | ISW-DU 拳拳到肉 | ISW-SP 竭泽而渔,8,,0
+掠海漂移体,8,ISW-NO 地下天途 | ISW-NO 崇敬深海 | ISW-NO 教徒居所 | ISW-NO 育生池 | ISW-NO 余烬方阵 | ISW-NO 深度认知 | ISW-DF 认知即重担 | ISW-DF 人之光辉,10,,0
+接潮主教,2,ISW-NO 分离与统一 | ISW-NO 异体同心,1,,0
+接潮斥亡体,1,ISW-NO 异体同心,1,,0
+接潮蔑死体,1,ISW-NO 分离与统一,1,,0
+控潮术师,1,ISW-NO 漩涡,1,,0
+提亚卡乌冠军,2,ISW-NO 原始部落 | ISW-SP 图穷匕见,8,,0
+提亚卡乌卫士,2,ISW-NO 原始部落 | ISW-SP 图穷匕见,17,,0
+提亚卡乌巫术师,1,ISW-NO 原始部落,4,,0
+提亚卡乌撕裂者,3,ISW-NO 共生 | ISW-NO 领地意识 | ISW-SP 图穷匕见,9,ISW-NO 共生 (min 0),0
+提亚卡乌神投手,1,ISW-SP 图穷匕见,10,,0
+散华骑士团学徒,1,ISW-SP 狂信如火,2,,0
+散华骑士团精锐,1,ISW-SP 狂信如火,1,,0
+无名精锐骑士,1,ISW-DF “命运的宠儿”,23,,0
+暴徒,1,ISW-NO 病症,4,,0
+暴鸰,1,ISW-NO 领地意识,6,ISW-NO 领地意识 (min 4),0
+暴鸰·G,2,ISW-NO 领地意识 | ISW-NO 机械之灾,8,ISW-NO 领地意识 (min 0),0
+最后的骑士,1,ISW-DF “命运的宠儿”,1,,0
+末路狂徒,1,ISW-NO 海窟沙暴,1,,0
+术师快艇,1,ISW-NO 漩涡,1,,0
+枯朽之种,1,ISW-NO 饥渴,15,,0
+欺凌者,1,ISW-NO 海窟沙暴,5,ISW-NO 海窟沙暴 (min 0),0
+武装人员,1,ISW-NO 征兆,1,ISW-NO 征兆 (min 0),0
+残党正式萨克斯手,1,ISW-NO 吹笛人的号召,1,,0
+残党萨克斯手,1,ISW-NO 吹笛人的号召,1,,0
+残党首席小提琴家,1,ISW-DF “命运的宠儿”,5,,0
+沸血骑士团学徒,1,ISW-NO 吹笛人的号召,17,,0
+沸血骑士团精锐,3,ISW-NO 吹笛人的号召 | ISW-DF “命运的宠儿” | ISW-SP 真相,5,,0
+法术大师A2,1,ISW-NO 机械之灾,3,,0
+法术近卫,1,ISW-NO 机械之灾,1,,0
+法术近卫组长,2,ISW-NO 机械之灾 | ISW-DF 人之光辉,4,,0
+泥岩巨像,1,ISW-NO 原始部落,0,,0
+注亡拟嗣,14,ISW-NO 征兆 | ISW-NO 巢穴 | ISW-NO 漩涡 | ISW-NO 狩猎场 | ISW-NO 吹笛人的号召 | ISW-NO 育生池 | ISW-NO 水火相容 | ISW-NO 纠错 | ISW-NO 订正 | ISW-DF 认知即重担 | ISW-DF “命运的宠儿” | ISW-DF 大群所向 | ISW-DU 拳拳到肉 | ISW-SP 竭泽而渔,0,,0
+流泪小子,40,ISW-NO 蓄水池 | ISW-NO 虫群横行 | ISW-NO 射手部队 | ISW-NO 共生 | ISW-NO 互助 | ISW-NO 无声呼号 | ISW-NO 海神的信者 | ISW-NO 病症 | ISW-NO 征兆 | ISW-NO 除暴安良 | ISW-NO 回溯 | ISW-NO 饥渴 | ISW-NO 原始部落 | ISW-NO 精酿杀手 | ISW-NO 据险固守 | ISW-NO 巢穴 | ISW-NO 漩涡 | ISW-NO 大君遗脉 | ISW-NO 瞻前顾后 | ISW-NO 地下天途 | ISW-NO 火之骄子 | ISW-NO 领地意识 | ISW-NO 海窟沙暴 | ISW-NO 溟痕乐园 | ISW-NO 狩猎场 | ISW-NO 崇敬深海 | ISW-NO 铳与秩序 | ISW-NO 机械之灾 | ISW-NO 教徒居所 | ISW-NO 失控 | ISW-NO 吹笛人的号召 | ISW-NO 好梦在何方 | ISW-NO 育生池 | ISW-NO 蔓延 | ISW-NO 余烬方阵 | ISW-NO 水火相容 | ISW-NO 深度认知 | ISW-DU 犹豫不决 | ISW-DU 抱头狗窜 | ISW-DU 鸭本运作,1,ISW-NO 蓄水池 (min 0) | ISW-NO 虫群横行 (min 0) | ISW-NO 射手部队 (min 0) | ISW-NO 共生 (min 0) | ISW-NO 互助 (min 0) | ISW-NO 无声呼号 (min 0) | ISW-NO 海神的信者 (min 0) | ISW-NO 病症 (min 0) | ISW-NO 征兆 (min 0) | ISW-NO 除暴安良 (min 0) | ISW-NO 回溯 (min 0) | ISW-NO 饥渴 (min 0) | ISW-NO 原始部落 (min 0) | ISW-NO 精酿杀手 (min 0) | ISW-NO 据险固守 (min 0) | ISW-NO 巢穴 (min 0) | ISW-NO 漩涡 (min 0) | ISW-NO 大君遗脉 (min 0) | ISW-NO 瞻前顾后 (min 0) | ISW-NO 地下天途 (min 0) | ISW-NO 火之骄子 (min 0) | ISW-NO 领地意识 (min 0) | ISW-NO 海窟沙暴 (min 0) | ISW-NO 溟痕乐园 (min 0) | ISW-NO 狩猎场 (min 0) | ISW-NO 崇敬深海 (min 0) | ISW-NO 铳与秩序 (min 0) | ISW-NO 机械之灾 (min 0) | ISW-NO 教徒居所 (min 0) | ISW-NO 失控 (min 0) | ISW-NO 吹笛人的号召 (min 0) | ISW-NO 好梦在何方 (min 0) | ISW-NO 育生池 (min 0) | ISW-NO 蔓延 (min 0) | ISW-NO 余烬方阵 (min 0) | ISW-NO 水火相容 (min 0) | ISW-NO 深度认知 (min 0),"0,1,2"
+浮海飘航者,1,ISW-NO 精酿杀手,2,,0
+深池伙友卫队精英,3,ISW-NO 火之骄子 | ISW-NO 余烬方阵 | ISW-NO 深度认知,11,ISW-NO 深度认知 (min 6),0
+深池伙友影刃精英,3,ISW-NO 火之骄子 | ISW-NO 余烬方阵 | ISW-NO 深度认知,11,ISW-NO 深度认知 (min 6),0
+深池侦察队长,1,ISW-NO 火之骄子,6,,0
+深池塑能术师,1,ISW-SP 狂信如火,3,,0
+深池方阵指挥官,1,ISW-NO 火之骄子,12,,0
+深池狙击队长,1,ISW-NO 火之骄子,3,,0
+深池逐火精锐战士,1,ISW-NO 余烬方阵,13,,0
+深池重甲卫士队长,1,ISW-DF 人之光辉,0,,0
+深池飞行兵,1,ISW-NO 互助,2,,0
+深池飞行大队队长,1,ISW-NO 教徒居所,9,,0
+深溟猎食者,2,ISW-NO 溟痕乐园 | ISW-NO 蔓延,12,,0
+游击队传令兵,2,ISW-NO 无声呼号 | ISW-NO 除暴安良,2,ISW-NO 除暴安良 (min 1),0
+游击队战士,1,ISW-NO 除暴安良,13,,0
+游击队狙击手,1,ISW-NO 除暴安良,3,ISW-NO 除暴安良 (min 0),0
+游击队突袭战士,2,ISW-NO 无声呼号 | ISW-NO 除暴安良,7,,0
+游击队突袭战士组长,1,ISW-NO 除暴安良,3,,0
+游击队萨卡兹术师组长,1,ISW-DF 人之光辉,0,,0
+游击队迫击炮兵,2,ISW-NO 除暴安良 | ISW-DF 人之光辉,1,ISW-NO 除暴安良 (min 0),0
+湖畔志愿者,1,ISW-SP 竭泽而渔,3,,0
+湖畔救生员,1,ISW-SP 竭泽而渔,6,,0
+源石畸变体α,1,ISW-NO 好梦在何方,1,,0
+源石虫,2,ISW-NO 蓄水池 | ISW-NO 虫群横行,17,ISW-NO 蓄水池 (min 9),0
+源石虫·α,4,ISW-NO 蓄水池 | ISW-NO 虫群横行 | ISW-NO 射手部队 | ISW-NO 除暴安良,22,ISW-NO 蓄水池 (min 8),0
+源石虫·β,2,ISW-NO 无声呼号 | ISW-DU 犹豫不决,20,,0
+潜伏者,2,ISW-NO 征兆 | ISW-NO 机械之灾,12,,0
+潜水员,1,ISW-NO 蓄水池,4,ISW-NO 蓄水池 (min 3),0
+灰尾,1,ISW-NO 海窟沙暴,4,ISW-NO 海窟沙暴 (min 0),0
+灰尾香主,1,ISW-NO 海窟沙暴,2,ISW-NO 海窟沙暴 (min 0),0
+炮手,2,ISW-NO 分离与统一 | ISW-NO 异体同心,3,,0
+爆破攻坚手,4,ISW-NO 巢穴 | ISW-DF 人之光辉 | ISW-DF 荒地群猎 | ISW-DU 监工现场,10,ISW-DF 人之光辉 (min 4),0
+爆破攻坚手组长,1,ISW-NO 狩猎场,1,,0
+爪兽,1,ISW-NO 海神的信者,10,,0
+特工,2,ISW-NO 病症 | ISW-NO 瞻前顾后,3,,0
+特战术师,1,ISW-NO 瞻前顾后,1,,0
+特战术师组长,2,ISW-NO 瞻前顾后 | ISW-DF 荒地群猎,4,,0
+狂暴宿主士兵,1,ISW-NO 据险固守,4,,0
+狂暴宿主投掷手,1,ISW-NO 据险固守,0,,0
+狂暴宿主掷骨手,1,ISW-NO 失控,8,,0
+狂暴宿主组长,2,ISW-NO 失控 | ISW-SP 图穷匕见,9,ISW-NO 失控 (min 6),0
+狂暴的猎狗pro,2,ISW-NO 据险固守 | ISW-NO 瞻前顾后,12,,0
+狙击步兵,1,ISW-NO 射手部队,2,,0
+狙击步兵组长,1,ISW-DU 鸭本运作,8,,0
+畸变体傀儡,1,ISW-NO 病症,6,,0
+畸变赘生物,1,ISW-NO 病症,0,,0
+破片U型,2,ISW-NO 崇敬深海 | ISW-NO 教徒居所,0,,0
+碎岩者组长,1,ISW-DF 人之光辉,1,,0
+磐蟹,2,ISW-NO 虫群横行 | ISW-NO 除暴安良,3,ISW-NO 除暴安良 (min 0),0
+空降组长,1,ISW-NO 除暴安良,5,,0
+箱形恐鱼,38,ISW-NO 蓄水池 | ISW-NO 虫群横行 | ISW-NO 射手部队 | ISW-NO 共生 | ISW-NO 互助 | ISW-NO 无声呼号 | ISW-NO 海神的信者 | ISW-NO 病症 | ISW-NO 征兆 | ISW-NO 除暴安良 | ISW-NO 回溯 | ISW-NO 饥渴 | ISW-NO 原始部落 | ISW-NO 精酿杀手 | ISW-NO 据险固守 | ISW-NO 巢穴 | ISW-NO 漩涡 | ISW-NO 大君遗脉 | ISW-NO 瞻前顾后 | ISW-NO 地下天途 | ISW-NO 火之骄子 | ISW-NO 领地意识 | ISW-NO 海窟沙暴 | ISW-NO 溟痕乐园 | ISW-NO 狩猎场 | ISW-NO 崇敬深海 | ISW-NO 铳与秩序 | ISW-NO 机械之灾 | ISW-NO 教徒居所 | ISW-NO 失控 | ISW-NO 吹笛人的号召 | ISW-NO 好梦在何方 | ISW-NO 育生池 | ISW-NO 蔓延 | ISW-NO 余烬方阵 | ISW-NO 水火相容 | ISW-NO 深度认知 | ISW-SP “喜”从箱来,0,,"0,1,2"
+粉碎攻坚手,1,ISW-NO 狩猎场,4,,0
+精干打手,2,ISW-NO 海窟沙暴 | ISW-DF 人之光辉,4,,0
+精锐西西里人,1,ISW-NO 海窟沙暴,4,ISW-NO 海窟沙暴 (min 2),0
+莱塔尼亚吟唱者,1,ISW-DF “命运的宠儿”,8,,0
+萨卡兹刀术师,1,ISW-DU 抱头狗窜,28,,0
+萨卡兹哨兵,2,ISW-DU 抱头狗窜 | ISW-SP “喜”从箱来,6,,0
+萨卡兹哨兵组长,1,ISW-SP “喜”从箱来,1,,0
+萨卡兹大剑手,5,ISW-NO 共生 | ISW-NO 互助 | ISW-DF 人之光辉 | ISW-DF 荒地群猎 | ISW-DF 险路勿近,6,ISW-NO 共生 (min 0) | ISW-DF 险路勿近 (min 2),0
+萨卡兹大剑组长,3,ISW-NO 永恒安息 | ISW-NO 永恒愤怒 | ISW-DF 荒地群猎,7,,0
+萨卡兹子裔战士,1,ISW-NO 大君遗脉,26,,0
+萨卡兹子裔改装补给车,1,ISW-NO 大君遗脉,1,,0
+萨卡兹恶咒者,1,ISW-SP “喜”从箱来,10,ISW-SP “喜”从箱来 (min 0),0
+萨卡兹术师,1,ISW-DF 人之光辉,4,,0
+萨卡兹枯朽吞噬者,1,ISW-NO 饥渴,1,,0
+萨卡兹枯朽战士,1,ISW-NO 饥渴,5,,0
+萨卡兹狙击手,2,ISW-NO 永恒安息 | ISW-NO 永恒愤怒,1,,0
+萨卡兹狙击组长,2,ISW-NO 永恒安息 | ISW-NO 永恒愤怒,5,,0
+萨卡兹积怨者,1,ISW-SP “喜”从箱来,10,ISW-SP “喜”从箱来 (min 0),0
+萨卡兹穿刺手,1,ISW-DU 拳拳到肉,4,,0
+萨卡兹穿刺手组长,2,ISW-DF 险路勿近 | ISW-DU 拳拳到肉,4,ISW-DF 险路勿近 (min 2),0
+西西里人,1,ISW-NO 海窟沙暴,6,,0
+训练用钳兽,1,ISW-NO 虫群横行,3,,0
+轻甲卫兵组长,1,ISW-DF 险路勿近,12,,0
+逐腐兽,1,ISW-NO 饥渴,1,,0
+酸液源石虫,2,ISW-NO 虫群横行 | ISW-DU 犹豫不决,10,,0
+酸液源石虫·α,1,ISW-NO 领地意识,8,,0
+重装防御组长,1,ISW-NO 征兆,1,ISW-NO 征兆 (min 0),0
+钢铁冲浪教练,1,ISW-SP 竭泽而渔,3,,0
+铁砧B型,1,ISW-NO 教徒居所,0,,0
+锈锤战士,1,ISW-DF 荒地群猎,1,,0
+锋盔骑士团精锐,1,ISW-SP 真相,3,,0
+阿格尼尔神父,1,ISW-NO 铳与秩序,1,,0
+隐形弩手,1,ISW-NO 射手部队,4,,0
+隐形弩手组长,1,ISW-NO 机械之灾,2,,0
+隐形术师组长,1,ISW-NO 机械之灾,2,,0
+雪怪小队,3,ISW-NO 海神的信者 | ISW-NO 失控 | ISW-DF 寒灾之咒,23,,0
+雪怪小队凿冰人,1,ISW-DF 寒灾之咒,2,,0
+雪怪小队破冰者,1,ISW-DF 寒灾之咒,6,,0
+雪怪术师,1,ISW-NO 海神的信者,2,,0
+雪怪术师组长,1,ISW-DF 寒灾之咒,15,,0
+雪怪狙击手组长,1,ISW-DF 寒灾之咒,4,,0
+霜牙,1,ISW-NO 失控,8,,0
+领潮员,1,ISW-DF 人之光辉,0,,0
+骑士领蛰伏者,1,ISW-DU 鸭本运作,13,,0
+骨海漂流体,13,ISW-NO 共生 | ISW-NO 互助 | ISW-NO 回溯 | ISW-NO 漩涡 | ISW-NO 地下天途 | ISW-NO 狩猎场 | ISW-NO 崇敬深海 | ISW-NO 水火相容 | ISW-NO 深度认知 | ISW-NO 分离与统一 | ISW-NO 异体同心 | ISW-DF 认知即重担 | ISW-DF 人之光辉,61,ISW-NO 互助 (min 0) | ISW-NO 分离与统一 (min 11) | ISW-NO 异体同心 (min 11),0
+高普尼克,39,ISW-NO 蓄水池 | ISW-NO 虫群横行 | ISW-NO 射手部队 | ISW-NO 共生 | ISW-NO 互助 | ISW-NO 无声呼号 | ISW-NO 海神的信者 | ISW-NO 病症 | ISW-NO 征兆 | ISW-NO 除暴安良 | ISW-NO 回溯 | ISW-NO 饥渴 | ISW-NO 原始部落 | ISW-NO 精酿杀手 | ISW-NO 据险固守 | ISW-NO 巢穴 | ISW-NO 漩涡 | ISW-NO 大君遗脉 | ISW-NO 瞻前顾后 | ISW-NO 地下天途 | ISW-NO 火之骄子 | ISW-NO 领地意识 | ISW-NO 海窟沙暴 | ISW-NO 溟痕乐园 | ISW-NO 狩猎场 | ISW-NO 崇敬深海 | ISW-NO 铳与秩序 | ISW-NO 机械之灾 | ISW-NO 教徒居所 | ISW-NO 失控 | ISW-NO 吹笛人的号召 | ISW-NO 好梦在何方 | ISW-NO 育生池 | ISW-NO 蔓延 | ISW-NO 余烬方阵 | ISW-NO 水火相容 | ISW-NO 深度认知 | ISW-DU 拳拳到肉 | ISW-DU 鸭本运作,1,ISW-NO 蓄水池 (min 0) | ISW-NO 虫群横行 (min 0) | ISW-NO 射手部队 (min 0) | ISW-NO 共生 (min 0) | ISW-NO 互助 (min 0) | ISW-NO 无声呼号 (min 0) | ISW-NO 海神的信者 (min 0) | ISW-NO 病症 (min 0) | ISW-NO 征兆 (min 0) | ISW-NO 除暴安良 (min 0) | ISW-NO 回溯 (min 0) | ISW-NO 饥渴 (min 0) | ISW-NO 原始部落 (min 0) | ISW-NO 精酿杀手 (min 0) | ISW-NO 据险固守 (min 0) | ISW-NO 巢穴 (min 0) | ISW-NO 漩涡 (min 0) | ISW-NO 大君遗脉 (min 0) | ISW-NO 瞻前顾后 (min 0) | ISW-NO 地下天途 (min 0) | ISW-NO 火之骄子 (min 0) | ISW-NO 领地意识 (min 0) | ISW-NO 海窟沙暴 (min 0) | ISW-NO 溟痕乐园 (min 0) | ISW-NO 狩猎场 (min 0) | ISW-NO 崇敬深海 (min 0) | ISW-NO 铳与秩序 (min 0) | ISW-NO 机械之灾 (min 0) | ISW-NO 教徒居所 (min 0) | ISW-NO 失控 (min 0) | ISW-NO 吹笛人的号召 (min 0) | ISW-NO 好梦在何方 (min 0) | ISW-NO 育生池 (min 0) | ISW-NO 蔓延 (min 0) | ISW-NO 余烬方阵 (min 0) | ISW-NO 水火相容 (min 0) | ISW-NO 深度认知 (min 0),"0,1,2"
+高能源石虫,4,ISW-NO 虫群横行 | ISW-NO 据险固守 | ISW-NO 领地意识 | ISW-NO 水火相容,35,ISW-NO 水火相容 (min 15),0
+高能源石虫·α,3,ISW-NO 据险固守 | ISW-NO 领地意识 | ISW-NO 水火相容,29,ISW-NO 水火相容 (min 9),0
+鸭爵,39,ISW-NO 蓄水池 | ISW-NO 虫群横行 | ISW-NO 射手部队 | ISW-NO 共生 | ISW-NO 互助 | ISW-NO 无声呼号 | ISW-NO 海神的信者 | ISW-NO 病症 | ISW-NO 征兆 | ISW-NO 除暴安良 | ISW-NO 回溯 | ISW-NO 饥渴 | ISW-NO 原始部落 | ISW-NO 精酿杀手 | ISW-NO 据险固守 | ISW-NO 巢穴 | ISW-NO 漩涡 | ISW-NO 大君遗脉 | ISW-NO 瞻前顾后 | ISW-NO 地下天途 | ISW-NO 火之骄子 | ISW-NO 领地意识 | ISW-NO 海窟沙暴 | ISW-NO 溟痕乐园 | ISW-NO 狩猎场 | ISW-NO 崇敬深海 | ISW-NO 铳与秩序 | ISW-NO 机械之灾 | ISW-NO 教徒居所 | ISW-NO 失控 | ISW-NO 吹笛人的号召 | ISW-NO 好梦在何方 | ISW-NO 育生池 | ISW-NO 蔓延 | ISW-NO 余烬方阵 | ISW-NO 水火相容 | ISW-NO 深度认知 | ISW-DU 监工现场 | ISW-DU 鸭本运作,1,ISW-NO 蓄水池 (min 0) | ISW-NO 虫群横行 (min 0) | ISW-NO 射手部队 (min 0) | ISW-NO 共生 (min 0) | ISW-NO 互助 (min 0) | ISW-NO 无声呼号 (min 0) | ISW-NO 海神的信者 (min 0) | ISW-NO 病症 (min 0) | ISW-NO 征兆 (min 0) | ISW-NO 除暴安良 (min 0) | ISW-NO 回溯 (min 0) | ISW-NO 饥渴 (min 0) | ISW-NO 原始部落 (min 0) | ISW-NO 精酿杀手 (min 0) | ISW-NO 据险固守 (min 0) | ISW-NO 巢穴 (min 0) | ISW-NO 漩涡 (min 0) | ISW-NO 大君遗脉 (min 0) | ISW-NO 瞻前顾后 (min 0) | ISW-NO 地下天途 (min 0) | ISW-NO 火之骄子 (min 0) | ISW-NO 领地意识 (min 0) | ISW-NO 海窟沙暴 (min 0) | ISW-NO 溟痕乐园 (min 0) | ISW-NO 狩猎场 (min 0) | ISW-NO 崇敬深海 (min 0) | ISW-NO 铳与秩序 (min 0) | ISW-NO 机械之灾 (min 0) | ISW-NO 教徒居所 (min 0) | ISW-NO 失控 (min 0) | ISW-NO 吹笛人的号召 (min 0) | ISW-NO 好梦在何方 (min 0) | ISW-NO 育生池 (min 0) | ISW-NO 蔓延 (min 0) | ISW-NO 余烬方阵 (min 0) | ISW-NO 水火相容 (min 0) | ISW-NO 深度认知 (min 0),"0,1,2"

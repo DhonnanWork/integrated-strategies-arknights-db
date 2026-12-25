@@ -1,0 +1,870 @@
+<templatestyles src="集成战略选项/styles.css" />
+<templatestyles src="集成战略档案折叠标题/styles.css" />
+{{cbox2|lv=1|title=本页面的初始状态值不计入初始收藏品、固定分队与文化比较的影响。|text=正式开始调查时，由于分队选择和初始藏品会造成实际的初始状态值与原值有出入。<br/>无特殊声明时，总体难度以最低难度计算，敌人属性以敌人难度+0{{popup|内容=每进入一个新的区域时（含第1层，不含深埋迷境），敌方单位的'''某些属性{{color|red|提升至(1+敌人难度%）倍}}'''，通常情况下为攻击力与生命值（其他属性提升时会进行标注），与追加条件、收藏品、紧急难度加成等作叠乘计算。}}进行计算}}
+==深入调查环境的特殊规则==
+在本模式中：
+<section begin="集成战略4深入调查特殊规则"/>
+* 不再拥有指挥等级，代之以本模式专用的“调查等级”和“调查熟练度”提供原本升级可获得的希望、可携带干员数等资源。
+* 在本模式游戏开始前，玩家必须选择携带一个“调查装备”辅助调查以更快提升调查等级。
+* 非【险路恶敌】的战斗中如果失败或手动撤退时不再探索失败，而是改为暂时撤退。
+** 暂时撤退结算时，目标生命回复至满，但{{color|red|扣除2目标生命上限}}（最低降至1），不产生战斗胜利奖励。<br>※视为战斗损伤，且无法被护盾值抵消，故会正常触发坍缩值增加负面效果。
+** 战斗中获得的调查熟练度会保留，并正常结算升级效果。
+*诡意行商固定出现7个商品位置，其中必定包括1个设备维护装置，可刷新1次
+* 不再出现命运所指节点，各个特殊节点的结局相关选项或收藏品不再出现；各个环境调查最终会随机出现/指定一个险路恶敌出现于第5层的尽头（但同时也无法进入第6层）<section end="集成战略4深入调查特殊规则"/>
+* 深埋迷境的环境不受调查环境变动影响。
+* 在本主题的深入调查中通过最终的险路恶敌战斗后，固定达成结局“短暂光芒”（THE FLEETEST OF LIGHT），无结局图标。
+: ''错误的推演，错误的责任，错误的牺牲。你为后来者找到了一条抵达此处的路径，而命运讳莫如深。''
+===调查等级与调查熟练度===
+调查熟练度可在战斗中通过以下方式获得：
+* 击杀敌人获取调查熟练度。
+: 每击杀1名普通敌人可获得10点调查熟练度，精英敌人改为20点，领袖敌人改为100点。
+* 使用调查装备辅助调查获取调查熟练度。
+* 战斗胜利结算时，根据战斗节点类型可获得熟练度翻倍效果。
+: 非战斗节点/普通战斗节点×1，紧急作战×1.5，险路恶敌×3。
+调查熟练度达到一定值后可提升调查等级。提升调查等级除获得原指挥等级系统可提供的希望、目标生命上限等基础资源外，每提升1级还可以获得随机收藏品作为额外的“调查嘉奖”。
+{| class="wikitable mw-collapsible mw-collapsed" style="text-align:center;white-space:normal"
+|-
+! 调查等级 !! 升级需求熟练度 !! 等级效果 !! 携带干员数量 !! 生命值上限
+|-
+| 1 || 200 || {{color|darkgray|——}} || {{color|darkgray|——}} || {{color|darkgray|——}}
+|-
+| 2 || 400 || 希望+3/+3 || {{color|darkgray|——}} || {{color|darkgray|——}}
+|-
+| 3 || 600 || 希望+3/+3 || {{color|darkgray|——}} || +1
+|-
+| 4 || 800 || 希望+3/+3 || {{color|darkgray|——}} || {{color|darkgray|——}}
+|-
+| 5 || 900 || 希望+3/+3 || {{color|darkgray|——}} || {{color|darkgray|——}}
+|-
+| 6 || 1000 || 希望+4/+4 || {{color|darkgray|——}} || {{color|darkgray|——}}
+|-
+| 7 || 1100 || 希望+4/+4 || 数量+1 || {{color|darkgray|——}}
+|-
+| 8 || 1200 || 希望+4/+4 || {{color|darkgray|——}} || {{color|darkgray|——}}
+|-
+| 9 || 1300 || 希望+4/+4 || {{color|darkgray|——}} || +1
+|-
+| 10|| 1400 || 希望+4/+4 || {{color|darkgray|——}} || {{color|darkgray|——}}
+|-
+| 11|| 1500 || 希望+4/+4 || 数量+1 || {{color|darkgray|——}}
+|-
+| 12|| 1600 || 希望+4/+4 || {{color|darkgray|——}} ||  {{color|darkgray|——}}
+|-
+| 13|| 1700 || 希望+4/+4 || {{color|darkgray|——}} || {{color|darkgray|——}}
+|-
+| 14|| 1800 || 希望+4/+4 || {{color|darkgray|——}} || {{color|darkgray|——}}
+|-
+| 15|| 1900 || 希望+4/+4 || {{color|darkgray|——}} || +1
+|-
+| 16~49 || 2000 ~ 5300<br>（每级额外+100） || {{color|darkgray|——}} || {{color|darkgray|——}} || {{color|darkgray|——}}
+|-
+| 50 || {{color|darkgray|——}} || {{color|darkgray|——}} || {{color|darkgray|——}} || {{color|darkgray|——}}
+|}
+===调查装备===
+在本模式中，玩家可携带调查装备辅助积累调查熟练度。
+* 探索开始时将需要选择一个初始调查装备。每个【险路恶敌】战斗胜利结算后将额外掉落1个调查装备，
+* 玩家可在一次探索中同时持有多种调查装备。
+* 调查装备与战术道具类似，会被计入获得的物品列表。
+{{#lsth:探索者的银凇止境/仪式用品索引|No.220-225 调查装备}}
+
+==Kynning 歧途之始==
+初始解锁。
+===#0-0 观察者的视野===
+<div class="nomobile">[[文件:集成战略_4_深入调查条目_0-0.png|缩略图]]</div>
+''错误推演：未能及时找到莱茵生命的科考队，马里亚姆主任未能存活。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#aec5d7;"|'''调查条件'''
+|-
+|style="background: #aec5d7; color: #2f2f2f;" width=120px|'''调查目标'''
+|到达第三层【昧明冻土】<br/>'''且''' 调查等级达到8级
+|-
+|style="color:#aec5d7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''初始持有收藏品'''
+|style="background:#536d7e;"|{{收藏品/快捷图标|033|探索者的银凇止境|width=40|relink=仪式用品索引}}
+|-
+|style="color:#aec5d7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''特殊环境'''
+|style="background:#536d7e;"|{{mdi|terrain}} 随机的险路恶敌将出现在冰原尽头
+|-
+|colspan = 2 style="color:#aec5d7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|双极纳米片|1|50px}}{{道具图标|白马醇|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+==Sjón 1 追逐命运==
+{{mdi|lock-open-variant}} 完成 歧途之始 - 观察者的视野 的调查条目以解锁此分类。
+===#1-1 吹号者的视野===
+<div class="nomobile">[[文件:集成战略_4_深入调查条目_1-1.png|缩略图]]</div>
+''错误推演：哥伦比亚在萨米的旅游业未能顺利发展，萨米的救援队未能与外界进行更多交流。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#aec5d7;"|'''调查条件'''
+|-
+|style="background: #aec5d7; color: #2f2f2f;" width=120px|'''调查目标'''
+|招募4名4星及以上干员<br/>'''且''' 调查等级达到8级
+|-
+|style="color:#aec5d7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''初始持有收藏品'''
+|style="background:#536d7e;"|{{收藏品/快捷图标|139|探索者的银凇止境|width=40|relink=仪式用品索引}}{{收藏品/快捷图标|140|探索者的银凇止境|width=40|relink=仪式用品索引}}
+|-
+|style="color:#aec5d7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''特殊环境'''
+|style="background:#536d7e;"|{{mdi|terrain}} {{敌人头像|“萨米的意志”|px=40}}将出现在冰原尽头<br/>{{mdi|arrow-up}} 战斗节点出现的概率提升<br/>{{mdi|ticket-account}} 战斗后额外掉落1张招募券
+|-
+|colspan = 2 style="color:#aec5d7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|D32钢|1|50px}}{{道具图标|改量装置|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#1-2 营商者的视野===
+<div class="nomobile">[[文件:集成战略_4_深入调查条目_1-2.png|缩略图]]</div>
+''错误推演：泰拉学界并未对萨米及北方冰原产生兴趣。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#aec5d7;"|'''调查条件'''
+|-
+|style="background: #aec5d7; color: #2f2f2f;" width=120px|'''调查目标'''
+|获得100源石锭（不计初始）<br/>'''且''' 调查等级达到8级
+|-
+|style="color:#aec5d7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''初始持有收藏品'''
+|style="background:#536d7e;"|{{收藏品/快捷图标|194|探索者的银凇止境|width=40|relink=仪式用品索引}}{{收藏品/快捷图标|196|探索者的银凇止境|width=40|relink=仪式用品索引}}
+|-
+|style="color:#aec5d7;"|'''可用分队'''
+|style="background:#536d7e;"|{{mdi|cancel}} 不包括：后勤分队
+|-
+|style="color:#aec5d7;"|'''特殊环境'''
+|style="background:#536d7e;"|{{mdi|terrain}} {{敌人头像|“萨米的意志”|px=40}}将出现在冰原尽头<br/>{{mdi|arrow-down}} 不再自然生成诡意行商节点；第1层末尾的诡意行商节点被替换为得偿所愿<br/>{{mdi|treasure-chest-outline}} 每场战斗必然出现各类宝箱2个
+|-
+|colspan = 2 style="color:#aec5d7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|聚合剂|1|50px}}{{道具图标|精炼溶剂|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#1-3 勘察者的视野===
+<div class="nomobile">[[文件:集成战略_4_深入调查条目_1-3.png|缩略图]]</div>
+''错误推演：萨米北方阵线的领袖过早地倒下了。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#aec5d7;"|'''调查条件'''
+|-
+|style="background: #aec5d7; color: #2f2f2f;" width=120px|'''调查目标'''
+|抗干扰指数达到7点<br/>'''且''' 调查等级达到8级
+|-
+|style="color:#aec5d7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''初始持有收藏品'''
+|style="background:#536d7e;"|{{收藏品/快捷图标|202|探索者的银凇止境|width=40|relink=仪式用品索引}}{{收藏品/快捷图标|235|探索者的银凇止境|width=40|relink=仪式用品索引}}
+|-
+|style="color:#aec5d7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''特殊环境'''
+|style="background:#536d7e;"|{{mdi|terrain}} {{敌人头像|“木裂”埃克提尔尼尔|px=40}}将出现在冰原尽头<br/>{{mdi|routes}} 特殊的节点布局 {{popup|颜色=white|内容=第1层：普通作战-安全的角落-诡意行商<br/>第2层：普通作战-树篱之途-得偿所愿<br/>第3层：普通作战-树篱之途-树篱之途-险路恶敌<br/>第4层：普通作战-诡意行商-树篱之途-得偿所愿<br/>第5层：普通作战-树篱之途-树篱之途-[萨米之熵]}}<br/>{{mdi|compass-outline}} 每次进入树篱之途节点，抗干扰指数+1
+|-
+|colspan = 2 style="color:#aec5d7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|晶体电子单元|1|50px}}{{道具图标|聚合凝胶|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#1-4 天真者的视野===
+<div class="nomobile">[[文件:集成战略_4_深入调查条目_1-4.png|缩略图]]</div>
+''错误推演：波及整个萨米的灾难提前到来。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#aec5d7;"|'''调查条件'''
+|-
+|style="background: #aec5d7; color: #2f2f2f;" width=120px|'''调查目标'''
+|进入3次失与得<br/>'''且''' 调查等级达到8级
+|-
+|style="color:#aec5d7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''初始持有收藏品'''
+|style="background:#536d7e;"|{{收藏品/快捷图标|236|探索者的银凇止境|width=40|relink=仪式用品索引}}{{收藏品/快捷图标|201|探索者的银凇止境|width=40|relink=仪式用品索引}}
+|-
+|style="color:#aec5d7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''特殊环境'''
+|style="background:#536d7e;"|{{mdi|terrain}} 随机的险路恶敌将出现在冰原尽头<br/>{{mdi|arrow-up}} 紧急作战出现的概率提升<br/>{{mdi|record-circle-outline}} 坍缩值触发逻辑变化 {{popup|颜色=white|内容=<table class="wikitable" style="text-align:center;white-space:normal;display:table;"><tr><th>坍缩等级</th><th>累计坍缩值(+升级所需值)</th></tr><tr><td>0</td><td>0 (+8)</td></tr><tr><td>1</td><td>8 (+6)</td></tr><tr><td>2</td><td>14 (+3)</td></tr><tr><td>3</td><td>17 {{color|#6f45c3|'''(+1)'''}}</td></tr><tr><td>4</td><td>{{color|#6f45c3|'''18 (+1)'''}}</td></tr><tr><td>5</td><td>{{color|#6f45c3|'''19 (+1)'''}}</td></tr><tr><td>6</td><td>{{color|#6f45c3|'''20 (+1)'''}}</td></tr><tr><td>7</td><td>{{color|#6f45c3|'''21 (+1)'''}}</td></tr><tr><td>8</td><td>{{color|#6f45c3|'''22+'''}}</td></tr></table>}}
+|-
+|colspan = 2 style="color:#aec5d7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|烧结核凝晶|1|50px}}{{道具图标|转质盐聚块|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#1-5 护卫者的视野===
+<div class="nomobile">[[文件:集成战略_4_深入调查条目_1-5.png|缩略图]]</div>
+''错误推演：独眼巨人失去了原有的远见，必须靠试错来摸索新的未来。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|18}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|60}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#aec5d7;"|'''调查条件'''
+|-
+|style="background: #aec5d7; color: #2f2f2f;" width=120px|'''调查目标'''
+|遭遇险路恶敌1次 {{popup|颜色=white|内容=特指进入了类型为“险路恶敌”作战的节点，参考后述特殊环境的记录}}<br/>'''且''' 调查等级达到8级
+|-
+|style="color:#aec5d7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''初始持有收藏品'''
+|无
+|-
+|style="color:#aec5d7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''特殊环境'''
+|style="background:#536d7e;"|{{mdi|terrain}} {{敌人头像|无垠回荡克雷松|px=40}}将出现在冰原尽头<br/>{{mdi|routes}} 特殊的节点布局 {{popup|颜色=white|内容=第1层：安全的角落-安全的角落-诡意行商<br/>第2层：普通作战-普通作战-普通作战<br/>第3层：安全的角落-安全的角落-诡意行商<br/>第4层：普通作战-普通作战-普通作战<br/>第5层：诡意行商-安全的角落-[园丁]}}<br/>{{mdi|skull}} 所有普通作战节点出现的作战关卡变为原第3层可能出现的险路恶敌关卡中的一个，并以×3倍率结算调查熟练度
+|-
+|colspan = 2 style="color:#aec5d7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|D32钢|1|50px}}{{道具图标|异铁块|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#1-6 环游者的视野===
+<div class="nomobile">[[文件:集成战略_4_深入调查条目_1-6.png|缩略图]]</div>
+''错误推演：麦哲伦未能在萨米遇见重要的伙伴。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#aec5d7;"|'''调查条件'''
+|-
+|style="background: #aec5d7; color: #2f2f2f;" width=120px|'''调查目标'''
+|遭遇战斗节点6次<br/>'''且''' 调查等级达到8级
+|-
+|style="color:#aec5d7;"|'''初始招募与干员'''
+|style="background:#536d7e;"|{{mdi|pin|rotate=45}} 有备而来招募组合<br/><span class="mc-tooltips"><div style="display:inline-block;"><span style="display:inline-block;position:relative;width:40px;height:40px;padding:4px;background:#464646;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)">[[File:集成战略 道具 高级人事调度函.png|40px|x40px|link=]]</span></span></div><span style="display:none;" data-size="500"><div style="text-align:center;"><span class="integrated-strategy-tooltip-name">'''高级人事调度函'''</span><br><span style="display:inline-block;text-align:center;width:90%;border-radius:.5em;padding:.1em .5em;background:#898988;color:white;white-space:normal;">招募一个任意干员</span></div></span>
+<span class="mc-tooltips"><div style="display:inline-block;"><span style="display:inline-block;position:relative;width:40px;height:40px;padding:4px;background:#464646;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)">[[File:集成战略 道具 高级人事调度函.png|40px|x40px|link=]]</span></span></div><span style="display:none;" data-size="500"><div style="text-align:center;"><span class="integrated-strategy-tooltip-name">'''高级人事调度函'''</span><br><span style="display:inline-block;text-align:center;width:90%;border-radius:.5em;padding:.1em .5em;background:#898988;color:white;white-space:normal;">招募一个任意干员</span></div></span>
+|-
+|style="color:#aec5d7;"|'''初始持有收藏品'''
+|style="background:#536d7e;"|{{收藏品/快捷图标|071|探索者的银凇止境|width=40|relink=仪式用品索引}}{{收藏品/快捷图标|074|探索者的银凇止境|width=40|relink=仪式用品索引}}{{收藏品/快捷图标|077|探索者的银凇止境|width=40|relink=仪式用品索引}}
+|-
+|style="color:#aec5d7;"|'''可用分队'''
+|style="background:#536d7e;"|{{mdi|cancel}} 不包括：所有职业战术分队、高规格分队
+|-
+|style="color:#aec5d7;"|'''特殊环境'''
+|style="background:#536d7e;"|{{mdi|terrain}} 随机的险路恶敌将出现在冰原尽头<br/>{{mdi|routes}} 特殊的节点布局 {{popup|颜色=white|内容=战斗与非战斗节点交替出现}}<br/>{{mdi|arrow-up}} 战斗节点出现的概率提升
+|-
+|colspan = 2 style="color:#aec5d7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|晶体电子单元|1|50px}}{{道具图标|RMA70-24|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+==Sjón 2 异常因果==
+{{mdi|lock-open-variant}} 完成【追逐命运】分类条目中任意三个调查条目的调查目标以解锁此分类。
+===#2-1 受困者的视野===
+<div class="nomobile">[[文件:集成战略_4_深入调查条目_2-1.png|缩略图]]</div>
+''错误选择：艾尔启选择和提丰一起前往冰原寻找远见预示的“无根之花”。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|16}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#aec5d7;"|'''调查条件'''
+|-
+|style="background: #aec5d7; color: #2f2f2f;" width=120px|'''调查目标'''
+|到达第4层【积冰岩骸】<br/>'''且''' 调查等级达到8级
+|-
+|style="color:#aec5d7;"|'''初始招募与干员'''
+|style="background:#536d7e;"|{{mdi|pin|rotate=45}} 随心所欲招募组合
+|-
+|style="color:#aec5d7;"|'''初始持有收藏品'''
+|style="background:#536d7e;"|{{收藏品/快捷图标|208|探索者的银凇止境|width=40|relink=仪式用品索引}}{{收藏品/快捷图标|232|探索者的银凇止境|width=40|relink=仪式用品索引}}{{收藏品/快捷图标|233|探索者的银凇止境|width=40|relink=仪式用品索引}}
+|-
+|style="color:#aec5d7;"|'''可用分队'''
+|style="background:#536d7e;"|{{mdi|cancel}} 不包括：所有职业战术分队、高规格分队
+|-
+|style="color:#aec5d7;"|'''特殊环境'''
+|style="background:#536d7e;"|{{mdi|terrain}} {{敌人头像|无垠回荡克雷松|px=40}}将出现在冰原尽头<br/>{{mdi|emoticon-devil}} 敌人难度+3；领袖敌人的攻击力、防御力、生命值+10%<br/>{{mdi|routes}} 探索中会遭遇原本不属于该层的战斗节点<br/>{{mdi|arrow-up}}调查熟练度获取效率+20%
+|-
+|colspan = 2 style="color:#aec5d7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|双极纳米片|1|50px}}{{道具图标|晶体电路|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#2-2 观光者的视野===
+<div class="nomobile">[[文件:集成战略_4_深入调查条目_2-2.png|缩略图]]</div>
+''错误推演：麦哲伦未能在察帕特从提丰手里接过那朵花。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#aec5d7;"|'''调查条件'''
+|-
+|style="background: #aec5d7; color: #2f2f2f;" width=120px|'''调查目标'''
+|遭遇紧急作战4次<br/>'''且''' 调查等级达到8级
+|-
+|style="color:#aec5d7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''初始持有收藏品'''
+|style="background:#536d7e;"|{{收藏品/快捷图标|106|探索者的银凇止境|width=40|relink=仪式用品索引}}{{收藏品/快捷图标|204|探索者的银凇止境|width=40|relink=仪式用品索引}}
+|-
+|style="color:#aec5d7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''特殊环境'''
+|style="background:#536d7e;"|{{mdi|terrain}} {{敌人头像|“萨米的意志”|px=40}}将出现在冰原尽头<br/>{{mdi|emoticon-devil}}敌人难度+3；领袖敌人的攻击力、防御力、生命值+10%<br/>{{mdi|arrow-up}} 所有我方单位与敌方非领袖单位的攻击速度+50<br/>{{mdi|arrow-up}} 紧急作战节点的出现概率提升<br/>{{mdi|arrow-up}}调查熟练度获取效率+20%
+|-
+|colspan = 2 style="color:#aec5d7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|聚合剂|1|50px}}{{道具图标|提纯源岩|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#2-3 复仇者的视野===
+<div class="nomobile">[[文件:集成战略_4_深入调查条目_2-3.png|缩略图]]</div>
+''错误推演：寒檀独自追上了受污染的皇帝内卫。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#aec5d7;"|'''调查条件'''
+|-
+|style="background: #aec5d7; color: #2f2f2f;" width=120px|'''调查目标'''
+|击杀200个敌人<br/>'''且''' 调查等级达到8级
+|-
+|style="color:#aec5d7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''初始持有收藏品'''
+|style="background:#536d7e;"|{{收藏品/快捷图标|093|探索者的银凇止境|width=40|relink=仪式用品索引}}{{收藏品/快捷图标|095|探索者的银凇止境|width=40|relink=仪式用品索引}}
+|-
+|style="color:#aec5d7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''特殊环境'''
+|style="background:#536d7e;"|{{mdi|terrain}} {{敌人头像|“木裂”埃克提尔尼尔|px=40}}将出现在冰原尽头<br/>{{mdi|emoticon-devil}}敌人难度+3；领袖敌人的攻击力、防御力、生命值+10%<br/>{{mdi|routes}}地图纵向分支出现减少，每层节点长度+1<br/>{{mdi|minus-circle}} 部署费用的自然回复速度变为0，但每个死亡的敌人可以提供5部署费用<br/>{{mdi|arrow-up}}调查熟练度获取效率+20%
+|-
+|colspan = 2 style="color:#aec5d7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|双极纳米片|1|50px}}{{道具图标|切削原液|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+==Sjón 3 昏黑远见==
+{{mdi|lock-open-variant}} 完成【异常因果】分类条目中任意一个调查条目的调查目标以解锁此分类。
+===#3-1 愚痴者的视野===
+<div class="nomobile">[[文件:集成战略_4_深入调查条目_3-1.png|缩略图]]</div>
+''错误推演：无数人被推上这条探索者的道路，前进的每一步都要以生命为代价。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|16}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#aec5d7;"|'''调查条件'''
+|-
+|style="background: #aec5d7; color: #2f2f2f;" width=120px|'''调查目标'''
+|获得12个收藏品（不计初始）<br/>'''且''' 调查等级达到8级
+|-
+|style="color:#aec5d7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''初始持有收藏品'''
+|style="background:#536d7e;"|{{收藏品/快捷图标|209|探索者的银凇止境|width=40|relink=仪式用品索引}}{{收藏品/快捷图标|210|探索者的银凇止境|width=40|relink=仪式用品索引}}{{收藏品/快捷图标|234|探索者的银凇止境|width=40|relink=仪式用品索引}}
+|-
+|style="color:#aec5d7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''特殊环境'''
+|style="background:#536d7e;"|{{mdi|terrain}} 随机的险路恶敌将出现在冰原尽头<br/>{{mdi|emoticon-devil}} 敌人难度+6；领袖敌人的攻击力、防御力、生命值+20%<br/>{{mdi|arrow-up}} 调查熟练度获取效率+50%<br/>{{mdi|broadcast-off}} 进入新的一层时抗干扰指数-2
+|-
+|colspan = 2 style="color:#aec5d7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|烧结核凝晶|1|50px}}{{道具图标|酮阵列|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#3-2 异化者的视野===
+<div class="nomobile">[[文件:集成战略_4_深入调查条目_3-2.png|缩略图]]</div>
+''错误推演：罗德岛从未与独眼巨人合作，并且收到警报的时候已经太迟。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#aec5d7;"|'''调查条件'''
+|-
+|style="background: #aec5d7; color: #2f2f2f;" width=120px|'''调查目标'''
+|宣告4次密文板<br/>'''且''' 调查等级达到8级
+|-
+|style="color:#aec5d7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''初始持有收藏品'''
+|无
+|-
+|style="color:#aec5d7;"|'''可用分队'''
+|style="background:#536d7e;"|{{mdi|pin|rotate=45}} 生活至上分队
+|-
+|style="color:#aec5d7;"|'''特殊环境'''
+|style="background:#536d7e;"|{{mdi|terrain}} 随机的险路恶敌将出现在冰原尽头<br/>{{mdi|emoticon-devil}} 敌人难度+6；领袖敌人的攻击力、防御力、生命值+20%<br/>{{mdi|routes}} 特殊的节点布局 {{popup|颜色=white|内容=除每层末尾的节点外：<br/>第奇数层：全部为战斗节点<br/>第偶数层：全部为非战斗节点}}<br/>{{mdi|rhombus-split}} 初始额外获得3个随机密文板<br/>{{mdi|arrow-up}} 调查熟练度获取效率+（50%+5%×密文宣告次数）
+|-
+|colspan = 2 style="color:#aec5d7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|D32钢|1|50px}}{{道具图标|炽合金块|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#3-3 先知者的视野===
+<div class="nomobile">[[文件:集成战略_4_深入调查条目_3-3.png|缩略图]]</div>
+''错误推演：当人们如愿开启冰原尽头的门扉，到来的却只有末日。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#aec5d7;"|'''调查条件'''
+|-
+|style="background: #aec5d7; color: #2f2f2f;" width=120px|'''调查目标'''
+|进行2次完美作战<br/>'''且''' 调查等级达到8级
+|-
+|style="color:#aec5d7;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''初始持有收藏品'''
+|style="background:#536d7e;"|{{收藏品/快捷图标|192|探索者的银凇止境|width=40|relink=仪式用品索引}}{{收藏品/快捷图标|207|探索者的银凇止境|width=40|relink=仪式用品索引}}{{收藏品/快捷图标|213|探索者的银凇止境|width=40|relink=仪式用品索引}}
+|-
+|style="color:#aec5d7;"|'''可用分队'''
+|无限制
+|-
+|style="color:#aec5d7;"|'''特殊环境'''
+|style="background:#536d7e;"|{{mdi|terrain}} 随机的险路恶敌将出现在冰原尽头<br/>{{mdi|emoticon-devil}} 敌人难度+6；领袖敌人的攻击力、防御力、生命值+20%<br/>{{mdi|routes}} 特殊的节点布局 {{popup|颜色=white|内容=第1层：普通作战-安全的角落-得偿所愿<br/>第2层：战斗节点-非战斗节点-得偿所愿<br/>第3层：战斗节点-非战斗节点-非战斗节点-诡意行商<br/>第4层：战斗节点-非战斗节点-非战斗节点-得偿所愿<br/>第5层：节点长度变为10}}<br/>{{mdi|record-circle-outline}} 进入第一层时坍缩值+12<br/>{{mdi|arrow-up}} 调查熟练度获取效率+50%
+|-
+|colspan = 2 style="color:#aec5d7; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|聚合剂|1|50px}}{{道具图标|五水研磨石|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+==迷途所见==
+完成各调查条目的调查目标以解锁其对应错误推演之下的故事。
+{| class="wikitable" style="width: 100%;max-width: 800px; white-space:normal"
+! style="text-align:left;background:#77a3bd;color:black;" | '''迷途所见'''
+|-
+| style="padding:0;" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width: 100%;margin: 0;display: table;white-space:normal"
+| class="integrated-strategy-story-part-header" style="background: lightgrey;line-height:40px;"| '''失败的科考记录''' <small>完成 歧途之始 - 观察者的视野 调查目标以解锁</small>
+|-
+|''错误推演：未能及时找到莱茵生命的科考队，马里亚姆主任未能存活。''
+|-
+|<poem>“这份科考记录将交给艾尔启女士，由其代为寻找信使带回莱茵生命。
+“她在看着我写完最后几行字。她在等着处理我造成的‘污染’。”
+莱茵生命科考科。记录员正在录入牺牲的科考队员乔恩的日志。其中许多内容已经被黑色液体覆盖，她费力地辨认着字迹。
+日志记录了科考科成立以来规模最大的一次无尽冰原探索，同时很可能也是最后一次。包括马里亚姆主任在内的十几名科考工作者在突如其来的极端天气中尽数牺牲。这本日志由一名萨米人带回。根据记录，这名萨米人发现科考队最后的幸存者乔恩时，只来得及看着他写完自己的遗书。
+记录员又往后翻了一页。
+“也有可能她在看的不是我。她就像在对着我头顶的空气说话。”
+随后，纸上留下了大量毫无意义的圆珠笔线条，连续划穿了好几页。
+在下一页完好的纸张上，只有一行与前文截然不同的字迹：
+“我再也看不到那个未来了。”</poem>
+|}
+|-
+| style="padding:0;" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width: 100%;margin: 0;display: table;white-space:normal"
+| class="integrated-strategy-story-part-header" style="background: lightgrey;line-height:40px;"| '''求援信''' <small>完成 追逐命运 - 吹号者的视野 调查目标以解锁</small>
+|-
+|''错误推演：哥伦比亚在萨米的旅游业未能顺利发展，萨米的救援队未能与外界进行更多交流。''
+|-
+|<poem>“听说您是离开萨米的前救援队员之后，我怀着强烈的愧疚写下这封信。绝大多数人对萨米漠不关心，因此我只能尝试拜托您。”
+身在罗德岛的雪绒收到了一封信。
+寄信人是一名哥伦比亚的植物爱好者。他在进入黑森林观察生态时不幸遭遇风雪围困，驾驶的载具被一株倒下的巨树砸中，落雪埋住半个车身。好在一位救援队成员发现了他，吹起岩角号召集人手，众人齐心协力将受伤的他从车中拖了出来，转移到不远处的空地上。
+但随后发生的事令他追悔莫及。当救援队员尝试用源石技艺融化冻住载具后备箱的冰雪时，释放热能的法术引发了载具中源石燃料的爆炸。身处事故中心的救援队成员受到程度不一的烧伤，并且均出现了矿石病感染的迹象。不仅如此，因为缺少应对此类创伤的经验，其中两位救援队员身上还留下了残疾。
+“这些源石机械是我们带来的，可我们解决不了它们带来的所有问题。萨米的救援队如果曾有更多与外界交流的经验，甚至，如果有更多其他国家的救援队员愿意来到这里，也许本可以更好地应对这些由科技造成的意外。
+“或许，从一开始爆炸就不会发生。”</poem>
+|}
+|-
+| style="padding:0;" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width: 100%;margin: 0;display: table;white-space:normal"
+| class="integrated-strategy-story-part-header" style="background: lightgrey;line-height:40px;"| '''关于过去的预感''' <small>完成 追逐命运 - 营商者的视野 调查目标以解锁</small>
+|-
+|''错误推演：泰拉学界并未对萨米及北方冰原产生兴趣。''
+|-
+|<poem>宁静的萨米没有新闻。察帕特的城际网络鲜少更新，仅供来自哥伦比亚的旅客查询景点信息。沃尔沃特科钦斯基开设在这座小镇的办事处里，两名值守的研究员正聊着近期新开的旅游路线导致多个旅行团失踪的消息。
+窗外，有个路过的萨米人停了下来，向内张望着。
+“您好，您找什么？”研究员走出大门，用生涩的萨米语向她打招呼。
+对方摇了摇头，用哥伦比亚语回答：“这里没有我想看到的东西。”随即转身走掉了。
+两年后，办事处随着撤退潮离开察帕特。整理资料的工作即将结束，研究员松了一口气，又颇为感慨地抬起头望向窗外荒凉的小镇街景。
+落地窗上映出他自己穿着制服的身影。那身影看着他，他却透过影子看到另一双眼睛。
+那双浅色的、萨米女人的眼睛。</poem>
+|}
+|-
+| style="padding:0;" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width: 100%;margin: 0;display: table;white-space:normal"
+| class="integrated-strategy-story-part-header" style="background: lightgrey;line-height:40px;"| '''兑现厄运''' <small>完成 追逐命运 - 勘察者的视野 调查目标以解锁</small>
+|-
+|''错误推演：萨米北方阵线的领袖过早地倒下了。''
+|-
+|<poem>独眼巨人预见了埃克提尔尼尔的牺牲，但仍然来迟了一步。她向战场中央呼唤，而受重伤的雪祀似乎已经没有力气回应。
+一直以来，支撑着那位萨米英雄对抗邪魔污染的，是一个已经逝去的身影。
+当埃克提尔尼尔透过昏暗的视野，最后一次注视这片他热忱地祝福着的土地时，维持他伤痕累累的身体不被转化的，仍是对妻子的思念。只不过，他并不是想起了她，而是在反复告诉自己，“我要记住她”，记住一个被邪魔污染、不知所终的灵魂，成为她在世上最后的痕迹。
+这仅存的执念随着不知何处传来的一声模糊呼唤而烟消云散——他意识到自己已经想不起深爱之人的声音。</poem>
+|}
+|-
+| style="padding:0;" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width: 100%;margin: 0;display: table;white-space:normal"
+| class="integrated-strategy-story-part-header" style="background: lightgrey;line-height:40px;"| '''倒序''' <small>完成 追逐命运 - 天真者的视野 调查目标以解锁</small>
+|-
+|''错误推演：波及整个萨米的灾难提前到来。''
+|-
+|<poem>“为什么部族里的人宣布我长大了的时候，不送我法杖，而要送我木盾呢？”
+“因为您会弄丢那面木盾。”
+“为什么你要去北边的冰原？”
+“因为届时我会在冰原的尽头，看到一扇门开启。”
+“你真不讲道理，难怪大家都不愿意跟你讲话！”
+“命运一旦揭示行踪，结果与原因并无区别。
+“只是，如果有些事注定发生，我希望自己至少能改变它们到来的顺序。”
+“顺序？”
+“……您还是个孩子，我绝不愿邀请您加入这支长途跋涉的队伍。不过，您执意要跟上来吗？”
+……
+奄奄一息的男孩躺在地上，回想着独眼巨人前一刻为他揭示的命运预言。
+“您选择将自己的死亡提前到了此时……一场波及整个萨米的灾难尚未发生的时刻。
+“您没能如英雄一般死去，但您在这一生中，至少看到了银白的冰原。”</poem>
+|}
+|-
+| style="padding:0;" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width: 100%;margin: 0;display: table;white-space:normal"
+| class="integrated-strategy-story-part-header" style="background: lightgrey;line-height:40px;"| '''盲目的先知''' <small>完成 追逐命运 - 护卫者的视野 调查目标以解锁</small>
+|-
+|''错误推演：独眼巨人失去了原有的远见，必须靠试错来摸索新的未来。''
+|-
+|<poem>在独眼巨人的指引下，几名曾以护卫部族为职责的林地萨满即将前往北方。
+由于近期遭遇了一系列异象，部族正处在惊惶不安之中。那位博学的独眼巨人及时介入，给出了解释，并告诉他们，危险一直潜伏于北方的冰原。同时，独眼巨人保证，自己会通过远见，尽可能让所有人平安无恙地归来。
+于是部族为萨满们举行了短暂的送别仪式，为他们的法杖附上族树的枝与叶。
+只是他们并不知道，先知者自己也早已看不清命运的真容。她正是为了去黑暗中摸索，找回可能的道路，才抬手指向北方。</poem>
+|}
+|-
+| style="padding:0;" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width: 100%;margin: 0;display: table;white-space:normal"
+| class="integrated-strategy-story-part-header" style="background: lightgrey;line-height:40px;"| '''素未谋面的故人''' <small>完成 追逐命运 - 环游者的视野 调查目标以解锁</small>
+|-
+|''错误推演：麦哲伦未能在萨米遇见重要的伙伴。''
+|-
+|<poem>麦哲伦在设备包中翻找了半天，找不出任何能吸引萨米人的东西。哥伦比亚金券当然不行，实验材料也不行，压缩饼干似乎也不合对方的口味。初次进入萨米，她并没有太多准备。
+与她交易的猎人不满地摇了摇头。这一小拨游离于部族之外的猎人愿意帮助深林里迷路的人，也不介意护送队伍去遥远的地方，但给不出合适报酬的麦哲伦只好丧气地离开。
+半天后，这几名猎人追上了她。他们的队伍里还带着一名高大的萨卡兹。
+猎人告知麦哲伦，这名独眼巨人已经和他们交换了东西，给出了报酬，连麦哲伦的份在内。因此，现在他们是目标一致的同行者了。
+麦哲伦惊讶地看向那名陌生的萨卡兹。对方有一双好像能看穿他人心思的眼睛。在麦哲伦问出自己的疑惑之前，她就已经先开口回答。
+“因为我见过你。”她悲伤地说。</poem>
+|}
+|-
+| style="padding:0;" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width: 100%;margin: 0;display: table;white-space:normal"
+| class="integrated-strategy-story-part-header" style="background: lightgrey;line-height:40px;"| '''差错的起点''' <small>完成 异常因果 - 受困者的视野 调查目标以解锁</small>
+|-
+|''错误选择：艾尔启选择和提丰一起前往冰原寻找远见预示的“无根之花”。''
+|-
+|<poem>冰原上没有路，只有茫茫望不到尽头的银白，但提丰很喜欢这趟漫长的旅程。
+艾尔启注视着未来，而提丰需要替她盯着现在、盯着眼前的危机。
+曾有那么多次，提丰只能遗憾地注视对方离去的背影，而现在或许是她第一次跟在艾尔启身边旅行。
+艾尔启保持着一贯的谨慎与沉默，没有说明自己的目标，提丰也什么都不问。
+她不需要问。通过观察她就能知道独眼巨人预见了什么：她们避开了邪魔的足印，及时找到一处地下洞窟躲开了暴风雪，还发现了能充当大型天然庇护所的地质结构。当艾尔启的视线停在那朵突兀地盛开在冰面的花上，提丰看着她的表情想，这就是她要找的东西了，自己真是最懂她的人。
+“请帮我把花送回察帕特，送给一个哥伦比亚人吧。”艾尔启这样嘱托她，“我还要去寻找一队迷路的南方人。”
+但迷失在雪原的科考队没能回到小镇，而那朵花也从来没有送到。
+提丰的脚步永远停在了她最珍视的这场旅程之中。“花”使邪魔察觉到了她。影子终究追上了她。
+而一切推演的崩溃正始于此。</poem>
+|}
+|-
+| style="padding:0;" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width: 100%;margin: 0;display: table;white-space:normal"
+| class="integrated-strategy-story-part-header" style="background: lightgrey;line-height:40px;"| '''滴水石穿''' <small>完成 异常因果 - 观光者的视野 调查目标以解锁</small>
+|-
+|''错误推演：麦哲伦未能在察帕特从提丰手里接过那朵花。''
+|-
+|<poem>艾尔启坐在远离篝火的黑暗处，独自冥思。
+更准确地说，她只是在思考。独眼巨人已经许久没有进入过冥思的状态，取而代之的是真实的睡眠与噩梦，还有逐渐恶化的矿石病带来的疼痛。
+她已经陪同麦哲伦多次进入冰原，同时不断尝试与各方合作，驱使众人去极北探索，以此获取信息。当然，她在那个哥伦比亚人身上再也看不到过去那种可能性了，因此她更需要寻找新的可能性，看到另一种接近冰原尽头的结果。
+然而，她再也没有看见冰原尽头的圆环亮起。
+与外界的接触带给她的，只有对时间流逝越来越清晰的感知。
+自然的枯荣与生老病死的命运，不再只是岩壁上落下的一滴水珠。
+自己要怎么做，才能找回命运指引的那条出路？她愿意不择一切手段，可是要怎么做？
+艾尔启抬起头，深吸一口气。
+毫无理由地，她认为自己预见的某一场悲剧，应该在此时发生。
+于是，她看着漆黑的影子笼罩上探索者们围坐的篝火。
+她没有出声提醒，而是选择悄然起身离开。</poem>
+|}
+|-
+| style="padding:0;" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width: 100%;margin: 0;display: table;white-space:normal"
+| class="integrated-strategy-story-part-header" style="background: lightgrey;line-height:40px;"| '''未能融化的冰雪''' <small>完成 异常因果 - 复仇者的视野 调查目标以解锁</small>
+|-
+|''错误推演：寒檀独自追上了受污染的皇帝内卫。''
+|-
+|<poem>寒檀独自追逐着那些黑色的足迹。
+她对乌萨斯的皇帝内卫有所耳闻，傲慢的乌萨斯人竟将他们对土地造成的永久毁坏称为“国度”。无论他们荒谬的野心已经延伸到萨米的什么地方，寒檀必须予以否认，予以阻止。
+她前行得十分艰难。敌人留下的足迹时断时续，有时仿佛一步跨越天堑，有时凭空消失，有时则留下异常气候与遍地的野兽尸体。尽管如此，寒檀还是追上了那个黑色的影子。
+在终于瞥见它形貌的同时，寒檀也就明白了自己的命运。
+那被污染的怪物已经无法被杀死，只能被停下。而如同坚冰的萨满，会将它的脚步永远凝固在这里。</poem>
+|}
+|-
+| style="padding:0;" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width: 100%;margin: 0;display: table;white-space:normal"
+| class="integrated-strategy-story-part-header" style="background: lightgrey;line-height:40px;"| '''完全归纳推理''' <small>完成 昏黑远见 - 愚痴者的视野 调查目标以解锁</small>
+|-
+|''错误推演：无数人被推上这条探索者的道路，前进的每一步都要以生命为代价。''
+|-
+|<poem>探索进展十分顺利。在这支队伍上路前，独眼巨人就无比精准地预言了他们会遇到的种种困难，留给他们的麻烦只有应该如何谨慎地绕行，或者，作为毫无经验的业余人员，他们要如何想办法化解预言中的危机。在他们看来，这并不困难。
+队伍顺利抵达了黑色角兽栖息的山坡，并且让随队信使出发回报探索情况。
+如预言所说，这里只有星夜，没有白天。不知是因为紧张还是兴奋，所有人都感到头晕目眩。也许她预言的独特宝石矿藏就在这附近。
+“我出发的时候，那些拦着我的人还说什么她其实根本无法预见未来。”为缓和气氛，一名队员发出大声的嗤笑，“我看那些胆小鬼只是害怕她疯疯癫癫，又说得太准确。”
+听到他们的声音，另一支探险队从山谷幽暗处走了出来。
+刚抵达这里的探索者们更加大声地欢呼起来。他们冲上去，想要给这趟旅途中首次见到的活人一个拥抱。
+但他们的笑声戛然而止。
+那些厚实的毛皮衣服底下，面向他们的是一个个漆黑的空洞。
+……
+信使将报告带给了艾尔启。他们的下落成了永远淹没在阴影中的秘密，而他们的故事则成为独眼巨人预言的一部分。
+早在很久以前，独眼巨人的眼中就只剩下一幕悲剧。
+她已经只能看见带来末日的圆环了。</poem>
+|}
+|-
+| style="padding:0;" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width: 100%;margin: 0;display: table;white-space:normal"
+| class="integrated-strategy-story-part-header" style="background: lightgrey;line-height:40px;"| '''无处可去的讯号''' <small>完成 昏黑远见 - 异化者的视野 调查目标以解锁</small>
+|-
+|''错误推演：罗德岛从未与独眼巨人合作，并且收到警报的时候已经太迟。''
+|-
+|<poem>罗德岛仍在持续不断地收到科考站发来的讯号。
+出于某种判断，罗德岛于半个月前停靠在了萨米附近，凯尔希和博士已经率领小队离舰前往冰原。首次接收到讯号时，驻舰干员以为那是罗德岛小队成功进入科考站发回的情报，但断断续续的讯号无法与任何罗德岛干员的声纹匹配，汇报内容则包含大量可能涉及机密科考成果的专业词汇。
+这一讯号很快中断。随后半个月里，从科考站发出的所有讯号，再也没有任何声音。
+到发讯行为停止时，罗德岛共计接收到无意义讯号七十五次。讯号消失后一周，罗德岛小队回到了本舰，所有人对萨米及冰原的情况闭口不言，凯尔希与博士开始四处派遣信使。
+他们已经知道一个事实。罗德岛意外收到讯号，是因为使用者找到了能将信息传递出去的唯一通路。
+以及，在冰原科考无限期暂停的当下，有人仍在怂恿外来者通过某条艰险的密道继续对冰原的探索，并为这些执着的探索者指出了明确的路线。
+在那座科考站里，一个又一个到访者曾在被彻底污染之前贯彻他们最后的执念。
+沿着唯一的讯号通路，他们沉默而无望地在为萨米呼救。</poem>
+|}
+|-
+| style="padding:0;" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width: 100%;margin: 0;display: table;white-space:normal"
+| class="integrated-strategy-story-part-header" style="background: lightgrey;line-height:40px;"| '''远见终局''' <small>完成 昏黑远见 - 先知者的视野 调查目标以解锁</small>
+|-
+|''错误推演：当人们如愿开启冰原尽头的门扉，到来的却只有末日。''
+|-
+|<poem>已经没有必要回望来路了。无论有多少战士和探索者曾被风雪掩埋，多少同族曾以生命为代价升起帷幕阻隔邪魔的侵蚀，独眼巨人们与那位罔顾道德秩序的离群者终于都抵达了冰原的尽头。
+现在，巨大圆环就屹立在眼前，如远见中的景象那样，与冰原格格不入，带着一种令人悚然的美，令所有人为之震慑。
+它应该是一条生路，一道通向未来的门。它是先知者无数次在梦中仰望的星辰。
+它看起来……充满希望。
+在那不计其数的牺牲之后，无数人临终时对她的道歉与托付之后，她别无选择地对它充满希望。
+先知者向星辰伸出手。
+
+无人追随，无人为壮举欢呼喝彩，也没有星星落在大地上。
+经过不再有线性意义的时间，门外与门内，都只剩下如出一辙的深空。</poem>
+|}
+|}
+{{#set:|关卡出场敌人=勘察用自走车(敌人)}}<noinclude>{{#widget:style|style=
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: #aec5d7;" i] {
+  background: #32424f !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#77a3bd;" i] {
+  background: #3a5d71 !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: lightgrey;" i] {
+  background: #383838 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#6f45c3;" i] {
+  color: #a184f2 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#7d0022;" i] {
+  color: #dd777d !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: #aec5d7;" i] {
+    background: #32424f !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#77a3bd;" i] {
+    background: #3a5d71 !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: lightgrey;" i] {
+    background: #383838 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#6f45c3;" i] {
+    color: #a184f2 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#7d0022;" i] {
+    color: #dd777d !important;
+  }
+}
+/* theme-os:end */
+}}</noinclude>

@@ -1,0 +1,3269 @@
+[
+ {
+  "type": "collectible",
+  "id": "001",
+  "name": "精选兽肉罐头",
+  "path": "assets/images/collectibles/001.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_1.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "002",
+  "name": "凉拌海草",
+  "path": "assets/images/collectibles/002.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_2.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "003",
+  "name": "橙味风暴",
+  "path": "assets/images/collectibles/003.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_3.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "004",
+  "name": "咖啡平原咖啡糖",
+  "path": "assets/images/collectibles/004.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_4.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "005",
+  "name": "尖叫樱桃",
+  "path": "assets/images/collectibles/005.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_5.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "006",
+  "name": "皮特水果什锦",
+  "path": "assets/images/collectibles/006.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_6.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "007",
+  "name": "特级馥郁咖啡豆",
+  "path": "assets/images/collectibles/007.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_11.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "008",
+  "name": "蓝色丝巾",
+  "path": "assets/images/collectibles/008.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_12.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "009",
+  "name": "红色蝴蝶结",
+  "path": "assets/images/collectibles/009.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_13.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "010",
+  "name": "独奏八音盒",
+  "path": "assets/images/collectibles/010.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_14.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "011",
+  "name": "源石鸢尾花",
+  "path": "assets/images/collectibles/011.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_15.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "012",
+  "name": "古怪的长笛",
+  "path": "assets/images/collectibles/012.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_16.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "013",
+  "name": "玻璃小鸟",
+  "path": "assets/images/collectibles/013.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_17.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "014",
+  "name": "赤金的远征",
+  "path": "assets/images/collectibles/014.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_18.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "015",
+  "name": "《杜林地上环游记》",
+  "path": "assets/images/collectibles/015.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_19.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "016",
+  "name": "《旧高卢地名源流考》",
+  "path": "assets/images/collectibles/016.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_20.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "017",
+  "name": "热水壶",
+  "path": "assets/images/collectibles/017.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_21.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "018",
+  "name": "特殊抑制器",
+  "path": "assets/images/collectibles/018.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_22.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "019",
+  "name": "石像鬼塑像",
+  "path": "assets/images/collectibles/019.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_23.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "020",
+  "name": "血魔的寝床",
+  "path": "assets/images/collectibles/020.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_24.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "021",
+  "name": "长生者之证",
+  "path": "assets/images/collectibles/021.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_25.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "022",
+  "name": "被撬开的道具箱",
+  "path": "assets/images/collectibles/022.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_26.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "023",
+  "name": "古旧乐谱残章",
+  "path": "assets/images/collectibles/023.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_27.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "024",
+  "name": "解约协议",
+  "path": "assets/images/collectibles/024.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_28.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "025",
+  "name": "万能钥匙",
+  "path": "assets/images/collectibles/025.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_29.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "026",
+  "name": "女妖之吻",
+  "path": "assets/images/collectibles/026.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_30.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "027",
+  "name": "古旧钱币",
+  "path": "assets/images/collectibles/027.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_31.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "028",
+  "name": "演员的首饰盒",
+  "path": "assets/images/collectibles/028.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_32.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "029",
+  "name": "无瑕宝玉",
+  "path": "assets/images/collectibles/029.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_33.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "030",
+  "name": "夜阳花",
+  "path": "assets/images/collectibles/030.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_66.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "031",
+  "name": "聚火源石虫",
+  "path": "assets/images/collectibles/031.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_67.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "032",
+  "name": "指路鳞",
+  "path": "assets/images/collectibles/032.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_68.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "033",
+  "name": "钝爪-典训",
+  "path": "assets/images/collectibles/033.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_37.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "034",
+  "name": "折戟-典训",
+  "path": "assets/images/collectibles/034.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_38.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "035",
+  "name": "铁卫-典训",
+  "path": "assets/images/collectibles/035.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_39.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "036",
+  "name": "残弩-典训",
+  "path": "assets/images/collectibles/036.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_40.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "037",
+  "name": "断杖-典训",
+  "path": "assets/images/collectibles/037.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_41.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "038",
+  "name": "支柱-典训",
+  "path": "assets/images/collectibles/038.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_42.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "039",
+  "name": "医者-典训",
+  "path": "assets/images/collectibles/039.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_43.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "040",
+  "name": "锈刃-典训",
+  "path": "assets/images/collectibles/040.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_44.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "041",
+  "name": "开裂的束缚带",
+  "path": "assets/images/collectibles/041.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_1.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "042",
+  "name": "“静音小队”",
+  "path": "assets/images/collectibles/042.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_52.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "043",
+  "name": "奇渊面具",
+  "path": "assets/images/collectibles/043.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_2.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "044",
+  "name": "教母的信物",
+  "path": "assets/images/collectibles/044.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_3.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "045",
+  "name": "残破合影",
+  "path": "assets/images/collectibles/045.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_4.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "046",
+  "name": "恐鱼干",
+  "path": "assets/images/collectibles/046.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_5.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "047",
+  "name": "迷迭香之拥",
+  "path": "assets/images/collectibles/047.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_6.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "048",
+  "name": "镶金骨骰",
+  "path": "assets/images/collectibles/048.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_7.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "049",
+  "name": "“黑夜呢喃”",
+  "path": "assets/images/collectibles/049.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_8.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "050",
+  "name": "《大静谧》",
+  "path": "assets/images/collectibles/050.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_9.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "051",
+  "name": "异铁小圆盾",
+  "path": "assets/images/collectibles/051.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_10.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "052",
+  "name": "军团护心镜",
+  "path": "assets/images/collectibles/052.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_11.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "053",
+  "name": "古旧的蒸汽甲胄",
+  "path": "assets/images/collectibles/053.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_12.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "054",
+  "name": "皇帝的恩宠",
+  "path": "assets/images/collectibles/054.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_13.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "055",
+  "name": "贵族刺剑",
+  "path": "assets/images/collectibles/055.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_14.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "056",
+  "name": "老近卫军之锋",
+  "path": "assets/images/collectibles/056.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_15.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "057",
+  "name": "显圣吊坠",
+  "path": "assets/images/collectibles/057.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_16.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "058",
+  "name": "银餐叉",
+  "path": "assets/images/collectibles/058.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_17.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "059",
+  "name": "损坏的左轮弹巢",
+  "path": "assets/images/collectibles/059.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_18.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "060",
+  "name": "难闻的止血剂",
+  "path": "assets/images/collectibles/060.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_19.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "061",
+  "name": "急救药箱",
+  "path": "assets/images/collectibles/061.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_20.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "062",
+  "name": "未知仪器",
+  "path": "assets/images/collectibles/062.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_21.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "063",
+  "name": "锈蚀刀片",
+  "path": "assets/images/collectibles/063.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_22.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "064",
+  "name": "赶车夫的长鞭",
+  "path": "assets/images/collectibles/064.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_23.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "065",
+  "name": "“复仇者”",
+  "path": "assets/images/collectibles/065.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_24.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "066",
+  "name": "制式防暴用具",
+  "path": "assets/images/collectibles/066.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_25.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "067",
+  "name": "皇帝的收藏",
+  "path": "assets/images/collectibles/067.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_26.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "068",
+  "name": "“璀璨悲泣”",
+  "path": "assets/images/collectibles/068.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_27.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "069",
+  "name": "活玫瑰",
+  "path": "assets/images/collectibles/069.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_28.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "070",
+  "name": "苍白花冠",
+  "path": "assets/images/collectibles/070.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_29.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "071",
+  "name": "涌动之餐",
+  "path": "assets/images/collectibles/071.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_30.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "072",
+  "name": "演出用香水",
+  "path": "assets/images/collectibles/072.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_31.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "073",
+  "name": "设计师量尺",
+  "path": "assets/images/collectibles/073.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_32.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "074",
+  "name": "“法术杀手”",
+  "path": "assets/images/collectibles/074.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_33.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "075",
+  "name": "舞者手链",
+  "path": "assets/images/collectibles/075.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_34.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "076",
+  "name": "人偶之家",
+  "path": "assets/images/collectibles/076.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_35.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "077",
+  "name": "微缩舞台模型",
+  "path": "assets/images/collectibles/077.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_36.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "078",
+  "name": "缠梦古堡模型",
+  "path": "assets/images/collectibles/078.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_37.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "079",
+  "name": "涡旋座",
+  "path": "assets/images/collectibles/079.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_38.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "080",
+  "name": "海程",
+  "path": "assets/images/collectibles/080.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_39.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "081",
+  "name": "漆黑的舞鞋",
+  "path": "assets/images/collectibles/081.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_43.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "082",
+  "name": "洁白的舞鞋",
+  "path": "assets/images/collectibles/082.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_44.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "083",
+  "name": "胎生百合",
+  "path": "assets/images/collectibles/083.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_45.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "084",
+  "name": "几丁质刺刃",
+  "path": "assets/images/collectibles/084.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_46.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "085",
+  "name": "古高卢银币",
+  "path": "assets/images/collectibles/085.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_87.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "086",
+  "name": "高卢银行支票",
+  "path": "assets/images/collectibles/086.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_88.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "087",
+  "name": "《第二经济改革法》",
+  "path": "assets/images/collectibles/087.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_89.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "088",
+  "name": "香草沙士汽水",
+  "path": "assets/images/collectibles/088.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_90.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "089",
+  "name": "羽兽肝酱",
+  "path": "assets/images/collectibles/089.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_91.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "090",
+  "name": "迷梦香精",
+  "path": "assets/images/collectibles/090.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_92.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "091",
+  "name": "摩根队长佳酿",
+  "path": "assets/images/collectibles/091.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_93.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "092",
+  "name": "生命之水",
+  "path": "assets/images/collectibles/092.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_94.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "093",
+  "name": "皇家利口酒",
+  "path": "assets/images/collectibles/093.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_95.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "094",
+  "name": "“绽放”",
+  "path": "assets/images/collectibles/094.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_96.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "095",
+  "name": "悬丝傀儡",
+  "path": "assets/images/collectibles/095.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_97.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "096",
+  "name": "“童趣玩偶”",
+  "path": "assets/images/collectibles/096.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_98.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "097",
+  "name": "凯旋号角",
+  "path": "assets/images/collectibles/097.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_99.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "098",
+  "name": "高闪相机",
+  "path": "assets/images/collectibles/098.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_100.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "099",
+  "name": "精神治疗录像带",
+  "path": "assets/images/collectibles/099.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_101.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "100",
+  "name": "皇族金胸针",
+  "path": "assets/images/collectibles/100.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_102.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "101",
+  "name": "老蒲扇",
+  "path": "assets/images/collectibles/101.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_103.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "102",
+  "name": "食腐者手杖",
+  "path": "assets/images/collectibles/102.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_104.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "103",
+  "name": "安洁莉娜的创想",
+  "path": "assets/images/collectibles/103.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_105.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "104",
+  "name": "Scout的狙击镜",
+  "path": "assets/images/collectibles/104.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_106.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "105",
+  "name": "黑色郁金香",
+  "path": "assets/images/collectibles/105.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_107.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "106",
+  "name": "突击协议-利刃",
+  "path": "assets/images/collectibles/106.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_109.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "107",
+  "name": "堡垒协议-方阵",
+  "path": "assets/images/collectibles/107.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_110.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "108",
+  "name": "远程协议-遥击",
+  "path": "assets/images/collectibles/108.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_111.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "109",
+  "name": "破坏协议-压制",
+  "path": "assets/images/collectibles/109.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_112.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "110",
+  "name": "绿叶菜罐头",
+  "path": "assets/images/collectibles/110.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_115.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "111",
+  "name": "叙拉古人的愤怒",
+  "path": "assets/images/collectibles/111.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_116.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "112",
+  "name": "荣耀绶带",
+  "path": "assets/images/collectibles/112.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_118.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "113",
+  "name": "王庭盟约",
+  "path": "assets/images/collectibles/113.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_120.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "114",
+  "name": "国王的新枪",
+  "path": "assets/images/collectibles/114.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_122.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "115",
+  "name": "古堡的子嗣",
+  "path": "assets/images/collectibles/115.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_124.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "116",
+  "name": "遥乡之引",
+  "path": "assets/images/collectibles/116.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_127.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "117",
+  "name": "遗落之帜",
+  "path": "assets/images/collectibles/117.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_128.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "118",
+  "name": "药枚",
+  "path": "assets/images/collectibles/118.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_129.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "119",
+  "name": "捕鳞蓑",
+  "path": "assets/images/collectibles/119.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_132.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "120",
+  "name": "《光耀卡西米尔》",
+  "path": "assets/images/collectibles/120.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_136.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "121",
+  "name": "《归来》",
+  "path": "assets/images/collectibles/121.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_137.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "122",
+  "name": "疗养体验卡",
+  "path": "assets/images/collectibles/122.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_138.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "123",
+  "name": "疗养特供卡",
+  "path": "assets/images/collectibles/123.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_139.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "124",
+  "name": "古乔治营养原浆",
+  "path": "assets/images/collectibles/124.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_140.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "125",
+  "name": "紧急活性剂",
+  "path": "assets/images/collectibles/125.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_141.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "126",
+  "name": "国王的圆饼",
+  "path": "assets/images/collectibles/126.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_144.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "127",
+  "name": "国王的枝条",
+  "path": "assets/images/collectibles/127.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_145.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "128",
+  "name": "诸王的冠冕",
+  "path": "assets/images/collectibles/128.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_146.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "129",
+  "name": "散轶诗简",
+  "path": "assets/images/collectibles/129.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_148.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "130",
+  "name": "衍生者终端-超级改",
+  "path": "assets/images/collectibles/130.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_149.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "131",
+  "name": "沃特大叔养护套装",
+  "path": "assets/images/collectibles/131.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_151.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "132",
+  "name": "乌萨斯毡毯",
+  "path": "assets/images/collectibles/132.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_152.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "133",
+  "name": "钝爪-突破",
+  "path": "assets/images/collectibles/133.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_47.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "134",
+  "name": "钝爪-爆发",
+  "path": "assets/images/collectibles/134.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_48.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "135",
+  "name": "钝爪-熟稔",
+  "path": "assets/images/collectibles/135.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_49.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "136",
+  "name": "钝爪-百战",
+  "path": "assets/images/collectibles/136.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_50.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "137",
+  "name": "折戟-突破",
+  "path": "assets/images/collectibles/137.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_51.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "138",
+  "name": "折戟-锋刃",
+  "path": "assets/images/collectibles/138.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_52.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "139",
+  "name": "折戟-浴血",
+  "path": "assets/images/collectibles/139.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_53.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "140",
+  "name": "折戟-一夫当关",
+  "path": "assets/images/collectibles/140.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_54.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "141",
+  "name": "折戟-破釜沉舟",
+  "path": "assets/images/collectibles/141.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_55.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "142",
+  "name": "铁卫-突破",
+  "path": "assets/images/collectibles/142.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_56.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "143",
+  "name": "铁卫-侵掠",
+  "path": "assets/images/collectibles/143.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_57.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "144",
+  "name": "铁卫-推进",
+  "path": "assets/images/collectibles/144.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_58.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "145",
+  "name": "铁卫-无锋",
+  "path": "assets/images/collectibles/145.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_59.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "146",
+  "name": "铁卫-临时要塞",
+  "path": "assets/images/collectibles/146.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_133.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "147",
+  "name": "残弩-突破",
+  "path": "assets/images/collectibles/147.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_60.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "148",
+  "name": "残弩-百步穿杨",
+  "path": "assets/images/collectibles/148.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_61.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "149",
+  "name": "残弩-交叉火力",
+  "path": "assets/images/collectibles/149.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_62.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "150",
+  "name": "残弩-神速",
+  "path": "assets/images/collectibles/150.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_63.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "151",
+  "name": "断杖-突破",
+  "path": "assets/images/collectibles/151.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_64.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "152",
+  "name": "断杖-织法者",
+  "path": "assets/images/collectibles/152.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_65.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "153",
+  "name": "断杖-凝神",
+  "path": "assets/images/collectibles/153.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_66.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "154",
+  "name": "断杖-苦难巫咒",
+  "path": "assets/images/collectibles/154.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_67.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "155",
+  "name": "支柱-突破",
+  "path": "assets/images/collectibles/155.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_68.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "156",
+  "name": "支柱-勤奋",
+  "path": "assets/images/collectibles/156.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_69.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "157",
+  "name": "支柱-援护",
+  "path": "assets/images/collectibles/157.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_70.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "158",
+  "name": "支柱-枯法",
+  "path": "assets/images/collectibles/158.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_71.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "159",
+  "name": "医者-突破",
+  "path": "assets/images/collectibles/159.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_72.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "160",
+  "name": "医者-自医",
+  "path": "assets/images/collectibles/160.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_73.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "161",
+  "name": "医者-妙手",
+  "path": "assets/images/collectibles/161.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_74.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "162",
+  "name": "医者-固化序列",
+  "path": "assets/images/collectibles/162.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_75.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "163",
+  "name": "锈刃-突破",
+  "path": "assets/images/collectibles/163.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_76.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "164",
+  "name": "锈刃-研磨",
+  "path": "assets/images/collectibles/164.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_77.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "165",
+  "name": "锈刃-单兵",
+  "path": "assets/images/collectibles/165.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_78.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "166",
+  "name": "锈刃-可视静谧",
+  "path": "assets/images/collectibles/166.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_79.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "167",
+  "name": "锈刃-神力",
+  "path": "assets/images/collectibles/167.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_80.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "168",
+  "name": "尖刺之手",
+  "path": "assets/images/collectibles/168.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_81.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "169",
+  "name": "扼喉之手",
+  "path": "assets/images/collectibles/169.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_82.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "170",
+  "name": "扣挠之手",
+  "path": "assets/images/collectibles/170.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_83.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "171",
+  "name": "炸裂之手",
+  "path": "assets/images/collectibles/171.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_84.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "172",
+  "name": "极速之手",
+  "path": "assets/images/collectibles/172.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_85.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "173",
+  "name": "积攒之手",
+  "path": "assets/images/collectibles/173.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_86.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "174",
+  "name": "净尘之手",
+  "path": "assets/images/collectibles/174.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_130.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "175",
+  "name": "碎靶之手",
+  "path": "assets/images/collectibles/175.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_134.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "176",
+  "name": "永流之手",
+  "path": "assets/images/collectibles/176.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_135.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "177",
+  "name": "游戏室管理员权限卡",
+  "path": "assets/images/collectibles/177.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_34.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "178",
+  "name": "Miss.Christine摸摸券",
+  "path": "assets/images/collectibles/178.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_35.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "179",
+  "name": "古旧铸物",
+  "path": "assets/images/collectibles/179.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_36.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "180",
+  "name": "地形图",
+  "path": "assets/images/collectibles/180.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_7.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "181",
+  "name": "神音海螺",
+  "path": "assets/images/collectibles/181.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_8.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "182",
+  "name": "林间夜话",
+  "path": "assets/images/collectibles/182.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_9.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "183",
+  "name": "教堂救济餐券",
+  "path": "assets/images/collectibles/183.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_10.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "184",
+  "name": "地区行动方案",
+  "path": "assets/images/collectibles/184.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_45.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "185",
+  "name": "全局作战文件",
+  "path": "assets/images/collectibles/185.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_46.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "186",
+  "name": "人事部密信",
+  "path": "assets/images/collectibles/186.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_47.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "187",
+  "name": "一份演讲稿",
+  "path": "assets/images/collectibles/187.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_48.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "188",
+  "name": "锈蚀的铁锤",
+  "path": "assets/images/collectibles/188.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_49.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "189",
+  "name": "罗德岛战术电台",
+  "path": "assets/images/collectibles/189.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_50.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "190",
+  "name": "四叶草化石",
+  "path": "assets/images/collectibles/190.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_51.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "191",
+  "name": "阿卡胡拉饭碗",
+  "path": "assets/images/collectibles/191.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_53.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "192",
+  "name": "立体艺术装置",
+  "path": "assets/images/collectibles/192.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_54.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "193",
+  "name": "“多功能”发夹",
+  "path": "assets/images/collectibles/193.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_57.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "194",
+  "name": "三钥协定",
+  "path": "assets/images/collectibles/194.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_59.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "195",
+  "name": "便携经书",
+  "path": "assets/images/collectibles/195.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_60.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "196",
+  "name": "判官经文布",
+  "path": "assets/images/collectibles/196.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_61.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "197",
+  "name": "深洋主宰刻像",
+  "path": "assets/images/collectibles/197.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_62.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "198",
+  "name": "鸭爵金砖",
+  "path": "assets/images/collectibles/198.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_63.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "199",
+  "name": "御2",
+  "path": "assets/images/collectibles/199.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_64.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "200",
+  "name": "嵌体甲片",
+  "path": "assets/images/collectibles/200.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_65.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "201",
+  "name": "达里奥的提灯",
+  "path": "assets/images/collectibles/201.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_76.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "202",
+  "name": "“国王的护戒”",
+  "path": "assets/images/collectibles/202.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_77.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "203",
+  "name": "郁金香的秘方",
+  "path": "assets/images/collectibles/203.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_79.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "204",
+  "name": "火油与药膏",
+  "path": "assets/images/collectibles/204.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_80.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "205",
+  "name": "夜阳草",
+  "path": "assets/images/collectibles/205.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_81.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "206",
+  "name": "大教堂拼图",
+  "path": "assets/images/collectibles/206.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_82.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "207",
+  "name": "投币玩具",
+  "path": "assets/images/collectibles/207.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_113.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "208",
+  "name": "骑士戒律·新编",
+  "path": "assets/images/collectibles/208.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_114.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "209",
+  "name": "支援补给站",
+  "path": "assets/images/collectibles/209.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_active_tool_1.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "210",
+  "name": "支援地雷组",
+  "path": "assets/images/collectibles/210.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_active_tool_2.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "211",
+  "name": "支援轰隆隆",
+  "path": "assets/images/collectibles/211.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_active_tool_3.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "212",
+  "name": "支援起重机",
+  "path": "assets/images/collectibles/212.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_active_tool_4.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "213",
+  "name": "支援防暴桩",
+  "path": "assets/images/collectibles/213.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_active_tool_5.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "214",
+  "name": "支援急救包",
+  "path": "assets/images/collectibles/214.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_active_tool_6.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "215",
+  "name": "布雷奥甘肖像",
+  "path": "assets/images/collectibles/215.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_curse_1.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "216",
+  "name": "海神的代谢",
+  "path": "assets/images/collectibles/216.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_curse_2.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "217",
+  "name": "失败的标本",
+  "path": "assets/images/collectibles/217.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_curse_3.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "218",
+  "name": "“应急灯”",
+  "path": "assets/images/collectibles/218.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_curse_5.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "219",
+  "name": "“光明之躯”",
+  "path": "assets/images/collectibles/219.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_curse_6.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "220",
+  "name": "主教的研究",
+  "path": "assets/images/collectibles/220.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_curse_7.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "221",
+  "name": "深蓝之心",
+  "path": "assets/images/collectibles/221.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_curse_8.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "222",
+  "name": "海潮的气息",
+  "path": "assets/images/collectibles/222.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_83.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "223",
+  "name": "退行的罗辛南特",
+  "path": "assets/images/collectibles/223.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_84.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "224",
+  "name": "“荒诞命运”",
+  "path": "assets/images/collectibles/224.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_85.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "225",
+  "name": "骑士骨血",
+  "path": "assets/images/collectibles/225.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_86.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "226",
+  "name": "“绝唱”",
+  "path": "assets/images/collectibles/226.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_87.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "227",
+  "name": "“文明的存续”",
+  "path": "assets/images/collectibles/227.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_117.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "228",
+  "name": "“时光之末”",
+  "path": "assets/images/collectibles/228.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_119.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "229",
+  "name": "“审判庭之火”",
+  "path": "assets/images/collectibles/229.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_121.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "230",
+  "name": "“苦痛的快乐”",
+  "path": "assets/images/collectibles/230.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_123.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "231",
+  "name": "“小格兰法洛”",
+  "path": "assets/images/collectibles/231.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_125.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "232",
+  "name": "“碎片大厦的回忆”",
+  "path": "assets/images/collectibles/232.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_126.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "233",
+  "name": "“荣耀套餐”",
+  "path": "assets/images/collectibles/233.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_147.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "234",
+  "name": "“岁怒”",
+  "path": "assets/images/collectibles/234.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_108.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "235",
+  "name": "“基岩”",
+  "path": "assets/images/collectibles/235.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_40.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "236",
+  "name": "“分浪”",
+  "path": "assets/images/collectibles/236.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_41.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "237",
+  "name": "“海洋的脉搏”",
+  "path": "assets/images/collectibles/237.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_42.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "238",
+  "name": "“决心”",
+  "path": "assets/images/collectibles/238.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_88.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "239",
+  "name": "“观望”",
+  "path": "assets/images/collectibles/239.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_89.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "240",
+  "name": "“犹疑”",
+  "path": "assets/images/collectibles/240.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_90.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "241",
+  "name": "“未尽的生命”",
+  "path": "assets/images/collectibles/241.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_curse_4.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "242",
+  "name": "深蓝回忆",
+  "path": "assets/images/collectibles/242.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_curse_9.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "243",
+  "name": "深蓝之树",
+  "path": "assets/images/collectibles/243.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_curse_10.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "244",
+  "name": "人事部铜印",
+  "path": "assets/images/collectibles/244.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_69.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "245",
+  "name": "博士银印",
+  "path": "assets/images/collectibles/245.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_70.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "246",
+  "name": "无字珊瑚",
+  "path": "assets/images/collectibles/246.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_71.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "247",
+  "name": "地底的灼痕",
+  "path": "assets/images/collectibles/247.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_72.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "248",
+  "name": "铸阳巨械",
+  "path": "assets/images/collectibles/248.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_73.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "249",
+  "name": "凝固灯油",
+  "path": "assets/images/collectibles/249.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_74.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "250",
+  "name": "崇圣灯油",
+  "path": "assets/images/collectibles/250.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_75.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "251",
+  "name": "“国王的水晶”",
+  "path": "assets/images/collectibles/251.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_grace_78.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "252",
+  "name": "刻勋之手",
+  "path": "assets/images/collectibles/252.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_131.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "253",
+  "name": "蓝卡坞安全衣",
+  "path": "assets/images/collectibles/253.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_142.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "254",
+  "name": "《刀光剑影》",
+  "path": "assets/images/collectibles/254.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_143.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "255",
+  "name": "佣兵保单",
+  "path": "assets/images/collectibles/255.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_150.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "256",
+  "name": "断杖-学识",
+  "path": "assets/images/collectibles/256.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_153.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "257",
+  "name": "断杖-智慧之光",
+  "path": "assets/images/collectibles/257.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_154.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "258",
+  "name": "断杖-破解",
+  "path": "assets/images/collectibles/258.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_155.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "259",
+  "name": "铁卫-城墙",
+  "path": "assets/images/collectibles/259.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_156.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "260",
+  "name": "铁卫-高塔",
+  "path": "assets/images/collectibles/260.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_157.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "261",
+  "name": "生还者合约",
+  "path": "assets/images/collectibles/261.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_158.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "collectible",
+  "id": "262",
+  "name": "养育者基因种",
+  "path": "assets/images/collectibles/262.png",
+  "source_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_2_relic_fight_159.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 蓄水池",
+  "name": "蓄水池",
+  "path": "assets/images/stages/ro2_n_1_1.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_1_1.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 虫群横行",
+  "name": "虫群横行",
+  "path": "assets/images/stages/ro2_n_1_2.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_1_2.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 射手部队",
+  "name": "射手部队",
+  "path": "assets/images/stages/ro2_n_1_3.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_1_3.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 共生",
+  "name": "共生",
+  "path": "assets/images/stages/ro2_n_1_4.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_1_4.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 互助",
+  "name": "互助",
+  "path": "assets/images/stages/ro2_n_1_5.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_1_5.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 无声呼号",
+  "name": "无声呼号",
+  "path": "assets/images/stages/ro2_n_2_1.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_2_1.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 海神的信者",
+  "name": "海神的信者",
+  "path": "assets/images/stages/ro2_n_2_2.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_2_2.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 病症",
+  "name": "病症",
+  "path": "assets/images/stages/ro2_n_2_3.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_2_3.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 征兆",
+  "name": "征兆",
+  "path": "assets/images/stages/ro2_n_2_4.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_2_4.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 除暴安良",
+  "name": "除暴安良",
+  "path": "assets/images/stages/ro2_n_3_1.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_3_1.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 回溯",
+  "name": "回溯",
+  "path": "assets/images/stages/ro2_n_2_5.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_2_5.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 饥渴",
+  "name": "饥渴",
+  "path": "assets/images/stages/ro2_n_2_6.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_2_6.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 原始部落",
+  "name": "原始部落",
+  "path": "assets/images/stages/ro2_n_3_2.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_3_2.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 精酿杀手",
+  "name": "精酿杀手",
+  "path": "assets/images/stages/ro2_n_3_3.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_3_3.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 据险固守",
+  "name": "据险固守",
+  "path": "assets/images/stages/ro2_n_3_5.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_3_5.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 巢穴",
+  "name": "巢穴",
+  "path": "assets/images/stages/ro2_n_3_6.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_3_6.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 漩涡",
+  "name": "漩涡",
+  "path": "assets/images/stages/ro2_n_3_7.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_3_7.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 大君遗脉",
+  "name": "大君遗脉",
+  "path": "assets/images/stages/ro2_n_3_4.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_3_4.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 瞻前顾后",
+  "name": "瞻前顾后",
+  "path": "assets/images/stages/ro2_n_3_8.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_3_8.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 地下天途",
+  "name": "地下天途",
+  "path": "assets/images/stages/ro2_n_4_1.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_4_1.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 火之骄子",
+  "name": "火之骄子",
+  "path": "assets/images/stages/ro2_n_4_2.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_4_2.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 领地意识",
+  "name": "领地意识",
+  "path": "assets/images/stages/ro2_n_4_3.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_4_3.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 海窟沙暴",
+  "name": "海窟沙暴",
+  "path": "assets/images/stages/ro2_n_4_4.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_4_4.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 溟痕乐园",
+  "name": "溟痕乐园",
+  "path": "assets/images/stages/ro2_n_4_5.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_4_5.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 狩猎场",
+  "name": "狩猎场",
+  "path": "assets/images/stages/ro2_n_4_6.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_4_6.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 崇敬深海",
+  "name": "崇敬深海",
+  "path": "assets/images/stages/ro2_n_4_7.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_4_7.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 铳与秩序",
+  "name": "铳与秩序",
+  "path": "assets/images/stages/ro2_n_4_8.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_4_8.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 机械之灾",
+  "name": "机械之灾",
+  "path": "assets/images/stages/ro2_n_5_1.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_5_1.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 教徒居所",
+  "name": "教徒居所",
+  "path": "assets/images/stages/ro2_n_5_2.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_5_2.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 失控",
+  "name": "失控",
+  "path": "assets/images/stages/ro2_n_5_3.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_5_3.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 吹笛人的号召",
+  "name": "吹笛人的号召",
+  "path": "assets/images/stages/ro2_n_5_4.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_5_4.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 好梦在何方",
+  "name": "好梦在何方",
+  "path": "assets/images/stages/ro2_n_5_5.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_5_5.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 育生池",
+  "name": "育生池",
+  "path": "assets/images/stages/ro2_n_5_6.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_5_6.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 蔓延",
+  "name": "蔓延",
+  "path": "assets/images/stages/ro2_n_5_7.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_5_7.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 余烬方阵",
+  "name": "余烬方阵",
+  "path": "assets/images/stages/ro2_n_5_8.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_5_8.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 水火相容",
+  "name": "水火相容",
+  "path": "assets/images/stages/ro2_n_6_1.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_6_1.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 深度认知",
+  "name": "深度认知",
+  "path": "assets/images/stages/ro2_n_6_2.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_n_6_2.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 永恒安息",
+  "name": "永恒安息",
+  "path": "assets/images/stages/ro2_b_1.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_b_1.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 分离与统一",
+  "name": "分离与统一",
+  "path": "assets/images/stages/ro2_b_2.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_b_2.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 纠错",
+  "name": "纠错",
+  "path": "assets/images/stages/ro2_b_3.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_b_3.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 永恒愤怒",
+  "name": "永恒愤怒",
+  "path": "assets/images/stages/ro2_b_1_b.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_b_1_b.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 异体同心",
+  "name": "异体同心",
+  "path": "assets/images/stages/ro2_b_2_b.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_b_2_b.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-NO 订正",
+  "name": "订正",
+  "path": "assets/images/stages/ro2_b_3_b.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_b_3_b.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-DF 认知即重担",
+  "name": "认知即重担",
+  "path": "assets/images/stages/ro2_b_4.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_b_4.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-DF “命运的宠儿”",
+  "name": "“命运的宠儿”",
+  "path": "assets/images/stages/ro2_b_5.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_b_5.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-DF 大群所向",
+  "name": "大群所向",
+  "path": "assets/images/stages/ro2_b_6.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_b_6.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-DF 人之光辉",
+  "name": "人之光辉",
+  "path": "assets/images/stages/ro2_b_7.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_b_7.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-DF 荒地群猎",
+  "name": "荒地群猎",
+  "path": "assets/images/stages/ro2_b_8.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_b_8.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-DF 寒灾之咒",
+  "name": "寒灾之咒",
+  "path": "assets/images/stages/ro2_b_9.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_b_9.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-DF 险路勿近",
+  "name": "险路勿近",
+  "path": "assets/images/stages/ro2_b_10.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_b_10.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-DU 犹豫不决",
+  "name": "犹豫不决",
+  "path": "assets/images/stages/ro2_t_1.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_t_1.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-DU 监工现场",
+  "name": "监工现场",
+  "path": "assets/images/stages/ro2_t_2.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_t_2.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-DU 拳拳到肉",
+  "name": "拳拳到肉",
+  "path": "assets/images/stages/ro2_t_3.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_t_3.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-DU 抱头狗窜",
+  "name": "抱头狗窜",
+  "path": "assets/images/stages/ro2_t_4.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_t_4.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-DU 鸭本运作",
+  "name": "鸭本运作",
+  "path": "assets/images/stages/ro2_t_5.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_t_5.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-SP 真相",
+  "name": "真相",
+  "path": "assets/images/stages/ro2_ev_1.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_ev_1.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-SP 狂信如火",
+  "name": "狂信如火",
+  "path": "assets/images/stages/ro2_ev_2.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_ev_2.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-SP “喜”从箱来",
+  "name": "“喜”从箱来",
+  "path": "assets/images/stages/ro2_ev_3.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_ev_3.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-SP 竭泽而渔",
+  "name": "竭泽而渔",
+  "path": "assets/images/stages/ro2_ev_4.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_ev_4.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "stage",
+  "id": "ISW-SP 图穷匕见",
+  "name": "图穷匕见",
+  "path": "assets/images/stages/ro2_ev_5.jpg",
+  "source_url": "https://torappu.prts.wiki/assets/map_preview/ro2_ev_5.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "ending",
+  "id": "1",
+  "name": "平凡即是喜乐",
+  "path": "assets/images/endings/ending_1.jpg",
+  "source_url": "https://media.prts.wiki/thumb/8/8a/Avg_pic_rogue_2_48.png/900px-Avg_pic_rogue_2_48.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "ending",
+  "id": "2",
+  "name": "静谧时代",
+  "path": "assets/images/endings/ending_2.jpg",
+  "source_url": "https://media.prts.wiki/thumb/8/87/Avg_pic_rogue_2_49.png/900px-Avg_pic_rogue_2_49.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "ending",
+  "id": "3",
+  "name": "息潮的代价",
+  "path": "assets/images/endings/ending_3.jpg",
+  "source_url": "https://media.prts.wiki/thumb/9/96/Avg_pic_rogue_2_50.png/900px-Avg_pic_rogue_2_50.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "ending",
+  "id": "4",
+  "name": "如星空般深蓝",
+  "path": "assets/images/endings/ending_4.jpg",
+  "source_url": "https://media.prts.wiki/thumb/2/2a/Avg_pic_rogue_2_55.png/900px-Avg_pic_rogue_2_55.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "insp_01",
+  "name": "乌萨斯的怒号",
+  "path": "assets/images/symbols/insp_01.png",
+  "source_url": "https://media.prts.wiki/e/e5/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_1.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "insp_02",
+  "name": "大炎的沧桑",
+  "path": "assets/images/symbols/insp_02.png",
+  "source_url": "https://media.prts.wiki/9/91/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_2.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "insp_03",
+  "name": "哥伦比亚的创想",
+  "path": "assets/images/symbols/insp_03.png",
+  "source_url": "https://media.prts.wiki/9/99/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_3.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "insp_04",
+  "name": "萨米的坚韧",
+  "path": "assets/images/symbols/insp_04.png",
+  "source_url": "https://media.prts.wiki/9/99/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_4.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "insp_05",
+  "name": "维多利亚的荣耀",
+  "path": "assets/images/symbols/insp_05.png",
+  "source_url": "https://media.prts.wiki/9/9d/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_5.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "insp_06",
+  "name": "莱塔尼亚的优雅",
+  "path": "assets/images/symbols/insp_06.png",
+  "source_url": "https://media.prts.wiki/a/a6/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_6.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "insp_07",
+  "name": "萨尔贡的慷慨",
+  "path": "assets/images/symbols/insp_07.png",
+  "source_url": "https://media.prts.wiki/e/e3/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_7.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "rej_01",
+  "name": "造血障碍",
+  "path": "assets/images/symbols/rej_01.png",
+  "source_url": "https://media.prts.wiki/1/1a/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_1.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "rej_02",
+  "name": "专注失调",
+  "path": "assets/images/symbols/rej_02.png",
+  "source_url": "https://media.prts.wiki/9/91/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_2.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "rej_03",
+  "name": "神经退行",
+  "path": "assets/images/symbols/rej_03.png",
+  "source_url": "https://media.prts.wiki/a/a4/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_3.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "rej_04",
+  "name": "血肉畸变",
+  "path": "assets/images/symbols/rej_04.png",
+  "source_url": "https://media.prts.wiki/b/b4/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_4.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "rej_combo_01",
+  "name": "退行与失调",
+  "path": "assets/images/symbols/rej_combo_01.png",
+  "source_url": "https://media.prts.wiki/0/0a/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_5.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "rej_combo_02",
+  "name": "退行与障碍",
+  "path": "assets/images/symbols/rej_combo_02.png",
+  "source_url": "https://media.prts.wiki/3/3e/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_6.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "rej_combo_03",
+  "name": "退行与畸变",
+  "path": "assets/images/symbols/rej_combo_03.png",
+  "source_url": "https://media.prts.wiki/0/09/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_7.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "rej_combo_04",
+  "name": "失调与障碍",
+  "path": "assets/images/symbols/rej_combo_04.png",
+  "source_url": "https://media.prts.wiki/8/8a/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_8.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "rej_combo_05",
+  "name": "失调与畸变",
+  "path": "assets/images/symbols/rej_combo_05.png",
+  "source_url": "https://media.prts.wiki/b/b9/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_9.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "rej_combo_06",
+  "name": "障碍与畸变",
+  "path": "assets/images/symbols/rej_combo_06.png",
+  "source_url": "https://media.prts.wiki/5/5e/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_10.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "call_01",
+  "name": "回响：探索",
+  "path": "assets/images/symbols/call_01.png",
+  "source_url": "https://media.prts.wiki/c/cb/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%9B%9E%E5%93%8D_1.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "call_02",
+  "name": "回响：争斗",
+  "path": "assets/images/symbols/call_02.png",
+  "source_url": "https://media.prts.wiki/0/02/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%9B%9E%E5%93%8D_2.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "call_03",
+  "name": "回响：改造",
+  "path": "assets/images/symbols/call_03.png",
+  "source_url": "https://media.prts.wiki/3/34/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%9B%9E%E5%93%8D_3.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "call_04",
+  "name": "回响：枯荣",
+  "path": "assets/images/symbols/call_04.png",
+  "source_url": "https://media.prts.wiki/5/5c/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%9B%9E%E5%93%8D_4.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "call_05",
+  "name": "回响：给养",
+  "path": "assets/images/symbols/call_05.png",
+  "source_url": "https://media.prts.wiki/2/21/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%9B%9E%E5%93%8D_5.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "call_06",
+  "name": "回响：众我",
+  "path": "assets/images/symbols/call_06.png",
+  "source_url": "https://media.prts.wiki/e/ea/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%9B%9E%E5%93%8D_6.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "call_07",
+  "name": "回响：徒长",
+  "path": "assets/images/symbols/call_07.png",
+  "source_url": "https://media.prts.wiki/6/6b/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%9B%9E%E5%93%8D_7.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "call_08",
+  "name": "回响：适应",
+  "path": "assets/images/symbols/call_08.png",
+  "source_url": "https://media.prts.wiki/f/fe/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%9B%9E%E5%93%8D_8.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "insp_plus_01",
+  "name": "乌萨斯的怒号+",
+  "path": "assets/images/symbols/insp_plus_01.png",
+  "source_url": "https://media.prts.wiki/e/e5/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_1.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "insp_plus_02",
+  "name": "大炎的沧桑+",
+  "path": "assets/images/symbols/insp_plus_02.png",
+  "source_url": "https://media.prts.wiki/9/91/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_2.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "insp_plus_03",
+  "name": "哥伦比亚的创想+",
+  "path": "assets/images/symbols/insp_plus_03.png",
+  "source_url": "https://media.prts.wiki/9/99/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_3.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "insp_plus_04",
+  "name": "萨米的坚韧+",
+  "path": "assets/images/symbols/insp_plus_04.png",
+  "source_url": "https://media.prts.wiki/9/99/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_4.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "insp_plus_05",
+  "name": "维多利亚的荣耀+",
+  "path": "assets/images/symbols/insp_plus_05.png",
+  "source_url": "https://media.prts.wiki/9/9d/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_5.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "insp_plus_06",
+  "name": "莱塔尼亚的优雅+",
+  "path": "assets/images/symbols/insp_plus_06.png",
+  "source_url": "https://media.prts.wiki/a/a6/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_6.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "insp_plus_07",
+  "name": "萨尔贡的慷慨+",
+  "path": "assets/images/symbols/insp_plus_07.png",
+  "source_url": "https://media.prts.wiki/e/e3/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_7.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "insp_plus_08",
+  "name": "萨尔贡的慷慨",
+  "path": "assets/images/symbols/insp_plus_08.png",
+  "source_url": "https://media.prts.wiki/e/e3/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E5%90%AF%E7%A4%BA_7.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "rej_plus_01",
+  "name": "造血障碍+",
+  "path": "assets/images/symbols/rej_plus_01.png",
+  "source_url": "https://media.prts.wiki/1/1a/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_1.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "rej_plus_02",
+  "name": "专注失调+",
+  "path": "assets/images/symbols/rej_plus_02.png",
+  "source_url": "https://media.prts.wiki/9/91/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_2.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "rej_plus_03",
+  "name": "神经退行+",
+  "path": "assets/images/symbols/rej_plus_03.png",
+  "source_url": "https://media.prts.wiki/a/a4/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_3.png",
+  "ok": true,
+  "message": "ok"
+ },
+ {
+  "type": "symbol",
+  "id": "rej_plus_04",
+  "name": "血肉畸变+",
+  "path": "assets/images/symbols/rej_plus_04.png",
+  "source_url": "https://media.prts.wiki/b/b4/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_3_%E6%8E%92%E5%BC%82_4.png",
+  "ok": true,
+  "message": "ok"
+ }
+]

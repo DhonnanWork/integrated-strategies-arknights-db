@@ -1,0 +1,330 @@
+[
+ {
+  "id": 1,
+  "title": "真相无言",
+  "description": "我的剧本里不存在昭然若揭的真相。\n继续寻找吧，血钻，让故事延续下去。",
+  "image_file": "Avg pic rogue 1 KV2.png",
+  "is_main_illustration": true,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 2,
+  "title": "猩红孤钻",
+  "description": "欢迎回家，我们的血钻。",
+  "image_file": "Avg pic rogue 1 KV1.png",
+  "is_main_illustration": true,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 3,
+  "title": "温暖的火",
+  "description": "木柴在火炉中发出响声，光亮混杂着暖意播撒进整个空间，危险暂时远离了队伍。\n愿此时的安宁，陪伴我们走向远方。",
+  "image_file": "Avg pic_rogue_1_1.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 4,
+  "title": "古堡大门",
+  "description": "克莱布拉松的残破古堡入口，一个艺术家组织已将内部据为己有。\n剧院打开大门，邀请演员与观众，还请少安毋躁，表演即将开始。",
+  "image_file": "Avg pic_rogue_1_2.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 5,
+  "title": "唯此刻永恒",
+  "description": "石像是艺术的诉说者，但它们不用语言，而是以姿态讲述故事。\n从没人想过破坏这份宁静，或许你是第一个？",
+  "image_file": "Avg pic_rogue_1_3.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 6,
+  "title": "楚楚可怜",
+  "description": "她很精致，她很可爱，她很美丽，没有人会拒绝拯救这样一名少女。\n但很可惜，那不是她真正的相貌。而在她眼中，你也不是救世主。",
+  "image_file": "Avg pic_rogue_1_4.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 7,
+  "title": "余晖",
+  "description": "一件舞台道具，闪烁着高卢最后的光辉。\n真是可悲……",
+  "image_file": "Avg pic_rogue_1_5.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 8,
+  "title": "热情似火",
+  "description": "对她来说，生活是舞蹈的一部分。\n即使是惊涛骇浪也无法淹没如火般跳动的热情。",
+  "image_file": "Avg pic_rogue_1_6.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 9,
+  "title": "音乐之声",
+  "description": "他循着音乐而来，心怀对艺术的憧憬。\n他也将乘着音乐而去，面对其中漆黑如墨的真相。",
+  "image_file": "Avg pic_rogue_1_7.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 10,
+  "title": "石中剑",
+  "description": "它是超越时代的符号，\n你见到它，便知道会发生什么。",
+  "image_file": "Avg pic_rogue_1_8.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 11,
+  "title": "癔症",
+  "description": "当艺术中产生压迫，自然会有人在重负下崩溃。\n正如这位可怜的青年。",
+  "image_file": "Avg pic_rogue_1_9.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 12,
+  "title": "往日秘辛",
+  "description": "这四张牌记录着傀影的过往，还有那一晚的零碎信息。\n真相引人探寻，但你，会把这些信息告诉傀影吗？",
+  "image_file": "Avg pic_rogue_1_10.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 13,
+  "title": "猩红舞会",
+  "description": "褪去身份的舞会纯粹且美好，让人不由想要加入其中。\n这一表象太过诱人，是不是让人无意间忽略了一些——致命的细节？",
+  "image_file": "Avg pic_rogue_1_11.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 14,
+  "title": "鸭爵登场",
+  "description": "冥冥之中，你觉得有些熟悉的身影会出现在你面前。\n然后他就以意想不到的方式出现了。",
+  "image_file": "Avg pic_rogue_1_12.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 15,
+  "title": "高普尼克的回忆",
+  "description": "往日不再，物是人非。",
+  "image_file": "Avg pic_rogue_1_13.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 16,
+  "title": "奢华棺木",
+  "description": "生活在移动城市里的人大多遗忘了古老的丧葬习俗，\n以至于看到棺木，就觉得那一定是邪恶萨卡兹的安眠之所。",
+  "image_file": "Avg pic_rogue_1_14.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 17,
+  "title": "绅士的结局",
+  "description": "如果之前没有做出正确的选择，\n那么，当他询问你的时候，悲剧已无法挽回。",
+  "image_file": "Avg pic_rogue_1_15.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 18,
+  "title": "缩影",
+  "description": "一座简陋舞台，一场易懂剧目。\n一位角色，一个符号，勾勒出历史的轮廓。",
+  "image_file": "Avg pic_rogue_1_16.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 19,
+  "title": "老童话",
+  "description": "孩子们的读物随着时间流逝也会上年纪，但那并不是衰老，时间的沉淀反而让它们更加有力。\n只要还有人铭记，它们便能绽放光芒。",
+  "image_file": "Avg pic_rogue_1_17.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 20,
+  "title": "开怀畅饮",
+  "description": "喝下些液体，获得些愉悦。\n喝得越多，快乐越多，何乐不为呢？",
+  "image_file": "Avg pic_rogue_1_18.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 21,
+  "title": "宝藏在哪里？",
+  "description": "札拉克们没在这垃圾堆里找到什么宝藏。\n要不你来试试？",
+  "image_file": "Avg pic_rogue_1_19.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 22,
+  "title": "皇帝的肖像",
+  "description": "对于普通人而言，那些留在画框中的肖像是人们对他们的唯一印象。",
+  "image_file": "Avg pic_rogue_1_20.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 23,
+  "title": "锡人",
+  "description": "在他那由机械构建的身体里，住着一个有趣的灵魂。\n隐藏着萨卡兹人千年来的痛苦与不甘。",
+  "image_file": "Avg pic_rogue_1_21.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 24,
+  "title": "绝望",
+  "description": "一位评论家曾经说过这样一句话：\n“死亡并非悲剧的终点。”",
+  "image_file": "Avg pic_rogue_1_22.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 25,
+  "title": "疯狂玩偶",
+  "description": "报幕人的造物粗糙、扭曲、毫无美感。\n但他仍执着于此，无意间为自己敲定了结局。",
+  "image_file": "Avg pic_rogue_1_23.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 26,
+  "title": "解脱",
+  "description": "他心愿已了。\n一路顺风，朋友。",
+  "image_file": "Avg pic_rogue_1_24.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 27,
+  "title": "沉眠的宝物",
+  "description": "宝物已经在盒子里等待很久了。\n勇敢的探险者啊，快快唤醒它吧。",
+  "image_file": "Avg pic_rogue_1_25.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 28,
+  "title": "尘封的宝物",
+  "description": "从那些已逝往事的碎片中，你还能依稀想象出一座城市往日的样貌。\n就在那一刻，失落的城市迎来了新生。",
+  "image_file": "Avg pic_rogue_1_26.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 29,
+  "title": "铭刻",
+  "description": "历史与艺术相辅亦相成，\n每个人都能从它身上获取自己想要的部分。",
+  "image_file": "Avg pic_rogue_1_27.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 30,
+  "title": "修饰",
+  "description": "美是什么？\n完美又是什么？",
+  "image_file": "Avg pic_rogue_1_28.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 31,
+  "title": "品鉴",
+  "description": "艺术不存在通则，\n那谁才有资格衡量它的价值呢？",
+  "image_file": "Avg pic_rogue_1_29.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 32,
+  "title": "氛围",
+  "description": "默默无闻，\n无处不在。",
+  "image_file": "Avg pic_rogue_1_30.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 33,
+  "title": "生意兴隆",
+  "description": "这家小酒厂的啤酒品质相当卓越。\n你有预感它的老板能靠这个赚很多钱。",
+  "image_file": "Avg pic_rogue_1_31.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 34,
+  "title": "神秘晚宴",
+  "description": "没有人会无故放弃在宴会上享乐的资格。\n除非……",
+  "image_file": "Avg pic_rogue_1_32.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 35,
+  "title": "密谋",
+  "description": "属于此人的神秘面纱早已脱落，\n内里痴癫的灵魂暴露无遗。",
+  "image_file": "Avg pic_rogue_1_33.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 36,
+  "title": "自我囚禁",
+  "description": "和写作相比，躯壳并不重要。",
+  "image_file": "Avg pic rogue 1 34.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 37,
+  "title": "创作",
+  "description": "创作的冲动掩盖不了对作品的失望。\n所以他不停焚烧，不停书写。",
+  "image_file": "Avg pic rogue 1 35.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 38,
+  "title": "落幕",
+  "description": "欢庆吧，诸位，欢庆吧！\n这便是众人企盼的美好结局！",
+  "image_file": "Avg 24_RL01.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 39,
+  "title": "幕后黑手",
+  "description": "众人都在欢庆，\n只有Miss.Christine看到了阴谋的始作俑者。",
+  "image_file": "Avg 24_RL02.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 40,
+  "title": "开演",
+  "description": "猩红剧团因傀影而“覆灭”，\n也必将因傀影而重生。",
+  "image_file": "Avg 24_RL03.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ },
+ {
+  "id": 41,
+  "title": "沉默之章",
+  "description": "一篇精雕细琢的稿件终于出炉，剧作家将之交付给了剧团长。\n而就是这样一张薄薄的纸，将在今后毁灭无数人的生活。",
+  "image_file": "Avg 24_RL04.png",
+  "is_main_illustration": false,
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/猩红珍藏#过往演出展览"
+ }
+]

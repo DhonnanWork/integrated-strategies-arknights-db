@@ -1,0 +1,124 @@
+
+{{#widget:style|style=.rogue3-stage-list.mw-collapsible-title-center > tbody > tr:first-child > th {position:relative;} .rogue3-stage-list.mw-collapsible-title-center > tbody > tr:first-child > th .mw-collapsible-toggle {position:absolute;right:.5em;top:.5em;} }}
+{| class="wikitable" style="text-align:center;width:min(850px, 100%);display:table;"
+!colspan=12 style="text-align:center;color:#fff;background:linear-gradient(90deg, #223b65, #231B19, #964490, #5798d8 82%, #162e75 99%);position:relative;"|{{#var:done}}<big><span style="color: #383838; background: #fff; border: 2px solid #383838; border-radius: 2px; padding: 0px 5px;">集成战略</span> 水月与深蓝之树</big>
+|-
+{{活动关卡标题|水月与深蓝之树|colspan=12}}
+<noinclude>
+|-
+!colspan=1 width=16.6% style="background: #747577;"|[[文件:图标_集成战略.png|link=]] {{mdi|check|size=15px|color=white}}
+|colspan=5 style="text-align:left; background: #343434; color:white; padding:10px;" | 本活动为集成战略主题，且已结束更新。<br>点击<span class="nomobile">活动入口</span><span class="nodesktop">上述链接</span>了解主题详情。
+</noinclude>
+|-
+|colspan=12 style="padding:0;" |
+{| class="wikitable rogue3-stage-list {{#ifeq:{{SUBPAGENAME}}|活动关卡||mw-collapsed}} mw-collapsible mw-collapsible-title-center" style="text-align:center;width:100%;display:table;margin:0;table-layout:fixed;"
+!colspan=12 |<big>遭遇记录</big><br/>请注意，以下记录只能反映该关卡的大致情况<br/>实际游戏中会出现【部分随机】，<br/>包括但不限于敌人种类、路线、数量等
+|-
+|colspan=12 style="text-align:left;"|※[X]角标代表该关卡于对应批次内容扩展实装。
+|-
+|-
+|colspan=12 style="padding:0;" |
+{| class="wikitable" style="text-align:center;width:100%;display:table;margin:0;table-layout:fixed;"
+!colspan=13 |ISW-NO<br>一般作战 & 紧急作战
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_3_层级_1.png|x25px|link=]]
+|colspan=4 width=30%|[[ISW-NO 蓄水池|蓄水池]]
+|colspan=4 width=30%|[[ISW-NO 虫群横行|虫群横行]]
+|colspan=4 width=30%|[[ISW-NO 射手部队|射手部队]]
+|- 
+|colspan=6 width=45% |[[ISW-NO 共生|共生]]
+|colspan=6 width=45% |[[ISW-NO 互助|{{Font|color=#002a4e|css=text-shadow:0 0 2px #23aab1|互助<sup>'''[Ⅱ]'''</sup>}}]]
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_3_层级_2.png|x25px|link=]]
+|colspan=3 width=22.5%|[[ISW-NO 无声呼号|无声呼号]]
+|colspan=3 width=22.5%|[[ISW-NO 海神的信者|海神的信者]]
+|colspan=3 width=22.5%|[[ISW-NO 病症|病症]]
+|colspan=3 width=22.5%|[[ISW-NO 征兆|征兆]]
+|- 
+|colspan=3 width=22.5% rowspan=2|[[ISW-NO 除暴安良|除暴安良]]
+|colspan=3 width=22.5%|[[ISW-NO 回溯|回溯]]
+|colspan=6 width=50% |[[ISW-NO 饥渴|{{Font|color=#002a4e|css=text-shadow:0 0 2px #23aab1|饥渴<sup>'''[Ⅱ]'''</sup>}}]]
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_3_层级_3.png|x25px|link=]]
+|colspan=3 width=22.5%|[[ISW-NO 原始部落|原始部落]]
+|colspan=3 width=22.5%|[[ISW-NO 精酿杀手|精酿杀手]]
+|colspan=3 width="22.5%"|[[ISW-NO 据险固守|据险固守]]
+|- 
+|colspan=3 width="22.5%"|[[ISW-NO 巢穴|巢穴]]
+|colspan=3 width="22.5%"|[[ISW-NO 漩涡|漩涡]]
+|colspan=3 width="22.5%"|[[ISW-NO 大君遗脉|大君遗脉]]
+|colspan=3 width=22.5% |[[ISW-NO 瞻前顾后|{{Font|color=#002a4e|css=text-shadow:0 0 2px #23aab1|瞻前顾后<sup>'''[Ⅱ]'''</sup>}}]]
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_3_层级_4.png|x25px|link=]]
+|colspan=3 width=22.5%|[[ISW-NO 地下天途|地下天途]]
+|colspan=3 width=22.5%|[[ISW-NO 火之骄子|火之骄子]]
+|colspan=3 width=22.5%|[[ISW-NO 领地意识|领地意识]]
+|colspan=3 width=22.5%|[[ISW-NO 海窟沙暴|海窟沙暴]]
+|- 
+|colspan=3 width="22.5%"|[[ISW-NO 溟痕乐园|溟痕乐园]]
+|colspan=3 width="22.5%"|[[ISW-NO 狩猎场|狩猎场]]
+|colspan=3 width="22.5%"|[[ISW-NO 崇敬深海|崇敬深海]]
+|colspan=3 width="22.5%" |[[ISW-NO 铳与秩序|{{Font|color=#002a4e|css=text-shadow:0 0 2px #23aab1|铳与秩序<sup>'''[Ⅱ]'''</sup>}}]]
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_3_层级_5.png|x25px|link=]]
+|colspan=3 width=22.5%|[[ISW-NO 机械之灾|机械之灾]]
+|colspan=3 width=22.5%|[[ISW-NO 教徒居所|教徒居所]]
+|colspan=3 width=22.5%|[[ISW-NO 失控|失控]]
+|colspan=3 width=22.5%|[[ISW-NO 吹笛人的号召|吹笛人的号召]]
+|- 
+|colspan=3 width="22.5%"|[[ISW-NO 好梦在何方|好梦在何方]]
+|colspan=3 width="22.5%"|[[ISW-NO 育生池|育生池]]
+|colspan=3 width="22.5%"|[[ISW-NO 蔓延|蔓延]]
+|colspan=3 width="22.5%"|[[ISW-NO 余烬方阵|{{Font|color=#002a4e|css=text-shadow:0 0 2px #23aab1|余烬方阵<sup>'''[Ⅱ]'''</sup>}}]]
+|-
+|style="background: #343434; color:white;" width=10%|[[文件:集成战略_3_层级_6.png|x25px|link=]]
+|colspan=6 width=50%|[[ISW-NO 水火相容|水火相容]]
+|colspan=6 width=50%|[[ISW-NO 深度认知|深度认知]]
+|-
+!colspan=13 |ISW-NO & ISW-DF<br>险路恶敌
+|-
+|rowspan=2 style="background: #343434; color:white;" width=10%|[[文件:集成战略_3_层级_3.png|x25px|link=]]
+|colspan=4 width=30%|[[ISW-NO 永恒安息|永恒安息]]
+|colspan=4 width=30%|[[ISW-NO 分离与统一|分离与统一]]
+|colspan=4 width=30%|[[ISW-NO 纠错|纠错]]
+|- 
+|colspan=4 width=30%|[[ISW-NO 永恒愤怒|永恒愤怒]]
+|colspan=4 width=30%|[[ISW-NO 异体同心|异体同心]]
+|colspan=4 width=30%|[[ISW-NO 订正|订正]]
+|- 
+|style="background: #343434; color:white;" width=10%|[[文件:集成战略_3_层级_5.png|x25px|link=]]
+|colspan=6 width=45%|[[ISW-DF 认知即重担|认知即重担]]
+|colspan=6 width=45%|[[ISW-DF “命运的宠儿”|“命运的宠儿”]]
+|- 
+|style="background: #343434; color:white;" width=10%|[[文件:集成战略_3_层级_6.png|x25px|link=]]
+|colspan=6 width=45%|[[ISW-DF 大群所向|大群所向]]
+|colspan=6 width=45%|[[ISW-DF 人之光辉|{{Font|color=#002a4e|css=text-shadow:0 0 2px #23aab1|人之光辉<sup>'''[Ⅱ]'''</sup>}}]]
+|-
+|style="background: #343434; color:white;" width=10% lang=zh-TW|[[文件:集成战略_3_层级_未知.png|x25px|link=]]
+|colspan=4 width=30%|[[ISW-DF 荒地群猎|荒地群猎]]
+|colspan=4 width=30%|[[ISW-DF 寒灾之咒|寒灾之咒]]
+|colspan=4 width=30%|[[ISW-DF 险路勿近|险路勿近]]
+|}
+{| class="wikitable" style="text-align:center;width:100%;display:table;margin:0;table-layout:fixed"
+!colspan=5 style="border-top: 2px solid #a2a9b1"|ISW-DU<br>鸭爵与雇员
+|-
+|[[ISW-DU 犹豫不决|犹豫不决]]
+|[[ISW-DU 监工现场|监工现场]]
+|[[ISW-DU 拳拳到肉|拳拳到肉]]
+|[[ISW-DU 抱头狗窜|抱头狗窜]]
+|[[ISW-DU 鸭本运作|鸭本运作]]
+|}
+{| class="wikitable" style="text-align:center;width:100%;display:table;margin:0;table-layout:fixed"
+!colspan=6 style="border-top: 2px solid #a2a9b1"|ISW-SP<br>特殊挑战
+|-
+|colspan=2|[[ISW-SP 真相|真相]]
+|colspan=2|[[ISW-SP 狂信如火|狂信如火]]
+|colspan=2|[[ISW-SP “喜”从箱来|“喜”从箱来]]
+|-
+!colspan=6 style="border-top: 2px solid #a2a9b1"|ISW-SP<br>坎诺特的挑战
+|-
+|colspan=3|[[ISW-SP 竭泽而渔|竭泽而渔]]
+|colspan=3|[[ISW-SP 图穷匕见|图穷匕见]]
+|}
+|}
+|}

@@ -1,0 +1,72 @@
+<includeonly>{{锚点|{{{名称}}}}}
+{| class="wikitable logo" style="width:100%;max-width:800px;text-align:center;white-space:normal;background:#7F8082;color:white"
+|-
+!style="background:#{{#switch:{{{道具稀有度|0}}}|稀有|RARE|1=1f999c|超稀有|SUPER_RARE|2=7d0022|313131}};color:white;"|<span class="mc-tooltips" style="cursor:help;"><span>{{mdi|star-four-points}} {{{稀有度|0}}}</span><span style="display:none" data-size="350" data-trigger="mouseenter focus">稀有度</span></span>
+!style="background:#{{#switch:{{{道具稀有度|0}}}|稀有|RARE|1=1f999c|超稀有|SUPER_RARE|2=7d0022|313131}};color:white;"|<span class="mc-tooltips" style="cursor:help;"><span>{{mdi|weight}} {{{负荷|0}}}</span><span style="display:none" data-size="350" data-trigger="mouseenter focus">负荷</span></span>
+!style="background:#{{#switch:{{{道具稀有度|0}}}|稀有|RARE|1=2ac5c9|超稀有|SUPER_RARE|2=c10e3f|464646}};color:white;position:relative;" colspan=2|{{{名称}}}{{#if:{{{角标|}}}|<div style="position: absolute; top: 0.2em; right: 0.5em;">{{{角标|}}}</div>}}
+|-
+|colspan=2 rowspan={{#if:<!--
+-->{{{条件|}}}|{{#if:<!--
+-->{{{获取|}}}|{{#if:<!--
+-->{{{备注|}}}|5|4}}|{{#if:<!--
+-->{{{备注|}}}|4|3}}}}|{{#if:<!--
+-->{{{获取|}}}|{{#if:<!--
+-->{{{备注|}}}|4|3}}|{{#if:<!--
+-->{{{备注|}}}|3|2}}}}}} style="width:15%;height:100px;background:#464646;"|[[文件:思绪 {{{名称}}}.png|100x100px]]
+|rowspan=2 style="background:#7f8082;width:100px;font-size: 1em !important;"|<span class="mc-tooltips" style="cursor:help;"><span>{{mdi|cart}} {{价格|源石锭|<span style{{=}}"font-size:1em;">{{{售价|{{mdi|cancel|color=#ff8080|size=1em}}}}}</span>}}</span><span style="display:none" data-size="350" data-trigger="mouseenter focus">商店售价</span></span>{{#if:{{{卖价|}}}|<br><span class="mc-tooltips" style="cursor:help;display: inline-block;margin-top: 2px;"><span>{{mdi|hand-coin}} {{价格|源石锭|<span style{{=}}"font-size:1em;">{{{卖价|{{mdi|cancel|color=#ff8080|size=1em}}}}}</span>}}</span><span style="display:none" data-size="350" data-trigger="mouseenter focus">出售卖价</span></span>}}
+!colspan=2 style="height:16px;background:#676767;color:white"|效果
+|-
+|style="background:#7F8082;"|'''{{{效果}}}'''{{#if:{{{描述|}}}|<br>''{{{描述}}}''}}{{#if:{{{条件|}}}|<nowiki/>
+{{!}}-
+!style="width:100px;color:orange;background:#313131;height:16px"{{!}}解锁条件
+{{!}}style="background:#464646;"{{!}}{{{条件}}}|}}{{#if:{{{获取|}}}|<nowiki/>
+{{!}}-
+!style="width:100px;color:orange;background:#313131;height:16px"{{!}}获取方式
+{{!}}style="background:#464646;"{{!}}{{{获取}}}|}}
+{{#if:{{{备注|}}}|{{!}}-
+!style="width:100px;color:orange;background:#313131;height:16px"{{!}}备注
+{{!}}style="background:#464646;"{{!}}{{{备注}}}|}}
+|}</includeonly><noinclude>基于[[模板:收藏品]]修改
+{{code|<nowiki>
+{{:萨卡兹的无终奇语/思绪
+|名称=内战
+|稀有度=2 //即四角星数
+|道具稀有度=1 //作为集成战略道具角度的稀有度，与收藏品的稀有度同义
+|效果=使用后下次战斗中所有我方单位费用-3
+|描述=“有人说它终于完了，但也有人说，它完不了了。”
+|负荷=5
+|售价=3
+|条件=A
+|获取=B
+|备注=C
+}}</nowiki>}}
+{{:萨卡兹的无终奇语/思绪
+|名称=内战
+|稀有度=2
+|道具稀有度=1
+|效果=使用后下次战斗中所有我方单位费用-3
+|描述=“有人说它终于完了，但也有人说，它完不了了。”
+|负荷=1
+|售价=3
+|条件=A
+|获取=B
+|备注=C
+}}</noinclude><noinclude>{{#widget:style|style=
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output table[style*="background:#7F8082;" i],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#7f8082;" i],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#7F8082;" i] {
+  background: #57585a !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output table[style*="background:#7F8082;" i],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#7f8082;" i],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#7F8082;" i] {
+    background: #57585a !important;
+  }
+}
+/* theme-os:end */
+}}</noinclude>

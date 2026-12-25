@@ -1,0 +1,531 @@
+[
+ {
+  "id": 1,
+  "title": "十万火急",
+  "description": "考虑到该外勤任务十分紧急，经过协商，已授予指挥人员调遣四位精英干员的权限。请尽快解决事端，将傀影干员安全带回。",
+  "initial": {
+   "life_points": "8",
+   "hope": "0",
+   "originium_ingots": "8",
+   "squad_size": "4"
+  },
+  "goal": "遭遇战斗节点6次",
+  "operators": [
+   "Sharp",
+   "Touch",
+   "Pith",
+   "Stormeye"
+  ],
+  "no_initial_recruit": true,
+  "initial_recruitment": "不可进行初始招募，初始干员：",
+  "initial_collectibles": "无",
+  "allowed_squads": [
+   "指挥分队",
+   "集群分队",
+   "后勤分队",
+   "矛头分队",
+   "研究分队"
+  ],
+  "special_environment": "紧急作战出现的概率大幅提升",
+  "rewards": [
+   {
+    "name": "聚合剂",
+    "count": "1"
+   },
+   {
+    "name": "白马醇",
+    "count": "2"
+   },
+   {
+    "name": "中级作战记录",
+    "count": "10"
+   },
+   {
+    "name": "龙门币",
+    "count": "1万"
+   },
+   {
+    "name": "技巧概要·卷1",
+    "count": "15"
+   }
+  ],
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/深入调查#1_十万火急"
+ },
+ {
+  "id": 2,
+  "title": "逢生",
+  "description": "到底是谁没有退路？",
+  "initial": {
+   "life_points": "1",
+   "hope": "6",
+   "originium_ingots": "8",
+   "squad_size": "6"
+  },
+  "goal": "到达第Ⅳ层【噩梦之始】",
+  "operators": [],
+  "no_initial_recruit": false,
+  "initial_recruitment": "无限制",
+  "initial_collectibles": "",
+  "allowed_squads": [
+   "矛头分队"
+  ],
+  "special_environment": "较难获得目标生命值",
+  "rewards": [
+   {
+    "name": "双极纳米片",
+    "count": "1"
+   },
+   {
+    "name": "提纯源岩",
+    "count": "2"
+   },
+   {
+    "name": "中级作战记录",
+    "count": "10"
+   },
+   {
+    "name": "龙门币",
+    "count": "1万"
+   },
+   {
+    "name": "技巧概要·卷1",
+    "count": "15"
+   }
+  ],
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/深入调查#2_逢生"
+ },
+ {
+  "id": 3,
+  "title": "经营",
+  "description": "挣钱是门手艺活，花钱也是。",
+  "initial": {
+   "life_points": "4",
+   "hope": "6",
+   "originium_ingots": "32",
+   "squad_size": "6"
+  },
+  "goal": "消耗100源石锭",
+  "operators": [],
+  "no_initial_recruit": false,
+  "initial_recruitment": "无限制",
+  "initial_collectibles": "",
+  "allowed_squads": [
+   "后勤分队"
+  ],
+  "special_environment": "特殊的区域布局\n 诡意行商拥有8个商品位，且会出售部分正常模式下不会在诡意行商出现的收藏品",
+  "rewards": [
+   {
+    "name": "D32钢",
+    "count": "1"
+   },
+   {
+    "name": "异铁块",
+    "count": "2"
+   },
+   {
+    "name": "中级作战记录",
+    "count": "10"
+   },
+   {
+    "name": "龙门币",
+    "count": "1万"
+   },
+   {
+    "name": "技巧概要·卷1",
+    "count": "15"
+   }
+  ],
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/深入调查#3_经营"
+ },
+ {
+  "id": 4,
+  "title": "火力覆盖",
+  "description": "当火力充足到可以轰开一切障碍，谁还需要前线防护？",
+  "initial": {
+   "life_points": "4",
+   "hope": "8",
+   "originium_ingots": "8",
+   "squad_size": "8"
+  },
+  "goal": "招募10个狙击或术师干员",
+  "operators": [],
+  "no_initial_recruit": false,
+  "initial_recruitment": "火力覆盖招募组合\n狙击招募券\n招募一个狙击干员\n高级狙击招募券\n招募一个狙击干员（必定出现4星临时招募）\n术师招募券\n招募一个术师干员\n高级术师招募券\n招募一个术师干员（必定出现4星临时招募）",
+  "initial_collectibles": "",
+  "allowed_squads": [
+   "不包括：突击战术分队",
+   "堡垒战术分队",
+   "高规格分队"
+  ],
+  "special_environment": "狙击、术师相关的招募券与收藏品出现概率大幅提升\n 诡意行商拥有6个商品位，且第Ⅰ层的诡意行商会出现1张先锋招募券与1张医疗招募券\n 通关掉落不再出现先锋、近卫、重装、特种、突击协议、堡垒协议招募券",
+  "rewards": [
+   {
+    "name": "晶体电子单元",
+    "count": "1"
+   },
+   {
+    "name": "酮阵列",
+    "count": "2"
+   },
+   {
+    "name": "中级作战记录",
+    "count": "10"
+   },
+   {
+    "name": "龙门币",
+    "count": "1万"
+   },
+   {
+    "name": "技巧概要·卷1",
+    "count": "15"
+   }
+  ],
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/深入调查#4_火力覆盖"
+ },
+ {
+  "id": 5,
+  "title": "地面推进",
+  "description": "当部队强大到能够直接撕开敌人防线，谁还需要后方支援？",
+  "initial": {
+   "life_points": "4",
+   "hope": "8",
+   "originium_ingots": "8",
+   "squad_size": "8"
+  },
+  "goal": "招募10个近卫或重装干员",
+  "operators": [],
+  "no_initial_recruit": false,
+  "initial_recruitment": "地面推进招募组合\n近卫招募券\n招募一个近卫干员\n高级近卫招募券\n招募一个近卫干员（必定出现4星临时招募）\n重装招募券\n招募一个重装干员\n高级重装招募券\n招募一个重装干员（必定出现4星临时招募）",
+  "initial_collectibles": "",
+  "allowed_squads": [
+   "不包括：远程战术分队",
+   "破坏战术分队",
+   "高规格分队"
+  ],
+  "special_environment": "近卫、重装相关的招募券与收藏品出现概率大幅提升\n 诡意行商拥有6个商品位，且第Ⅰ层的诡意行商会出现1张先锋招募券与1张医疗招募券\n 通关掉落不再出现狙击、医疗、术师、辅助、远程协议、破坏协议招募券",
+  "rewards": [
+   {
+    "name": "聚合剂",
+    "count": "1"
+   },
+   {
+    "name": "聚合凝胶",
+    "count": "2"
+   },
+   {
+    "name": "中级作战记录",
+    "count": "10"
+   },
+   {
+    "name": "龙门币",
+    "count": "1万"
+   },
+   {
+    "name": "技巧概要·卷1",
+    "count": "15"
+   }
+  ],
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/深入调查#5_地面推进"
+ },
+ {
+  "id": 6,
+  "title": "路难寻",
+  "description": "无法看清的不止前路，但这并不能成为停下脚步的理由。",
+  "initial": {
+   "life_points": "4",
+   "hope": "6",
+   "originium_ingots": "8",
+   "squad_size": "6"
+  },
+  "goal": "获得20点希望（不计初始）",
+  "operators": [],
+  "no_initial_recruit": false,
+  "initial_recruitment": "无限制",
+  "initial_collectibles": "再随机获得以下收藏品其一 ▼",
+  "allowed_squads": [
+   "不包括：后勤分队"
+  ],
+  "special_environment": "持续触发幻觉：盲目的",
+  "rewards": [
+   {
+    "name": "双极纳米片",
+    "count": "1"
+   },
+   {
+    "name": "炽合金块",
+    "count": "2"
+   },
+   {
+    "name": "中级作战记录",
+    "count": "10"
+   },
+   {
+    "name": "龙门币",
+    "count": "1万"
+   },
+   {
+    "name": "技巧概要·卷1",
+    "count": "15"
+   }
+  ],
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/深入调查#6_路难寻"
+ },
+ {
+  "id": 7,
+  "title": "奇遇记",
+  "description": "当交流替代了大部分战斗，你仍能把傀影顺利带回罗德岛吗？",
+  "initial": {
+   "life_points": "4",
+   "hope": "6",
+   "originium_ingots": "8",
+   "squad_size": "6"
+  },
+  "goal": "到达第Ⅴ层【血月长廊】",
+  "operators": [],
+  "no_initial_recruit": false,
+  "initial_recruitment": "无限制",
+  "initial_collectibles": "",
+  "allowed_squads": [
+   "无限制"
+  ],
+  "special_environment": "特殊的区域布局",
+  "rewards": [
+   {
+    "name": "D32钢",
+    "count": "1"
+   },
+   {
+    "name": "晶体电路",
+    "count": "2"
+   },
+   {
+    "name": "中级作战记录",
+    "count": "10"
+   },
+   {
+    "name": "龙门币",
+    "count": "1万"
+   },
+   {
+    "name": "技巧概要·卷1",
+    "count": "15"
+   }
+  ],
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/深入调查#7_奇遇记"
+ },
+ {
+  "id": 8,
+  "title": "剑走偏锋",
+  "description": "在任务失败之前，任何资源都是可以放上天秤的筹码。即使是指挥中枢，也不例外。",
+  "initial": {
+   "life_points": "8",
+   "hope": "6",
+   "originium_ingots": "8",
+   "squad_size": "6"
+  },
+  "goal": "使30个敌人进入目标点",
+  "operators": [],
+  "no_initial_recruit": true,
+  "initial_recruitment": "不可进行初始招募",
+  "initial_collectibles": "",
+  "allowed_squads": [
+   "指挥分队"
+  ],
+  "special_environment": "更容易获取目标生命值",
+  "rewards": [
+   {
+    "name": "晶体电子单元",
+    "count": "1"
+   },
+   {
+    "name": "三水锰矿",
+    "count": "2"
+   },
+   {
+    "name": "中级作战记录",
+    "count": "10"
+   },
+   {
+    "name": "龙门币",
+    "count": "1万"
+   },
+   {
+    "name": "技巧概要·卷1",
+    "count": "15"
+   }
+  ],
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/深入调查#8_剑走偏锋"
+ },
+ {
+  "id": 9,
+  "title": "迷茫新世界",
+  "description": "有时，迷茫并不是件坏事。这一次，你将探索更多的可能性。",
+  "initial": {
+   "life_points": "4",
+   "hope": "6",
+   "originium_ingots": "8",
+   "squad_size": "6"
+  },
+  "goal": "获得15个收藏品（不计初始）",
+  "operators": [],
+  "no_initial_recruit": false,
+  "initial_recruitment": "无限制",
+  "initial_collectibles": "",
+  "allowed_squads": [
+   "无限制"
+  ],
+  "special_environment": "战斗节点出现的概率提升\n 持续触发幻觉：迷茫的\n位于第Ⅵ层时触发随机其他不会在正式调查·8或以上难度出现的幻觉",
+  "rewards": [
+   {
+    "name": "聚合剂",
+    "count": "1"
+   },
+   {
+    "name": "五水研磨石",
+    "count": "2"
+   },
+   {
+    "name": "中级作战记录",
+    "count": "10"
+   },
+   {
+    "name": "龙门币",
+    "count": "1万"
+   },
+   {
+    "name": "技巧概要·卷1",
+    "count": "15"
+   }
+  ],
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/深入调查#9_迷茫新世界"
+ },
+ {
+  "id": 10,
+  "title": "白手起家",
+  "description": "储蓄是个好习惯，能满足心灵的囤积欲，也可以给敌人们迎头痛击。",
+  "initial": {
+   "life_points": "4",
+   "hope": "6",
+   "originium_ingots": "0",
+   "squad_size": "6"
+  },
+  "goal": "获得100源石锭（不计初始）",
+  "operators": [],
+  "no_initial_recruit": false,
+  "initial_recruitment": "无限制",
+  "initial_collectibles": "",
+  "allowed_squads": [
+   "不包括：后勤分队"
+  ],
+  "special_environment": "第Ⅰ层诡意行商被替换为不期而遇\n 诡意行商出现的概率大幅降低\n 直接获取源石锭的收藏品出现的概率大幅降低",
+  "rewards": [
+   {
+    "name": "双极纳米片",
+    "count": "1"
+   },
+   {
+    "name": "RMA70-24",
+    "count": "2"
+   },
+   {
+    "name": "中级作战记录",
+    "count": "10"
+   },
+   {
+    "name": "龙门币",
+    "count": "1万"
+   },
+   {
+    "name": "技巧概要·卷1",
+    "count": "15"
+   }
+  ],
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/深入调查#10_白手起家"
+ },
+ {
+  "id": 11,
+  "title": "夺宝奇兵",
+  "description": "今天又会拿到什么宝藏呢？真是令人期待。",
+  "initial": {
+   "life_points": "8",
+   "hope": "18",
+   "originium_ingots": "16",
+   "squad_size": "8"
+  },
+  "goal": "遭遇险路恶敌3次",
+  "operators": [],
+  "no_initial_recruit": false,
+  "initial_recruitment": "无限制",
+  "initial_collectibles": "",
+  "allowed_squads": [
+   "无限制"
+  ],
+  "special_environment": "特殊的区域布局\n 诡意行商拥有8个商品位，且会更多地出售招募券\n 持续触发随机的不会在正式调查·8或以上难度出现的幻觉",
+  "rewards": [
+   {
+    "name": "D32钢",
+    "count": "1"
+   },
+   {
+    "name": "白马醇",
+    "count": "2"
+   },
+   {
+    "name": "中级作战记录",
+    "count": "10"
+   },
+   {
+    "name": "龙门币",
+    "count": "1万"
+   },
+   {
+    "name": "技巧概要·卷1",
+    "count": "15"
+   }
+  ],
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/深入调查#11_夺宝奇兵"
+ },
+ {
+  "id": 12,
+  "title": "娱乐至上",
+  "description": "执行任务前先问问运气。今天它想成为你的同伴呢，还是敌人？",
+  "initial": {
+   "life_points": "16",
+   "hope": "12",
+   "originium_ingots": "32",
+   "squad_size": "6"
+  },
+  "goal": "进入幕间余兴6次",
+  "operators": [],
+  "no_initial_recruit": false,
+  "initial_recruitment": "无限制",
+  "initial_collectibles": "",
+  "allowed_squads": [
+   "无限制"
+  ],
+  "special_environment": "特殊的区域布局\n 幕间余兴出现的概率大幅提升\n 持续触发随机的不会在正式调查·8或以上难度出现的幻觉",
+  "rewards": [
+   {
+    "name": "晶体电子单元",
+    "count": "1"
+   },
+   {
+    "name": "改量装置",
+    "count": "2"
+   },
+   {
+    "name": "中级作战记录",
+    "count": "10"
+   },
+   {
+    "name": "龙门币",
+    "count": "1万"
+   },
+   {
+    "name": "技巧概要·卷1",
+    "count": "15"
+   }
+  ],
+  "source_url": "https://prts.wiki/w/傀影与猩红孤钻/深入调查#12_娱乐至上"
+ }
+]

@@ -1,0 +1,57 @@
+{
+  "stages": [
+    {
+      "name": "阶段·壹",
+      "books": [
+        "筑经"
+      ],
+      "text": "本节合计加成\n蓝色部分为【内容拓展・Ⅰ】新增内容\n属性\n探索\n分队\n游人背囊\n我方单位生命值+6%\n初始票券+1\n初始源石锭+2\n初始目标生命上限+1\n转换迷路幼伥效率+2%\n探索中自然出现“先行一步”节点\n探索中自然出现“狭路相逢”节点\n——\n《筑经》：\n指挥分队效果提升\n初始护盾+1\n转换迷路幼伥效率+2%\n<请君入园·3+>难度自动生效\n“诡意行商”节点可刷新商品\n“指点迷津”节点会出现额外选项\n洪陆楼、山水阁出现额外随机节点，始末陵必定出现“诡秘行商”和“指点迷津”\n使每一层中，除初始节点和末尾节点外，所有非刷新节点生成的“指点迷津”和“误入奇境”节点的上下通路变为可通行\n初始票券+1，每次进入“安全的角落”节点时，票券+2；每次通过结局后，前瞻性投资系统源石锭余额+15",
+      "raw_text": "{| class=\"wikitable prts-table-dark\" style=\"text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px\"\n|colspan=4 style=\"background:#14b4a3;color:#2f2f2f;text-align:left;width:30%\"|本节合计加成\n蓝色部分为【内容拓展・Ⅰ】新增内容\n|-\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|属性\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|探索\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|分队\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|游人背囊\n|-\n|rowspan=3 style=\"text-align:left;\"|我方单位生命值+6%\n初始票券+1\n初始源石锭+2\n初始目标生命上限+1\n转换迷路幼伥效率+2%\n|style=\"text-align:left;\"|探索中自然出现“先行一步”节点\n探索中自然出现“狭路相逢”节点\n|rowspan=3 style=\"text-align:left;\"|——\n|rowspan=3 style=\"text-align:left;\"|《筑经》：\n指挥分队效果提升\n初始护盾+1\n转换迷路幼伥效率+2%\n<请君入园·3+>难度自动生效\n|-\n|style=\"text-align:left;\"|“诡意行商”节点可刷新商品\n“指点迷津”节点会出现额外选项\n|-\n|style=\"text-align:left;\"|洪陆楼、山水阁出现额外随机节点，始末陵必定出现“诡秘行商”和“指点迷津”\n使每一层中，除初始节点和末尾节点外，所有非刷新节点生成的“指点迷津”和“误入奇境”节点的上下通路变为可通行\n初始票券+1，每次进入“安全的角落”节点时，票券+2；每次通过结局后，前瞻性投资系统源石锭余额+15\n|}\n|-|"
+    },
+    {
+      "name": "阶段·贰",
+      "books": [
+        "启工记"
+      ],
+      "text": "本节合计加成\n属性\n探索\n分队\n游人背囊\n我方单位攻击力+2%\n我方单位防御力+10%\n我方单位生命值+6%\n初始票券+1\n初始源石锭+2\n转换迷路幼伥效率+4%\n每次通过结局后，前瞻性投资系统源石锭余额+5\n解锁“天师府分队”\n《启工记》：\n后勤分队效果提升\n诡意行商中会额外出售两个商品\n转换迷路幼伥效率+2%\n<请君入园·6+>难度自动生效\n解锁“游客分队”\n解锁“司岁台分队”",
+      "raw_text": "{| class=\"wikitable prts-table-dark\" style=\"text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px\"\n|colspan=4 style=\"background:#14b4a3;color:#2f2f2f;text-align:left;width:30%\"|本节合计加成\n|-\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|属性\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|探索\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|分队\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|游人背囊\n|-\n|rowspan=3 style=\"text-align:left;\"|我方单位攻击力+2%\n我方单位防御力+10%\n我方单位生命值+6%\n初始票券+1\n初始源石锭+2\n转换迷路幼伥效率+4%\n|rowspan=3 style=\"text-align:left;\"|每次通过结局后，前瞻性投资系统源石锭余额+5\n|\n解锁“天师府分队”\n|rowspan=3 style=\"text-align:left;\"|《启工记》：\n后勤分队效果提升\n诡意行商中会额外出售两个商品\n转换迷路幼伥效率+2%\n<请君入园·6+>难度自动生效\n|-\n|\n解锁“游客分队”\n|-\n|\n解锁“司岁台分队”\n|}\n|-|"
+    },
+    {
+      "name": "阶段·叁",
+      "books": [
+        "设园通鉴"
+      ],
+      "text": "本节合计加成\n属性\n探索\n分队\n游人背囊\n我方单位攻击力+10%\n我方单位生命值+6%\n战斗获取指挥经验+10%\n战斗获取指挥经验+10%\n初始源石锭+2\n初始目标生命上限+1\n转换迷路幼伥效率+2%\n通宝掉落时可选项+1\n——\n《设园通鉴》：\n高规格分队效果提升\n初始希望值+1\n转换迷路幼伥效率+2%\n<请君入园·9+>难度自动生效\n招募券留存上限+1\n“易与”节点可刷新商品\n首次进入岁兽残识时，剩余烛火+1",
+      "raw_text": "{| class=\"wikitable prts-table-dark\" style=\"text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px\"\n|colspan=4 style=\"background:#14b4a3;color:#2f2f2f;text-align:left;width:30%\"|本节合计加成\n|-\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|属性\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|探索\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|分队\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|游人背囊\n|-\n|rowspan=4 style=\"text-align:left;\"|我方单位攻击力+10%\n我方单位生命值+6%\n战斗获取指挥经验+10%\n战斗获取指挥经验+10%\n初始源石锭+2\n初始目标生命上限+1\n转换迷路幼伥效率+2%\n|style=\"text-align:left;\"|通宝掉落时可选项+1\n|rowspan=4 style=\"text-align:left;\"|——\n|rowspan=4 style=\"text-align:left;\"|《设园通鉴》：\n高规格分队效果提升\n初始希望值+1\n转换迷路幼伥效率+2%\n<请君入园·9+>难度自动生效\n|-\n|style=\"text-align:left;\"|招募券留存上限+1\n|-\n|style=\"text-align:left;\"|“易与”节点可刷新商品\n|-\n|style=\"text-align:left;\"|首次进入岁兽残识时，剩余烛火+1\n|}\n|-|"
+    },
+    {
+      "name": "阶段·肆",
+      "books": [],
+      "text": "本节合计加成\n属性\n探索\n分队\n游人背囊\n我方单位攻击力+8%\n我方单位防御力+10%\n我方单位生命值+6%\n战斗获取指挥经验+10%\n可携带人数+1\n可部署人数+1\n初始源石锭+4\n转换迷路幼伥效率+2%\n——\n“天师府分队”每次进入岁兽残识时，剩余烛火+1\n——\n“游客分队”钱盒容量+2，投钱数量+2，初始票券+3\n“司岁台分队”招募券留存上限+2，每进入新的一层，若招募券留存容量未满，则获得一张随机招募券并留存",
+      "raw_text": "{| class=\"wikitable prts-table-dark\" style=\"text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px\"\n|colspan=4 style=\"background:#14b4a3;color:#2f2f2f;text-align:left;width:30%\"|本节合计加成\n|-\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|属性\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|探索\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|分队\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|游人背囊\n|-\n|rowspan=3 style=\"text-align:left;\"|我方单位攻击力+8%\n我方单位防御力+10%\n我方单位生命值+6%\n战斗获取指挥经验+10%\n可携带人数+1\n可部署人数+1\n初始源石锭+4\n转换迷路幼伥效率+2%\n|rowspan=3 style=\"text-align:left;\"|——\n|\n“天师府分队”每次进入岁兽残识时，剩余烛火+1\n|rowspan=3 style=\"text-align:left;\"|——\n|-\n|\n“游客分队”钱盒容量+2，投钱数量+2，初始票券+3\n|-\n|\n“司岁台分队”招募券留存上限+2，每进入新的一层，若招募券留存容量未满，则获得一张随机招募券并留存\n|-|"
+    },
+    {
+      "name": "阶段·伍（内容拓展Ⅱ追加）",
+      "books": [
+        "启工记",
+        "指南篇",
+        "求道篇",
+        "燃火篇",
+        "筑经",
+        "设园通鉴"
+      ],
+      "text": "本节合计加成\n属性\n探索\n分队\n游人背囊\n我方单位攻击力+6%\n我方单位防御力+10%\n我方单位生命值+16%\n进入“指点迷津”，希望+1\n解锁留钱功能。重新投钱时，可留下已投出的通宝，留钱将保持已投出状态\n战斗后有额外概率掉落一枚通宝\n便符和受符每秒流失1点生命\n招募券留存上限+1\n“天师府分队”每次进入岁兽残识时，剩余烛火+2。且完成所有拾遗、传说、杂疑、祸乱节点后分别获得收藏品奖励\n※解锁《求道篇》后才可生效\n——\n“游客分队”钱盒容量+2，投钱数量+3，初始票券+4，初始携带“花-烽火台”\n※解锁《指南篇》后才可生效\n“司岁台分队”招募券留存上限+3，每进入新的一层，若留存招募券数量未达到上限，则获得两张随机高级招募券并留存。进入指点迷津时，希望+2\n※解锁《燃火篇》后才可生效\n全部解明 TOTAL PREP.\n合计加成效果 合计消耗：198=125 +6+67\n蓝色部分为【内容拓展・Ⅰ】新增内容，橙色部分为【内容拓展・Ⅱ】新增内容\n属性\n探索\n分队\n游人背囊\n我方单位攻击力+26%(=+20%+6%)\n我方单位防御力+30%(=+20%+10%)\n我方单位生命值+40%(=+24%+16%)\n战斗获取指挥经验+33.1%（叠乘）\n可携带人数+1\n可部署人数+1\n初始票券+3(=+2+1)\n初始源石锭+10\n初始目标生命上限+2\n转换迷路幼伥效率+10%\n探索中会出现“先行一步”节点\n探索中会出现“狭路相逢”节点\n“诡意行商”节点可刷新商品\n“易与”节点可刷新商品\n“指点迷津”节点会出现额外选项\n进入“指点迷津”，希望+1\n招募券留存上限+2(=+1+1)\n解锁“天师府分队”\n“天师府分队”每次进入岁兽残识时，剩余烛火+1\n“天师府分队”每次进入岁兽残识时，剩余烛火+2。且完成所有拾遗、传说、杂疑、祸乱节点后分别获得收藏品奖励\n※解锁《求道篇》后才可生效\n《筑经》：\n指挥分队效果提升\n初始护盾+1\n转换迷路幼伥效率+2%\n<请君入园·3+>难度自动生效\n通宝掉落时可选项+1\n战斗后有额外概率掉落一枚通宝\n便符和受符每秒流失1点生命\n首次进入岁兽残识时，剩余烛火+1\n每次通过结局后，前瞻性投资系统源石锭余额+20(=+5+15)\n解锁“游客分队”\n“游客分队”钱盒容量+2，投钱数量+2，初始票券+3\n“游客分队”钱盒容量+2，投钱数量+3，初始票券+4，初始携带“花-烽火台”\n※解锁《指南篇》后才可生效\n《启工记》：\n后勤分队效果提升\n诡意行商中会额外出售两个商品\n转换迷路幼伥效率+2%\n<请君入园·6+>难度自动生效\n洪陆楼、山水阁出现额外随机节点，始末陵必定出现“诡秘行商”和“指点迷津”\n使每一层中，除初始节点和末尾节点外，所有非刷新节点生成的“指点迷津”和“误入奇境”节点的上下通路变为可通行\n每次进入“安全的角落”节点时，票券+2\n解锁留钱功能。重新投钱时，可留下已投出的通宝，留钱将保持已投出状态\n解锁“司岁台分队”\n“司岁台分队”招募券留存上限+2，每进入新的一层，若招募券留存容量未满，则获得一张随机招募券并留存\n“司岁台分队”招募券留存上限+3，每进入新的一层，若留存招募券数量未达到上限，则获得两张随机高级招募券并留存。进入指点迷津时，希望+2\n※解锁《燃火篇》后才可生效\n《设园通鉴》：\n高规格分队效果提升\n初始希望值+1\n转换迷路幼伥效率+2%\n<请君入园·9+>难度自动生效",
+      "raw_text": "{| class=\"wikitable prts-table-dark\" style=\"text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px\"\n|colspan=4 style=\"background:#14b4a3;color:#2f2f2f;text-align:left;width:30%\"|本节合计加成\n|-\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|属性\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|探索\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|分队\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|游人背囊\n|-\n|rowspan=3 style=\"text-align:left;\"|我方单位攻击力+6%\n我方单位防御力+10%\n我方单位生命值+16%\n|rowspan=3 style=\"text-align:left;\"|进入“指点迷津”，希望+1\n解锁留钱功能。重新投钱时，可留下已投出的通宝，留钱将保持已投出状态\n战斗后有额外概率掉落一枚通宝\n便符和受符每秒流失1点生命\n招募券留存上限+1\n|\n“天师府分队”每次进入岁兽残识时，剩余烛火+2。且完成所有拾遗、传说、杂疑、祸乱节点后分别获得收藏品奖励\n※解锁《求道篇》后才可生效\n|rowspan=3 style=\"text-align:left;\"|——\n|-\n|\n“游客分队”钱盒容量+2，投钱数量+3，初始票券+4，初始携带“花-烽火台”\n※解锁《指南篇》后才可生效\n|-\n|\n“司岁台分队”招募券留存上限+3，每进入新的一层，若留存招募券数量未达到上限，则获得两张随机高级招募券并留存。进入指点迷津时，希望+2\n※解锁《燃火篇》后才可生效\n|}\n</tabber>\n{| class=\"wikitable prts-table-dark\" style=\"text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px\"\n|colspan=4 style=\"background:#14b4a3;color:#2f2f2f;text-align:left;width:30%\"|全部解明 TOTAL PREP.\n合计加成效果 合计消耗：198=125 +6+67\n蓝色部分为【内容拓展・Ⅰ】新增内容，橙色部分为【内容拓展・Ⅱ】新增内容\n|-\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|属性\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|探索\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|分队\n|style=\"color:white;text-align:left;font-size: large;width:25%;\"|游人背囊\n|-\n|rowspan=3 style=\"text-align:left;\"|我方单位攻击力+26%(=+20%+6%)\n我方单位防御力+30%(=+20%+10%)\n我方单位生命值+40%(=+24%+16%)\n战斗获取指挥经验+33.1%（叠乘）\n可携带人数+1\n可部署人数+1\n初始票券+3(=+2+1)\n初始源石锭+10\n初始目标生命上限+2\n转换迷路幼伥效率+10%\n|style=\"text-align:left;\"|探索中会出现“先行一步”节点\n探索中会出现“狭路相逢”节点\n“诡意行商”节点可刷新商品\n“易与”节点可刷新商品\n“指点迷津”节点会出现额外选项\n进入“指点迷津”，希望+1\n招募券留存上限+2(=+1+1)\n|\n解锁“天师府分队”\n“天师府分队”每次进入岁兽残识时，剩余烛火+1\n“天师府分队”每次进入岁兽残识时，剩余烛火+2。且完成所有拾遗、传说、杂疑、祸乱节点后分别获得收藏品奖励\n※解锁《求道篇》后才可生效\n|style=\"text-align:left;\"|《筑经》：\n指挥分队效果提升\n初始护盾+1\n转换迷路幼伥效率+2%\n<请君入园·3+>难度自动生效\n|-\n|style=\"text-align:left;\"|通宝掉落时可选项+1\n战斗后有额外概率掉落一枚通宝\n便符和受符每秒流失1点生命\n首次进入岁兽残识时，剩余烛火+1\n每次通过结局后，前瞻性投资系统源石锭余额+20(=+5+15)\n|\n解锁“游客分队”\n“游客分队”钱盒容量+2，投钱数量+2，初始票券+3\n“游客分队”钱盒容量+2，投钱数量+3，初始票券+4，初始携带“花-烽火台”\n※解锁《指南篇》后才可生效\n|style=\"text-align:left;\"|《启工记》：\n后勤分队效果提升\n诡意行商中会额外出售两个商品\n转换迷路幼伥效率+2%\n<请君入园·6+>难度自动生效\n|-\n|style=\"text-align:left;\"|洪陆楼、山水阁出现额外随机节点，始末陵必定出现“诡秘行商”和“指点迷津”\n使每一层中，除初始节点和末尾节点外，所有非刷新节点生成的“指点迷津”和“误入奇境”节点的上下通路变为可通行\n每次进入“安全的角落”节点时，票券+2\n解锁留钱功能。重新投钱时，可留下已投出的通宝，留钱将保持已投出状态\n|\n解锁“司岁台分队”\n“司岁台分队”招募券留存上限+2，每进入新的一层，若招募券留存容量未满，则获得一张随机招募券并留存\n“司岁台分队”招募券留存上限+3，每进入新的一层，若留存招募券数量未达到上限，则获得两张随机高级招募券并留存。进入指点迷津时，希望+2\n※解锁《燃火篇》后才可生效\n|style=\"text-align:left;\"|《设园通鉴》：\n高规格分队效果提升\n初始希望值+1\n转换迷路幼伥效率+2%\n<请君入园·9+>难度自动生效\n|}"
+    }
+  ],
+  "all_books": [
+    "启工记",
+    "指南篇",
+    "求道篇",
+    "燃火篇",
+    "筑经",
+    "设园通鉴"
+  ],
+  "count_books": 6,
+  "overview": "==古今学识==\n* 可在此处消耗失落智识为探索提供永久增益。\n: 除“游人背囊”类节点仅限“常规行动”模式生效外，所有加成在本主题的任何模式均生效，探索途中无法升级节点。\n* 不同的节点能够带来不同方向上的加成：\n:* 有的节点能拓展探索功能、带来多样化的探索经历；\n:* 有的节点能增强属性或提升转换迷路幼伥的效率；\n:* 有的节点能解锁特殊的分队流派，让探索更加多样。\n:* 此外还有三个特殊的、不需要消耗失落智识升级的“游人背囊”类节点，其单个节点即拥有多种效果。\n当玩家点亮其任意一个前置节点后，挑战对应难度时即自动生效。\n* 当所有节点都已点亮后，主界面入口处及该界面右上角将变为“全部解明”，且不再显示失落智识数量。同时在游戏结算页面相关信息会显示“MAX”，不再继续获得失落智识。"
+}

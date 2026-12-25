@@ -1,0 +1,3393 @@
+{{活动信息
+|类型=集成战略
+|隐藏=是
+|直链官网=
+|名称=集成战略「岁的界园志异」
+|名称缩短=岁的界园志异
+|副标题=SUI'S GARDEN OF GROTESQUERIES
+|活动开始时间=2025-07-15 16:00:00
+|活动结束时间=2026-03-10 16:00:00
+|兑换结束时间=2026-03-10 16:00:00
+|标题图文件名=主题图 岁的界园志异.png
+|官网链接=
+}}
+{{#vardefine:prts-info|<span style="color: #090809; background: #FFB425; padding: 4px 8px; width: fit-content; border-radius: 2px; box-shadow: 0 2px 6px 0px black;">{{fa|info-circle}} 在PRTS中查看</span>}}{{#vardefine:prts-info-red|<span style="color: white; background: #ff2525; padding: 4px 8px; width: fit-content; border-radius: 2px; box-shadow: 0 2px 6px 0px black;">{{fa|times}} 暂无信息</span>}}
+<center>{{集成战略导航}}</center><div style="text-align: center; white-space: pre;">
+[[File:主题图 岁的界园志异.png|800px|link=]]
+</div>
+{{#widget:style|style=
+@media screen {
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output,
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output {
+    color: #eaecf0;
+  }
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .wikitable,
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .wikitable {
+    background: #202122 !important;
+    color: #eaecf0 !important;
+    border-color: #54595d !important;
+  }
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .wikitable th,
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .wikitable th {
+    background: #2f3338 !important;
+    color: #f8f9fa !important;
+    border-color: #54595d !important;
+  }
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .wikitable td,
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .wikitable td {
+    color: #eaecf0;
+    border-color: #54595d !important;
+  }
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .mw-collapsible-toggle,
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .mw-collapsible-toggle {
+    color: #a6c8ff !important;
+  }
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .AKCollapse-content,
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .AKCollapse-content {
+    background: #202122 !important;
+    color: #eaecf0 !important;
+    border-color: #54595d !important;
+  }
+
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output img[src*="钱盒背景_1.png"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output img[src*="钱盒背景_1.png"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output img[src*="%E9%92%B1%E7%9B%92%E8%83%8C%E6%99%AF"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output img[src*="%E9%92%B1%E7%9B%92%E8%83%8C%E6%99%AF"] {
+    filter: brightness(0.45) contrast(1.18) saturate(0.85) !important;
+  }
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output mark,
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output mark {
+    background: #5f4700 !important;
+    color: #fff3cd !important;
+  }
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .end_text,
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .end_text {
+    color: #f8f9fa;
+  }
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .end_text.lose,
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .end_text.lose { background: #3b1f1f !important; }
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .end_text.end1,
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .end_text.end1 { background: #3d2b18 !important; }
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .end_text.end2,
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .end_text.end2 { background: #462617 !important; }
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .end_text.end3,
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .end_text.end3 { background: #2f3338 !important; }
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .end_text.end4,
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .end_text.end4 { background: #30293a !important; }
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .end_text.end5,
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output .end_text.end5 { background: #3d211d !important; }
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background:#d9fff3"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background: #d9fff3"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background:#bdfee9"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background: #bdfee9"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background:#FDF7EE"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background: #FDF7EE"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background:white"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background: white"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background:#d9fff3"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background: #d9fff3"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background:#bdfee9"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background: #bdfee9"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background:#FDF7EE"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background: #FDF7EE"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background:white"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background: white"] {
+    background: #18352f !important;
+    color: #e9fbf7 !important;
+  }
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background-color:#F9E179"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background-color: #F9E179"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background-color:#F9E179"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background-color: #F9E179"] {
+    background-color: #5f4700 !important;
+    color: #fff3cd !important;
+  }
+}
+@media screen and (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output { color: #eaecf0; }
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output .wikitable {
+    background: #202122 !important;
+    color: #eaecf0 !important;
+    border-color: #54595d !important;
+  }
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output .wikitable th {
+    background: #2f3338 !important;
+    color: #f8f9fa !important;
+    border-color: #54595d !important;
+  }
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output .wikitable td {
+    color: #eaecf0;
+    border-color: #54595d !important;
+  }
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output .mw-collapsible-toggle { color: #a6c8ff !important; }
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output .AKCollapse-content {
+    background: #202122 !important;
+    color: #eaecf0 !important;
+    border-color: #54595d !important;
+  }
+
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output img[src*="钱盒背景_1.png"],
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output img[src*="%E9%92%B1%E7%9B%92%E8%83%8C%E6%99%AF"] {
+    filter: brightness(0.45) contrast(1.18) saturate(0.85) !important;
+  }
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output mark {
+    background: #5f4700 !important;
+    color: #fff3cd !important;
+  }
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output .end_text { color: #f8f9fa; }
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output .end_text.lose { background: #3b1f1f !important; }
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output .end_text.end1 { background: #3d2b18 !important; }
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output .end_text.end2 { background: #462617 !important; }
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output .end_text.end3 { background: #2f3338 !important; }
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output .end_text.end4 { background: #30293a !important; }
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output .end_text.end5 { background: #3d211d !important; }
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output [style*="background:#d9fff3"],
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output [style*="background: #d9fff3"],
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output [style*="background:#bdfee9"],
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output [style*="background: #bdfee9"],
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output [style*="background:#FDF7EE"],
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output [style*="background: #FDF7EE"],
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output [style*="background:white"],
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output [style*="background: white"] {
+    background: #18352f !important;
+    color: #e9fbf7 !important;
+  }
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output [style*="background-color:#F9E179"],
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output [style*="background-color: #F9E179"] {
+    background-color: #5f4700 !important;
+    color: #fff3cd !important;
+  }
+}
+
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+/* 页内手写的暗色规则按 style 原文匹配。折叠表格展开 / 收起时脚本改了行的 display，
+   浏览器把整段 style 重新序列化（background: rgb(217, 255, 243) …），原文匹配随之失效，
+   默认折叠的表格一打开就是浅底。补上序列化后的写法，色值沿用手写规则 */
+html.skin-theme-clientpref-night .mw-parser-output [style*="background: rgb(217, 255, 243)"],
+html.skin-theme-clientpref-night .mw-parser-output [style*="background: rgb(189, 254, 233)"],
+html.skin-theme-clientpref-night .mw-parser-output [style*="background: rgb(253, 247, 238)"] {
+  background: #18352f !important;
+  color: #e9fbf7 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output [style*="background-color: rgb(249, 225, 121)"] {
+  background-color: #5f4700 !important;
+  color: #fff3cd !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: linear-gradient(270deg,#c5b132,transparent 2em);" i] {
+  background: linear-gradient(270deg,#514703,transparent 2em) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style^="background: linear-gradient(180deg, #ffebd1, #0000 3.5em);" i] {
+  background: linear-gradient(180deg, #342816, #0000 3.5em) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style^="background: linear-gradient(180deg, #ffdec7, #0000 3.5em);" i] {
+  background: linear-gradient(180deg, #3f2a1a, #0000 3.5em) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style^="background: linear-gradient(180deg, #c8c8c8, #0000 3.5em);" i] {
+  background: linear-gradient(180deg, #3d3d3d, #0000 3.5em) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style^="background: linear-gradient(180deg, #b4c4d7, #0000 3.5em);" i] {
+  background: linear-gradient(180deg, #35414e, #0000 3.5em) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style^="background: linear-gradient(180deg, #ffab9b, #0000 3.5em);" i] {
+  background: linear-gradient(180deg, #652a21, #0000 3.5em) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#14b4a3;" i] {
+  background: #06665c !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style*="background: linear-gradient(90deg, transparent, #00ffc4 50%);" i] {
+  background: linear-gradient(90deg, transparent, #033f2e 50%) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#bdbdbd;" i] {
+  background: #414141 !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style$="background:#bdbdbd" i],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#bdbdbd;" i] {
+  background: #414141 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#e9d102;" i] {
+  background: #423a02 !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:linear-gradient(90deg,#f9e002,#f9a700);" i] {
+  background: linear-gradient(90deg,#3a3400,#5c3b02) !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: linear-gradient(90deg,#b2f7ff,#bfb0f9);" i] {
+  background: linear-gradient(90deg,#003439,#44376c) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: #747577;" i] {
+  background: #57585a !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: radial-gradient(#f7ed67de, transparent 60%);" i] {
+  background: radial-gradient(#332f01de, transparent 60%) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: radial-gradient(#ffed0078, transparent 60%);" i] {
+  background: radial-gradient(#332f0178, transparent 60%) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: radial-gradient(#f7ed67a8, transparent 60%);" i] {
+  background: radial-gradient(#332f01a8, transparent 60%) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background:#8fa9c1;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(143, 169, 193)"],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#8fa9c1;" i] {
+  background: #3a4d5f !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output tr[style^="background:#ffdfdf;" i],
+html.skin-theme-clientpref-night .mw-parser-output tr[style*="background: rgb(255, 223, 223)"] {
+  background: #3c2828 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background:#ad7d57;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(173, 125, 87)"],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#ad7d57;" i] {
+  background: #744e30 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background:#de914b;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(222, 145, 75)"],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#de914b;" i] {
+  background: #6f3d01 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: #ba8f27;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(186, 143, 39)"] {
+  background: #705300 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: #fbfbfb;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(251, 251, 251)"] {
+  background: #232425 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#f2c90b;" i] {
+  background: #473a02 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background:#19a99d;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(25, 169, 157)"],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#19a99d;" i] {
+  background: #05665e !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background:#e251ad;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(226, 81, 173)"],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#e251ad;" i] {
+  background: #883468 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background:#da3780;" i],
+html.skin-theme-clientpref-night .mw-parser-output div[style*="background: rgb(218, 55, 128)"],
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#da3780;" i] {
+  background: #8e3257 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#f06179;" i] {
+  background: #923143 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#0da997;" i] {
+  background: #00675b !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#25a08b;" i] {
+  background: #036758 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#1d7d95;" i] {
+  background: #136275 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#986c0f;" i] {
+  background: #745000 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style*=";color:red;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color:red;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*="; color:red;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output tr[style^="color:red;" i]:not([style*="background" i]) {
+  color: var(--prts-alert-text) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color:#15463b;" i]:not([style*="background" i]) {
+  color: #769f93 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*=";color: #384950;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*=" color: #384950;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="; color: #384950;" i]:not([style*="background" i]) {
+  color: #8999a0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style*=";color: black;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style*=" color: black;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style*="; color: black;" i]:not([style*="background" i]) {
+  color: var(--prts-page-text) !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style*=";color:#731e19;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color:#731e19;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*="; color:#731e19;" i]:not([style*="background" i]) {
+  color: #d18076 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output div[style$=";color:#f3586c" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style$=" color:#f3586c" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style$="; color:#f3586c" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style*=";color:#f3586c;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style*=" color:#f3586c;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output div[style*="; color:#f3586c;" i]:not([style*="background" i]) {
+  color: #ee6c79 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#cc1e59;" i] {
+  color: #ec6c87 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#609a9a;" i] {
+  color: #6e9e9e !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:grey;" i] {
+  color: #959595 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#911c30;" i] {
+  color: #e0797e !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#00665c;" i] {
+  color: #61a399 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#366f9f;" i] {
+  color: #6999c4 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#a077bd;" i] {
+  color: #ac8ac6 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#e8493a;" i] {
+  color: #ed6f5e !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#9c75c8;" i] {
+  color: #a988cf !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#167872;" i] {
+  color: #5da39d !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#1a855b;" i] {
+  color: #56a47e !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#25885c;" i] {
+  color: #59a47d !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#d462a6;" i] {
+  color: #d977af !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#d563a5;" i] {
+  color: #d675ab !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: blue;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: blue;" i]:not([style*="background" i]) {
+  color: #6594fb !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#383637;" i],
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#3e3e3e;" i] {
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#E66B7B;" i] {
+  color: #df7782 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#a53900;" i] {
+  color: #dc7c58 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#9a290e;" i] {
+  color: #df7a63 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#85171a;" i] {
+  color: #da7971 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#575554;" i] {
+  color: #979594 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #008bff;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #008bff;" i]:not([style*="background" i]) {
+  color: #4397f4 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #002a4e;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #002a4e;" i]:not([style*="background" i]) {
+  color: #7699be !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #281c58;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #281c58;" i]:not([style*="background" i]) {
+  color: #9490cc !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #B52711;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #B52711;" i]:not([style*="background" i]) {
+  color: #ed745e !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #72a;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #72a;" i]:not([style*="background" i]) {
+  color: #b67ce5 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #2f6f4e;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #2f6f4e;" i]:not([style*="background" i]) {
+  color: #6ba082 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style^="color: #8a6f00;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output span[style*=" color: #8a6f00;" i]:not([style*="background" i]) {
+  color: #ab944c !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#7d0022;" i] {
+  color: #dd777d !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#0098dc;" i] {
+  color: #3d9ed7 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:crimson;" i] {
+  color: #ee6d71 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#941f33;" i] {
+  color: #e0787f !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#f06179;" i] {
+  color: #e86f81 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#8e2f2f;" i] {
+  color: #d67e79 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#bd4559;" i] {
+  color: #e07783 !important;
+}
+html.skin-theme-clientpref-night .end_text.lose {
+  background: #3b2728;
+}
+html.skin-theme-clientpref-night .end_text.end1 {
+  background: #342816;
+}
+html.skin-theme-clientpref-night .end_text.end2 {
+  background: #3f2a1a;
+}
+html.skin-theme-clientpref-night .end_text.end3 {
+  background: #3d3d3d;
+}
+html.skin-theme-clientpref-night .end_text.end4 {
+  background: #4b4151;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output [style*="background: rgb(217, 255, 243)"],
+  html.skin-theme-clientpref-os .mw-parser-output [style*="background: rgb(189, 254, 233)"],
+  html.skin-theme-clientpref-os .mw-parser-output [style*="background: rgb(253, 247, 238)"] {
+    background: #18352f !important;
+    color: #e9fbf7 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output [style*="background-color: rgb(249, 225, 121)"] {
+    background-color: #5f4700 !important;
+    color: #fff3cd !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: linear-gradient(270deg,#c5b132,transparent 2em);" i] {
+    background: linear-gradient(270deg,#514703,transparent 2em) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style^="background: linear-gradient(180deg, #ffebd1, #0000 3.5em);" i] {
+    background: linear-gradient(180deg, #342816, #0000 3.5em) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style^="background: linear-gradient(180deg, #ffdec7, #0000 3.5em);" i] {
+    background: linear-gradient(180deg, #3f2a1a, #0000 3.5em) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style^="background: linear-gradient(180deg, #c8c8c8, #0000 3.5em);" i] {
+    background: linear-gradient(180deg, #3d3d3d, #0000 3.5em) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style^="background: linear-gradient(180deg, #b4c4d7, #0000 3.5em);" i] {
+    background: linear-gradient(180deg, #35414e, #0000 3.5em) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style^="background: linear-gradient(180deg, #ffab9b, #0000 3.5em);" i] {
+    background: linear-gradient(180deg, #652a21, #0000 3.5em) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#14b4a3;" i] {
+    background: #06665c !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style*="background: linear-gradient(90deg, transparent, #00ffc4 50%);" i] {
+    background: linear-gradient(90deg, transparent, #033f2e 50%) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#bdbdbd;" i] {
+    background: #414141 !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style$="background:#bdbdbd" i],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#bdbdbd;" i] {
+    background: #414141 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#e9d102;" i] {
+    background: #423a02 !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:linear-gradient(90deg,#f9e002,#f9a700);" i] {
+    background: linear-gradient(90deg,#3a3400,#5c3b02) !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: linear-gradient(90deg,#b2f7ff,#bfb0f9);" i] {
+    background: linear-gradient(90deg,#003439,#44376c) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: #747577;" i] {
+    background: #57585a !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: radial-gradient(#f7ed67de, transparent 60%);" i] {
+    background: radial-gradient(#332f01de, transparent 60%) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: radial-gradient(#ffed0078, transparent 60%);" i] {
+    background: radial-gradient(#332f0178, transparent 60%) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: radial-gradient(#f7ed67a8, transparent 60%);" i] {
+    background: radial-gradient(#332f01a8, transparent 60%) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background:#8fa9c1;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(143, 169, 193)"],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#8fa9c1;" i] {
+    background: #3a4d5f !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output tr[style^="background:#ffdfdf;" i],
+  html.skin-theme-clientpref-os .mw-parser-output tr[style*="background: rgb(255, 223, 223)"] {
+    background: #3c2828 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background:#ad7d57;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(173, 125, 87)"],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#ad7d57;" i] {
+    background: #744e30 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background:#de914b;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(222, 145, 75)"],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#de914b;" i] {
+    background: #6f3d01 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: #ba8f27;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(186, 143, 39)"] {
+    background: #705300 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: #fbfbfb;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(251, 251, 251)"] {
+    background: #232425 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#f2c90b;" i] {
+    background: #473a02 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background:#19a99d;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(25, 169, 157)"],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#19a99d;" i] {
+    background: #05665e !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background:#e251ad;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(226, 81, 173)"],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#e251ad;" i] {
+    background: #883468 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background:#da3780;" i],
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="background: rgb(218, 55, 128)"],
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#da3780;" i] {
+    background: #8e3257 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#f06179;" i] {
+    background: #923143 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#0da997;" i] {
+    background: #00675b !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#25a08b;" i] {
+    background: #036758 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#1d7d95;" i] {
+    background: #136275 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#986c0f;" i] {
+    background: #745000 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=";color:red;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color:red;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*="; color:red;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output tr[style^="color:red;" i]:not([style*="background" i]) {
+    color: var(--prts-alert-text) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color:#15463b;" i]:not([style*="background" i]) {
+    color: #769f93 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*=";color: #384950;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*=" color: #384950;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="; color: #384950;" i]:not([style*="background" i]) {
+    color: #8999a0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style*=";color: black;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style*=" color: black;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="; color: black;" i]:not([style*="background" i]) {
+    color: var(--prts-page-text) !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=";color:#731e19;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color:#731e19;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*="; color:#731e19;" i]:not([style*="background" i]) {
+    color: #d18076 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output div[style$=";color:#f3586c" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style$=" color:#f3586c" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style$="; color:#f3586c" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style*=";color:#f3586c;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style*=" color:#f3586c;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output div[style*="; color:#f3586c;" i]:not([style*="background" i]) {
+    color: #ee6c79 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#cc1e59;" i] {
+    color: #ec6c87 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#609a9a;" i] {
+    color: #6e9e9e !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:grey;" i] {
+    color: #959595 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#911c30;" i] {
+    color: #e0797e !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#00665c;" i] {
+    color: #61a399 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#366f9f;" i] {
+    color: #6999c4 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#a077bd;" i] {
+    color: #ac8ac6 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#e8493a;" i] {
+    color: #ed6f5e !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#9c75c8;" i] {
+    color: #a988cf !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#167872;" i] {
+    color: #5da39d !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#1a855b;" i] {
+    color: #56a47e !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#25885c;" i] {
+    color: #59a47d !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#d462a6;" i] {
+    color: #d977af !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#d563a5;" i] {
+    color: #d675ab !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: blue;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: blue;" i]:not([style*="background" i]) {
+    color: #6594fb !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#383637;" i],
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#3e3e3e;" i] {
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#E66B7B;" i] {
+    color: #df7782 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#a53900;" i] {
+    color: #dc7c58 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#9a290e;" i] {
+    color: #df7a63 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#85171a;" i] {
+    color: #da7971 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#575554;" i] {
+    color: #979594 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #008bff;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #008bff;" i]:not([style*="background" i]) {
+    color: #4397f4 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #002a4e;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #002a4e;" i]:not([style*="background" i]) {
+    color: #7699be !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #281c58;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #281c58;" i]:not([style*="background" i]) {
+    color: #9490cc !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #B52711;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #B52711;" i]:not([style*="background" i]) {
+    color: #ed745e !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #72a;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #72a;" i]:not([style*="background" i]) {
+    color: #b67ce5 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #2f6f4e;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #2f6f4e;" i]:not([style*="background" i]) {
+    color: #6ba082 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style^="color: #8a6f00;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output span[style*=" color: #8a6f00;" i]:not([style*="background" i]) {
+    color: #ab944c !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#7d0022;" i] {
+    color: #dd777d !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#0098dc;" i] {
+    color: #3d9ed7 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:crimson;" i] {
+    color: #ee6d71 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#941f33;" i] {
+    color: #e0787f !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#f06179;" i] {
+    color: #e86f81 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#8e2f2f;" i] {
+    color: #d67e79 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#bd4559;" i] {
+    color: #e07783 !important;
+  }
+
+  html.skin-theme-clientpref-os .end_text.lose {
+    background: #3b2728;
+  }
+
+  html.skin-theme-clientpref-os .end_text.end1 {
+    background: #342816;
+  }
+
+  html.skin-theme-clientpref-os .end_text.end2 {
+    background: #3f2a1a;
+  }
+
+  html.skin-theme-clientpref-os .end_text.end3 {
+    background: #3d3d3d;
+  }
+
+  html.skin-theme-clientpref-os .end_text.end4 {
+    background: #4b4151;
+  }
+}
+/* theme-os:end */
+}}
+{{#widget:style|style=
+@media screen {
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background: #fff"][style*="color: #383838"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background:#fff"][style*="color:#383838"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background: #fff"][style*="color: #383838"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 .mw-parser-output [style*="background:#fff"][style*="color:#383838"] {
+    background: #2f3338 !important;
+    color: #f8f9fa !important;
+    border-color: #a2a9b1 !important;
+  }
+}
+@media screen and (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output [style*="background: #fff"][style*="color: #383838"],
+  html.skin-theme-clientpref-os body.page-岁的界园志异 .mw-parser-output [style*="background:#fff"][style*="color:#383838"] {
+    background: #2f3338 !important;
+    color: #f8f9fa !important;
+    border-color: #a2a9b1 !important;
+  }
+}
+}}
+{{#widget:style|style=
+@media screen {
+  html.skin-theme-clientpref-night body.page-岁的界园志异 [data-tippy6-root] .tippy6-box,
+  html.skin-theme-clientpref-night body.page-岁的界园志异 [data-tippy6-root] .tippy6-box {
+    background: #202122 !important;
+    color: #eaecf0 !important;
+    border-color: #54595d !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.65) !important;
+  }
+  html.skin-theme-clientpref-night body.page-岁的界园志异 [data-tippy6-root] .tippy6-content,
+  html.skin-theme-clientpref-night body.page-岁的界园志异 [data-tippy6-root] .tippy6-content span,
+  html.skin-theme-clientpref-night body.page-岁的界园志异 [data-tippy6-root] .tippy6-content,
+  html.skin-theme-clientpref-night body.page-岁的界园志异 [data-tippy6-root] .tippy6-content span {
+    color: #eaecf0 !important;
+  }
+  html.skin-theme-clientpref-night body.page-岁的界园志异 [data-tippy6-root] [style*="background:#FDF7EE"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 [data-tippy6-root] [style*="background: #FDF7EE"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 [data-tippy6-root] [style*="background:#FDF7EE"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 [data-tippy6-root] [style*="background: #FDF7EE"] {
+    background: #18352f !important;
+    color: #e9fbf7 !important;
+  }
+  html.skin-theme-clientpref-night body.page-岁的界园志异 [data-tippy6-root] img[src*="%E9%92%B1%E7%9B%92%E8%83%8C%E6%99%AF"],
+  html.skin-theme-clientpref-night body.page-岁的界园志异 [data-tippy6-root] img[src*="%E9%92%B1%E7%9B%92%E8%83%8C%E6%99%AF"] {
+    filter: brightness(0.45) contrast(1.18) saturate(0.85) !important;
+  }
+}
+@media screen and (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os body.page-岁的界园志异 [data-tippy6-root] .tippy6-box {
+    background: #202122 !important;
+    color: #eaecf0 !important;
+    border-color: #54595d !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.65) !important;
+  }
+  html.skin-theme-clientpref-os body.page-岁的界园志异 [data-tippy6-root] .tippy6-content,
+  html.skin-theme-clientpref-os body.page-岁的界园志异 [data-tippy6-root] .tippy6-content span {
+    color: #eaecf0 !important;
+  }
+  html.skin-theme-clientpref-os body.page-岁的界园志异 [data-tippy6-root] [style*="background:#FDF7EE"],
+  html.skin-theme-clientpref-os body.page-岁的界园志异 [data-tippy6-root] [style*="background: #FDF7EE"] {
+    background: #18352f !important;
+    color: #e9fbf7 !important;
+  }
+  html.skin-theme-clientpref-os body.page-岁的界园志异 [data-tippy6-root] img[src*="%E9%92%B1%E7%9B%92%E8%83%8C%E6%99%AF"] {
+    filter: brightness(0.45) contrast(1.18) saturate(0.85) !important;
+  }
+}
+}}
+{{Cquote|<poem>百灶城边，依山傍水处，游人流连忘返。
+如今已清退旁人，严阵以待。
+你打开大门，眺望山巅，镇抚仪式由此开始。</poem>}}
+<center>[https://www.bilibili.com/video/BV13VMozJEE7 主题宣传PV · 玩法介绍]<br>[https://ak.hypergryph.com/is/gardenofgrotesqueries 官方主题专题页] {{popup|内容=在官方主题专题页'''听运亭'''或'''回望门'''处登录账号以解锁和使用此两项功能：
+* '''回望门：'''查询本主题的数据统计，包括全服“概览”和“个人”数据
+* '''听运亭：'''进行一次投钱算运，包括“气运”（个人运势推算）和“境缘”（游园物人推荐）（本地时间每日0点重置）
+此外无需登录即可体验：
+* '''留影祠：'''查看本主题相关的影像信息
+* '''录籍塔：'''查阅本主题的部分敌方单位信息
+* '''藏宝阁：'''查阅本主题的收藏品信息，其中还有“珍玩”展柜展示本主题的新玩意
+* '''迎客楼：'''前往特设页面会见特勤干员[[电弧]]，登录后还可快速查看特勤养成状态
+}}</center>{{Cbox2|lv=1|mdi=true|icon=checkbox-marked|iconcolor=#f2d734|bgleft=#cc1e59|bg=#399383|title={{color|white|本主题已完结。}}|text={{color|white|已完结的主题依旧能够游玩，您可以在此查阅本主题的相关资料，但一部分内容已下线。}}}}
+{{Cbox2|mdi=true|icon=lock-open-variant|title=解锁条件：通关[[3-8|主线关卡3-8]]}}
+
+==本主题下的独特机制与机制调整==
+{{#widget:AKCollapse}}{{#widget:style|style=.AKCollapse.is6 .AKCollapse-title {background:linear-gradient(180deg, #af1747, #1d9781);} }}
+{{AKCollapse|showall=yes|class=is6|css=max-width:750px;}}
+{{AKCollapse/title|{{mdi|stairs}} 扩展难度}}
+<div class="AKCollapse-content">
+本次主题依旧继承了进阶式难度等级，每增加1个难度等级都会叠加难度附加条件，同时增加得分倍率，但有以下调整：
+* 初始的0级难度得分改为无负面的±0%，去除辅助增强收藏品；
+* 存在与挑战难度相关的“游览者增益”，通过强化收藏品、分队等助力探索。
+※关于难度等级的详细信息参见[[#开始探索|开始探索]]一节。
+</div>
+{{AKCollapse/title|{{mdi|apps}} 岁兽残识}}
+<div class="AKCollapse-content">
+<界园>之中，钉有镇陵木百余以镇岁。然是如此，岁兽气息仍有残余，入木三分。
+
+持烛者若为有心人，则可超脱神识，意识远去，代以岁名，入<岁兽残识>之境。
+* 此境界不通常理，四通八达，节点众多。<br>然而似是而非，其中更有仅在<岁兽残识>中才会出现的节点、珍宝与挑战。
+* 残识之中，险象环生，若非{{color|#cc1e59|'''伺烛客'''}}，兵戈难行，寻路亦阻。
+* 入境之时，'''烛火'''燃起。每行一步，烛火一灭。
+: 待烛火燃尽，意识将回归<界园>，园中行途还需继续。
+※关于<岁兽残识>的详细信息，参见[[#区域|区域：是非境]]、[[#事件节点|节点：误入奇境、<岁兽残识>节点介绍]]。
+</div>
+{{AKCollapse/title|{{mdi|candle}} 伺烛客、招募券留存}}
+<div class="AKCollapse-content">
+镇抚仪式期间，界园内岁兽气息已达顶峰。<br>若无法抵达<岁兽残识>之境界，则天上战事，'''地上人徒有仰视，不可至焉'''。
+
+参照秉烛仪式燃烛，获取{{color|#cc1e59|'''伺烛客'''}}临时许可的干员，即可定心凝神，如岁后亦可在残识之中出战。
+
+成为{{color|#cc1e59|'''伺烛客'''}}，方法众多，但大多为三法：
+* '''存券燃烛法'''
+: 除初始招募外，玩家获得招募券时，若无意即时招募，亦可在画面右上角“留存”于手中。
+: 待行至【指点迷津】处，可出示留存券，行'''特殊招募'''。
+: 此时不仅希望花费-2，被招募干员也可立即成为{{color|#cc1e59|'''伺烛客'''}}。
+: ※不限是否已招募/已进阶；即使干员已进阶，也可通过特殊招募成为{{color|#cc1e59|'''伺烛客'''}}（此时不消耗希望）。
+: ※需注意：留存券数初始上限4张（可因部分效果改变留存上限）。
+: ※需注意：对于招募券包含的随机效果（如随机直升、随机获取干员、临时招募出现状态等），在出示时会重新进行随机判定。
+: ※需注意：留存达到上限时，无法继续留存；留存时，亦无法选择替换已留存的券。
+: ※需留意：部分奇遇也可行特殊招募。
+* '''明烛试炼法'''
+: 若是不想花费招募券，在点亮【古今学识】的《伟业篇》后，玩家也可在【指点迷津】处选择'''一场试炼'''。
+: 在此特殊战斗中，若[[明烛台]]上的干员存活，即可成为{{color|#cc1e59|'''伺烛客'''}}。
+* '''擂台伺烛法'''
+: 若已点亮【古今学识】的《论道篇》解锁【狭路相逢】节点，可在此节点选择'''以战伺烛'''进入特殊的狭路相逢对局。
+: 在该对局中胜利时，上擂的所有干员成为{{color|#cc1e59|'''伺烛客'''}}。
+除此之外也有其它方法，此处篇幅有限不再详述。
+
+※关于伺烛客相关的详细信息，参见[[#事件节点|节点：指点迷津]]、[[#事件节点|节点：误入奇境]]。
+</div>
+{{锚点|通宝钱盒}}{{AKCollapse/title|{{mdi|stop-circle}} 通宝、钱盒}}
+<div class="AKCollapse-content">
+大炎通宝，蕴藏珍妙。投钱听命，或有奇效。
+
+通宝有三种'''币制'''，代表其效果的大致划分：
+* <span style="background:#ee5e76;color:#fff;padding-inline:0.3em;border-radius:3px">'''花钱'''</span> 能带来稳定收益；
+* <span style="background:#0eab98;color:#fff;padding-inline:0.3em;border-radius:3px">'''衡钱'''</span> 效果较为均衡；
+* <span style="background:#a60c4c;color:#fff;padding-inline:0.3em;border-radius:3px">'''厉钱'''</span> 较为激进，效果将难以捉摸。
+
+在入园前，一方钱盒将配于手中，其中装有7枚'''随盒赠钱'''。
+* 起用分队不同，赠钱装入类型与数量，或是钱盒容量亦不同。
+<tabber>
+钱盒预览=
+* 在常规模式中，除'''分队通宝'''外，各分队初始钱盒组成相同。
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=300|钱盒背景=#FDF7EE|分队通宝=yes|钱盒类型=1}}
+|-|
+装钱顺序=
+* 通宝按从左至右>从上至下顺序排列，当发生通宝交换时，旧通宝位置空出，序号较小的通宝顺位移动填补空位，新通宝置入一号位。
+<span style="display:inline-block;position:relative;width:500px;height:300px;background:#FDF7EE;user-select:none;"><span style="position:absolute;top:50%;left:30%;transform:translate(-50%,-50%);clip-path:polygon(0 0, 100% 0, 100% 100%, 89% 73%, 81.5% 80.5%, 89% 88%, 96.5% 80.5%, 89% 73%, 100% 100%, 0 100%);">[[文件:岁的界园志异_钱盒背景_1.png|250px|link=]]</span><span style="position:absolute;top:50%;left:70%;transform:translate(-50%,-50%);clip-path:polygon(0 0, 100% 0, 100% 100%, 11% 27%, 18.5% 19.5%, 11% 12%, 3.5% 19.5%, 11% 27%, 100% 100%, 0 100%);width:250px;height:250px;">[[文件:岁的界园志异_钱盒背景_1.png|250px|link=]]</span>
+<span style="position:absolute;top:50%;left:10%;transform:translate(-50%,-50%);">[[文件:岁的界园志异_钱盒背景_3.png|100px|link=]]<span style="display:block;align-items:center;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;font-size:40px;color:white;font-family:SimSun,'宋体',serif;line-height:1.5;text-align:center;font-weight:bold;">壹</span></span>
+<span style="position:absolute;top:16.667%;left:30%;transform:translate(-50%,-50%);">[[文件:岁的界园志异_钱盒背景_3.png|100px|link=]]<span style="display:block;align-items:center;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;font-size:40px;color:white;font-family:SimSun,'宋体',serif;line-height:1.5;text-align:center;font-weight:bold;">贰</span></span>
+<span style="position:absolute;top:83.333%;left:30%;transform:translate(-50%,-50%);">[[文件:岁的界园志异_钱盒背景_3.png|100px|link=]]<span style="display:block;align-items:center;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;font-size:40px;color:white;font-family:SimSun,'宋体',serif;line-height:1.5;text-align:center;font-weight:bold;">叁</span></span>
+<span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);">[[文件:岁的界园志异_钱盒背景_3.png|100px|link=]]<span style="display:block;align-items:center;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;font-size:40px;color:white;font-family:SimSun,'宋体',serif;line-height:1.5;text-align:center;font-weight:bold;">肆</span></span>
+<span style="position:absolute;top:16.667%;left:70%;transform:translate(-50%,-50%);">[[文件:岁的界园志异_钱盒背景_3.png|100px|link=]]<span style="display:block;align-items:center;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;font-size:40px;color:white;font-family:SimSun,'宋体',serif;line-height:1.5;text-align:center;font-weight:bold;">伍</span></span>
+<span style="position:absolute;top:83.333%;left:70%;transform:translate(-50%,-50%);">[[文件:岁的界园志异_钱盒背景_3.png|100px|link=]]<span style="display:block;align-items:center;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;font-size:40px;color:white;font-family:SimSun,'宋体',serif;line-height:1.5;text-align:center;font-weight:bold;">陆</span></span>
+<span style="position:absolute;top:50%;left:90%;transform:translate(-50%,-50%);width:100px;">[[文件:岁的界园志异_钱盒背景_3.png|100px|link=]]<span style="display:block;align-items:center;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:100px;font-size:40px;color:white;font-family:SimSun,'宋体',serif;line-height:1.5;text-align:center;font-weight:bold;">柒<span style="display:block;align-items:center;position:absolute;top:90%;left:50%;transform:translate(-50%,-50%);width:100px;font-size:10px;color:white;font-family:SimSun,'宋体',serif;line-height:1.5;text-align:center;font-weight:bold;">或是 更多</span></span></span>
+</span>
+</tabber>
+可在底栏“钱盒”中查看盒中通宝。
+
+每进入新的一层，或是往返于<岁兽残识>与<界园>，将立即行一次'''投钱'''：3枚通宝将被投出，并发挥效果，这些效果将持续至本层结束。
+* 投出通宝将显示于底栏，亦会在钱盒中高亮，点击可再次确认。
+* 若是觉得不合心意，进入钱盒，花上票券，可再行一次投钱。<br>※需注意：首次免费，再投花券，每次一张；进入新层，花销重置。<br>※还需注意：部分通宝效果仅可发挥一次，投出后若尝试再投，其将变为其它通宝。
+* 客人若是收集了三枚以上的“花钱”或“厉钱”，在投出全部是“花钱”或“厉钱”时会相应呼出“花钱如愿”或是“厉钱行险”。
+
+通宝可在行途战斗中掉落，也可在商人手中购买。
+
+不过此时需丢掉一枚原有的通宝，换新获得的通宝入盒。
+* ※需注意：若是换掉了正在生效层级效果的通宝，对应的效果也会消失！
+
+获得通宝时，其将被概率付与'''品相'''，从而给予各种增益。
+* 在高难度下，品相的出土概率也会提升。
+
+点亮【古今学识】的《留钱篇》后，主动投钱时，可选择'''留钱'''：花费源石锭，保留最多2枚已投出的通宝，让未保留的通宝参与重投。
+* 留1枚只需花费1源石锭，留2枚则需花费5源石锭。
+* 被留下的通宝，其结果卡片底部将有绿色“留钱”标志，卡片上也会写明为“已保留”而非“已投出”。
+* ※需注意：留下的通宝不会参与下次投钱，此时'''不能'''触发多次“被投出”效果，也不会因为这次重投而触发变化。
+
+此外，部分奇遇中也会无消耗进行投钱检定，此时的通宝虽不会生效，但投出的币制会决定事件的结果好坏，请仔细配比。
+* ※需注意：对于已投出的可变化通宝，'''其在检定中仍然会以当前的原有状态参与检定，不会因为在检定中被投出而变化'''。
+
+※所有获得过的通宝和品相会收入见字图册的“[[岁的界园志异/藏钱木盒|藏钱木盒]]”。
+</div>
+{{AKCollapse/title|{{mdi|eye-settings}} 岁时}}
+<div class="AKCollapse-content">
+镇抚仪式期间，岁兽代理人之权能显化，游览之人将临岁时。
+
+在<界园>中，每当走过一定的层数，即会面临岁时。
+* 在<请君入园·0+>时，进入第3层级时，若当前未曾面临岁时，触发一个新的岁时；
+* 在<请君入园·2+>时，'''改为'''进入第2、4、6、7层级且面临的岁时数量小于4时，触发一个新的岁时。
+岁时效果'''永久生效'''，并会跟随游人，在<岁兽残识>中继续生效。
+
+随着难度等级提升，岁时效果也将增强。
+
+触发第二，三个岁时之时，屏幕顶端层级后的图标样式也将发生变化。
+
+通过某些方法，岁时将可'''醒觉'''，由混沌落于人间，其效果也将从不利转为有利。
+
+※所有遭遇过的岁时会收入见字图册的“[[岁的界园志异/见字图册#秉烛岁谱|秉烛岁谱]]”。
+</div>
+{{AKCollapse/title|{{mdi|vector-square}} 化境}}
+<div class="AKCollapse-content">
+作战场地中，常会出现一些有着金色气息的地块，这便是{{color|goldenrod|'''化境'''}}地块。
+
+不仅一些小玩意会在{{color|goldenrod|'''化境'''}}之上出现，一些通宝和收藏品也会对{{color|goldenrod|'''化境'''}}上的我方单位产生各种影响。
+
+善用化境，或可有助力。
+</div>
+{{AKCollapse/title|{{mdi|fountain}} 雕伥}}
+<div class="AKCollapse-content">
+[[雕伥|一种长得像某种兽头的景观装置]]……的伥怪！
+
+在战场上，偶尔会出现雕伥。
+
+这伥不攻击我方单位，但会每隔一段时间吐出额外的敌人，并且会让经过其周围四格的敌人获得一段时间内较高的移动速度和攻击速度加成。
+
+而拆毁它也并非易事——其与其周围的敌人受到其周围四格范围外的我方单位的物理或法术伤害时，伤害量会大幅降低，而它也有着极高的耐久值。
+
+不过，如果能够花上一笔部署费用，则可让它闭嘴两分半钟，这样它就不会再吐出敌人了。
+
+如果能成功拆毁它，4源石锭的“伥怪遗宝”会作为本次作战的掉落物出现在结算结果中。
+</div>
+{{AKCollapse/title|{{mdi|baby-face-outline}} 小八界}}
+<div class="AKCollapse-content" style="text-align: center;">
+{{敌人头像|小八界|index=BA}}
+'''亲爱的游客朋友：'''<br>您有看到这只可爱的{{color|#609a9a|<big><big>'''小八界'''</big></big>}}么？
+
+小八界为本园吉祥物，它乖巧可爱，好与人互动。<br><span style="text-decoration: underline;text-underline-offset: 0.2em;">若您有幸遇见，可自由与其玩耍，或是任其流连后自行离开。<br>即使您放着不管，它也不会影响您的游园体验。</span>
+
+'''须知：请勿频繁拍打，否则可能招致不必要的反击。'''<br>若需要揉捏，可前往界园游客中心购买等大玩偶，多谢配合。
+
+<div style="text-align:right;">界园管理委员会<br>10XX年X月X日</div>
+</div>
+{{锚点|宝箱}}{{AKCollapse/title|{{mdi|treasure-chest}} <span style{{=}}"text-decoration:line-through 0.2em black;">宝箱</span> 葫芦}}
+<div class="AKCollapse-content">
+宝箱？客人莫不是在说笑，界园又不是什么主题乐园体验区，哪儿有什么宝箱？
+
+不过您可能注意到了，在作战节点的战场上会随机出现各种“葫芦”，若是能'''击破'''它们，也可拿点小钱。
+
+葫芦有三种，性情也不同：
+* '''宝葫芦'''：普通的葫芦，击破后将额外带来2源石锭的奖励。
+* '''铁葫芦'''：受到攻击时会反弹部分伤害。击破后将额外带来5源石锭的奖励。
+* '''怪葫芦'''：通常拟态成[[怪葫芦(装置)|宝葫芦模样]]，受到攻击时将会[[怪葫芦|移动]]。<br>击破后将额外带来10源石锭的奖励，但若是让其进入目标点则会'''偷走'''10源石锭。<br>而且这个葫芦会根据您持有的源石锭数量提升自身的'''生命值'''和'''攻击力'''。
+您也可能意识到了，这葫芦它有灵性，不仅只会出现在{{color|goldenrod|'''化境'''}}地块上，宝葫芦和铁葫芦还有可能'''登上高台'''，您在敲打它们的时候可得小心些。
+
+所有的额外源石锭奖励与偷取在合计后以“无主的财富”方式与通关奖励的源石锭分开结算。<br>为正数时显示并可获得额外源石锭，负数时不显示且自身损失源石锭。
+{{参阅|宝葫芦;铁葫芦;怪葫芦;怪葫芦(装置)|各种葫芦}}
+</div>
+{{AKCollapse/title|{{mdi|ticket-confirmation}} 新资源：票券}}
+<div class="AKCollapse-content">
+通行界园，必需票券。
+
+票券是一种较难获取的珍贵资源，可用于：
+* 移动至侧方通路（消耗3票券）；
+* 重新投钱决定本层通宝效果（首次免费，往后需花费1票券，新层重置）；
+* 点亮【古今学识】的《绸缎篇》后，在<界园>的【诡意行商】中刷新商品（逐次上升）；
+* 点亮【古今学识】的《纺锤篇》后，在<岁兽残识>的易与中刷新商品（逐次上升）。
+
+票券的主要来源如下：
+* 在<界园>的作战通过时，概率掉落票券；
+* <岁兽残识>中，每个<祸乱>作战通过时，掉落1～2张票券；
+* <岁兽残识>的<易与>中也会概率出售票券，售价2目标生命。
+</div>
+{{AKCollapse/title|'''炎''' 关于炎国阵营}}
+<div class="AKCollapse-content">
+您可能在<岁兽残识>中遭遇需要'''炎国阵营干员'''通过判定的情形。
+* 在此环境下，炎国阵营干员指代所属阵营为'''炎'''或'''炎-龙门'''及其所属团队的干员。
+* {{color|grey|<del>需要重新说明的是，近日罗德岛系统更新后引入的隐藏阵营'''仅在战斗中有效'''。仅隐藏阵营中符合该条件时并不能通过'''事件'''提出的判定。<del>}}
+: 2025年10月9日优化更新后，干员的隐藏阵营中符合'''炎国阵营干员'''条件时，亦能通过事件提出的判定。
+{{参阅|集成战略/炎国干员速查|目前属于炎国阵营的干员}}
+</div>
+{{AKCollapse/title|<span style{{=}}"background: linear-gradient(90deg, #e25884, #399383);color: white;padding: 0px 5px;border-radius: 2px;font-family:serif;">更新</span> '''其他新增与调整'''}}
+<div class="AKCollapse-content">
+* '''招募和进阶干员需求的希望'''
+:{| class="wikitable mw-collapsible mw-collapsed" style="text-align:center;white-space:normal"
+|-
+! 干员稀有度 !! 招募消耗 !! 进阶消耗
+|-
+| ★ || 0 || —
+|-
+| ★★ || 0 || —
+|-
+| ★★★ || 0 || —
+|-
+| ★★★★ || 0 || 1
+|-
+| ★★★★★ || 2 || 1
+|-
+| ★★★★★★ || 6 || 3
+|-
+|colspan=3|※所有的临时招募干员招募时不消耗希望，进阶消耗同上。
+|}
+* 现在初始招募的干员将自动编入队伍（往期集成战略亦生效）
+* 增加了新的探索分队，并调整了部分原有探索分队的效果。
+* 新增新的节点，一些节点也存在调整，详见[[#事件节点|事件节点]]一节。
+* 前瞻性投资系统更新：不同主题中前瞻性投资系统的余额不互通，投资奖赏变化。
+* 在本主题中，目标生命值仍然存在上限，且不会超过上限；探索中能获得消耗性的“护盾值”避免目标生命值降低。指挥等级提升将额外提升目标生命上限。<br>提升/降低生命值上限会获得/扣除等量的目标生命值（扣除生命值上限时，目标生命值不会低于1），单纯获得目标生命值将会受到上限制约。
+* 即使奖励里程碑【游园纪念】等级达到当前上限，探索仍然能够获得能力提升道具【失落智识】。
+* 能力提升系统【古今学识】的加成对本主题的所有模式生效。
+</div>
+</div>
+
+==活动专属道具==
+* '''奖励道具：'''[[文件:道具 带框 迷路幼伥.png|40px|link=迷路幼伥]][[迷路幼伥]]
+: 收集迷路幼伥以提升【[[#游园纪念|游园纪念]]】等级，获取奖励。<br>※【游园纪念】等级达到最大值时，将无法获得迷路幼伥。
+* '''能力提升道具：'''<div style="background: #2b2b2b; border-radius: 4px; display: inline-block;">[[文件:集成战略 6 道具 失落智识.png|40px|link=失落智识]]</div> [[失落智识]]
+: 在【[[#古今学识|古今学识]]】中消耗以获得永久性探索增益。<br>'''在【常规行动】中'''，'''每累计获得200点得分'''可获得1点失落智识，即使【游园纪念】等级达到最大值也依旧可获取。<br>※因此失落智识的获取效率仅受难度倍率影响。<br>※未获得失落智识的得分将被保留到后续探索累加。<br>※当获得的失落智识能够升级所有【古今学识】节点时，将不再可获得失落智识。
+
+==主题更新记录==
+{| class="wikitable mw-collapsible mw-collapsed" style="display:table;text-align:center;width:min(900px, 100%);white-space:normal;"
+! colspan=3 | 主题更新记录
+|-
+! style="width:6em;" |更新时间
+! style="width:12em;"| 大型更新内容
+!详细信息
+|-
+|2026/3/10 || <span style="background: linear-gradient(90deg, #C2A8CF, #064765, #034E6D); color: white; padding: 0px 5px; border-radius: 2px;">最终更新</span> <br>内容拓展Ⅲ：深入探索
+| 新增游戏模式：深入探索
+|-
+| 2026/3/1 || ——
+| 3:59停止游览者列表、游园纪念、本月委托栏更新（每月更新内容完结）<br>4:00[[#游园纪念|游园纪念]]等级开放购买
+|-
+| 2026/2/1 || ——
+| 开放[[#游园纪念|游园纪念]]等级至Lv155，包含稀有奖励：主题头像“花语”<br>开放游览者列表“[[岁的界园志异/游览者列表#2026年2月_见剑|见剑]]”——[[陈]]
+|-
+| 2026/1/24 || 内容拓展Ⅱ：落子无悔
+| 追加3个游戏难度<br>追加？？个主题关卡：普通作战？？个，祸乱？？个，险路恶敌关卡？？个<br>追加1个游戏结局<br>新增3个分队<br>新增？？个不期而遇事件<br>新增33个收藏品，30个通宝、5个通宝品相<br>新增？？个古今学识节点<br>新增“岁时醒觉”“留钱”机制<br>限时开放预设参数功能
+|-
+| 2026/1/9 || 优化更新
+| 钱盒投钱新增“跳过投钱动画”及通宝变化提示<br><!--通宝投出后的变化时点从“投出后”更改为“下次投钱前” {{popup|内容=由此，对于已投出的“投出后会变化”的通宝，在下次投钱前，仍可以以原来的状态参与事件中的投钱判定}}<br>-->事件投钱判定的钱盒状态描述更新
+|-
+| 2026/1/1 || ——
+| 开放[[#游园纪念|游园纪念]]等级至Lv140，包含稀有奖励：主题场景“游园”<br>开放游览者列表“[[岁的界园志异/游览者列表#2026年1月_个中滋味|个中滋味]]”——[[余]]
+|-
+| 2025/12/1 || ——
+| 开放[[#游园纪念|游园纪念]]等级至Lv125，包含稀有奖励：主题可交互家具“入境”、老鲤形象时装“鉴浮生”<br>开放游览者列表“[[岁的界园志异/游览者列表#2025年12月_生生不息|生生不息]]”——[[黍]]
+|-
+| 2025/11/1 || ——
+| 开放[[#游园纪念|游园纪念]]等级至Lv110，包含稀有奖励：界园印象家具收藏包二、模组数据整合箱<br>开放游览者列表“[[岁的界园志异/游览者列表#2025年11月_塞下曲|塞下曲]]”——[[重岳]]
+|-
+| 2025/10/16 || 内容拓展Ⅰ：无中生有
+| 追加27个主题关卡：普通作战4个，祸乱18个（包含16个重名差分）<br>狭路相逢关卡2个<br>险路恶敌3个（含2个5层Boss关卡变体）<br>[[小八界]]作为彩蛋敌人加入关卡<br>追加1个游戏结局<br>新增3个分队<br>新增1个不期而遇事件、1个故肆事件(差分)、1个误入奇境事件、1个杂疑事件<br>新增28个收藏品，10个通宝，2个通宝品相<br>新增3个古今学识节点
+|-
+| 2025/10/9 || 优化更新
+| 岁兽残识节点优化：<br>优化岁兽残识节点美术表现<br><易与>通过后，可在节点详情处确认该节点剩余未购买的商品<br><常乐>通过后，可在节点详情处确认该节点事件类型<br><杂疑>存形失意中“以众志思结构”选项的炎国阵营判定对象从“所属阵营”更改为“所属或隐藏阵营”，新增1个通过选项，额外新增与烛火/票券相关的判定选项<br>新增<抉择>节点，原属于<传说>节点的事件[[岁的界园志异/事件一览#榆蝶|'''榆蝶''']]被移动至此节点<br><狭路相逢>追加挑战成功以燃烛的选择<br><诡意行商>1–5层追加1个商品栏位<br>本月委托栏新增乙类委托“挑战者”
+|-
+| 2025/10/1 || ——
+| 开放[[#游园纪念|游园纪念]]等级至Lv95，包含稀有奖励：炎狱炎熔形象时装“镇邪焱”<br>开放游览者列表“[[岁的界园志异/游览者列表#2025年10月_今朝醉|今朝醉]]”——[[令]]
+|-
+| 2025/9/1 || ——
+| 开放[[#游园纪念|游园纪念]]等级至Lv80，包含稀有奖励：界园印象家具收藏包一、界面主题“悬想”<br>开放游览者列表“[[岁的界园志异/游览者列表#2025年9月_我见青山|我见青山]]”——[[夕]]
+|-
+| 2025/8/1 || ——
+| 开放[[#游园纪念|游园纪念]]等级至Lv65，包含稀有奖励：高级资深干员技巧集<br>开放游览者列表“[[岁的界园志异/游览者列表#2025年8月_小玩意|小玩意]]”——[[年]]
+|-
+| 2025/7/15 || 正式上线
+| 开放[[#游园纪念|游园纪念]]等级至Lv50，包含稀有奖励：干员[[电弧]]及其信物<br>开放游览者列表“[[岁的界园志异/游览者列表#2025年7月_忆峥嵘|忆峥嵘]]”——[[左乐]]<br>新增87个主题关卡：普通作战27个，祸乱21个（包含11个重名差分）<br>狭路相逢关卡5个（包含3个重名差分），明烛试炼10个（包含5个重名差分）<br>险路恶敌9个（含3个中层Boss关卡及其升级版、3个最终Boss关卡）<br>鸭爵与雇员4个，特殊挑战11个<br>共3个游戏结局<br>新增23个不期而遇事件、14个传说事件、1个故肆事件、1个误入奇境事件、2个杂疑事件<br>新增233个收藏品
+|}
+
+==开始探索==
+开始探索前，你需要选择一个游戏模式，它将决定最最基础的游玩方式。
+{{cbox2|lv=3|text=无论使用何种游戏模式游玩，开始探索后都会有一分钟的“打扫园林时间”，在此期间内结束探索无法立刻开始下一次探索。}}
+
+=== 常规行动 ===
+{{#vardefine:lookbox|<span style="background: #15463b;color:#fff;padding-inline: 1em;border-radius: 50px;cursor: help;box-shadow: 0 2px 5px #15463b96;white-space: nowrap;">{{mdi|stop-circle}} 查看钱盒</span>}}
+{{#vardefine:lookbox_mini|<span style="background: #15463b;color:#fff;padding-inline: 1em;border-radius: 50px;cursor: help;box-shadow: 0 2px 5px #15463b96;white-space: nowrap;">{{mdi|stop-circle}}</span>}}
+{{UnlockMobileImg|.is-init-values}}
+{| class="wikitable is-init-values prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:white;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|ticket-account|color=violet}} 招募券留存
+| 上限{{color|violet|4}}
+! style="background: #000;" | {{mdi|ticket-confirmation|color=#469b9b}} 票券
+| {{color|white|0}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 钱盒容量
+|-
+| colspan=4 | 7枚，其中的【随盒赠钱】随分队不同各异
+|}
+标准的集成战略游戏模式。在此模式下，还需要选择一个'''游戏难度'''。
+
+本主题的难度为进阶式扩展难度。玩家将可在重重条件的制约下逐级挑战增加的难度，并以此获得追加的探索得分。
+
+从<请君入园>难度开始，通关一个难度等级即可解锁其下一级的难度等级。
+
+{| class="wikitable" style="text-align:center;white-space:normal"
+! colspan=8 | 游戏难度
+|-
+! 
+! 难度
+! 等级 {{popup|内容=按叠加方向叠加后的'''最终值'''<br>加粗等级为触发游览者增益的等级阈值，详见后述}}
+! 追加条件 {{popup|内容=按叠加方向'''逐个应用生效'''；此类条件中，同类百分比提升效果作叠乘计算，其余为叠加<br>此处移除了游览者增益信息，详见后述}}
+! 得分效率 {{popup|内容=按叠加方向叠加后的'''最终值'''}}
+! 敌人难度 {{popup|内容=每进入一个新的区域时（含第1层，不含是非境），敌方单位的'''攻击力'''和'''生命值{{color|red|提升至（1+敌人难度%）倍}}'''，与追加条件、收藏品、紧急难度加成等作叠乘计算。<br>下述敌人除外：[[“饮露餐风”]]、职业为装置的敌方单位}}
+! 岁时天象 {{popup|内容=触发'''岁时'''时的岁时效果等级}}
+! 品相出土率 {{popup|内容=获得通宝时，品相效果的获得概率}}
+|- style="background:#d9fff3; color:#132229;"
+| style="vertical-align:top;"|{{mdi|rhombus}}
+| style="text-align:left;" | '''请君入园'''<br>''大门已开，欢迎入内''
+| 0 
+| style="text-align:left;" | 初始生命值上限更高，岁兽残识中的敌人极为虚弱 {{popup|内容=最大生命值×0.5，攻击力×0.75（效果叠乘）}}<br>{{修正|所有敌人最大生命值-20%，攻击力-20%（仅限该难度）|原因=7|name=注}}
+| ±0%
+| ——
+| 朦胧
+| 低
+|- style="background:#d9fff3; color:#132229;"
+| {{mdi|arrow-down}}
+| style="text-align:left;" | '''请君入园·1'''
+| 1
+| style="text-align:left;" | 初始目标生命上限-2<br>{{修正|所有敌人最大生命值-10%，攻击力-10%（仅限该难度）|原因=7|name=注}}
+| +5%
+| ——
+| ~
+| ~
+|- style="background:#d9fff3; color:#132229;"
+| 
+| style="text-align:left;" | '''请君入园·2'''
+| 2
+| style="text-align:left;" | 岁时的影响更加强大
+| +10%
+| ——
+| ~
+| ~
+|- style="background:linear-gradient(90deg, #d9fff3,#73e5c2 50%); color:#132229;"
+|
+| style="text-align:left;" | '''请君入园·3'''
+| <span style="color: #e8f6ff; text-shadow: -2px -2px 3px #458B74, 0 -2px 3px #e47b83, 2px -2px 3px #e47b83, -2px 0px 3px #458B74, 2px 0px 3px #e47b83, -2px 2px 3px #458B74, 0px 2px 3px #458B74, 2px 2px 3px #458B74;
+">'''3'''</span>
+| style="text-align:left;" | 初始钱盒加入{{color|#911c30|'''3枚'''}}大炎通宝 {{popup|内容=这在降低原有随盒赠钱投出几率的同时，也使得钱盒的通宝容量+3（7→10）}}<br><center>{{popup|图标={{#var:lookbox}}|交互=1|宽度=800|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=3|钱盒宽度=200|钱盒背景=#FDF7EE|分队通宝=yes|钱盒类型=2}}
+}}
+</center>
+| +15%
+| ——
+| ~
+| 标准
+|- style="background:#d9fff3; color:#132229;"
+| 
+| style="text-align:left;" | '''请君入园·4'''
+| 4
+| style="text-align:left;" | [[便符]]与[[受符]]的生命值+50%，其余所有敌人的生命值+40%<br>※不包括职业为装置的敌方单位
+| +20%
+| +1
+| ~
+| ~
+|- style="background:#d9fff3; color:#132229;"
+| 
+| style="text-align:left;" | '''请君入园·5'''
+| 5
+| style="text-align:left;" | 所有敌人受到物理和法术伤害降低10％{{popup|内容=本质为三个效果：<br>普通敌人受到的物理和法术伤害降低10%<br>精英敌人受到的物理和法术伤害降低10%<br>领袖敌人受到的物理和法术伤害降低10%}}<br>※不包括职业为装置的敌方单位
+| +25%
+| +2
+| ~
+| ~
+|- style="background:linear-gradient(90deg, #d9fff3,#73e5c2 50%); color:#132229;"
+| 
+| style="text-align:left;" | '''请君入园·6'''
+| <span style="color: #e8f6ff; text-shadow: -2px -2px 3px #458B74, 0 -2px 3px #e47b83, 2px -2px 3px #e47b83, -2px 0px 3px #458B74, 2px 0px 3px #e47b83, -2px 2px 3px #458B74, 0px 2px 3px #458B74, 2px 2px 3px #458B74;
+">'''6'''</span>
+| style="text-align:left;" | <span style="opacity: 0.5;">（岁时效果从朦胧提升至真切）</span><br><del/>出现新的岁时<del>
+| +30%
+| +3
+| 真切
+| 中
+|- style="background:#d9fff3; color:#132229;"
+| 
+| style="text-align:left;" | '''请君入园·7'''
+| 7
+| style="text-align:left;" | 初始钱盒中的大炎通宝替换为特殊厉钱 {{popup|内容=包括初始钱盒及【请君入园·3】加入的【大炎通宝】共四枚，替换为【随盒赠钱】中{{color|#911c30|'''四厉煞'''}}各一枚}}<br>岁兽残识中的敌人不再虚弱<br><center>{{popup|图标={{#var:lookbox}}|交互=1|宽度=800|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=3|钱盒宽度=200|钱盒背景=#FDF7EE|分队通宝=yes|钱盒类型=3}}
+}}
+</center>
+| +35%
+| +4
+| ~
+| ~
+|- style="background:#d9fff3; color:#132229;"
+| 
+| style="text-align:left;" | '''请君入园·8'''
+| 8
+| style="text-align:left;" | 招募五星干员希望消耗+1<br>精英和领袖敌人防御力、生命值+20%
+| +40%
+| +5
+| ~
+| ~
+|- style="background:linear-gradient(90deg, #d9fff3,#73e5c2 50%); color:#132229;"
+| 
+| style="text-align:left;" | '''请君入园·9'''
+| <span style="color: #e8f6ff; text-shadow: -2px -2px 3px #458B74, 0 -2px 3px #e47b83, 2px -2px 3px #e47b83, -2px 0px 3px #458B74, 2px 0px 3px #e47b83, -2px 2px 3px #458B74, 0px 2px 3px #458B74, 2px 2px 3px #458B74;
+">'''9'''</span>
+| style="text-align:left;" | 岁兽残识中的作战{{color|#911c30|'''最低数量增加'''}}<br>可同时部署人数-1
+| +45%
+| +6
+| ~
+| 高
+|- style="background:#d9fff3; color:#132229;"
+| 
+| style="text-align:left;" | '''请君入园·10'''
+| 10
+| style="text-align:left;" | [[受符]]的干员攻击力{{color|#911c30|'''-50%'''}}<br>初始目标生命上限-2
+| +50%
+| +7
+| ~
+| ~
+|- style="background:linear-gradient(180deg, #d9fff3, #254937); color:white;"
+| {{mdi|alert}}
+| colspan=8 | {{mdi|chevron-down}} '''—— 以下难度较大，请谨慎选择 ——''' {{mdi|chevron-down}}
+|- style="background: #254937;color: #fff;"
+| 
+| style="text-align:left;" | '''请君入园·11'''
+| 11
+| style="text-align:left;" | 可留存的招募券数量{{color|yellow|'''-2'''}}<br>所有敌人的攻击力+20%<br>※不包括职业为装置的敌人
+| +50%
+| +10
+| ~
+| ~
+|- style="background: #254937;color: #fff;"
+| 
+| style="text-align:left;" | '''请君入园·12'''
+| 12
+| style="text-align:left;" | <span style="opacity: 0.5;">（岁时的效果从真切提升至入髓）</span><br>刷新商店和重新投钱{{color|yellow|'''基础消耗票券+1'''}}
+| +50%
+| +11
+| 入髓
+| ~
+|- style="background: #254937;color: #fff;"
+| 
+| style="text-align:left;" | '''请君入园·13'''
+| 13
+| style="text-align:left;" | [[雕伥|{{color|cyan|雕伥}}]]的最大生命值+50%（与厉-安硕鼷加算叠加）<br>“[[易|{{color|cyan|易}}]]”切换晦明状态后获得的屏障{{color|yellow|'''提升至150%'''}}
+| +50%
+| +12
+| ~
+| ~
+|- style="background: #254937;color: #fff;"
+| 
+| style="text-align:left;" | '''请君入园·14'''
+| 14
+| style="text-align:left;" | 领袖敌人受到伤害{{修正|在请君入园·5的基础上改为|原因=7|name=注}}降低20％<br>[[“岁”|{{color|cyan|“岁”}}]]、[[“岁躯”|{{color|cyan|“岁躯”}}]]的攻击力提升{{color|yellow|'''至150%'''}}<br>遭到[[“岁”|{{color|cyan|“岁”}}]]、[[“岁躯”|{{color|cyan|“岁躯”}}]]拍击并退场的干员，再部署时间{{color|yellow|'''提升至90秒'''}}
+| +50%
+| +13
+| ~
+| ~
+|- style="background: #254937;color: #fff;"
+| 
+| style="text-align:left;" | '''请君入园·15'''
+| 15
+| style="text-align:left;" | 招募六星干员希望消耗+1<br>[[受符|{{color|cyan|受符}}]]的{{color|yellow|'''效果半径+0.8'''，并在每次造成伤害时额外造成一次'''攻击力20%的灼燃损伤'''}}<br>“[[瑕|{{color|cyan|瑕}}]]”的攻击力和生命值+50%
+| +50%
+| +15
+| ~
+| ~
+|- style="background:linear-gradient(#254937, #0000), linear-gradient(#0005, #0005), linear-gradient(90deg, #083f23, #ca775f, #ad3860, #692851, #4f0c1e); color:white;"
+| {{mdi|alert|color=#ff9090}}
+| colspan=8 | '''{{mdi|chevron-down}} —— 【内容拓展·Ⅱ】新增 —— {{mdi|chevron-down}}<br>{{color|#ff9090|以下难度极大，请谨慎选择}}'''
+|- style="background:linear-gradient(#0005, #0005), linear-gradient(90deg, #083f23, #ca775f, #ad3860, #692851, #4f0c1e); color:white;"
+|
+| style="text-align:left;" | {{color|#ff6464|'''请君入园·16'''}}
+| 16
+| style="text-align:left;" |所有敌人攻击速度+20<br>“[[后兽|{{color|cyan|后兽}}]]”的生命值{{color|yellow|'''提升至200%'''}}，“[[矩兽|{{color|cyan|矩兽}}]]”的攻击力{{color|yellow|'''提升至200%'''}}<br>“后兽”召唤的敌人有所不同（详见对应关卡情报）
+| +50%
+| +18
+| ~
+| ~
+|- style="background:linear-gradient(#0005, #0005), linear-gradient(90deg, #083f23, #ca775f, #ad3860, #692851, #4f0c1e); color:white;"
+|
+| style="text-align:left;" | {{color|#ff6464|'''请君入园·17'''}}
+| 17
+| style="text-align:left;" |领袖敌人攻击力+20%<br>指点迷津中招募及进阶干员减少希望变为1<br>【醉生】/【谋炎】在待部署区添加的[[宿傲|{{color|cyan|宿傲}}]]/[[宿怒|{{color|cyan|宿怒}}]]数量+1<br>“[[敛傲|{{color|cyan|敛傲}}]]”“[[愠怒|{{color|cyan|愠怒}}]]”的攻击力{{color|yellow|'''提升至200%'''}}
+| +50%
+| +21
+| ~
+| ~
+|- style="background:linear-gradient(#0005, #0005), linear-gradient(90deg, #083f23, #ca775f, #ad3860, #692851, #4f0c1e); color:white;"
+|
+| style="text-align:left;" | {{color|#ff6464|'''请君入园·18'''}}
+| 18
+| style="text-align:left;" |重新投钱会消耗更多的票券 {{popup|颜色=cyan|内容=取消【请君入园·12】的“投钱基础消耗票券+1”效果，改为按投钱次数急剧变化<br>※从第1次主动投钱开始，依次为：1、2、2、4、6、9、9、9……}}<br>部分特殊作战，以及{{color|yellow|'''从'''}}第四层开始的普通战斗、紧急作战与{{color|yellow|'''险路恶敌'''}}出现额外的敌人<br>※额外敌人请参照各关卡情报<br>“[[朔壳|{{color|cyan|朔壳}}]]”闪避所有非自身阻挡单位的物理与法术伤害
+| +50%
+| +25
+| ~
+| ~
+|}
+<references/>
+在本主题中，当玩家挑战特定难度时，还会获得不同的游览者增益：
+* '''多元化展现'''
+: 当玩家挑战'''3~5、6~8、9及以上'''难度等级时，【[[岁的界园志异/珍玩集册#No.？？？ 多元奇物|多元奇物]]】类别收藏品的效果将会分别从现代的获得'''近代的'''、'''古代的'''和'''史前的'''强化。
+* '''游人背囊'''
+: 当玩家挑战3或以上难度等级时，若已在【古今学识】中点亮了对应节点，将会自动生效对应增益：
+:* 难度等级在3或以上时，<《筑经》>生效；
+:* 难度等级在6或以上时，<《启功记》>生效；
+:* 难度等级在9或以上时，<《设园通鉴》>生效。
+: 关于这些节点的信息请参阅“[[#古今学识|古今学识]]”一节。
+
+选择难度并开始后将位于'''检票口'''并开始探索准备阶段。此阶段放弃探索将无法结算和获取奖励。
+
+'''1. 选择分队'''
+
+选择具有全局效果的分队。
+
+※本次主题新增若干分队，之前的分队效果亦有所调整
+
+※部分分队可在【[[#古今学识|古今学识]]】中点亮节点以解锁和提升效果，
+* 序号表示任意难度均可生效的升级效果；升级效果按①→②的顺序叠加或提升。
+* {{color|#14b4a3|'''<???>'''}}为相应效果的生效条件，其中{{color|#14b4a3|'''<X+>'''}}表示需要至少X难度等级才会生效的升级效果。对应效果会以<span style="text-decoration:underline dotted #14b4a3 2px;color:#14b4a3;">点状下划线</span>提示。
+{{#vardefine:newbadge|<span style="background: linear-gradient(90deg, #e25884, #399383); color: white; padding: 0px 5px; border-radius: 2px;font-family:serif;">新</span>}}
+{| class="wikitable" style="text-align:center;white-space:normal"
+|-
+! 分队 !! 效果 !! 分队通宝{{popup|内容=除一枚（游客分队为多枚）“分队通宝”外，所有分队的钱盒构成均完全一致}} !! 解锁条件
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 26.png|50px|link=]]<br>{{#var:newbadge}} 高台突破分队
+| 招募4星及以上【术师】【狙击】【医疗】【辅助】干员时希望降低2点
+|{{:岁的界园志异/通宝图标|rogue_5_copper_B_10|投木炎延|衡钱}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=投木炎延|通宝1图标=rogue_5_copper_B_10|通宝1币制=衡钱}}
+}}
+| 拥有合计至少4名术师、狙击、医疗或辅助干员完成游戏结局
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 27.png|50px|link=]]<br>{{#var:newbadge}} 地面突破分队
+| 招募4星及以上【先锋】【近卫】【重装】【特种】干员时希望降低2点
+|{{:岁的界园志异/通宝图标|rogue_5_copper_B_10|投木炎延|衡钱}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=投木炎延|通宝1图标=rogue_5_copper_B_10|通宝1币制=衡钱}}
+}}
+| 拥有合计至少4名先锋、近卫、重装或特种干员完成游戏结局
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 28.png|50px|link=]]<br>{{#var:newbadge}} 游客分队
+| 钱盒容量+1{{color|#14b4a3|''' ① {{mdi|arrow-right}} +2'''}}，{{color|#14b4a3|''' ① 票券 +3'''}}{{color|#00665c|''' ② {{mdi|arrow-right}} +4'''}}。投钱时额外投出1{{color|#14b4a3|''' ①{{mdi|arrow-right}} 2'''}}{{color|#00665c|''' ② {{mdi|arrow-right}} 3'''}}枚通宝。<br>{{color|#00665c|''' ② 初始携带“[[岁的界园志异/藏钱木盒#烽火台|花-烽火台]]”'''}}
+|<div style="display:flex;justify-content:center;align-items:center;flex-wrap:nowrap;gap:3px;width:fit-content;margin:0 auto;"><span><div style="display:flex;">{{:岁的界园志异/通宝图标|rogue_5_copper_B_08|金寒水衍|衡钱}}{{:岁的界园志异/通宝图标|rogue_5_copper_B_09|火灼土沃|花钱}}</div>{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容={{:岁的界园志异/钱盒预览|钱盒长度=3|钱盒宽度=150|钱盒背景=#FDF7EE
+|通宝1名称=金寒水衍|通宝1图标=rogue_5_copper_B_08|通宝1币制=衡钱
+|通宝2名称=火灼土沃|通宝2图标=rogue_5_copper_B_09|通宝2币制=花钱
+|通宝3名称=奇土生金|通宝3图标=rogue_5_copper_B_06|通宝3币制=衡钱
+|通宝4名称=水生木护|通宝4图标=rogue_5_copper_B_07|通宝4币制=衡钱
+|通宝5名称=金寒水衍|通宝5图标=rogue_5_copper_B_08|通宝5币制=衡钱
+|通宝6名称=火灼土沃|通宝6图标=rogue_5_copper_B_09|通宝6币制=花钱
+|通宝7名称=大炎通宝|通宝7图标=rogue_5_copper_B_01|通宝7币制=衡钱
+|通宝8名称=投木炎延|通宝8图标=rogue_5_copper_B_10|通宝8币制=衡钱
+}}}}</span><span>{{color|darkgray|{{mdi|plus|size=20px}}}}</span><span><div style="display:flex;">{{:岁的界园志异/通宝图标|rogue_5_copper_B_10|投木炎延|衡钱|数量={{color|#14b4a3|①}}}}</div>{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容={{:岁的界园志异/钱盒预览|钱盒长度=3|钱盒宽度=150|钱盒背景=#FDF7EE
+|通宝1名称=金寒水衍|通宝1图标=rogue_5_copper_B_08|通宝1币制=衡钱
+|通宝2名称=火灼土沃|通宝2图标=rogue_5_copper_B_09|通宝2币制=花钱
+|通宝3名称=投木炎延|通宝3图标=rogue_5_copper_B_10|通宝3币制=衡钱
+|通宝4名称=奇土生金|通宝4图标=rogue_5_copper_B_06|通宝4币制=衡钱
+|通宝5名称=水生木护|通宝5图标=rogue_5_copper_B_07|通宝5币制=衡钱
+|通宝6名称=金寒水衍|通宝6图标=rogue_5_copper_B_08|通宝6币制=衡钱
+|通宝7名称=火灼土沃|通宝7图标=rogue_5_copper_B_09|通宝7币制=花钱
+|通宝8名称=大炎通宝|通宝8图标=rogue_5_copper_B_01|通宝8币制=衡钱
+|通宝9名称=投木炎延|通宝9图标=rogue_5_copper_B_10|通宝9币制=衡钱
+}}}}</span><span>{{color|darkgray|{{mdi|sync|size=20px}}}}</span><span><div style="display:flex;">{{:岁的界园志异/通宝图标|rogue_5_copper_E_28|烽火台|花钱|数量={{color|#00665c|②}}}}</div>{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容={{:岁的界园志异/钱盒预览|钱盒长度=3|钱盒宽度=150|钱盒背景=#FDF7EE
+|通宝1名称=金寒水衍|通宝1图标=rogue_5_copper_B_08|通宝1币制=衡钱
+|通宝2名称=火灼土沃|通宝2图标=rogue_5_copper_B_09|通宝2币制=花钱
+|通宝3名称=烽火台|通宝3图标=rogue_5_copper_E_28|通宝3币制=花钱
+|通宝4名称=奇土生金|通宝4图标=rogue_5_copper_B_06|通宝4币制=衡钱
+|通宝5名称=水生木护|通宝5图标=rogue_5_copper_B_07|通宝5币制=衡钱
+|通宝6名称=金寒水衍|通宝6图标=rogue_5_copper_B_08|通宝6币制=衡钱
+|通宝7名称=火灼土沃|通宝7图标=rogue_5_copper_B_09|通宝7币制=花钱
+|通宝8名称=大炎通宝|通宝8图标=rogue_5_copper_B_01|通宝8币制=衡钱
+|通宝9名称=投木炎延|通宝9图标=rogue_5_copper_B_10|通宝9币制=衡钱
+}}}}</span></div>
+| 古今学识中解锁【《须知篇》】
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 29.png|50px|link=]]<br>{{#var:newbadge}} 司岁台分队
+| 可留存的招募券数量上限+1{{color|#14b4a3|''' ① {{mdi|arrow-right}} +2'''}}{{color|#00665c|''' ② {{mdi|arrow-right}} +3'''}}，<br>每进入新的一层，若留存招募券数量未达到上限，则获得一{{color|#14b4a3|''' ① {{mdi|arrow-right}} 二'''}}张随机的招募券并留存。<br>{{color|#00665c|''' ② 进入指点迷津时，希望+2'''}}
+|{{:岁的界园志异/通宝图标|rogue_5_copper_B_10|投木炎延|衡钱}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=投木炎延|通宝1图标=rogue_5_copper_B_10|通宝1币制=衡钱}}
+}}
+| 古今学识中解锁【《制烛篇》】
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 30.png|50px|link=]]<br>{{#var:newbadge}} 天师府分队
+| 第二层、四层{{color|#14b4a3|''' ① {{mdi|arrow-right}}每次'''}} 进入岁兽残识时，剩余烛火+1{{color|#00665c|''' ② {{mdi|arrow-right}}+2'''}}，可以在安全的角落进入岁兽残识。<br>
+{{color|#00665c|''' ② 且完成所有拾遗、传说、杂疑、祸乱节点后分别获得收藏品奖励'''{{popup|内容=拾遗：随机获得2个战斗藏品<br>传说：随机获得2个'''险路恶敌'''可获得的藏品（包括：老者面，家常小炒，异食兽像，吉运有三，铿金征鼓，匠影，电弧的掌机，契心聆铃，Scout的狙击镜，生还者合约，无惧之刃，教母的信物，黑色郁金香，惊堂木<br>杂疑：随机获得2个'''险路恶敌'''可获得的藏品<br>祸乱：随机获得3个战斗藏品}}}}
+|{{:岁的界园志异/通宝图标|rogue_5_copper_B_10|投木炎延|衡钱}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=投木炎延|通宝1图标=rogue_5_copper_B_10|通宝1币制=衡钱}}
+}}
+| 古今学识中解锁【《劝学篇》】
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 1.png|50px|link=]]<br>指挥分队
+| 目标生命上限+2<span style="text-decoration:underline dotted #14b4a3 2px;color:#14b4a3;">{{mdi|arrow-right}}+4</span><sup style="color:#14b4a3">'''<3+>'''</sup>，每次战斗后额外回复1目标生命。<span style="text-decoration:underline dotted #14b4a3 2px;color:#14b4a3;">初始携带“时光之末”</span><sup style="color:#14b4a3">'''<3+>'''</sup>
+|{{:岁的界园志异/通宝图标|rogue_5_copper_B_09|火灼土沃|花钱}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=火灼土沃|通宝1图标=rogue_5_copper_B_09|通宝1币制=花钱}}
+}}
+| ''初始解锁''
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 2.png|50px|link=]]<br>特勤分队 
+| 可携带干员+2，可同时部署人数+2<br>初始招募五名罗德岛预备干员<span style="text-decoration:underline dotted #14b4a3 2px;color:#14b4a3;"><span style="color:#14b4a3;">及{{:集成战略/招募标签|临时招募|color=blue|icon=蓝临时}}[[电弧|电弧]]</span></span><sup style="color:#14b4a3">'''<精2电弧解锁>'''</sup>
+|{{:岁的界园志异/通宝图标|rogue_5_copper_B_08|金寒水衍|衡钱}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=金寒水衍|通宝1图标=rogue_5_copper_B_08|通宝1币制=衡钱}}
+}}
+| ''初始解锁''
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 3.png|50px|link=]]<br>后勤分队
+|初始源石锭+20，初始希望+2，<span style="text-decoration:underline dotted #14b4a3 2px;color:#14b4a3;">初始携带通宝“[[岁的界园志异/藏钱木盒#茧成绢|茧成绢]]”{{popup|内容=替换一枚【投木炎延】}}</span><sup style="color:#14b4a3">'''<6+>'''</sup>
+|<div style="display:flex;justify-content:center;align-items:center;flex-wrap:nowrap;gap:3px;width:fit-content;margin:0 auto;"><span>{{:岁的界园志异/通宝图标|rogue_5_copper_B_10|投木炎延|衡钱}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容={{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=投木炎延|通宝1图标=rogue_5_copper_B_10|通宝1币制=衡钱}}}}</span><span>{{color|darkgray|{{mdi|sync|size=20px}}}}</span><span>{{:岁的界园志异/通宝图标|rogue_5_copper_R_08|茧成绢|花钱|数量={{color|#14b4a3|<6+>}}}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容={{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=茧成绢|通宝1图标=rogue_5_copper_R_08|通宝1币制=花钱}}}}</span></div>
+| ''初始解锁''
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 5.png|50px|link=]]<br>突击战术分队
+|招募和进阶4星以上的【近卫】或【先锋】干员时希望降低1点，<br>{{修正|招募的第一个该职业干员必定|原文=首次招募时|原因=8|name=注}}为直升状态{{popup|内容=执行初始招募和探索中通过招募券招募时，若招募列表中存在对应职业的干员，则触发【职业全员直升】：选择所有持有且满足条件的干员共99999名，其中每名干员独立判定，各有100%的概率直升。<br>在触发【职业全员直升】的状态下，招募（不包括进阶）非助战，且非临时招募的4★或更高稀有度的对应职业干员后，后续招募不再触发【职业全员直升】（即“完成首次招募”从而被消耗）。<br>'''※本质上仍然是随机直升判定，故直升对象不包括临时招募和助战招募的干员'''<br>※所有目标职业共享消耗状态<br>※若招募券自身存在直升效果，则这些效果将会互相叠加（例如【前线统合资深招募券】会在触发【近锋职业全员直升】的同时依旧判定重装与特种职业干员的随机直升）}}，并更容易购买到相应职业的招募券
+|{{:岁的界园志异/通宝图标|rogue_5_copper_B_03|北刺面|厉钱}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=北刺面|通宝1图标=rogue_5_copper_B_03|通宝1币制=厉钱}}
+}}
+| 拥有合计至少5名先锋或近卫干员完成游戏结局
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 6.png|50px|link=]]<br>堡垒战术分队
+|招募和进阶4星以上的【重装】或【辅助】干员时希望降低1点，<br>{{修正|招募的第一个该职业干员必定|原文=首次招募时|原因=8|name=注}}为直升状态，并更容易购买到相应职业的招募券
+|{{:岁的界园志异/通宝图标|rogue_5_copper_B_02|西廉贞|厉钱}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=西廉贞|通宝1图标=rogue_5_copper_B_02|通宝1币制=厉钱}}
+}}
+| 拥有合计至少5名重装或辅助干员完成游戏结局
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 7.png|50px|link=]]<br>远程战术分队
+|招募和进阶4星以上的【医疗】或【狙击】干员时希望降低1点，<br>{{修正|招募的第一个该职业干员必定|原文=首次招募时|原因=8|name=注}}为直升状态，并更容易购买到相应职业的招募券
+|{{:岁的界园志异/通宝图标|rogue_5_copper_B_04|南见山|厉钱}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=南见山|通宝1图标=rogue_5_copper_B_04|通宝1币制=厉钱}}
+}}
+| 拥有合计至少5名医疗或狙击干员完成游戏结局
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 8.png|50px|link=]]<br>破坏战术分队
+|招募和进阶4星以上的【术师】或【特种】干员时希望降低1点，<br>{{修正|招募的第一个该职业干员必定|原文=首次招募时|原因=8|name=注}}为直升状态，并更容易购买到相应职业的招募券
+|{{:岁的界园志异/通宝图标|rogue_5_copper_B_05|东缺角|厉钱}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=东缺角|通宝1图标=rogue_5_copper_B_05|通宝1币制=厉钱}}
+}}
+| 拥有合计至少5名术师或特种干员完成游戏结局
+|-
+|style="background-color:#212121;color:white;"|[[文件:集成战略 分队 10.png|50px|link=]]<br>高规格分队
+|<span style="text-decoration:underline dotted #14b4a3 2px;color:#14b4a3;">初始招募时额外获得一张随机精锐招募券，4星及</span><sup style="color:#14b4a3">'''<9+>'''</sup>5星干员招募时都为直升状态
+|{{:岁的界园志异/通宝图标|rogue_5_copper_B_10|投木炎延|衡钱}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=投木炎延|通宝1图标=rogue_5_copper_B_10|通宝1币制=衡钱}}
+}}
+| ''初始解锁''
+|-
+|colspan=4 style="background: linear-gradient(270deg,#567397,transparent 2em);"|'''【内容拓展·Ⅰ】追加分队'''
+|-
+|style="background: linear-gradient(135deg, #90B3DF, #212121 20%);color:white;"|[[文件:集成战略 分队 31.png|50px|link=]]<br>{{#var:newbadge}} 花团锦簇分队
+|在筹谋中消耗的目标生命值固定为1；<br>如果投钱时至少投出1枚花钱，获得1票券{{popup|内容=可对所有投钱生效，包括事件中用于检定的投钱}}；初始携带通宝“[[岁的界园志异/藏钱木盒#初有文|初有文]]” 
+|{{:岁的界园志异/通宝图标|rogue_5_copper_U_5|初有文|衡钱}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=初有文|通宝1图标=rogue_5_copper_U_5|通宝1币制=衡钱}}
+}}
+||  【内容拓展 · 一】后，<br>在多局游戏中累计重新投钱10次
+|-
+|style="background: linear-gradient(135deg, #90B3DF, #212121 20%);color:white;"|[[文件:集成战略 分队 32.png|50px|link=]]<br>{{#var:newbadge}} 棋行险着分队
+|至少有1枚厉钱被投出时，作战与紧急作战更容易出现宝箱；<br>初始携带“[[岁的界园志异/珍玩集册#“福祸相依”|福祸相依]]”；初始携带通宝“[[岁的界园志异/藏钱木盒#梦奇物|梦奇物]]” 
+|{{:岁的界园志异/通宝图标|rogue_5_copper_F_23|梦奇物|厉钱}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=梦奇物|通宝1图标=rogue_5_copper_F_23|通宝1币制=厉钱}}
+}}
+||  【内容拓展 · 一】后，<br>在多局游戏中累计获取非初始厉钱20次
+|-
+|style="background: linear-gradient(135deg, #90B3DF, #212121 20%);color:white;"|[[文件:集成战略 分队 33.png|50px|link=]]<br>{{#var:newbadge}} 岁影回音分队
+|随机获得一个变化过的其他分队的效果 {{popup|内容=共有17种不同组合，详见下方表格}}
+|{{:岁的界园志异/通宝图标|rogue_5_copper_B_10|投木炎延|衡钱}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=投木炎延|通宝1图标=rogue_5_copper_B_10|通宝1币制=衡钱}}
+}}<div style="display: flex;justify-content: center;align-items: center;margin-top: 0.5em;">'''※部分{{color|#14b4a3|效果组合}}下替换该通宝'''</div>
+| 【内容拓展 · 一】后，<br>完成一次游戏结局
+|-
+|colspan=4 style="background: linear-gradient(270deg,#c5b132,transparent 2em);"|'''【内容拓展·Ⅱ】追加分队'''
+|-
+|style="background: linear-gradient(135deg, #c5b132, #212121 20%);color:white;"|[[文件:集成战略 分队 34.png|50px|link=]]<br>{{#var:newbadge}} 代理人分队
+|进入部分非战斗节点时，会出现[[岁的界园志异/事件一览/代理人|额外选项]]。<br>进入非战斗及杂疑节点时，有概率使希望、目标生命上限、留存券上限或源石锭+1{{popup|内容=希望+1：50%<br>源石锭+1：80%<br>目标生命上限+1：30%<br>留存券上限+1：5%}}
+|{{:岁的界园志异/通宝图标|rogue_5_copper_B_10|投木炎延|衡钱}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=投木炎延|通宝1图标=rogue_5_copper_B_10|通宝1币制=衡钱}}
+}}
+||  【内容拓展 ·二】后，<br>在多局游戏中累计获得收藏品10次
+|-
+|style="background: linear-gradient(135deg, #c5b132, #212121 20%);color:white;"|[[文件:集成战略 分队 35.png|50px|link=]]<br>{{#var:newbadge}} 知学分队
+|初始招募时额外获得1张高级资深干员招募券，可以购买到高级资深干员招募券。<br>初始携带“[[岁的界园志异/藏钱木盒#圣诏封神|圣诏封神]]”
+|{{:岁的界园志异/通宝图标|rogue_5_copper_S_4|圣诏封神|花钱}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=圣诏封神|通宝1图标=rogue_5_copper_S_4|通宝1币制=花钱}}
+}}
+||  【内容拓展 ·二】后，<br>完成一次游戏结局
+|-
+|style="background: linear-gradient(135deg, #c5b132, #212121 20%);color:white;"|[[文件:集成战略 分队 36.png|50px|link=]]<br>{{#var:newbadge}} 商贾分队
+|交换通宝时获得3源石锭。<br>诡意行商必定出现纵向通路且诡意行商的商品价格降低50％。初始携带“[[岁的界园志异/藏钱木盒#触锁代币|触锁代币]]”
+|{{:岁的界园志异/通宝图标|rogue_5_copper_R_14|触锁代币|衡钱}}{{popup|图标={{#var:lookbox_mini}}|交互=1|宽度=400|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=150|钱盒背景=#FDF7EE|钱盒类型=1|通宝1名称=触锁代币|通宝1图标=rogue_5_copper_R_14|通宝1币制=衡钱}}
+}}
+||  【内容拓展 ·二】后，<br>在多局游戏中累计在诡意行商消费20源石锭
+|}
+<references/>
+{| class="wikitable mw-collapsible mw-collapsed" style="white-space:normal;"
+! 岁影回音分队效果组合
+|-
+|style="padding:0"|
+<div class="mw-collapsible" id="mw-customcollapsible-bandcrazy-1">
+{| class="wikitable" style="white-space:normal;margin:0;width:100%"
+! #
+!style="position:relative;"| <span style="position:absolute;left: 5px;background: #622;color: #fff;padding-inline: 3px;border-radius: 2px;" class="mw-customtoggle-bandcrazy-1 mw-customtoggle-bandcrazy-2">{{mdi|emoticon-cool-outline}}切至老手</span>效果
+|-
+|01||钱盒容量+2，票券+3，初始携带通宝“[[岁的界园志异/藏钱木盒#黑子伏|黑子伏]]”、“[[岁的界园志异/藏钱木盒#孜孜不倦|孜孜不倦]]”，<br>{{修正|投钱时额外投出2枚通宝|原因=7|name=注}}
+|-
+|02||可留存的招募券数量上限+1，每进入新的一层，若留存招募券数量未达到上限，则获得一张随机的特殊招募券并留存
+|-
+|03||每次进入岁兽残识时，剩余烛火+2，首次进入岁兽残识时使所有杂疑节点变为可探索状态
+|-
+|04||每次战斗结束后额外回复2目标生命，初始携带“[[岁的界园志异/珍玩集册#午商梭|午商梭]]”
+|-
+|05||可携带干员+2，可同时部署人数+2，初始招募[[Sharp]]、[[Touch]]、[[Pith]]、[[Stormeye]]、[[郁金香]]
+|-
+|06||初始源石锭+20，初始希望+2，初始携带通宝“[[岁的界园志异/藏钱木盒#军屯垦|军屯垦]]”
+|-
+|07||5星干员招募时都为直升状态，初始携带“[[岁的界园志异/珍玩集册#家常小炒|家常小炒]]”
+|-
+|08||招募和进阶4星以上的【重装】【狙击】干员时希望降低1点，首次招募时为直升状态，并更容易购买到相应职业的招募券<br>{{修正|初始携带通宝“[[岁的界园志异/藏钱木盒#西廉贞|西廉贞]]”|原因=7|name=注}}
+|-
+|09||招募和进阶4星以上的【术师】【辅助】干员时希望降低1点，首次招募时为直升状态，并更容易购买到相应职业的招募券<br>{{修正|初始携带通宝“[[岁的界园志异/藏钱木盒#西廉贞|西廉贞]]”|原因=7|name=注}}
+|-
+|10||招募和进阶4星以上的【先锋】【特种】干员时希望降低1点，首次招募时为直升状态，并更容易购买到相应职业的招募券<br>{{修正|初始携带通宝“[[岁的界园志异/藏钱木盒#西廉贞|西廉贞]]”|原因=7|name=注}}
+|-
+|11||招募和进阶4星以上的【近卫】【医疗】干员时希望降低1点，首次招募时为直升状态，并更容易购买到相应职业的招募券<br>{{修正|初始携带通宝“[[岁的界园志异/藏钱木盒#西廉贞|西廉贞]]”|原因=7|name=注}}
+|-
+|12||招募4星以上的【特种】【狙击】【医疗】干员时希望降低2点，初始招募时额外获得1张高级资深干员招募券
+|-
+|13||招募4星以上的【先锋】【近卫】【重装】干员时希望降低2点，初始招募时额外获得1张高级资深干员招募券
+|-
+|14||招募4星以上的【辅助】【重装】【术师】干员时希望降低2点，初始招募时额外获得1张高级资深干员招募券
+|-
+|15||战斗获得的指挥经验+30%，指挥等级上限+5
+|-
+|16||每次进入新的一层或岁兽残识时，随机获得1个收藏品
+|-
+|17||目标生命值变为1，每完成一个节点，失去1目标生命值（不会低于1），所有干员的攻击力+25%，攻击速度+25，生命值+50%，阻挡数+1
+|}
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-bandcrazy-2">
+{| class="wikitable mw-collapsible mw-collapsed" style="white-space:normal;margin:0;width:100%" id="mw-customcollapsible-bandcrazy-2"
+! #
+!style="position:relative;"| <span style="position:absolute;left: 5px;background: #622;color: #fff;padding-inline: 3px;border-radius: 2px;" class="mw-customtoggle-bandcrazy-1 mw-customtoggle-bandcrazy-2">{{mdi|format-text}}切至原文</span>效果
+|-
+|01||游客分队Plus-追加初始通宝“[[岁的界园志异/藏钱木盒#黑子伏|黑子伏]]”、“[[岁的界园志异/藏钱木盒#孜孜不倦|孜孜不倦]]”
+|-
+|02||司岁台分队Alt-留存招募券上限+1，每层首战获得特殊招募券
+|-
+|03||天师府分队Alt-进洞烛火+2，首次进洞点亮所有杂疑
+|-
+|04||指挥分队Alt-每战回2血，初始藏品“时光之末”变为“午商梭”
+|-
+|05||特勤分队Alt-初始五名预备干员变为精英干员
+|-
+|06||后勤分队Alt-初始通宝“[[岁的界园志异/藏钱木盒#茧成绢|茧成绢]]”变为“[[岁的界园志异/藏钱木盒#军屯垦|军屯垦]]”
+|-
+|07||高规格分队Alt-萨卡兹高规格+初始藏品“家常小炒”
+|-
+|08||重狙战术分队
+|-
+|09||术辅战术分队
+|-
+|10||特锋战术分队
+|-
+|11||近医战术分队
+|-
+|12||特狙医突破分队+初始临招六星（知学分队）
+|-
+|13||近重锋突破分队+初始临招六星（知学分队）
+|-
+|14||术重辅突破分队+初始临招六星（知学分队）
+|-
+|15||研究分队Alt-指挥经验+30%，指挥等级上限+5
+|-
+|16||萨卡兹因地制宜分队Plus-进新层和进洞时获得随机藏品
+|-
+|17||思维混乱矛头分队-初始1血+前进掉血+25%攻、25攻速、50%生命、1阻挡
+|}
+</div>
+|}
+<references/>
+
+当玩家使用某一分队通关后，在分队选择界面该分队的左上角会显示该次通关结局的“结局勋章”。
+
+同一结局勋章的标记图案样式相同，但会因通关过的最高难度显示不同的视觉效果：
+{|class="wikitable logo" style="display:table;white-space:normal;width:min(500px, 100%);"
+!0~3||4~9||10~11||12+||结局条件
+|-
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 1-1.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 1-2.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 1-3.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 1-4.png|25px|link=]]
+|玩家使用该分队达成了 '''依律镇抚''' 结局
+|-
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 2-1.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 2-2.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 2-3.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 2-4.png|25px|link=]]
+|玩家使用该分队达成了 '''长卷留痕''' 结局
+|-
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 3-1.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 3-2.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 3-3.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 3-4.png|25px|link=]]
+|玩家使用该分队达成了 '''黑白入玄''' 结局
+|-
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 4-1.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 4-2.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 4-3.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 4-4.png|25px|link=]]
+|style="background: linear-gradient(270deg,#506e93,transparent 2em);"|<span style="font-size:0.7em;">【内容拓展·Ⅰ】</span><br>玩家使用该分队达成了 '''无中生有''' 结局
+|-
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 5-1.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 5-2.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 5-3.png|25px|link=]]
+|style="background:#212121;width:30px;text-align:center;"|[[文件:集成战略 6 complete 5-4.png|25px|link=]]
+|style="background: linear-gradient(270deg,#c3ae2a,transparent 2em);"|<span style="font-size:0.7em;">【内容拓展·Ⅱ】</span><br>玩家使用该分队达成了 '''落子无悔''' 结局
+|}
+
+若玩家使用同一分队在<请君入园·10+>难度完成了至少三个结局，则还会附加特殊边框。
+
+'''2. 选择行动奖励'''
+
+若上一次行动至少通过两层（也包括是非境），则会触发本阶段，玩家可选择一个行动奖励，否则跳过本阶段进入第三阶段。
+
+※以下6个选项中随机出现3个，再选择其一。
+{{#invoke:ISEvent|list
+|theme=岁的界园志异
+|collectionLink=珍玩集册
+|eventId=choice_ro5_startbuff
+|scene1=;;你的上一次探索突破了至少两层困难，这一次可以获得更多支援。;;collapsed
+|item1=simple;;更多补给品;;shield;;获得{{color|#28bfe5|4}}护盾值;;
+simple;;储备金支援;;gold;;获得{{color|#28bfe5|8}}源石锭;;
+simple;;购买收藏品;;relic;;消耗{{color|#ff6e6e|8}}源石锭，获得1件随机收藏品;;
+simple;;回收战利品;;relic;;消耗{{color|#ff6e6e|1}}希望及等量上限，获得1件随机收藏品;;
+collection;;随手拿点啥;;026;;获得收藏品<br>[[岁的界园志异/珍玩集册#热水壶|{{color|#59DDDC|热水壶}}]];;
+simple;;准备好门票;;divinationkit;;获得{{color|#28bfe5|2}}票券;;
+|scene2=;;
+|item2=home;;;;;;;;}}
+
+'''3. 选择招募组合'''
+
+选择一组三张招募券职业组合。包括：
+:* '''先手必胜'''：获得先锋、狙击、特种招募券各一张
+:* '''稳扎稳打'''：获得重装、术师、狙击招募券各一张
+:* '''取长补短'''：获得近卫、辅助、医疗招募券各一张
+:* {{#var:newbadge}} '''灵活部署'''：获得先锋、辅助、特种招募券各一张
+:* {{#var:newbadge}} '''坚不可摧'''：获得重装、术师、医疗招募券各一张
+:* '''随心所欲'''：获得随机三张招募券（不会出现三张相同职业），但其中必然有一张包含5星临时招募的高级招募券。<br>需使用其它招募组合进行一次探索后才能解锁。<br>※第一张为5星临时招募券，第二张仅可能出现先锋、近卫、重装、特种职业的招募券，第三张仅可能出现狙击、术师、医疗、辅助职业的招募券。
+
+'''4. 进行初始招募'''
+
+开始招募本次探索所需的初始干员。初始干员可以使用好友的助战干员。
+
+此时选择招募券进入干员选择页后，可点击右上角“选择助战”按钮招募助战干员（包括好友和系统助战），消耗的希望正常计算，被招募的助战干员将带有{{:集成战略/招募标签|助战招募|color=orange}}标志。需要对所有的初始招募券进行招募（或放弃招募）后方可进行下一步。
+
+完成以上步骤后，探索准备阶段结束，探索正式开始。
+
+===限时功能：预设模式===
+{{AKCollapse|css=max-width:750px;}}
+{{AKCollapse/title|<big>'''{{mdi|power}} 开放时间已结束。'''</big>|css=background:#28373b;color:#fff;}}
+<div class="AKCollapse-content">
+'''开放时间：'''2026年1月24日 16:00（【内容拓展·Ⅱ】上线）~3月3日 15:59
+
+【内容拓展·Ⅱ】上线后，在【常规行动】模式下探索一次可解锁【常规行动】的限时“预设模式”。
+
+通过载入预设参数，玩家可以在【常规行动】中体验与以往所经历过的探索，或是体验其他玩家体验过的探索。<br>※注意，如果你需要完全复刻其他玩家的体验。你需要复刻对应的路线、节点、通宝、收藏品（包括由隐藏敌人掉落的收藏品）等。
+
+* 在【常规行动】结算时，无论是否抵达结局，均可在结算界面右上角'''复制'''参数，自行保留或是分享给其他玩家。
+** 在【内容拓展·Ⅱ】上线前开启的探索，上线后结算时无法获得预设参数。
+** 若探索在处于<检票口>的探索准备阶段放弃，因无法结算，也不会获得预设参数。
+* 要启用预设模式，点击主题大厅底部模式切换“常规行动”上方的“启用参数”按钮输入参数。
+** 除了手动输入参数，还可以从'''参数列表'''快速载入系统记录的12个参数，包括：<br>6个最近常规行动探索“历史记录”（包括游玩时间、使用分队、难度及达成结局）<br>6个由系统提供的固定“特别预设”参数。
+* 参数设置后即启用预设模式（返回大厅时会显示“参数已启用”字样）。
+{| class="wikitable mw-collapsible mw-collapsed" style="display:table;white-space:normal"
+! 特别预设参数表
+|-
+| <code>24013Uu3a3u0I1a10i,rogue_5,0</code><br>@ 请君入园·0
+|-
+| <code>aAU5eOa37a6262i71E,rogue_5,0</code><br>@ 请君入园·0
+|-
+| <code>4502E0O0Uaao55i6a9,rogue_5,0</code><br>@ 请君入园·0
+|-
+| <code>54a76e2A0aiia3a142,rogue_5,0</code><br>@ 请君入园·0
+|-
+| <code>8Ei30oiauuU1u93uuu,rogue_5,5</code><br>@ 请君入园·5
+|-
+| <code>A2ooE9ooiIU810A444,rogue_5,10</code><br>@ 请君入园·10
+|}
+参数会决定本次生成的节点排布及获取收藏品等环节的随机抽取。使用相同的参数进行游戏时，游戏内容也'''基本'''一致。
+* 参数会包含难度信息。以不同的难度开始时，体验也可能有所差异。<br>玩家可在参数界面一键设置为该参数生成时的难度，也可以自行调整要游玩的难度。<br>※预设模式启用后不会自动调整难度，也无法通过一键设置功能体验自身尚未解锁的难度。
+* 当次探索结算后会自动退出预设模式，玩家需要再次输入预设参数以进入预设模式。
+{{cbox2|lv=3|title=注意！使用预设模式游玩时：|text=
+绝大多数探索记录与通常游玩一致，'''以下内容除外或有差异：'''
+* 能力提升系统（古今学识、前瞻性投资系统）的具体加成状态、<行动奖励>触发状态以自身当前状态为准。
+* 【见字图册】中'''【界园秘辛】外的收藏内容'''可正常解锁和点亮。<br>对于【界园秘辛】：
+** '''无法解锁'''未解锁的结局分页（这会导致该结局的剧情和附带文本均无法查看）
+** 结局附带文本可正常计算条件和解锁（无论结局分页是否已解锁）。
+<!--这是一个简化描述，首先藏品可以解锁，也可以点亮，由此可以类推到思绪，但是【结局相关】的藏品和思绪是否可以【解锁】待考证-->
+* 不更新光荣之路【岁的界园志异蚀刻章套组】的完成情况计数。
+* '''无法解锁'''更高的难度等级，'''不会记录'''结局勋章状态。
+玩家可重新返回参数输入界面，点击“停用参数”按钮停止使用预设模式（探索中无法停用）。}}
+
+开放时间结束后，预设模式将停止使用，在此之前正在游玩中的已启用预设参数的探索将被强制结算失败，玩家将无法在本主题继续预设模式的游玩。
+</div>
+</div>
+
+=== 游览者列表 ===
+需在【常规行动】模式下探索一次后解锁。
+
+在此模式下，玩家将自动携带一名界园游客，配合通过两张招募券所招募的初始阵容，以开局获得某个固定收藏品、初始拥有一定量的目标生命值上限、希望、源石锭和编队上限的状态开始探索。
+
+界园游客不受玩家的持有状态和养成情况所影响固定可用。为区分干员，编队内的界园游客将会带上{{:集成战略/招募标签|界园游客|color=#16bb9f|icon=月度}}标记。
+
+每名访谈对象拥有“游园访谈录”和“委托报酬”，其中：
+* '''游园访谈录'''记录了该名界园游客的游园访谈录，可通过游玩该游览者列表并推进探索进程解锁。
+* '''委托报酬'''记录了该界园游客的委托任务，完成任务可获得一次性奖励，包括迷路幼伥和各类材料。
+
+{{cbox2|lv=3|title=注意！使用此模式游玩时：|text=* 探索环境、游览者增益等与常规行动'''<请君入园·0>'''相同。
+* '''委托报酬的任务进度可以跨局累计。'''即在此对象的可游玩期间可通过进行多次游览者列表游玩累积任务进度直至完成任务。
+* 不进行探索分数结算，也即'''无法通过结算获得迷路幼伥'''。
+* 无法解锁新的收藏品（但能够获得在【常规行动】模式中已解锁的收藏品）和完成月度委托任务。
+* 一些在【常规行动】模式中解锁和使用的系统无法在此模式下生效（包含：前瞻性投资系统等）。
+* 【[[#古今学识|古今学识]]】的加成在本模式中依然有效。}}
+
+主题更新期间，界园游客将在每月初刷新变动，玩家在每月可以使用不同的界园游客进行探索并解锁不同界园游客的游园访谈录。
+
+主题每月更新内容完结后，所有界园游客将回归常驻并保留奖励领取状态。玩家可自选界园游客游玩以解锁游园访谈录和获得委托报酬，'''但无法再获得报酬中的迷路幼伥或是领取过的奖励'''。
+
+{{参阅|岁的界园志异/游览者列表|本主题游览者列表的更新记录，游园访谈录及委托报酬}}
+=== 深入探索 ===
+需在【常规行动】模式下'''完成一次游戏结局'''后解锁。
+
+在此模式下，玩家需要选择一个预设探索条目，以该条目提供的初始参数等探索条件开始探索。在探索条目的制约下，界园环境会有所变化，整体环境的倾向性也会出现差异。
+
+每个探索条目均附带一个或若干个“探索目标”，完成目标可获得一次性奖励。
+* 本主题的探索条目分为四类，共计10个探索条目，初始仅开放“春游”分类，达成特定目标以解锁后续分类。
+: 已达成探索目标的条目，其图像上会带有<span style="background: linear-gradient(180deg, #EFA0AD, #51D3B6 ); padding: 0px 5px; color: white; border-radius: 3px; font-variant: petite-caps;">Completed</span>（已完成）标志。
+图像下方的页面指示器会显示当前探索条目的状态：
+* 相连的指示器：表示同类条目；
+* 实心圆：该条目已完成探索目标；
+* 半空心圆：该条目暂未完成探索目标；
+* 空心圆：未解锁的探索条目，玩家需完成最近一个同类的、未完成探索目标的条目以解锁。
+* 若当前探索中的条目未完成探索目标，则位于非战斗界面（招募干员界面、战斗结算界面除外）时，可随时通过左侧按钮查看探索目标完成状态。
+
+{{cbox2|lv=3|title=注意！使用此模式游玩时：|text=* 一般情况下，探索环境、游览者增益等与常规行动'''<请君入园·0>'''相同。
+* 不进行探索分数结算，也即'''无法通过结算获得迷路幼伥'''。
+* 无法解锁新的收藏品，也无法更新【珍玩集册】中的收藏品获得状态。<br>同时该模式下可能出现的收藏品、事件等也不受当前【珍玩集册】的解锁状态影响。
+* 不更新光荣之路【岁的界园志异蚀刻章套组】的完成情况计数。
+* 一些在【常规行动】模式中解锁和使用的系统无法在此模式下生效（包含：前瞻性投资系统等）。
+* 【[[#古今学识|古今学识]]】的加成在本模式中依然有效。}}
+
+{{参阅|岁的界园志异/深入探索|本主题深入探索的特殊规则及各个条目的详细信息}}
+
+==区域==
+本主题共有五个常规区域和五个隐藏区域。{{#widget:style|style=
+.AKCollapse.is6_area > .AKCollapse-title {text-align:center;padding:0 0.5em;}
+.AKCollapse.is6_area > hr.area_divider {width: 70%;margin: 1em auto 0.8em;background: linear-gradient(90deg, #0000, #735490, #0000);height: 0.2em;}
+.AKCollapse.is6_area > div.area_divider {width: 70%;margin: 1.5em auto 1.3em;background: linear-gradient(90deg, #0000, #0c221c, #0000);text-align: center;color: #fff;font-size: 0.7em;height: 0.4em;display: flex;justify-content: center;align-items: center;text-shadow: 0 0 5px #203a2e, 0 0 5px #fc476e, 0 0 5px #d0bb5d, 0 0 5px #203a2e, 0 0 5px #fc476e, 0 0 5px #d0bb5d;letter-spacing: 1em;}
+.chn {font-family: 'Kaiti', serif; font-weight: bold;} .serif{font-family: serif; font-weight: bold;} .serif_aa{transform: scaleX(1.0005);}
+.end_text{text-align:center;}
+.end_text.lose{background:#ffe0e0;--co-ti:#fff;--bg-ca:darkred;--bg-ti:#ab5050;}
+.end_text.end1{background: #ffebd1;--co-ti: #fff;--bg-ca: #9b6e36;--bg-ti: #cda26b;}
+.end_text.end2{background: #ffdec7;--co-ti: #fff;--bg-ca: #f27936;--bg-ti: #f7a56c;} 
+.end_text.end3{background: #c8c8c8;--co-ti: #fff;--bg-ca: #000000;--bg-ti: #5b5b5b;}
+.end_text.end4{background: #bcaec4;--co-ti: #fff;--bg-ca: #20394e;--bg-ti: #4e6d92;}
+.end_text.end5{background: #aa5242;--co-ti: #fff;--bg-ca: #1a1a1a;--bg-ti: #523434;}
+.end_caption{background:var(--bg-ca);color:var(--co-ti);font-size:0.8em;}
+.end_title{background:var(--bg-ti);color:var(--co-ti);font-family:serif;}
+.end_title .big {display:inline-block;font-size: 1.5em;transform: scaleX(1.2);font-weight: bold;}
+.end_pinyin {display: inline-block;transform: scaleX(1.2);}
+.end_btn {color: #fff;background: #15463b;padding-inline: 1em;border-radius: 50px;box-shadow: 0 2px 5px #15463b96;} }}
+
+{{cbox2|lv=4|mdi=true|icon=eye-circle|title=以下内容可能包含剧透。|text=如果您希望完整地体验游戏的所有内容，请勿展开隐藏内容。}}
+{{AKCollapse|class=is6_area|css=max-width:750px;}}
+<!---   000   --->
+<!---F0--->
+{{AKCollapse/title|[[文件:集成战略_6_层级_0.png|x35px|link=]] 今昔境|css=background: linear-gradient(0deg, #fff, #0000), linear-gradient(90deg, #8d3651 10%, #3f39ac 30%, #ff54b3, #308f97, #ff54b3, #3f39ac 70%, #8d3651 90%); color:black;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''炎火熊熊，岁躯盘桓，兽影遥遥，大狩将至。''<br><div class="serif serif_aa">高度{{color|red|零零零零}}丈　瞭望{{color|red|零零零零}}倍</div>
+
+节点范围：5×5 节点总数：25（包括起点节点）
+</div>
+此层为特殊的[[岁的界园志异#事件节点|岁兽残识]]区域。
+
+在应用【是非境】中的基础规则之上：
+* 起点变更为最左一列中央的位置。
+* 所有节点发生变化，其中：
+** 非【祸乱】节点可获得更好/更稀有的结果，并可能{{color|#366f9f|'''入卷'''}}干员。
+** '''所有【祸乱】表现为相较于【是非境】中难度更高的版本。'''
+详见[[#事件节点|事件节点：今昔境]]。
+{{ISArea/end|class=lose
+|{{ruby|一 败 涂 地|bá tuǐ jiù pǎo}}
+|<span class{{=}}"big">游园惊梦</span><br><span class{{=}}"end_pinyin">yóu yuán jīng mèng</span>
+|<div style{{=}}"padding: 0.5em 0;">兵未厉，驮未秣，万事未备，东风难至。</div>
+}}
+</div>
+
+{{AKCollapse/title|[[文件:集成战略_6_层级_0.png|x35px|link=]] 是非境|css=background: linear-gradient(0deg, #fff, #0000), linear-gradient(90deg, #b0488c 10%, #7dd1c8 30%, #6f4f8f, #83717e, #6f4f8f, #7dd1c8 70%, #b0488c 90%); color:black;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''浩然苍茫，亘古恒一，其形巍峨，其名为岁。''<br><div class="serif serif_aa">高度{{color|red|零零零零}}丈　瞭望{{color|red|零零零零}}倍</div>
+
+节点范围：5×7 节点总数：≤32（包括起点节点）
+</div>
+此层为常态存在的[[岁的界园志异#事件节点|岁兽残识]]区域，在任意一个【误入奇境】节点或类似事件选项中可进入。<br>※视为独立一层，但与进入前所在层共用一次免费重掷通宝的机会。
+* 进入后将获得一定量'''烛火'''。
+: 每进行一步都会消耗1点烛火；烛火耗尽时，意识将返回<界园>中离开的位置。<br>※若是在该层最后一个节点进入，则返回时位于下一层投钱之前。
+* 与<界园>的线性流程不同，此层布局为平面图式。玩家将从中心开始向四周探索，并可探索任何当前探明的节点。
+: 每局探索首次进入<岁兽残识>时，从平面地图的中心作为探索的起始，并开放其周围四格节点供探索。
+: 当玩家满足该节点的通过需求后，其相连的节点才会开放供继续探索。
+: ※需留意：地图中心5×5格范围以外的节点全部为<拾遗>。
+* 此层中的战斗仅限{{color|#cc1e59|'''伺烛客'''}}可参与。
+: 非伺烛客的干员依旧能够编入队伍，但在战斗开始时会被卸下，无法正常参与战斗。
+* 此层的探索进度和状态将在本次探索期间继承，直至本次探索结束。
+: 玩家可以随时点击右上角烛火数量提前离开，但此时'''烛火将清空'''。
+* 本层不存在常规的作战失败状态，而是因为烛火耗尽离开，或是在大厅主动放弃以触发在本层的失败状态。
+{{ISArea/end|class=lose
+|{{ruby|一 败 涂 地|bá tuǐ jiù pǎo}}
+|<span class{{=}}"big">游园惊梦</span><br><span class{{=}}"end_pinyin">yóu yuán jīng mèng</span>
+|<div style{{=}}"padding: 0.5em 0;">神识不及，涣散溃败亦是常理。</div>
+}}
+</div>
+<hr class="area_divider">
+<!---F1--->
+{{AKCollapse/title|[[文件:集成战略_6_层级_1.png|x35px|link=]] 洪陆楼|css=background: linear-gradient(0deg, #fff, #0000), linear-gradient(90deg, #fa628f, #fa628f); color:black;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''观览游园者，百姓一家。''<br><div class="serif serif_aa">高度正壹零叁丈　瞭望正零零伍倍</div>
+
+基础节点长度：4（+1）  最大分支数：3<br>节点排布：<br>【2个战斗节点】→【2~3个战斗节点/不期而遇/得偿所愿】→【1~3个诡意行商】→【1个误入奇境】<br>
+若点亮古今学识中的“《扩园篇》”，则节点排布改为<br>【2个战斗节点】→【1~3个不期而遇/得偿所愿】→【1~3个战斗节点】→【1~3个诡意行商】→【1个误入奇境】<br>或<br>【2个战斗节点】→【1~3个战斗节点】→【2~3个不期而遇/得偿所愿】→【1~3个诡意行商】→【1个误入奇境】
+</div>
+{{ISArea/end|class=lose
+|一 败 涂 地
+|<span class{{=}}"big">游园惊梦</span><br><span class{{=}}"end_pinyin">yóu yuán jīng mèng</span>
+|<div style{{=}}"padding: 0.5em 0;">若遭变故，恕不赔偿。</div>
+}}
+</div>
+<!---F2--->
+{{AKCollapse/title|[[文件:集成战略_6_层级_2.png|x35px|link=]] 山水阁|css=background: linear-gradient(0deg, #fff, #0000), linear-gradient(90deg, #fe8b6e, #fe8b6e); color:black;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''山水成景也为精，土木草石，戒之，慎之。''<br><div class="serif serif_aa">高度正壹壹肆丈　瞭望正零壹零倍</div>
+
+基础节点长度：4（+1）  最大分支数：4<br>节点排布：<br>【2个指点迷津】→【？个 {{mdi|help-box}}】→【？个 {{mdi|help-box}}】→【？个 {{mdi|help-box}}】→【2个得偿所愿】<br>
+若点亮古今学识中的“《扩园篇》”，则节点长度改为5，并在首尾节点间插入一列【？个 {{mdi|help-box}}】节点
+</div>
+{{ISArea/end|class=lose
+|一 败 涂 地
+|<span class{{=}}"big">游园惊梦</span><br><span class{{=}}"end_pinyin">yóu yuán jīng mèng</span>
+|<div style{{=}}"padding: 0.5em 0;">闲人勿入。</div>
+}}
+</div>
+<!---F3--->
+{{AKCollapse/title|[[文件:集成战略_6_层级_3.png|x35px|link=]] 云瓦亭|css=background: linear-gradient(0deg, #fff, #0000), linear-gradient(90deg, #78b8c0, #78b8c0); color:black;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''抬头见云，低头见瓦，前路多障，崎岖难行。''<br><div class="serif serif_aa">高度正贰伍壹丈　瞭望正零贰零倍</div>
+
+节点长度：5  最大分支数：4<br>节点排布：<br>【2~3个战斗节点/不期而遇】→【？个 {{mdi|help-box}}】→【？个 {{mdi|help-box}}】→【？个 {{mdi|help-box}}】→【险路恶敌】
+</div>
+{{ISArea/end|class=lose
+|一 败 涂 地
+|<span class{{=}}"big">游园惊梦</span><br><span class{{=}}"end_pinyin">yóu yuán jīng mèng</span>
+|<div style{{=}}"padding: 0.5em 0;">天险多枯骨，向来如是。</div>
+}}
+</div>
+<!---F4--->
+{{AKCollapse/title|[[文件:集成战略_6_层级_4.png|x35px|link=]] 汝吾门|css=background: linear-gradient(0deg, #fff, #0000), linear-gradient(90deg, #a83040, #a84040); color:black;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''天地广，山川险，不及汝，不及吾。''<br><div class="serif serif_aa">高度正陆柒玖丈　瞭望正零贰伍倍</div>
+
+节点长度：5　最大分支数：4<br>节点排布：<br>【2~3个战斗节点/不期而遇】→【？个 {{mdi|help-box}}】→【？个 {{mdi|help-box}}】→【？个 {{mdi|help-box}}】→【2个误入奇境】
+</div>
+{{ISArea/end|class=lose
+|一 败 涂 地
+|<span class{{=}}"big">游园惊梦</span><br><span class{{=}}"end_pinyin">yóu yuán jīng mèng</span>
+|<div style{{=}}"padding: 0.5em 0;">可叹，可叹，汝不及吾。</div>
+}}
+</div>
+<!---F5--->
+{{AKCollapse/title|[[文件:集成战略_6_层级_5.png|x35px|link=]] 见字祠|css=background: linear-gradient(0deg, #fff, #0000), linear-gradient(90deg, #507068, #507068); color:black;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''虽名见字祠，遍览牌匾，不见一字。由是凡祠前祠中事，不可记。''<br><div class="serif serif_aa">高度正捌捌捌丈　瞭望正零叁零倍</div>
+
+节点长度：6　最大分支数：4<br>节点排布：<br>【2~3个战斗节点/不期而遇】→【？个 {{mdi|help-box}}】→【？个 {{mdi|help-box}}】→【？个 {{mdi|help-box}}】→【1~4个命运所指】→【险路恶敌】
+</div>
+{{ISArea/end|class=lose
+|一 败 涂 地
+|<span class{{=}}"big">游园惊梦</span><br><span class{{=}}"end_pinyin">yóu yuán jīng mèng</span>
+|<div style{{=}}"padding: 0.5em 0;">上山易，下山难。</div>
+}}
+<!--ED1+2--->
+{{AKCollapse|css=max-width:750px;margin-top:0.5em;}}
+<!---   001   --->
+<!---ED1--->
+{{AKCollapse/title|愿镇抚顺遂……|css=text-align:center;}}
+<div class="AKCollapse-content">
+{{ISArea/end|class=end1
+|镇 抚 毕
+|<span class{{=}}"big">依律镇抚</span><br><span class{{=}}"end_pinyin">yī lǜ zhèn fǔ</span>
+|<div style{{=}}"padding: 0.5em 0;">[[#结局|<span class{{=}}"end_btn">{{mdi|play-circle}} 愿闻其详</span>]]</div>
+}}
+'''进入方式'''
+* 第5层的倒数第2个节点固定为【命运所指】，事件固定为'''祠堂口'''。
+* '''[[岁的界园志异/事件一览#祠堂口|祠堂口]]'''：在该事件中直接'''行仪'''。
+* 通过与[[易]]对决的【[[ISW-DF 破岁阵祀|破岁阵祀]]】，且以不持有【云与漆】【无墨长卷】【“小磨唧”】的状态通过第5层，即可完成游戏结局。
+</div>
+<!---ED2--->
+{{AKCollapse/title|我见这奇墨……|css=text-align:center;}}
+<div class="AKCollapse-content">
+{{ISArea/end|class=end2
+|岁 兽 诛
+|<span class{{=}}"big">长卷留痕</span><br><span class{{=}}"end_pinyin">cháng juàn liú hén</span>
+|<div style{{=}}"padding: 0.5em 0;">[[#结局|<span class{{=}}"end_btn">{{mdi|play-circle}} 愿闻其详</span>]]</div>
+}}
+'''进入方式'''
+* 完成游戏结局【依律镇抚】，解锁本结局的相关选项和收藏品。
+* '''[[岁的界园志异/事件一览#榆蝶|榆蝶]]'''：于<岁兽残识>是非境中，{{color|grey|<del>'''距离起点较远的'''【传说】中'''更可能'''<del>}}【抉择】节点中固定遭遇。在该事件中选择【出钱】，支付30源石锭获得收藏品【[[岁的界园志异/珍玩集册#隐蝶墨|隐蝶墨]]】。
+:* 【抉择】会出现在距离中心起点最短距离（非实际路径距离）2格及以上的'''随机'''位置，且高概率位于5×5范围最外层的位置。
+:* 也可选择【先带她回去】概率获取，但此时将支付'''全部'''源石锭。
+:* 持有收藏品【[[岁的界园志异/珍玩集册#寅诗壶|寅诗壶]]】时，有概率以失去最多5源石锭的更低代价获得【隐蝶墨】。
+* 持有【隐蝶墨】时，每场战斗中都会有[[“岁躯”]]干扰作战。
+: 但不是每一场战斗其都会立刻出场——有的战斗中甚至有概率不会出场。
+: 其会锁定场上周围8格内我方单位数量最多的我方单位，在一段时间后拍下巨爪，令该单位及其周围8格的我方单位强制撤退，但也因此暴露自己供我方单位攻击。
+: 将其生命值削减至最大生命值的50%以下后，其将立刻逃跑并不再出现，本次战斗结束时自动获得收藏品【[[岁的界园志异/珍玩集册#墨化残碑|墨化残碑]]】。
+:* 其生命值将在不同战斗中继承，可以多次反复攻击，但每场战斗只会降下一次，并且一段时间后会离开本场作战。
+* '''[[岁的界园志异/事件一览#祠堂口|祠堂口]]'''：在该命运所指中选择'''奉碑行仪'''，第5层险路恶敌变更为【[[ISW-DF 昔字如烟|昔字如烟]]】，最终BOSS替换为[[“岁”]]。
+* 以不持有【云与漆】【无墨长卷】【“小磨唧”】的状态通过第5层，即可完成游戏结局。
+<!---   001   --->
+</div>
+<!--ED1+2--->
+</div>
+</div>
+<!---F6--->
+{{AKCollapse/title|[[文件:集成战略_6_层级_6.png|x35px|link=]] 始末陵|css=background: linear-gradient(0deg, #fff, #0000), linear-gradient(90deg, #124439 10% 17%, #983455 19% 21%, #0e1f19 23% 30%, #fa3d68, #34a693, #fa3d68, #0e1f19 70% 77%, #983455 79% 81%, #124439 83% 90%); color:black;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''由斯而生，不以为终。''<br><div class="serif serif_aa">高度负玖玖玖丈　瞭望正壹零零倍</div>
+
+节点长度：5　最大分支数：2<br>节点排布：<br>【2个非战斗节点】→【1~2个非战斗节点】→【1~2个战斗节点（[[ISW-NO 人镇|人镇]]/[[ISW-NO 炎灼|炎灼]]/[[ISW-NO 借力打力|借力打力]]/[[ISW-NO 越山海|越山海]]）】→【1~2个命运所指】→【险路恶敌（[[ISW-DF 谋岁者|谋岁者]]）】<br>
+若点亮古今学识中的“《扩园篇》”，则节点排布改为<br>【1~2个指点迷津】→【1~2个诡意行商】→【1~2个战斗节点（同上）】→【1~2个命运所指】→【险路恶敌】
+</div>
+{{ISArea/end|class=lose
+|一 败 涂 地
+|<span class{{=}}"big">游园惊梦</span><br><span class{{=}}"end_pinyin">yóu yuán jīng mèng</span>
+|<div style{{=}}"padding: 0.5em 0;">岁兽长眠于此，汝与岁兽同眠。</div>
+}}
+<!--ED3--->
+{{AKCollapse|css=max-width:750px;margin-top:0.5em;}}
+<!---   003   --->
+{{AKCollapse/title|我见那人！……|css=text-align:center;}}
+<div class="AKCollapse-content">
+{{ISArea/end|class=end3
+|一 着 破
+|<span class{{=}}"big">黑白入玄</span><br><span class{{=}}"end_pinyin">hēi bái rù xuán</span>
+|<div style{{=}}"padding: 0.5em 0;">[[#结局|<span class{{=}}"end_btn">{{mdi|play-circle}} 愿闻其详</span>]]</div>
+}}
+'''进入方式'''
+* 完成游戏结局【长卷留痕】，解锁本结局的相关选项和收藏品。
+* '''[[岁的界园志异/事件一览#执棋|执棋]]'''：于<岁兽残识>是非境中，'''第一个发现的'''【杂疑】中高概率遭遇。
+: 在已有5名或以上的{{color|#cc1e59|'''伺烛客'''}}的状态下遭遇该事件，选择【掀翻棋盘】，之后【取走棋盘】，获得收藏品【[[岁的界园志异/珍玩集册#忘生珍珑|忘生珍珑]]】。
+:* 持有该收藏品时，干员部署后会流失50%技力。
+* 在【指点迷津】节点中，'''未持有【无墨长卷】'''时，会出现额外选项“棋盘对火，字盘对光”，选择后进入特殊战斗【[[ISW-NO 分明|分明]]】。
+: 完成战斗后选择获取收藏品【[[岁的界园志异/珍玩集册#云与漆|云与漆]]】。
+:* 持有该收藏品时，干员部署后60s内会不断受到真实伤害。
+:* 在这场战斗中，您将体验到望的[[瑕|“黑子”]]所具备的所有能力。
+* 持有【云与漆】而通过第五层战斗后，可进入该层，与【[[ISW-DF 谋岁者|谋岁者]]】[[“望”]]对峙。
+* '''[[岁的界园志异/事件一览#收笔|收笔]]'''：于该层的【命运所指】中遭遇。
+:*通过该节点后，所有的非{{color|#cc1e59|'''伺烛客'''}}干员将被禁用 {{popup|内容=卡片上会显示为“先行一步”禁用，'''实际并非先行一步'''}}。请确保游园期间为足够多的干员燃烛。
+* 以不持有【“小磨唧”】的状态通过第6层，即可完成游戏结局。
+</div>
+<!---   003   --->
+</div>
+</div>
+<!---F6--->
+{{AKCollapse/title|[[文件:集成战略_6_层级_12.png|x35px|link=]] 明灭顶|css=background: linear-gradient(0deg, #fff, #0000), linear-gradient(90deg, #0000 27%, #05b067 29% 33%, #0000 35% 65%, #05b067 67% 71%, #0000 73%), linear-gradient(90deg, #5d282e 10% 17%, #983455 19% 21%, #bd1f3d 23% 30%, #fa3d68, #7d3c52, #fa3d68, #bd1f3d 70% 77%, #983455 79% 81%, #5d282e 83% 90%); color:black;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''长卷现，前路开，始末诞亡处，虚实交会。''<br><div class="serif serif_aa">高度负玖玖玖丈　瞭望壹壹零叄倍</div>
+
+节点长度：6　最大分支数：1<br>节点排布：<br>【指点迷津】→【战斗节点（[[ISW-NO 人镇|人镇]]/[[ISW-NO 炎灼|炎灼]]/[[ISW-NO 借力打力|借力打力]]/[[ISW-NO 越山海|越山海]]）】→【误入奇境{{color|#cc1e59|'''(特)'''}}】→【诡意行商】→【命运所指】→【险路恶敌（[[ISW-DF 末狩|末狩]]）】
+</div>
+{{ISArea/end|class=lose
+|一 败 涂 地
+|<span class{{=}}"big">游园惊梦</span><br><span class{{=}}"end_pinyin">yóu yuán jīng mèng</span>
+|<div style{{=}}"padding: 0.5em 0;">往日无望，明日不明。</div>
+}}
+<!--ED3--->
+{{AKCollapse|css=max-width:750px;margin-top:0.5em;}}
+<!---   003   --->
+{{AKCollapse/title|大狩维天……|css=text-align:center;}}
+<div class="AKCollapse-content">
+{{ISArea/end|class=end4
+|改 换 代
+|<span class{{=}}"big">无中生有</span><br><span class{{=}}"end_pinyin">wú zhōng shēng yǒu</span>
+|<div style{{=}}"padding: 0.5em 0;">[[#结局|<span class{{=}}"end_btn">{{mdi|play-circle}} 愿闻其详</span>]]</div>
+}}
+'''进入方式'''
+* 在【内容拓展·Ⅰ】上线后完成任一可用结局，解锁本结局相关联的事件与收藏品。
+* 进入【岁兽残识】，在'''第一个访问的'''【易与】处，以5目标生命的原价购入收藏品【[[岁的界园志异/珍玩集册#无封长盒|无封长盒]]】。
+:* 持有后，领袖与精英敌人的防御力+30%，攻击速度+20，且战斗结束后每个存活的雕伥将扣除1点目标生命值（不会低于1）。
+* 持有【无封长盒】且'''未持有【云与漆】'''时，【先行一步】节点将出现额外选项“提请起盒”：选择一名干员{{color|#366f9f|'''入卷'''}}。
+:* {{color|#366f9f|'''入卷'''}}可视为一种特殊的先行一步：该干员'''将无法参与所有后续战斗，直至回归'''；该干员回归时也可'''且仅可'''获得进阶嘉奖，无法获得通常先行一步的其它奖励及燃烛。<br>相应的，未入卷的干员'''将无法参与本结局的最终战斗'''。<br>※除此以外，您也有机会在【今昔境】中获得额外的令干员入卷的机会。建议您在进入【今昔境】前存储足够量的烛火，并在游园期间慎重平衡入卷人选。
+:* '''首次'''令干员{{color|#366f9f|'''入卷'''}}后将获得收藏品【[[岁的界园志异/珍玩集册#无墨长卷|无墨长卷]]】。<br>这会使第5层最终Boss关产生变化（变化为[[ISW-DF 天数将易]] / (持有墨化残碑时)[[ISW-DF 往昔难忆]]）。
+* 持有【无墨长卷】而通过第五层战斗后，可进入该层，见证诛杀[[后兽]]与[[矩兽]]的【[[ISW-DF 末狩|末狩]]】。
+:* 本层的【误入奇境】为特殊版本：事件为'''[[岁的界园志异/事件一览#古今交汇|古今交汇]]'''。<br>可获得7点烛火 或 燃烛1名干员后获得6烛火，进入【今昔境】（参见上述）。
+* '''[[岁的界园志异/事件一览#大狩维天|大狩维天]]'''：于该层的【命运所指】中遭遇。
+:* 通过该节点后，所有的'''非入卷'''干员将被禁用，而先前{{color|#366f9f|'''入卷'''}}的干员将'''全部回归'''可供调遣。
+* 以不持有【“小磨唧”】的状态通过第6层，即可完成游戏结局。
+</div>
+</div>
+</div>
+<!---   003   --->
+<div class="area_divider">{{mdi|alert}}　''直面岁怒''　{{mdi|alert}}</div>
+{{AKCollapse/title|[[文件:集成战略_6_层级_1102.png|x35px|link=]] 来去处|css=background: linear-gradient(0deg, #fff, #0000), linear-gradient(90deg, #0000 27%, #cbb457 29% 33%, #0000 35% 65%, #cbb457 67% 71%, #0000 73%), linear-gradient(90deg, #121208 10% 17%, #636d65 19% 21%, #121208 23% 30%, #4e7663, #d0ba55, #4e7663, #121208 70% 77%, #636d65 79% 81%, #121208 83% 90%); color:black;}}
+<div class="AKCollapse-content">
+<div style="text-align: center;">
+''求索古今，于万变的结局中，寻求定数。''<br><div class="serif serif_aa">高度{{mdi|square}}{{mdi|square}}{{mdi|square}}{{mdi|square}}丈　瞭望{{mdi|square}}{{mdi|square}}{{mdi|square}}{{mdi|square}}倍</div>
+
+节点长度：2　最大分支数：1<br>节点排布：<br>【命运所指】→【险路恶敌（{{mdi|dots-circle|spin=1}}）】
+</div>
+{{ISArea/end|class=lose
+|一 败 涂 地
+|<span class{{=}}"big">游园惊梦</span><br><span class{{=}}"end_pinyin">yóu yuán jīng mèng</span>
+|<div style{{=}}"padding: 0.5em 0;">祂有定变的威权，而你已囿于流变。</div>
+}}
+<!--ED5--->
+{{AKCollapse|css=max-width:750px;margin-top:0.5em;}}
+{{AKCollapse/title|击溃它。|css=text-align:center;}}
+<div class="AKCollapse-content">
+{{ISArea/end|class=end5
+|于 此 证
+|<span class{{=}}"big">落子无悔</span><br><span class{{=}}"end_pinyin">luò zǐ wú huǐ</span>
+|<div style{{=}}"padding: 0.5em 0;">[[#结局|<span class{{=}}"end_btn">{{mdi|play-circle}} 愿闻其详</span>]]</div>
+}}
+'''进入方式'''
+* 在【内容拓展·Ⅱ】上线后完成任一可用结局，解锁本结局相关联的事件与收藏品。
+* 进入【岁兽残识】，在【故肆】节点的【点睛】中，消耗5目标生命上限（不会使目标生命上限低于1）选择【点墨生器】，获得收藏品【[[岁的界园志异/珍玩集册#追忆仪|追忆仪]]】。
+** 获得该收藏品将失去全部源石锭和剩余希望，且此后的战斗中获得的指挥经验和源石锭-50%。
+* 持有【追忆仪】时，【误入奇境】节点将出现额外选项“凝视仪器”，选择后进入特殊战斗【[[ISW-DF 录忆|录忆]]】。
+: 完成战斗后获得收藏品【“小磨唧”】。
+:* 持有该收藏品时，费用自然回复速度-50%。
+:* 在这场战斗中，您将遭遇【[[朔壳]]】。
+* （非必须）在【指点迷津】中选择【拆解岁护】，获得收藏品【[[岁的界园志异/珍玩集册#不息|不息]]】与9票券。
+** 持有该收藏品时，所有敌人的攻击力+30%，且【伺烛客】将在界园中随拿取后的层数提升而失去攻击力与最大生命值，直至进入最后一层后失去大部分战斗能力。
+* （非必须）再次在【岁兽残识】（需为【是非境】）访问【故肆】，选择【拆解岁护】，获得收藏品【[[岁的界园志异/珍玩集册#不赦|不赦]]】。
+** 持有该收藏品时，所有敌人的生命值和防御力+50%，并使最后一层的作战中出现被召唤的敌人。
+* 通过除【来去处】外最终层战斗后进入本层，面对【[[朔壳]]】和【[[妄躯]]】。本层仅有2个节点，您将在【命运所指】做好最后的准备。
+** 若在此之前'''[[岁的界园志异/事件一览#收笔|收笔]]'''或'''[[岁的界园志异/事件一览#大狩维天|大狩维天]]'''，则先前被禁用的干员将在进入本层时回归。
+* '''[[岁的界园志异/事件一览#谋定|谋定]]'''：于该层的【命运所指】中遭遇。<br>在此您将最后规划自己将要面对的敌人。
+:* 选择“朔的身影逐渐清晰”：进入普通战斗【[[ISW-DF 定乾坤|定乾坤]]】。
+:* 选择“望向阴影”：<br>根据您持有的其它结局/不利收藏品，您可选择不同的分支。<br>'''注意：'''一旦进入本选项，将无法撤回！该战斗难度极高，且您在此将面对'''{{color|red|海量种类}}'''被召唤的敌人。<br>可选择的分支有：
+:** [[ISW-DF 止变|化镇抚]]：[[易]]将出现在战场中，“身形”将反弹部分受到的伤害；
+:** [[ISW-DF 止变|溯承形]]：持有【墨化残碑】时可选，[[“岁”]]将出现在战场中，[[妄躯]]在一段时间后才会出现，“身形”将反弹部分受到的伤害；
+:** [[ISW-DF 止变|改对弈]]：持有【云与漆】时可选，[[“望”]]将出现在战场中，“身形”将反弹部分受到的伤害；
+:** [[ISW-DF 止变|塑旧历]]：持有【无墨长卷】时可选，[[雕伥]]将出现在战场中，“身形”将反弹部分受到的伤害；
+:** [[ISW-DF 止变(役群兽)|役群兽]]：持有【不赦】与【不息】时可选，[[易]]、[[“岁”]]、[[“望”]]、[[朔壳]]和[[妄躯]]将全部出现在战场中，“身形”将反弹更多受到的伤害；
+:** [[ISW-DF 定乾坤(定本源)|定本源]]：持有【不赦】与【不息】时可选，[[朔壳]]和[[妄躯]]同时出现在战场中，“身形”将反弹更多受到的伤害。
+* 通过本层即完成结局。
+</div>
+</div>
+</div>
+</div>
+<!---   000   --->
+
+
+'''本主题中指挥等级提升效果存在差异：'''
+* 因本主题中目标生命值存在上限，因此在指挥等级升至3、6、8级时将各自增加1目标生命值上限。
+* 在选择【岁影回音分队】进行游玩，并获得随机分队效果“战斗获得的指挥经验+30%，指挥等级上限+5”时，指挥等级上限可提升至15级。
+{| class="wikitable mw-collapsible mw-collapsed" style="text-align:center;white-space:normal"
+|-
+! 指挥等级 !! 升级需求经验值 !! 等级效果 !! 携带干员数量 !! 生命值上限
+|-
+| 1 || 10 || —— || —— || ——
+|-
+| 2 || 24 || 希望+4/+4 || —— || ——
+|-
+| 3 || 36 || 希望+4/+4 || —— || +1
+|-
+| 4 || 40 || 希望+5/+5 || 数量+1 || ——
+|-
+| 5 || 55 || 希望+5/+5 || —— || ——
+|-
+| 6 || 65 || 希望+5/+5 || 数量+1 || +1
+|-
+| 7 || 75 || 希望+5/+5 || —— || ——
+|-
+| 8 || 90 || 希望+5/+5 || —— || +1
+|-
+| 9 || 95 || 希望+5/+5 || 数量+1 || ——
+|-
+| 10 || {{color|darkgrey|95}} || 希望+6/+6 || —— || ——
+|-
+|colspan=5 style="background:#2f2f2f;color:white;"|[[文件:集成战略_分队_33.png|25px|link=]] 仅在以'''岁影回音分队'''探索<br>且在获得随机分队效果“战斗获得的指挥经验+30%，指挥等级上限+5”时可升级'''
+|-
+| 11 || 95 || 希望+8/+8 || 数量+1 || +5
+|-
+| 12 || 95 || 希望+6/+6 || —— || ——
+|-
+| 13 || 95 || 希望+6/+6 || —— || +1
+|-
+| 14 || 95 || 希望+6/+6 || 数量+1 || ——
+|-
+| 15 || —— || 希望+6/+6 || —— || +3
+|}
+
+不同区域中作战获得的指挥经验和源石锭有所不同，具体如下：
+<!-- 请后来的各位在填写数据时注意一下认知塑造的指挥经验加成和完美的战术加成，倒推计算后填写 -->
+{{#vardefine:hardlvl|<span class="mc-tooltips"><span style="cursor:help;color:red;">{{mdi|sword-cross}}</span><span style="display:none" data-size="350" data-trigger="mouseenter focus">紧急作战版本适用此掉落</span></span>}}{{#vardefine:sundial|<span class="mc-tooltips"><span style="cursor:help;color:orange;">{{mdi|sun-clock}}</span><span style="display:none" data-size="350" data-trigger="mouseenter focus">已计入【追忆仪】减半效果</span></span>}}
+{{#widget:style|style=
+.is6-exp-toggle {
+  display:inline-flex;
+  align-items:center;
+  gap:0.35em;
+  margin-left:0.65em;
+  padding:0.18em 0.75em;
+  border:0;
+  border-radius:3px;
+  background:#36c;
+  color:#fff;
+  font-size:12px;
+  font-weight:normal;
+  line-height:1.45;
+  cursor:pointer;
+  user-select:none;
+}
+.is6-exp-toggle-full {
+  background:#54595d;
+  color:#fff;
+}
+.is6-exp.is-fulltech {
+  color:#36c;
+  font-weight:bold;
+}
+.is6-exp-table-title {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:0.35em;
+  flex-wrap:wrap;
+}
+}}
+{{#vardefine:exp10|<span class="mw-collapsible is6-exp" id="mw-customcollapsible-is6ExpFullTech">10</span><span class="mw-collapsible mw-collapsed is6-exp is-fulltech" id="mw-customcollapsible-is6ExpFullTech">13</span>}}{{#vardefine:exp12|<span class="mw-collapsible is6-exp" id="mw-customcollapsible-is6ExpFullTech">12</span><span class="mw-collapsible mw-collapsed is6-exp is-fulltech" id="mw-customcollapsible-is6ExpFullTech">15</span>}}{{#vardefine:exp13|<span class="mw-collapsible is6-exp" id="mw-customcollapsible-is6ExpFullTech">13</span><span class="mw-collapsible mw-collapsed is6-exp is-fulltech" id="mw-customcollapsible-is6ExpFullTech">17</span>}}{{#vardefine:exp15|<span class="mw-collapsible is6-exp" id="mw-customcollapsible-is6ExpFullTech">15</span><span class="mw-collapsible mw-collapsed is6-exp is-fulltech" id="mw-customcollapsible-is6ExpFullTech">19</span>}}{{#vardefine:exp16|<span class="mw-collapsible is6-exp" id="mw-customcollapsible-is6ExpFullTech">16</span><span class="mw-collapsible mw-collapsed is6-exp is-fulltech" id="mw-customcollapsible-is6ExpFullTech">21</span>}}{{#vardefine:exp18|<span class="mw-collapsible is6-exp" id="mw-customcollapsible-is6ExpFullTech">18</span><span class="mw-collapsible mw-collapsed is6-exp is-fulltech" id="mw-customcollapsible-is6ExpFullTech">23</span>}}{{#vardefine:exp20|<span class="mw-collapsible is6-exp" id="mw-customcollapsible-is6ExpFullTech">20</span><span class="mw-collapsible mw-collapsed is6-exp is-fulltech" id="mw-customcollapsible-is6ExpFullTech">26</span>}}{{#vardefine:exp22|<span class="mw-collapsible is6-exp" id="mw-customcollapsible-is6ExpFullTech">22</span><span class="mw-collapsible mw-collapsed is6-exp is-fulltech" id="mw-customcollapsible-is6ExpFullTech">29</span>}}{{#vardefine:exp25|<span class="mw-collapsible is6-exp" id="mw-customcollapsible-is6ExpFullTech">25</span><span class="mw-collapsible mw-collapsed is6-exp is-fulltech" id="mw-customcollapsible-is6ExpFullTech">33</span>}}{{#vardefine:exp30|<span class="mw-collapsible is6-exp" id="mw-customcollapsible-is6ExpFullTech">30</span><span class="mw-collapsible mw-collapsed is6-exp is-fulltech" id="mw-customcollapsible-is6ExpFullTech">39</span>}}{{#vardefine:exp3236|<span class="mw-collapsible is6-exp" id="mw-customcollapsible-is6ExpFullTech">32/36</span><span class="mw-collapsible mw-collapsed is6-exp is-fulltech" id="mw-customcollapsible-is6ExpFullTech">42/47</span>}}{{#vardefine:exp35|<span class="mw-collapsible is6-exp" id="mw-customcollapsible-is6ExpFullTech">35</span><span class="mw-collapsible mw-collapsed is6-exp is-fulltech" id="mw-customcollapsible-is6ExpFullTech">46</span>}}{{#vardefine:exp36|<span class="mw-collapsible is6-exp" id="mw-customcollapsible-is6ExpFullTech">36</span><span class="mw-collapsible mw-collapsed is6-exp is-fulltech" id="mw-customcollapsible-is6ExpFullTech">47</span>}}{{#vardefine:exp38|<span class="mw-collapsible is6-exp" id="mw-customcollapsible-is6ExpFullTech">38</span><span class="mw-collapsible mw-collapsed is6-exp is-fulltech" id="mw-customcollapsible-is6ExpFullTech">50</span>}}{{#vardefine:exp50|<span class="mw-collapsible is6-exp" id="mw-customcollapsible-is6ExpFullTech">50</span><span class="mw-collapsible mw-collapsed is6-exp is-fulltech" id="mw-customcollapsible-is6ExpFullTech">66</span>}}{{#vardefine:exp70|<span class="mw-collapsible is6-exp" id="mw-customcollapsible-is6ExpFullTech">70</span><span class="mw-collapsible mw-collapsed is6-exp is-fulltech" id="mw-customcollapsible-is6ExpFullTech">93</span>}}
+{| class="wikitable mw-collapsible mw-collapsed logo" style="text-align:center;width:min(600px, 100%);white-space:normal"
+|-
+! colspan=7 | <span class="is6-exp-table-title"><span>作战指挥经验值及源石锭数量{{popup|内容=此处基础数值表示不受战斗经验加成（包括古今学识、收藏品）/源石锭加成影响时，能获取的基础指挥经验值和基础源石锭数量。多个指挥经验加成之间乘算叠加，最终结果向下取整}}</span><span class="mw-customtoggle-is6ExpFullTech mw-collapsible is6-exp-toggle" id="mw-customcollapsible-is6ExpFullTech">显示满级古今学识加成</span><span class="mw-customtoggle-is6ExpFullTech mw-collapsible mw-collapsed is6-exp-toggle is6-exp-toggle-full" id="mw-customcollapsible-is6ExpFullTech">显示基础数值</span></span>
+|-
+! rowspan=2  width=150px| 作战区域 !! colspan=2 | 普通作战 !! colspan=2 | 紧急作战 !! colspan=2| 险路恶敌{{popup|内容=同种领袖敌人的关卡具有变体，相对更难的关卡获得的指挥经验更多}}
+|-
+! 指挥经验 !! 源石锭 !! 指挥经验 !! 源石锭 !! 指挥经验 !! 源石锭
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_6_层级_1.png|x30px|link=]]
+| {{#var:exp10}} || 1 || {{#var:exp12}} || 2 || —— || ——
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_6_层级_2.png|x30px|link=]]
+| {{#var:exp12}} || 2 || {{#var:exp18}} || 2 || —— || ——
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_6_层级_3.png|x30px|link=]]
+| {{#var:exp13}} || 2 || {{#var:exp25}} || 3 || {{#var:exp3236}} || 5
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_6_层级_4.png|x30px|link=]]
+| {{#var:exp15}} || 2 || {{#var:exp30}} || 3 || —— || ——
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_6_层级_5.png|x30px|link=]]
+| {{#var:exp20}} || 2 || {{#var:exp36}} || 5 || {{#var:exp50}} || 8
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_6_层级_6.png|x30px|link=]] [[文件:集成战略_6_层级_12.png|x30px|link=]]
+| {{#var:exp20}} || 5 || {{#var:exp36}} || 5 || {{#var:exp70}} || style="color:orange;" | {{#var:sundial}} 4
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_6_层级_1102.png|x30px|link=]]
+| colspan=6 | ——{{mdi|penguin}}——
+|-
+|colspan=7|
+|-
+| style="background:#2f2f2f;" | [[文件:集成战略_6_层级_0.png|x30px|link=]]
+| {{#var:exp15}}<br>迷惘/震坎/四方:{{#var:exp20}} || 8<br>迷惘:10 || - || - || - || -
+|-
+! colspan=7 | 特殊作战指挥经验值及源石锭数量
+|-
+! colspan=3 | 作战关卡 !! colspan=2 | 指挥经验 !! colspan=2 | 源石锭
+|-
+| colspan=3 | 指点迷津 [[岁的界园志异/事件一览#烛堂|烛堂]]<br>[[ISW-NO 谤天|谤天]]([[ISW-NO 谤天(其二)|单座]]) / [[ISW-NO 迎雷|迎雷]]([[ISW-NO 迎雷(其二)|单座]])<br>[[ISW-NO 蔑震|蔑震]]([[ISW-NO 蔑震(其二)|单座]]) / [[ISW-NO 赴陨|赴陨]]([[ISW-NO 赴陨(其二)|单座]]) / [[ISW-NO 斥洪|斥洪]]([[ISW-NO 斥洪(其二)|单座]]) || colspan=2 | {{#var:exp13}} || colspan=2 | 3
+|-
+| colspan=3 | 指点迷津 [[岁的界园志异/事件一览#烛堂|烛堂]]<br>[[ISW-NO 分明]] || colspan=2 | {{#var:exp22}} || colspan=2 | 3
+|-
+| colspan=3 | 误入奇境 [[岁的界园志异/事件一览#地镇|地镇]]<br>[[ISW-DF 录忆]] || colspan=2 style="color:orange;" | {{#var:sundial}} {{#var:exp35}} || colspan=2 style="color:orange;" | {{#var:sundial}} 4
+|-
+| colspan=3 rowspan=2 | 不期而遇 [[岁的界园志异/事件一览#护鸭金刚|护鸭金刚]]<br>[[ISW-SP 源源不断]] || colspan=2 | {{#var:exp10}} || colspan=2 | 2
+|-style="color:red;"
+| colspan=2 | {{#var:hardlvl}} {{#var:exp36}} || colspan=2 | {{#var:hardlvl}} 5
+|-
+| colspan=3 rowspan=2 | 不期而遇 [[岁的界园志异/事件一览#鼓上佩洛|鼓上佩洛]]<br>[[ISW-SP 闪闪发光]] || colspan=2 | {{#var:exp12}} || colspan=2 | 2
+|-style="color:red;"
+| colspan=2 | {{#var:hardlvl}} {{#var:exp38}} || colspan=2 | {{#var:hardlvl}} 6
+|-
+| colspan=3 rowspan=2 | 不期而遇 [[岁的界园志异/事件一览#滚圆财神|滚圆财神]]<br>[[ISW-SP 循循善诱]] || colspan=2 | {{#var:exp13}} || colspan=2 | 3
+|-style="color:red;"
+| colspan=2 | {{#var:hardlvl}} {{#var:exp36}} || colspan=2 | {{#var:hardlvl}} 5
+|-
+| colspan=3 rowspan=2 | 不期而遇 [[岁的界园志异/事件一览#千古鸭帝|千古鸭帝]]<br>[[ISW-SP 易易鸭鸭]] || colspan=2 | {{#var:exp25}} || colspan=2 | 3
+|-style="color:red;"
+| colspan=2 | {{#var:hardlvl}} {{#var:exp36}} || colspan=2 | {{#var:hardlvl}} 5
+|-
+| colspan=3 rowspan=2 | 不期而遇 [[岁的界园志异/事件一览#观者自在|观者自在]]<br>[[ISW-SP 劫罚]] || colspan=2 | {{#var:exp25}} || colspan=2 | 3
+|-style="color:red;"
+| colspan=2 | {{#var:hardlvl}} {{#var:exp36}} || colspan=2 | {{#var:hardlvl}} 5
+|-
+| colspan=3 | 不期而遇 [[岁的界园志异/事件一览#催债鬼夜叉|催债鬼夜叉]]<br>[[ISW-SP 生百相]] || colspan=2 | {{#var:exp20}} || colspan=2 | 5
+|-
+| colspan=3 rowspan=2 | 不期而遇 [[岁的界园志异/事件一览#硕果园|硕果园]]<br>[[ISW-DF 硕果累累]] || colspan=2 | {{#var:exp20}} || colspan=2 | 5
+|-style="color:red;"
+| colspan=2 | {{#var:hardlvl}} {{#var:exp36}} || colspan=2 | {{#var:hardlvl}} 5
+|-
+| colspan=3 rowspan=2 | 不期而遇 [[岁的界园志异/事件一览#同心|同心]]<br>[[ISW-SP 以逸待劳]] || colspan=2 | {{#var:exp20}} || colspan=2 | 5
+|-style="color:red;"
+| colspan=2 | {{#var:hardlvl}} {{#var:exp25}} || colspan=2 | {{#var:hardlvl}} 2
+|-
+| colspan=3 rowspan=2 | 不期而遇 [[岁的界园志异/事件一览#海中来客|海中来客]]<br>[[ISW-SP 喜从驮来]]（无紧急作战）<br>[[ISW-SP 硅基伥的宴席]] / [[ISW-SP 彻底失控]]|| colspan=2 | {{#var:exp20}} || colspan=2 | 5
+|-style="color:red;"
+| colspan=2 | {{#var:hardlvl}} {{#var:exp36}} || colspan=2 | {{#var:hardlvl}} 5
+|-
+| colspan=3 rowspan=2 | 不期而遇 [[岁的界园志异/事件一览#天险|天险]]<br>[[ISW-SP 为崖作伥]] || colspan=2 | {{#var:exp20}} || colspan=2 | 5
+|-style="color:red;"
+| colspan=2 | {{#var:hardlvl}} {{#var:exp25}} || colspan=2 | {{#var:hardlvl}} 2
+|-
+| colspan=3 | 商店战斗 <br>[[ISW-SP 神游天外]] || colspan=2 | {{#var:exp10}} || colspan=2 | 2
+|-
+| colspan=3 | 商店战斗 <br>[[ISW-SP 作壁上观]] || colspan=2 | {{#var:exp15}} || colspan=2 | 5
+|-
+| colspan=3 | 狭路相逢 [[岁的界园志异/事件一览#夕江对擂|夕江对擂]]<br>[[ISW-NO 夕江对擂]] / [[ISW-NO 夕江诀]] || colspan=2 | {{#var:exp13}} || colspan=2 | 3
+|-
+| colspan=3 | 狭路相逢 [[岁的界园志异/事件一览#南武群英会|南武群英会]]<br>[[ISW-NO 南武群英会]] / [[ISW-NO 南武约]] || colspan=2 | {{#var:exp16}} || colspan=2 | 3
+|}
+
+==事件节点==
+{{#Widget:Math}}
+{{参阅|岁的界园志异/事件一览|本主题的所有事件信息}}
+在本次的界园游览中，玩家将在<界园>与<岁兽残识>来回穿梭。
+
+''虚实之间，节点亦有不同。''
+{{#widget:style|style=.AKCollapse.is6_dark .AKCollapse-title {background:linear-gradient(180deg, #af1747, #1d9781);} }}
+{{AKCollapse|class=is6_dark|css=max-width:750px;}}
+{{AKCollapse/title|{{mdi|tree}} 界园}}
+<div class="AKCollapse-content">
+与以往相同的探索。除此以外还有新的节点。
+* <span class="chn">{{color|#a077bd|遇戰}}</span> 作战
+: ''说不通的，便在手下见真章。''
+: 遭遇一场随机战斗，不同区域的敌人作战方式会有所不同。战胜敌人可以'''获取随机奖励'''。
+: ※第一层<洪陆楼>和第二层<山水阁>的普通作战只可能掉落稀有度为普通的通宝，详细通宝稀有度请查阅[[岁的界园志异/藏钱木盒|藏钱木盒]]。<ref name="sui-normal-battle-copper-28">[https://www.bilibili.com/video/BV1DujP66EDK/ 【万物汇集#28】界园的普通作战，真的一文不值吗？]，作者：里雪りあ。</ref>
+: ※基于侧向道路机制，存在决定暂时避开，而又可以通过侧向道路进入某个作战节点的场合。已生成地图名的作战节点不会产生变动。
+* <span class="chn">{{color|#e8493a|强敵}}</span> 紧急作战
+: ''生死一线间，尽力而为。''
+: 遭遇一场'''难度更高'''的战斗，相比于普通作战，敌人的强度会显著提升，战胜敌人'''可以获取的奖励也更多'''。
+: ※必定掉落一个收藏品和一枚通宝。
+: ※基于侧向道路机制，存在决定暂时避开，而又可以通过侧向道路进入某个作战节点的场合。已生成地图名的作战节点不会产生变动。
+* <span class="chn">{{color|#9c75c8|死}}{{color|#e8493a|鬥}}</span> 险路恶敌
+: ''是英雄是鼷兽，端看来人如何应付这阵仗。''
+: 遭遇一场有'''领袖级别敌人'''出没的极难战斗。
+* <span class="chn">{{color|#167872|奇事}}</span> 不期而遇
+: ''天下怪事，尽在园中。切莫焦躁，且看且遇。''
+: 遭遇一次随机事件。不同区域的事件内容会有所不同。
+: ※某些特殊事件只会在达成特定条件时出现。
+* <span class="chn">{{color|#00a1e9|茶歇}}</span> 安全的角落
+: ''登山半途，长椅小憩。''
+: 可以临时休息片刻的节点。在此获取可选的随机三个增益中的一个。
+* <span class="chn">{{color|#1a855b|祈願}}</span> 得偿所愿
+: ''虽无漫天神佛，心诚总会灵。''
+: 获得一个免费的收藏品。
+:* 在选择之前还可选择投钱挑战：随机要求投出1枚花钱或厉钱，若投钱成功则可拿走给出的收藏品，否则仅可获得8源石锭。
+* <span class="chn">{{color|#167872|交易}}</span> 失与得
+: ''价值几何，且让我掂量掂量。''
+: 可以选择自己持有但不需要的一个收藏品来交换。
+: ※交换后可获得的物品/提供的选项受给出的物品稀有度影响。
+: ※一部分收藏品（包括结局相关收藏品）不可用于交换，具体可交换情况参见[[岁的界园志异/珍玩集册|珍玩集册（收藏品一览）]]页面。
+: ※可随时返回重新选择选项。
+* <span class="chn">{{color|#167872|相道}}</span> 命运所指
+: ''先想，再动。开弓没有回头箭。''
+: 在这里，你将来到重要的抉择时刻。
+* {{#var:newbadge}} <span class="chn">{{color|#25885c|行商}}</span> 诡意行商
+: ''虽是外来者，却也懂几分大炎礼数。''
+: 可以消耗源石锭购买道具（包括招募券和战术道具）、收藏品和通宝的''坎诺特的''商店。
+: 第一层<洪陆楼>的诡意行商必定出售烟烛，1个支援道具，1个随机职业的典训磁盘。第一层后的第1个诡意行商必定出售镇陵哨
+: '''在点亮【古今学识】的《绸缎篇》后，每个诡意行商节点均可消耗票券用于刷新商店库存。'''
+:*初始消耗1票券，每次刷新库存消耗的票券+1，每个节点最多刷新3次。
+: '''※前瞻性投资系统'''在本主题中仍然有效且不与其他主题互通，但存在以下更新：
+<div style="background: #227c6c; border-radius: 5px; padding: 10px; box-shadow: 0 4px 5px 0px #0000004f; color:white;" class="mw-collapsible" id="mw-customcollapsible-ro2shopinner">
+* 投资计算方式更新：不再需要投资系统的余额达到标准，只需你的'''历史累计投资额'''达到标准就可解锁对应奖赏。
+* 投资奖赏更新：
+: {| class="wikitable mw-collapsible mw-collapsed" style="text-align:center;white-space:normal;display:table;color:black;background:white;"
+! 历史累计投资额 !! 投资奖赏
+|-
+| 15 || 前瞻性投资系统解锁取款功能
+|-
+| 50 || <span style="border-bottom:1px solid black;" class="mw-customtoggle-ro2shopinner">坎诺特向你展示了货柜？{{mdi|chevron-right}}</span>
+|-
+| 125 || 诡意行商中会额外出售一个商品
+|-
+| 250 || 解锁收藏品【[[岁的界园志异/珍玩集册#坎诺特印记|坎诺特印记]]】
+|-
+| 500 || 诡意行商中会额外出售一个商品
+|}
+* '''余额提取'''功能解锁后，无论是否投资受限，都可以消耗一定的系统余额提取1源石锭。
+: 通常情况下，每次提取消耗和当前节点取款次数相同的余额提取1源石锭（最高7源石锭/次），单个节点最多提取12次。
+</div>
+<div style="background: linear-gradient(180deg, #227c6c, #481f20); border-radius: 5px; padding: 10px; box-shadow: 0 4px 5px 0px #0000004f; color:white;" class="mw-collapsible mw-collapsed" id="mw-customcollapsible-ro2shopinner">
+<span style="background: #ffffff40; padding: 1px 15px; border-radius: 2px;" class="mw-customtoggle-ro2shopinner">{{mdi|chevron-left}} 返回</span>
+
+当玩家在本主题的最高投资额达到50时，画面左下角将出现“试探性碰碰商品”按钮，连续点击可激怒坎诺特。
+
+此时玩家可以“听坎诺特的”，或者“请”坎诺特“降价”。
+* 选择“听坎诺特的”，则无事发生。
+* 选择“请”坎诺特“降价”，则会进入特殊的商店战斗（到达第4层前进入[[ISW-SP 神游天外|{{color|yellow|神游天外}}]]，第4层及之后进入[[ISW-SP 作壁上观|{{color|yellow|作壁上观}}]]）。<br>通关后即可洗劫坎诺特的商店（当前商店内所有商品免费购买），但坎诺特会离开，且在本次探索内之后的诡意行商节点将不再提供任何功能（空无一物）。
+</div>
+{{参阅|岁的界园志异/诡意行商|坎诺特的互动记录}}
+* {{#var:newbadge}} <span class="chn">{{color|#d462a6|秉燭}}</span> 指点迷津{{锚点|指点迷津}}
+: ''灵台清明，得见天光。''
+: ※不会自然生成纵向通路。
+: 选择一名干员成为{{color|#cc1e59|'''伺烛客'''}}，可选择三种方式之一：
+:* 将留存的招募券在此使用，执行【特殊招募】：消耗希望-2的同时，被招募/进阶的干员将同时燃烛成为{{color|#cc1e59|'''伺烛客'''}}。<br>※执行次数无限制。<br>※也可以选择已进阶的干员燃烛成为{{color|#cc1e59|'''伺烛客'''}}，此时操作将变为“仅秉烛”，且消耗希望最终降至0。
+:* 进行明烛试炼：在一场特殊战斗中，将需要燃烛的干员置于明烛台上，这名干员将受到来自[[明烛台]]的试炼。<br>在其他干员的帮助下，若该干员保持存活指定时间，该干员成为{{color|#cc1e59|'''伺烛客'''}}。<br>※需在【古今学识】中点亮《伟业篇》才会出现此选项。<br>※明烛试炼较为苛刻，请确保目标干员有足够的能力去坚持，或是协助试炼的干员能够提供足够的支持。
+{{AKCollapse|class=is6_dark}}
+{{AKCollapse/title|明烛试炼 流程}}
+<div class="AKCollapse-content">
+选择明烛试炼后，将随机从'''5种试炼'''中选择一个，在'''拥有1座[[明烛台]]（到达第四层后2座）的场地'''进行试炼。
+{| class="wikitable" style="display:table;white-space:normal;width: 100%;text-align: center;"
+|-
+! 试炼 || 试炼效果
+|-
+| '''谤天'''
+| 5秒后落雷，造成1000点法术伤害；之后每5秒再落雷一次，且此次伤害增加25%
+|-
+| '''迎雷'''
+| 每5秒落雷，造成试炼者40%最大生命的真实伤害
+|-
+| '''蔑震'''
+| 每5秒落雷，造成试炼者攻击力100%的物理伤害
+|-
+| '''赴陨'''
+| 30秒后落雷，造成600点法术伤害；每持有4源石锭，额外造成一次伤害
+|-
+| '''斥洪'''
+| 不落雷，但试炼者更容易受到攻击，且受到的物理和法术伤害+50%
+|}
+战斗开始后将进入'''预备环节'''：
+* 战场中出现若干座'''[[明烛台]]'''。
+: 将需要进行试炼的干员部署于其上，并在其它可部署地块上部署其他干员协助试炼。
+* 部署费用即刻达到上限，所有干员、召唤物与支援道具的部署费用与再部署时间归零。
+: 通过部署和撤退调整干员、召唤物与支援道具的部署位置和顺序以及补充召唤物（支援道具除外）。
+* 该环节下干员无法恢复技力与主动开启技能，但特性和天赋可以生效。
+<hr>
+完成部署后，点击右下角“开始战斗”，试炼即正式开始。
+* 明烛台将被封锁：'''其上无法再部署单位，也无法手动撤退登台的干员'''，明烛台效果开始生效。
+* '''战场中会出现随机敌人干扰试炼，'''但即使敌人全部处理完毕，试炼也不会结束{{popup|内容=这是因为秉烛试炼会出现一个[[便符]]，其出现时间点晚于常规流程下试炼结束的时间点，导致虽然看起来处理了所有敌人，但判定仍有敌人未出场而不会结束战斗}}。
+* 倒计时结束后，明烛台上存活的干员'''得住明光'''，成为{{color|#cc1e59|'''伺烛客'''}}。
+: 未存活的干员'''不耐火光'''，试炼失败，并在本次试炼中无法再次上场。
+* {{color|red|'''注意：由于明烛台的特殊配置性质，可移动的干员从台上移动后会导致其无法返回明烛台，导致试炼必定失败！'''}}
+<hr>
+* 试炼开始后，若明烛台上的干员没有被全部击倒，<del>或是经未知原因未能开始试炼但处理了全部敌人（包括极晚出现的[[便符]]，此时不会有任何干员成为伺烛客），</del>即视为本次战斗胜利。
+</div>
+</div>
+:* 借用司岁台库存，让1名已招募的干员成为{{color|#cc1e59|'''伺烛客'''}}。<br>{{color|red|'''※每次探索仅可执行一次！若非紧急，请三思！'''}}
+: ※若不选择以上任何选项，则可选择回复2目标生命。
+* {{#var:newbadge}} <span class="chn">{{color|#d563a5|如歲}}</span> 误入奇境
+: ''代以岁名，步入虚实。''
+: 深入岁兽的意识，以获得一些基础烛火的状态进入<岁兽残识>。
+: ※除第1层中固定出现的该节点，若有留存招募券时，可选择燃烛执行'''1次'''特殊招募后，以扣除1点可获得的基础烛火的状态进入<岁兽残识>。
+: ※在正式进入之前，可以选择放弃进入，留下基础烛火叠加到下一次进入<岁兽残识>之时。
+: ※若不选择以上任何选项，则可选择获得一定希望。
+: ※不会自然生成纵向通路。
+<span style="background: linear-gradient(90deg, #e25884, #399383); color: white; padding: 0px 5px; border-radius: 2px;font-family:serif;">更多</span> '''在古今学识中点亮相关加成后'''，还将可能出现以下新的事件节点：
+* {{#var:newbadge}} <span class="chn">{{color|#167872|論道}}</span> 狭路相逢
+: ''狭路相逢能者胜。''
+: 可以选择进入一场特殊的“公平战斗”。
+: 在限定时间内击败更难的对手将会获得更好的奖励{{popup|内容=最左敌人奖励2通宝+1双券（出现两张单职业招募券，从中选取一张的奖励），中间敌人奖励1通宝+1藏品+1双券，最右敌人奖励1藏品+1-2单职业招募券+1双券。实际你可以根据当前需求（过通宝或获取更好藏品）选择敌人<ref name="sui-quickref-4">[https://www.bilibili.com/video/BV1UzjT62Eew/ 【仙术杯#8预热】基于穷举法的速查表合订本4.0]，作者：哲三Philosophy_3。</ref>}}。
+: '''【内容拓展·Ⅰ】'''后，本节点追加额外选项：进入特殊版本的“公平战斗”，且在该战斗中获胜时，'''所有正式参战的干员成为'''{{color|#cc1e59|'''伺烛客'''}}。
+: ※该战斗失败时不会扣除生命值或护盾值。
+: ※不会自然生成纵向通路。
+: ※'''本主题中的狭路相逢战斗存在限制出战干员近远程位的情况，请慎重编队。'''
+{{AKCollapse|class=is6_dark}}
+{{AKCollapse/title|狭路相逢 流程}}
+<div class="AKCollapse-content">
+战斗开始后将进入'''预备环节'''：给出三名（组）目标对手。
+
+对手模型顶部将显示代表其威胁程度的{{mdi|sword|flip=v}}图标，按 白<蓝<橙 的顺序递增。点击敌人会在右上角弹框显示其简略信息。
+
+将干员部署在某一组对手前方，即视为宣告“将使用该名（组）干员对阵该名（组）对手”。
+
+※此阶段玩家拥有1次刷新对手的机会。玩家手中的干员会临时处于0费用、无再部署冷却状态以供宣告和重新宣告。
+
+※对于可出战多名干员（即一组）的对决，不可多选/跨组。
+
+※干员的附属召唤物不计入出战单位数量。作战时可照常使用战术道具。
+<hr>
+当玩家完成宣告后，点击右下角“开始战斗”即开始对应的战斗。
+
+此时屏幕视野将移至右方的另一个作战场地，玩家所选目标敌人将被复制至该场地。玩家将仅可使用所宣告的同名干员{{popup|内容=如果宣告使用预备干员，入场时所携带的所有同名预备干员都会入场}}对阵目标敌人。
+
+战斗具有一定时间限制，不同条件下具有不同的判定与奖励：
+
+①敌人进入保护目标点或需要保护的目标死亡：战斗失败，无奖励
+
+②在时间耗尽前清除场上所有敌人：战斗胜利，获得战斗胜利的奖励
+
+③时间耗尽且不满足上述条件：平局，获得平局的奖励
+</div>
+</div>
+* {{#var:newbadge}} <span class="chn">{{color|#167872|先憂}}</span> 先行一步
+: ''先走一步，多看一眼。''
+: 可以选择一名当前招募的干员暂时离队。该干员将在下一层开始时归来，受到进阶嘉奖，并带回源石锭和票券。
+: ※也可选择消耗1点目标生命为离队干员燃烛，该干员回归后除上述奖励外，还会成为{{color|#cc1e59|'''伺烛客'''}}。
+: ※可随时返回重新选择选项；若不派遣干员则可选择获得2希望。
+</div>
+{{AKCollapse/title|{{mdi|apps}} 岁兽残识（是非境）}}
+<div class="AKCollapse-content">
+以岁兽之眼，看天地万物。
+
+节点似是而非，请谨慎行动。
+
+※首次进入岁兽残识会点亮中心四个节点，如果招募了已升级<招募精通Ⅱ>的[[电弧]]则额外随机点亮一个节点
+
+※'''注意：'''<岁兽残识>之中，只有{{color|#cc1e59|'''伺烛客'''}}才能参与作战。
+
+玩家可以点击右上角的烛火数量选择'''主动离开'''岁兽残识，但会'''清空'''剩余烛火。
+
+* <span style="background:#cf48be;color:white;padding: 0 1em;border-radius: 3px;">祸乱</span>
+: ''兵戈之事，自古不可避。''
+: 遭遇一场随机战斗。
+: ※相对于一般的作战，<岁兽残识>之中的作战常常“小而精”，并且'''一旦任何会扣除目标生命值的敌人进入保护目标，作战将立即失败。'''
+: 但作战失败（包括手动退出）实际不会扣除目标生命值，不会导致探索中断；作战进度将会继承（仅继承击溃的敌人单位，生命将在重新进入时回复至满），可随时再次挑战。
+: 仅在所有首要目标被击败后，方可通过并关闭本节点。
+: ※作战成功后，固定掉落2张票券和1个收藏品；有小概率1张票券替换为1个收藏品{{popup|内容=额外收藏品不享受收藏品【四叶草化石】效果}}。
+: ※这里也会偶尔出现鸭爵和他的雇员们，但他们不会阻止关卡结束，您或许要多多思考。
+: ※[[ISW-NO 地有四难|地有四难]]、[[ISW-NO 震坎|震坎]]、[[ISW-NO 四方|四方]]和[[ISW-NO 迷惘|迷惘]]为4个特殊的祸乱事件。他们在同一是非境中必定生成其中1个，且仅会生成其中1-2个。
+* <span style="background:#008a7f;color:white;padding: 0 1em;border-radius: 3px;">传说</span>
+: ''神话再现，安知非福？''
+: 可见到岁兽所见的天下之事。
+: ※这里的事件有些特殊，其一是仅在满足特定条件后出现隐藏选项，其二是有些在<界园>中遭遇的事件会在这里以另外的样貌出现……
+: ※通过后将关闭本节点。
+: ※[[岁的界园志异/事件一览#禳解（传说版）|禳解]]与[[岁的界园志异/事件一览#烟火漫天（传说版）|烟火漫天]]为2个特殊的传说事件。他们必定不会与起点相连，在同一是非境中必定生成其中1个且仅会生成其中1个。
+* <span style="background:#008a7f;color:white;padding: 0 1em;border-radius: 3px;">杂疑</span>
+: ''知否，知否？''
+: 阻拦在路上的疑惑，达成条件即可解锁通向其他节点的道路并获得收藏品，若达成更高难度的条件则奖励更好。
+: 可暂时离开此处之后再访，此时不会消耗烛火。
+: ※如果成功达成条件，将通过并关闭本节点。
+* <span style="background:#008a7f;color:white;padding: 0 1em;border-radius: 3px;">故肆</span>
+: ''欢欢喜喜，热热闹闹。''
+: 与岁兽代理人们欢闹，花费资源获得收藏品或是交换各类不同资源。
+: ※选择某个交换项目后可以再执行一次，之后将会退出事件。
+: ※此节点通过后永久开放，可以多次探索。
+* <span style="background:#007a40;color:white;padding: 0 1em;border-radius: 3px;">拾遗</span>
+: ''所见荡荡，所得累累。''
+: 会获得各种资源（希望、源石锭、护盾、招募券等）。
+: ※遇见时即确定资源种类，可在节点详情确认。
+: ※通过后将关闭本节点。
+* <span style="background:#007b3e;color:white;padding: 0 1em;border-radius: 3px;">易与</span>
+: ''国祚织衣，只此一位。''
+: 可以消耗'''目标生命值'''购买招募券、收藏品、票券和通宝的{{Font|绩的|class=chn|color=blue}}商店。
+: 第1个访问的易与必定出售醒时塔和无封长盒
+: '''在点亮【古今学识】的《纺锤篇》后，每个易与节点均可消耗票券用于刷新商店库存。'''
+:*初始消耗1票券，每次刷新库存消耗的票券+1，每个节点最多刷新3次。
+: ※此节点通过后永久开放，探索节点后将在节点详情处展示商品状态，可以多次探索。
+: ※因为消耗的是目标生命值，故不允许支付目标生命值至零或更低。
+: ※每个节点的刷新、库存和购买状态会在您离开后永久保存，这意味着您在这里所看到的收藏品将会成为'''孤品'''，可能不会再于其他时机遭遇。
+{{参阅|岁的界园志异/易与|绩的互动记录}}
+* <span style="background:#008a7f;color:white;padding: 0 1em;border-radius: 3px;">常乐</span>
+: ''游戏人间，不知时日不知足。''
+: 与你熟悉的岁兽代理人们进行一次随机娱乐事件。交换不同种类的资源，或者消耗资源换取随机奖励。
+: ※此节点通过后永久开放，探索节点后将在节点详情处获知该节点对应的事件种类，可以多次探索。
+: {| class="wikitable mw-collapsible mw-collapsed" 
+! colspan=2 |探索节点后将展示事件讯息
+|-
+| 可以押上源石锭和年打麻将 || [[岁的界园志异/事件一览#三缺一|三缺一]]
+|-
+| 可以押上源石锭和令掷币取乐 || [[岁的界园志异/事件一览#掷地有声|掷地有声]]
+|-
+| 可以将希望种入黍的田地中 || [[岁的界园志异/事件一览#种因得果|种因得果]]
+|}
+* <span style="background:#008a7f;color:white;padding: 0 1em;border-radius: 3px;">筹谋</span>
+: ''八方通宝，价值几何？''
+: 可以消耗目标生命值交换通宝。
+: ※此节点通过后永久开放，可以多次探索。
+{{参阅|岁的界园志异/藏钱木盒#筹谋机制|筹谋节点的详细机制}}
+* <span style="background:#008a7f;color:white;padding: 0 1em;border-radius: 3px;">抉择</span>
+: ''天时难换，人心难移。''
+: 在这里，你将来到重要的抉择时刻。你将遇到特殊的事件，走向另一条道路……
+: ※通过后将关闭本节点。
+</div>
+{{AKCollapse/title|{{mdi|apps-box}} 岁兽残识'''（今昔境）'''}}
+<div class="AKCollapse-content">
+模糊现实与岁兽残识的边境，深入岁兽千年之前的记忆……
+
+具有固定的节点种类和数量，在继承【是非境】节点种类的基础上，部分节点发生了变化……
+* <span style="background: linear-gradient(135deg, #4e6d92, #008a7f, #bcaec4);color:white;padding: 0 1em;border-radius: 3px;">杂疑</span> <span style="background:transparent;border:1px solid black;font-family:'宋体',sans-serif;font-weight:bold;font-size:1em;padding:0.2em 0.3em;">拾贰</span>
+: '''变化为固定的选择：{{color|#366f9f|入卷}}一名干员或是获得一个随机收藏品。'''
+: ※仍可无消耗暂离节点。
+* <span style="background: linear-gradient(135deg, #4e6d92, #cf48be, #bcaec4);color:white;padding: 0 1em;border-radius: 3px;">祸乱</span> <span style="background:transparent;border:1px solid black;font-family:'宋体',sans-serif;font-weight:bold;font-size:1em;padding:0.2em 0.3em;">柒</span>
+: '''变化得更加困难。'''
+: ※包括但不限于增加新的敌人、原有敌人路径和行动时间变化等。
+* <span style="background: linear-gradient(135deg, #4e6d92, #008a7f, #bcaec4);color:white;padding: 0 1em;border-radius: 3px;">故肆</span> <span style="background:transparent;border:1px solid black;font-family:'宋体',sans-serif;font-weight:bold;font-size:1em;padding:0.2em 0.3em;">壹</span>
+: '''变化为仅能交换烛火。'''
+: ※每个资源类型可以交换一次烛火，但'''源石锭'''可以后续以更低的性价比无限次交换烛火。
+* <span style="background:#008a7f;color:white;padding: 0 1em;border-radius: 3px;">传说</span> <span style="background:transparent;border:1px solid black;font-family:'宋体',sans-serif;font-weight:bold;font-size:1em;padding:0.2em 0.3em;">贰</span>
+: ''一如既往。''
+* <span style="background:#008a7f;color:white;padding: 0 1em;border-radius: 3px;">筹谋</span> <span style="background:transparent;border:1px solid black;font-family:'宋体',sans-serif;font-weight:bold;font-size:1em;padding:0.2em 0.3em;">壹</span>
+: ''一如既往。''
+* <span style="background:#007b3e;color:white;padding: 0 1em;border-radius: 3px;">易与</span> <span style="background:transparent;border:1px solid black;font-family:'宋体',sans-serif;font-weight:bold;font-size:1em;padding:0.2em 0.3em;">壹</span>
+: ''一如既往。''
+</div>
+</div>
+<references />
+
+==结局==
+本主题共有五个结局，其中四个结局需要达成特定条件才可解锁，其解锁方式参见本页面“[[#区域|区域]]”一节。
+{{#widget:style|style=.AKCollapse.is6_end > .AKCollapse-title {text-align:center;padding:0.3em 0.5em 0;font-family: serif;} .AKCollapse.is6_end > .AKCollapse-content {text-align:center;} .semibig {display: inline-block;font-size:1.3em;line-height:1em;transform: scaleX(1.2);font-weight:bold;} .end_changed {background: #2f2f2f;color: #fff;border-radius: 0.5em;} }}
+{{cbox2|lv=4|mdi=true|icon=eye-circle|title=以下内容可能包含剧透。|text=如果您希望完整地体验游戏的所有内容，请勿展开隐藏内容。}}
+{{cbox2|title=通过达成特定条件，还能了解这些结局的后续内容。|text=<span style="background: #ab0000; color: white; padding: 0px 5px; border-radius: 2px;">{{mdi|eye-circle}} 这些内容将不可避免地包含深层剧透</span>，前往[[岁的界园志异/见字图册#界园秘辛|见字图册 - 界园秘辛]]了解更多信息。}}
+{{AKCollapse|class=is6_end|css=max-width:750px;}}
+<!------>
+{{AKCollapse/title|<span class{{=}}"semibig">依律镇抚</span><br><span class{{=}}"end_pinyin">yī lǜ zhèn fǔ</span>|css=background: linear-gradient(180deg, #9b6e36, #cda26b);color:#fff;}}
+<div class="AKCollapse-content">
+[[文件:Avg pic rogue 5 47.png|600px]]<br><br>[[文件:情报处理室 播放按钮.png|40px|link=RO5-END-1/NBT]] [[RO5-END-1/NBT|<span class="serif">回放记录</span>]]<br>''[[易|'''<span style="color:#15463b;text-decoration:underline;">界园镇抚</span>''']]年年如是，秉烛职责代代传承。这柄磨利了的剑终将如这园子一般，死死镇住岁兽。''
+<div style="background: linear-gradient(180deg, #ffebd1, #0000 3.5em);">'''成事法'''<br>—— · ——<br>在任意难度未持有【云与漆】、【无墨长卷】和【小磨叽】的情况下<br>完成关卡 [[ISW-DF 破岁阵祀]]</div>
+</div>
+{{AKCollapse/title|<span class{{=}}"semibig">长卷留痕</span><br><span class{{=}}"end_pinyin">cháng juàn liú hén</span>|css=background: linear-gradient(180deg, #f27936, #f7a56c);color:#fff;}}
+<div class="AKCollapse-content">
+<div class="end_changed"><small>探索走向了不同的结局……</small><br>藉着这锭墨，或有人愿为你筑古现今。</div>
+[[文件:Avg pic rogue 5 48.png|600px]]<br><br>[[文件:情报处理室 播放按钮.png|40px|link=RO5-END-2/NBT]] [[RO5-END-2/NBT|<span class="serif">回放记录</span>]]<br>''十二缺一，终不完满，祠堂里所见的虽未留下，却也昭示了一条讯息：[[“岁”|'''<span style="color:#15463b;text-decoration:underline;">她</span>''']]尚未消失。''
+<div style="background: linear-gradient(180deg, #ffdec7, #0000 3.5em);">'''成事法'''<br>—— · ——<br>在任意难度未持有【云与漆】、【无墨长卷】和【小磨叽】的情况下<br>完成关卡 [[ISW-DF 昔字如烟]]</div>
+</div>
+{{AKCollapse/title|<span class{{=}}"semibig">黑白入玄</span><br><span class{{=}}"end_pinyin">hēi bái rù xuán</span>|css=background: linear-gradient(180deg, #000000, #5b5b5b);color:#fff;}}
+<div class="AKCollapse-content">
+<div class="end_changed"><small>探索走向了不同的结局……</small><br>你已入[[“望”|'''<span style="color:#43ffd5;text-decoration:underline;">望</span>''']]的棋局。</div>
+[[文件:Avg pic rogue 5 50.png|600px]]<br><br>[[文件:情报处理室 播放按钮.png|40px|link=RO5-END-3/NBT]] [[RO5-END-3/NBT|<span class="serif">回放记录</span>]]<br>''引镇仪入岁陵，事项皆由人起，却是望所诱引，如落棋子。[[“望”|'''<span style="color:#15463b;text-decoration:underline;">他</span>''']]的这盘大棋，究竟何时才会结束？''
+<div style="background: linear-gradient(180deg, #c8c8c8, #0000 3.5em);">'''成事法'''<br>—— · ——<br>在任意难度未持有【小磨叽】的情况下<br>完成关卡 [[ISW-DF 谋岁者]]</div>
+</div>
+{{AKCollapse/title|<span class{{=}}"semibig">无中生有</span><br><span class{{=}}"end_pinyin">wú zhōng shēng yǒu</span>|css=background: linear-gradient(180deg, #4e6d92, #bcaec4);color:#fff;}}
+<div class="AKCollapse-content">
+<div class="end_changed"><small>探索走向了不同的结局……</small><br>你已打破现实与岁识的障壁。</div>
+[[文件:Avg pic rogue 5 60.png|600px]]<br><br>[[文件:情报处理室 播放按钮.png|40px|link=RO5-END-4/NBT]] [[RO5-END-4/NBT|<span class="serif">回放记录</span>]]<br>''在岁识中见着往日[[后兽|'''<span style="color:#15463b;text-decoration:underline;">大狩猎</span>''']][[矩兽|'''<span style="color:#15463b;text-decoration:underline;">一角</span>''']]，无字长卷上留下了浅浅一道墨。由此，便能化字，著书，立学，成人。''
+<div style="background: linear-gradient(180deg, #b4c4d7, #0000 3.5em);">'''成事法'''<br>—— · ——<br>在任意难度未持有【小磨叽】的情况下<br>完成关卡 [[ISW-DF 末狩]]</div>
+</div>
+{{AKCollapse/title|<span class{{=}}"semibig">落子无悔</span><br><span class{{=}}"end_pinyin">luò zǐ wú huǐ</span>|css=background: linear-gradient(180deg, #523434, #aa5242);color:#fff;}}
+<div class="AKCollapse-content">
+<div class="end_changed"><small>探索走向了不同的结局……</small><br>在望的筹谋下，你将划开岁兽新生，覆灭炎火与代理人的想象。</div>
+[[文件:Avg pic rogue 5 64.png|600px]]<br><br>[[文件:情报处理室 播放按钮.png|40px|link=RO5-END-5/NBT]] [[RO5-END-5/NBT|<span class="serif">回放记录</span>]]<br>''代理人的未来交由人类带出岁陵，望便可放手一搏，在有限的无垠中点灭[[朔壳|'''<span style="color:#15463b;text-decoration:underline;">岁兽</span>''']]的一切妄念。''
+<div style="background: linear-gradient(180deg, #ffab9b, #0000 3.5em);">'''成事法'''<br>—— · ——<br>在任意难度完成位于【来去处】的险路恶敌</div>
+</div>
+<!------>
+</div>
+
+==本月委托栏==
+<div class="mw-customtoggle-ro2task nomobile" style="width: fit-content;">
+{{Cbox2|lv=1|mdi=true|icon=power|iconcolor=#f2d734|bgleft=#cc1e59|bg=#399383|title={{color|white|本小节内容已随主题的完结而过时。}}|text={{color|white|点击本区域展开/折叠详情。}}}}
+</div>
+<div class="mw-customtoggle-ro2task nodesktop">
+{{Cbox2|lv=1|mdi=true|icon=power|iconcolor=#f2d734|bgleft=#cc1e59|bg=#399383|title={{color|white|本小节内容已随主题的完结而过时。}}|text={{color|white|点击本区域展开/折叠详情。}}}}
+</div>
+<div id="mw-customcollapsible-ro2task" class="mw-collapsible mw-collapsed">
+主题更新期间每月更新的当月任务。
+* 每月初会覆盖更新新一批委托（随机分配），并丢失上月进度。
+: 每次更新后将会获得4次刷新未完成委托的机会，可消耗1次机会对1个委托进行刷新。刷新出的委托会与被刷新的委托具有相同的等级，被刷新的委托会丢失进度。<br>委托等级分为甲、乙、丙三级，分别奖励500、250、125迷路幼伥。<br>每月必定且只会出现，也只能完成至多一个甲级、一个乙级和两个丙级委托（即每月最多可通过此处委托获得'''1000'''迷路幼伥）。
+* 当该次探索结束后获得的迷路幼伥足以将游园纪念的等级提升至当前等级上限时，本月委托栏中的任务将自动结束并无法获取迷路幼伥。
+* 主题更新结束后，本月委托栏也将一并停止更新，不会再在本主题出现。
+{| class="wikitable mw-collapsed mw-collapsible" style="display:table;white-space:normal;text-align:center;width:min(600px, 100%);"
+! 委托等级 !! 委托名 !! 任务要求
+|-
+| rowspan=5 style="background: radial-gradient(circle,#a8cbb0 0.7em,#d7549b,#0000 1.6em), linear-gradient(180deg, #a7a8c7, #90a99a);color: black;font-family: serif;font-size:x-large;"| <span style="display:inline-block;transform: scaleX(1.5);line-height: 0.7em;vertical-align: middle;">'''甲'''{{Font|<br>A|css=font-size:0.8em}}</span>
+|高普尼克杀手||累计击败了高普尼克3次
+|-
+|游园归来||累计通关1次结局
+|-
+|叮叮当当||前瞻性投资系统中累计投资30个源石锭
+|-
+|止啼||累计击败了流泪小子3次
+|-
+|啮齿克星||累计击败圆仔3次
+|-
+| rowspan=9 style="background: radial-gradient(circle,#a8cbb0 0.7em,#d7549b,#0000 1.6em), linear-gradient(180deg, #a7a8c7, #90a99a);color: black;font-family: serif;font-size:x-large;"| <span style="display:inline-block;transform: scaleX(1.5);line-height: 0.7em;vertical-align: middle;">'''乙'''{{Font|<br>B|css=font-size:0.8em}}</span>
+|惊喜连连||累计经过24次不期而遇节点
+|-
+|披荆斩棘||累计经过8次紧急作战节点
+|-
+|主动出击||累计获得了4次战术道具
+|-
+|呼朋唤友||累计助战招募了8次干员
+|-
+|天衣无缝||累计完美作战12次
+|-
+|遍览大地||累计经过8次常乐节点
+|-
+|交易能手||累计经过1次失与得节点
+|-
+|描摹||累计经过10次故肆节点
+|-
+|挑战者||在险路恶敌中，累计击败过4次领袖
+|-
+| rowspan=14 style="background: radial-gradient(circle,#a8cbb0 0.7em,#d7549b,#0000 1.6em), linear-gradient(180deg, #a7a8c7, #90a99a);color: black;font-family: serif;font-size:x-large;"| <span style="display:inline-block;transform: scaleX(1.5);line-height: 0.7em;vertical-align: middle;">'''丙'''{{Font|<br>C|css=font-size:0.8em}}</span>
+|珍品收藏||累计获得过收藏品35次
+|-
+|干员集训||累计招募了35次干员
+|-
+|久经战阵||累计歼灭了500个敌人
+|-
+|探索爱好者||累计经过了50个节点
+|-
+|甄选精英||累计进阶了10次干员
+|-
+|源石经销商||累计消耗了100源石锭
+|-
+|运筹帷幄||累计升级过15次指挥等级
+|-
+|拾级而上||累计通过15层区域
+|-
+|大买家||累计在诡意行商或{{修正|易与|原文=岁陵行商|原因=1}}处购买过10件商品
+|-
+|分发希望||累计招募时消耗过75希望
+|-
+|广袤人脉||累计临时招募过10次干员
+|-
+|实地考察||累计部署了100次干员
+|-
+|投币高手||累计完成10次投钱
+|-
+|火折子||累计使20名干员成为伺烛客
+|}
+<references/>
+</div>
+
+==特勤培训==
+{| class="wikitable" style="text-align:center; width:min(500px, 100%);display:table;"
+|-
+|style="background:#000;"|{{干员头像/发光|电弧|60px}}
+|rowspan=2|在'''【岁的界园志异】'''中具有特殊能力<br>通过与本活动的相关任务培养
+|-
+|style="background:#000;"|{{color|white|'''电弧'''}}
+|}
+达到[[#游园纪念|游园纪念]]1级获得电弧，解锁特勤培训任务养成干员！
+{{参阅|电弧#特勤培训|该特勤干员的培训方式}}
+
+==游园纪念==
+{{#vardefine:prts-info|<span style="color: black; background: #7debc7; padding: 4px 8px; width: fit-content; border-radius: 2px; box-shadow: 0 2px 6px 0px black;">{{mdi|information-variant-circle}} 在PRTS中查看</span>}}
+{{#vardefine:prts-info-red|<span style="color: white; background: #ff2525; padding: 4px 8px; width: fit-content; border-radius: 2px; box-shadow: 0 2px 6px 0px black;">{{mdi|close}} 暂无信息</span>}}
+{{#widget:style|style=.grandprize {display:flex;justify-content: space-between;align-items: center;}
+@media screen and (max-width:600px) {
+      .grandprize {flex-direction: column-reverse;}
+} }}
+{{活动里程碑2/style|bg=#2f2f2f|color=white}}
+{{cbox2|lv=0|mdi=true|icon=bookmark|title=本小节奖励常驻获取。|text=在本主题完结后，游园纪念进度将会保留，您依然可以通过游玩常规行动模式来提升等级、获取奖励。}}
+{{参阅|表象载体/套组一览#界园志异主题套组{{!}}表象载体/套组一览#界园志异主题套组|本集成战略奖励解锁的表象载体套组}}
+通过获取[[文件:道具 带框 迷路幼伥.png|40px|link=迷路幼伥]][[迷路幼伥]]提升等级以逐步获得奖励：
+* '''常驻方式：'''游玩[[#常规行动|常规行动]]模式，根据探索分数获得迷路幼伥：
+{|class="wikitable mw-collapsed mw-collapsible" style="white-space:normal"
+!colspan=2|计算方式
+|-
+|通过层数 '''※1'''||0/30/80/150/270/400/550/650
+|-
+|通过步数||通过步数×1
+|-
+|普通战斗次数||普通战斗次数×10
+|-
+|招募干员次数||招募干员次数×2
+|-
+|获得物品数 '''※2'''||获得物品数×5
+|-
+|领袖战斗次数||领袖战斗次数×30
+|-
+|精英战斗次数||精英战斗次数×20
+|-
+|colspan=2|'''※1''' 若进入并离开过【是非境】（岁兽残识），本次结算通过层数+1
+|-
+|colspan=2|'''※2''' 包括收藏品与战术道具，不包含通宝；通过【失与得】节点被交换掉的收藏品以及因事件要求失去的收藏品也会被计入
+|-
+|colspan=2|以上数值求和后乘以难度提供的倍率即为探索分数。<br>默认分数转换迷路幼伥效率为1:1，通过[[#古今学识|古今学识]]可提升转换效率<br>（最大提升10%。难度等级3+/6+/9+时每个额外提升2%，即1:1.1/1.12/1.14/1.16）
+|}
+* '''仅限主题更新期间：'''
+** 完成每月的[[#本月委托栏|本月委托栏]]委托获得迷路幼伥；
+** 完成每月的[[#游览者列表|游览者列表]]任务获得迷路幼伥。
+* '''等级开放购买：'''主题完结后开放，使用1个[[至纯源石]]直接提升1级游园纪念等级。
+** 可提升任意多个等级，最高可提升至当前提供的最高等级，系统将自动计算经过的等级并实时调整支付价格和可获得的奖励。<br>每购买1级等级视为立刻补充等同于当前等级0经验时升级所需的迷路幼伥。
+※每个奖励左侧的大号数字为等级，下方的数字为 累积经验'''(+升至此级所需经验)'''
+<tabber>
+25/7 ▶=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2025/07'''</big> <span style="background: #bdfee9; color:#000; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 1 ~ 50'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''1.3万''' 迷路幼伥'''（+1.3万）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=200|1<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|电弧|1|{{招聘合同|电弧|48}}|bg=linear-gradient(90deg, #2f9373, #cd377d)|color=#fff}}
+{{活动里程碑2|exp=200|2|龙门币|20000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=200|3|高级作战记录|10|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=200|4|类凝结核|10|{{道具图标|类凝结核||48px}}|bg=linear-gradient(90deg, #2196F3, #2f2f2f 30%)}}
+{{活动里程碑2|exp=200|5|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+<!---->
+{{活动里程碑2|exp=200|6|五水研磨石|3|{{道具图标|五水研磨石||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=200|7|龙门币|20000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=200|8|高级作战记录|10|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=200|9|全新装置|10|{{道具图标|全新装置||48px}}|bg=linear-gradient(90deg, #2196F3, #2f2f2f 30%)}}
+{{活动里程碑2|exp=200|10|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+<!---->
+{{活动里程碑2|exp=200|11|手性屈光体|3|{{道具图标|手性屈光体||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=200|12|龙门币|20000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=225|13|高级作战记录|10|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=225|14|化合切削液|10|{{道具图标|化合切削液||48px}}|bg=linear-gradient(90deg, #2196F3, #2f2f2f 30%)}}
+{{活动里程碑2|exp=225|15|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+<!---->
+{{活动里程碑2|exp=225|16|转质盐聚块|3|{{道具图标|转质盐聚块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=225|17|龙门币|20000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=225|18|高级作战记录|10|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=225|19|精炼溶剂|3|{{道具图标|精炼溶剂||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=225|20|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+<!---->
+{{活动里程碑2|exp=250|21|晶体电子单元|1|{{道具图标|晶体电子单元||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%)}}
+{{活动里程碑2|exp=250|22|龙门币|30000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=250|23|聚合凝胶|3|{{道具图标|聚合凝胶||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=250|24|高级作战记录|15|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=250|25|酮阵列|3|{{道具图标|酮阵列||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+<!---->
+{{活动里程碑2|exp=250|26|龙门币|30000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=250|27|聚合剂|1|{{道具图标|聚合剂||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%)}}
+{{活动里程碑2|exp=250|28|高级作战记录|15|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=275|29|晶体电路|3|{{道具图标|晶体电路||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=275|30|电弧的信物|1|{{道具图标|电弧的信物||48px}}|bg=linear-gradient(90deg, #2f9373, #cd377d)|color=#fff}}
+<!---->
+{{活动里程碑2|exp=275|31|龙门币|30000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=275|32|环烃预制体|3|{{道具图标|环烃预制体||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=275|33|高级作战记录|15|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=275|34|固化纤维板|3|{{道具图标|固化纤维板||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=275|35|电弧的信物|1|{{道具图标|电弧的信物||48px}}|bg=linear-gradient(90deg, #2f9373, #cd377d)|color=#fff}}
+<!---->
+{{活动里程碑2|exp=275|36|龙门币|30000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=300|37|重相位对映体|1|{{道具图标|重相位对映体||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%)}}
+{{活动里程碑2|exp=300|38|高级作战记录|15|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=300|39|提纯源岩|3|{{道具图标|提纯源岩||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=300|40|电弧的信物|1|{{道具图标|电弧的信物||48px}}|bg=linear-gradient(90deg, #2f9373, #cd377d)|color=#fff}}
+<!---->
+{{活动里程碑2|exp=300|41|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=300|42|炽合金块|3|{{道具图标|炽合金块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=300|43|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=325|44|异铁块|3|{{道具图标|异铁块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=325|45|电弧的信物|1|{{道具图标|电弧的信物||48px}}|bg=linear-gradient(90deg, #2f9373, #cd377d)|color=#fff}}
+<!---->
+{{活动里程碑2|exp=325|46|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=325|47|烧结核凝晶|1|{{道具图标|烧结核凝晶||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|48|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|49|RMA70-24|3|{{道具图标|RMA70-24||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|50|电弧的信物|1|{{道具图标|电弧的信物||48px}}|bg=linear-gradient(90deg, #2f9373, #cd377d)|color=#fff}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table; white-space:normal;"
+|-
+| <div class="grandprize">
+<div>
+达到 <span style="color:#5defd8; font-size: x-large;">'''Lv1'''</span> 以获取<br>
+{{color|#5defd8|主题特勤干员}} <span style="font-size: x-large;">'''电弧'''</span><br>
+<span style="color:#5defd8; font-size: smaller;">累计 '''200''' 迷路幼伥获得</span><br>
+<div style="margin: 15px 0px;">''辅助干员电弧，信息的中枢，精密的仪器，贴心的关照。<br>电信号所构成的未来之中，她清晰地察觉到那条属于自己的路。''<br><br>[[电弧|{{#var:prts-info}}]]<br>并确认该干员的[[电弧#特勤培训|{{color|#bdfee9|特勤培训任务}}]]</div>
+</div>
+<div>[[文件:集成战略 6 稀有奖励 1.png|256px|link=]]</div>
+</div>
+|}
+|-|
+25/8 ＋=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2025/08'''</big> <span style="background: #bdfee9; color:#000; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 51 ~ 65'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''1.9万''' 迷路幼伥'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|51|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|52|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|53|切削原液|3|{{道具图标|切削原液||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|54|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|55|D32钢|1|{{道具图标|D32钢||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%)}}
+<!---->
+{{活动里程碑2|exp=400|56|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|57|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|58|数据增补条|60|{{道具图标|数据增补条||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|59|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|60|五水研磨石|3|{{道具图标|五水研磨石||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+<!---->
+{{活动里程碑2|exp=400|61|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|62|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|63|晶体电子单元|1|{{道具图标|晶体电子单元||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|64|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|65<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|高级资深干员技巧集|1|{{道具图标|高级资深干员技巧集||48px}}|bg=linear-gradient(90deg, #2f9373, #cd377d)|color=#fff}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table; white-space:normal;"
+|-
+| <div class="grandprize">
+<div>
+达到 <span style="color:#5defd8; font-size: x-large;">'''Lv65'''</span> 以获取<br>
+<span style="font-size: x-large;">'''高级资深干员技巧集'''</span><br>
+<span style="color:#5defd8; font-size: smaller;">累计 '''1.9万''' 迷路幼伥获得</span><br>
+<div style="margin: 15px 0px;">''全面详实地记载了专家级技艺的集录，<br>干员经过学习操练，可以快速积累经验，达到专家级的认定标准。''<br><br>[[高级资深干员技巧集|{{#var:prts-info}}]]</div>
+</div>
+<div>[[文件:集成战略 6 稀有奖励 2.png|256px|link=]]</div>
+</div>
+|}
+|-|
+25/9 ＋=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2025/09'''</big> <span style="background: #bdfee9; color:#000; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 66 ~ 80'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''2.5万''' 迷路幼伥'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|66|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|67|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|68|手性屈光体|3|{{道具图标|手性屈光体||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|69|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|70|聚合剂|1|{{道具图标|聚合剂||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%)}}
+<!---->
+{{活动里程碑2|exp=400|71|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|72|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|73<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|界园印象家具收藏包一|1|{{道具图标|界园印象家具收藏包一||48px}}|bg=linear-gradient(90deg, #2f9373, #cd377d)|color=#fff}}
+{{活动里程碑2|exp=400|74|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|75|转质盐聚块|3|{{道具图标|转质盐聚块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+<!---->
+{{活动里程碑2|exp=400|76|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|77|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|78|重相位对映体|1|{{道具图标|重相位对映体||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|79|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|80<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|悬想|1|[[文件:界面主题 悬想 道具.png|48px|link=界面主题一览#悬想]]|bg=linear-gradient(90deg, #2f9373, #cd377d)|color=#fff}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table; white-space:normal;"
+|-
+| <div class="grandprize">
+<div>
+达到 <span style="color:#5defd8; font-size: x-large;">'''Lv73'''</span> 以获取<br>
+{{color|#5defd8|主题家具包}}<br><span style="font-size: x-large;">'''界园印象家具收藏包一'''</span><br>
+<span style="color:#5defd8; font-size: smaller;">累计 '''2.22万''' 迷路幼伥获得</span><br>
+<div style="margin: 15px 0px;">''界园处处皆景。园中人是景，园内天地亦是景。<br>景由眼见，由心生。<br>看见一处，便忆起几段年岁，数篇旧事。<br>“登楼怡爽气，倚阁送归鸿。”''<br><br>[[界园印象家具收藏包一|{{#var:prts-info}}]]</div>
+</div>
+<div>[[文件:集成战略 6 稀有奖励 3.png|256px|link=]]</div>
+</div>
+|-
+| <div class="grandprize">
+<div>
+达到 <span style="color:#5defd8; font-size: x-large;">'''Lv80'''</span> 以获取<br>
+{{color|#5defd8|界面主题}} <span style="font-size: x-large;">'''悬想'''</span><br>
+<span style="color:#5defd8; font-size: smaller;">累计 '''2.5万''' 迷路幼伥获得</span><br>
+<div style="margin: 15px 0px;">''心中一点烟霞在，染去天地俱是红。''<br><br>[[界面主题一览#悬想|{{#var:prts-info}}]]</div>
+</div>
+<div>[[文件:集成战略 6 稀有奖励 4.png|256px|link=]]</div>
+</div>
+|}
+|-|
+25/10 ＋=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2025/10'''</big> <span style="background: #bdfee9; color:#000; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 81 ~ 95'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''3.1万''' 迷路幼伥'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|81|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|82|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|83|精炼溶剂|3|{{道具图标|精炼溶剂||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|84|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|85|烧结核凝晶|1|{{道具图标|烧结核凝晶||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%)}}
+<!---->
+{{活动里程碑2|exp=400|86|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|87|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|88|聚合凝胶|3|{{道具图标|聚合凝胶||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|89|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|90|酮阵列|3|{{道具图标|酮阵列||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+<!---->
+{{活动里程碑2|exp=400|91|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|92|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|93|D32钢|1|{{道具图标|D32钢||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|94|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|95<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|镇邪焱|1|{{皮肤头像|炎狱炎熔|48px|2}}|bg=linear-gradient(90deg, #2f9373, #cd377d)|color=#fff}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table; white-space:normal;"
+|-
+| <div class="grandprize">
+<div>
+达到 <span style="color:#5defd8; font-size: x-large;">'''Lv95'''</span> 以获取<br>
+{{color|#5defd8|炎狱炎熔形象时装}}<br><span style="font-size: x-large;">'''镇邪焱'''</span><br>
+<span style="color:#5defd8; font-size: smaller;">累计 '''3.1万''' 迷路幼伥获得</span><br>
+<div style="margin: 15px 0px;">''仿佛只为表明自己的态度，炎熔向裁缝递上一张炎国侠士的参考图后，便不再过问作战服的设计细节。<br>侠是一种风貌，一种境界——也是她的自我要求。''<br><br>[[时装回廊/0011-飙系列#镇邪焱|{{#var:prts-info}}]]</div>
+</div>
+<div>[[文件:集成战略 6 稀有奖励 5.png|256px|link=]]</div>
+</div>
+|}
+|-|
+25/11 ＋=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2025/11'''</big> <span style="background: #bdfee9; color:#000; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 96 ~ 110'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''3.7万''' 迷路幼伥'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|96|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|97|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|98|晶体电路|3|{{道具图标|晶体电路||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|99|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|100|晶体电子单元|1|{{道具图标|晶体电子单元||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%)}}
+<!---->
+{{活动里程碑2|exp=400|101|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|102|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|103|环烃预制体|3|{{道具图标|环烃预制体||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|104|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|105<sup style{{=}}"font-size: x-small;vertical-align:baseline;">[{{mdi|star}}]</sup>|界园印象家具收藏包二|1|{{道具图标|界园印象家具收藏包二||48px}}|bg=linear-gradient(90deg, #2f9373, #cd377d)|color=#fff}}
+<!---->
+{{活动里程碑2|exp=400|106|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|107|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|108|聚合剂|1|{{道具图标|聚合剂||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|109|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|110<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|模组数据整合箱|1|{{道具图标|模组数据整合箱||48px}}|bg=linear-gradient(90deg, #2f9373, #cd377d)|color=#fff}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table; white-space:normal;"
+|-
+| <div class="grandprize">
+<div>
+达到 <span style="color:#5defd8; font-size: x-large;">'''Lv105'''</span> 以获取<br>
+{{color|#5defd8|主题家具包}}<br><span style="font-size: x-large;">'''界园印象家具收藏包二'''</span><br>
+<span style="color:#5defd8; font-size: smaller;">累计 '''3.5万''' 迷路幼伥获得</span><br>
+<div style="margin: 15px 0px;">''界园处处皆景。园中人是景，园内天地亦是景。<br>景由眼见，由心生。<br>看见一处，便忆起几段年岁，数篇旧事。<br>“入亭迎紫旭，去台采暖熏。”''<br><br>[[界园印象家具收藏包二|{{#var:prts-info}}]]</div>
+</div>
+<div>[[文件:集成战略 6 稀有奖励 6.png|256px|link=]]</div>
+</div>
+|-
+| <div class="grandprize">
+<div>
+达到 <span style="color:#5defd8; font-size: x-large;">'''Lv110'''</span> 以获取<br>
+<span style="font-size: x-large;">'''模组数据整合箱'''</span><br>
+<span style="color:#5defd8; font-size: smaller;">累计 '''3.7万''' 迷路幼伥获得</span><br>
+<div style="margin: 15px 0px;">''数据内容的整合，系统工程的结晶。<br>能够增强干员能力，或是辅助调整他们的作战方式。<br>你会现在就思考如何使用它吗？<br>抑或是收入囊中，等待更合适的时机？''<br><br>[[模组数据整合箱|{{#var:prts-info}}]]</div>
+</div>
+<div>[[文件:集成战略 6 稀有奖励 7.png|256px|link=]]</div>
+</div>
+|}
+|-|
+25/12 ＋=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2025/12'''</big> <span style="background: #bdfee9; color:#000; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 111 ~ 125'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''4.3万''' 迷路幼伥'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|111|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|112|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|113|固化纤维板|3|{{道具图标|固化纤维板||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|114|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|115|重相位对映体|1|{{道具图标|重相位对映体||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%)}}
+<!---->
+{{活动里程碑2|exp=400|116|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|117|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|118<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|“入境”|1|{{家具|“入境”|px=48}}|bg=linear-gradient(90deg, #2f9373, #cd377d)|color=#fff}}
+{{活动里程碑2|exp=400|119|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|120|提纯源岩|3|{{道具图标|提纯源岩||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+<!---->
+{{活动里程碑2|exp=400|121|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|122|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|123|烧结核凝晶|1|{{道具图标|烧结核凝晶||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|124|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|125<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|鉴浮生|1|{{皮肤头像|老鲤|48px|2}}|bg=linear-gradient(90deg, #2f9373, #cd377d)|color=#fff}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table; white-space:normal;"
+|-
+| <div class="grandprize">
+<div>
+达到 <span style="color:#5defd8; font-size: x-large;">'''Lv118'''</span> 以获取<br>
+{{color|#5defd8|主题可交互家具}}<br><span style="font-size: x-large;">'''“入境”'''</span><br>
+<span style="color:#5defd8; font-size: smaller;">累计 '''4.02万''' 迷路幼伥获得</span><br>
+<div style="margin: 15px 0px;">''一张玉桌，一块石屏，加上若干摆件，拼成了这套岁兽代理人的赠礼。''<br><br>[[“入境”|{{#var:prts-info}}]]</div>
+</div>
+<div>[[文件:集成战略 6 稀有奖励 8.png|256px|link=]]</div>
+</div>
+|-
+| <div class="grandprize">
+<div>
+达到 <span style="color:#5defd8; font-size: x-large;">'''Lv125'''</span> 以获取<br>
+{{color|#5defd8|老鲤形象时装}}<br><span style="font-size: x-large;">'''鉴浮生'''</span><br>
+<span style="color:#5defd8; font-size: smaller;">累计 '''4.3万''' 迷路幼伥获得</span><br>
+<div style="margin: 15px 0px;">''人有七情，物承其念。<br>鉴物实为窥人。<br>萍水相逢，去留随缘。<br>器物亦会择主。''<br><br>[[时装回廊/0011-飙系列#鉴浮生|{{#var:prts-info}}]]</div>
+</div>
+<div>[[文件:集成战略 6 稀有奖励 9.png|256px|link=]]</div>
+</div>
+|}
+|-|
+26/1 ＋=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2026/01'''</big> <span style="background: #bdfee9; color:#000; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 126 ~ 140'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''4.9万''' 迷路幼伥'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|126|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|127|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|128|炽合金块|3|{{道具图标|炽合金块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|129|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|130|D32钢|1|{{道具图标|D32钢||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%)}}
+<!---->
+{{活动里程碑2|exp=400|131|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|132|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|133|异铁块|3|{{道具图标|异铁块||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|134|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|135|RMA70-24|3|{{道具图标|RMA70-24||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+<!---->
+{{活动里程碑2|exp=400|136|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|137|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|138|晶体电子单元|1|{{道具图标|晶体电子单元||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|139|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|140<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|游园|1|[[文件:场景 游园 道具.png|48px|link=首页场景一览#游园]]|bg=linear-gradient(90deg, #2f9373, #cd377d)|color=#fff}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table; white-space:normal;"
+|-
+| <div class="grandprize">
+<div>
+达到 <span style="color:#5defd8; font-size: x-large;">'''Lv140'''</span> 以获取<br>
+{{color|#5defd8|主题场景}}<br><span style="font-size: x-large;">'''游园'''</span><br>
+<span style="color:#5defd8; font-size: smaller;">累计 '''4.9万''' 迷路幼伥获得</span><br>
+<div style="margin: 15px 0px;">''池平树古，不见描碑之人。桐间露落，方觉两别之怀。''<br><br>[[首页场景一览#游园|{{#var:prts-info}}]]</div>
+</div>
+<div>[[文件:集成战略 6 稀有奖励 10.png|256px|link=]]</div>
+</div>
+|}
+|-|
+26/2 ✔=
+<div style="background:#090809; color:white; max-width: 780px; width: 100%; padding: 10px; border-radius: 3px; box-shadow: 0 5px 5px 0px #929292;"><big>'''2026/02'''</big> <span style="background: #bdfee9; color:#000; padding: 5px; border-radius: 3px;">{{mdi|layers}} '''LV 141 ~ 155'''</span> {{mdi|checkbox-multiple-blank-circle|flip=h}} 合计 '''5.5万''' 迷路幼伥'''（+6000）'''</div>
+<ul class="tl-eventpoint-ul">
+{{活动里程碑2|exp=400|141|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|142|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|143|切削原液|3|{{道具图标|切削原液||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|144|技巧概要·卷1|30|{{道具图标|技巧概要·卷1||48px}}}}
+{{活动里程碑2|exp=400|145|聚合剂|1|{{道具图标|聚合剂||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%)}}
+<!---->
+{{活动里程碑2|exp=400|146|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|147|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|148|五水研磨石|3|{{道具图标|五水研磨石||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|149|技巧概要·卷2|10|{{道具图标|技巧概要·卷2||48px}}}}
+{{活动里程碑2|exp=400|150|手性屈光体|3|{{道具图标|手性屈光体||48px}}|bg=linear-gradient(90deg, #BA68C8, #2f2f2f 30%)}}
+<!---->
+{{活动里程碑2|exp=400|151|龙门币|50000|{{道具图标|龙门币||48px}}}}
+{{活动里程碑2|exp=400|152|高级作战记录|20|{{道具图标|高级作战记录||48px}}}}
+{{活动里程碑2|exp=400|153|重相位对映体|1|{{道具图标|重相位对映体||48px}}|bg=linear-gradient(90deg, #FFC107, #2f2f2f 30%)}}
+{{活动里程碑2|exp=400|154|技巧概要·卷3|3|{{道具图标|技巧概要·卷3||48px}}}}
+{{活动里程碑2|exp=400|155<sup style{{=}}"font-size: x-small;">[{{mdi|star}}]</sup>|“花语”|1|{{名片头像|activity_RL5_1|48px|link=个人头像一览#花语}}|bg=linear-gradient(90deg, #2f9373, #cd377d)|color=#fff}}
+</ul>
+{| class="wikitable prts-table-dark" style="background:#090809; color:white; max-width: 780px; width: 100%; display:table; white-space:normal;"
+|-
+| <div class="grandprize">
+<div>
+达到 <span style="color:#5defd8; font-size: x-large;">'''Lv155'''</span> 以获取<br>
+{{color|#5defd8|主题头像}}<br><span style="font-size: x-large;">'''“花语”'''</span><br>
+<span style="color:#5defd8; font-size: smaller;">累计 '''5.5万''' 迷路幼伥获得</span><br>
+<div style="margin: 15px 0px;">''聚散从无定日，开落自然有时。秉烛问花是何故，花说——“我也不知！”''<br><br>[[个人头像一览#花语|{{#var:prts-info}}]]</div>
+</div>
+<div>[[文件:集成战略 6 稀有奖励 11.png|256px|link=]]</div>
+</div>
+|}
+</tabber>
+{| class="wikitable" style="text-align:center; display:table; white-space:normal; max-width:815px; width:100%;"
+! 报酬合计
+|-
+| {{名片头像|activity_RL5_1|50px|link=个人头像一览#花语}}{{皮肤头像|炎狱炎熔|48px|2}}{{皮肤头像|老鲤|48px|2}}{{家具|“入境”|px=48}}{{道具图标|界园印象家具收藏包一||48px}}{{道具图标|界园印象家具收藏包二||48px}}[[文件:场景 游园 道具.png|48px|link=首页场景一览#游园]][[文件:界面主题 悬想 道具.png|48px|link=界面主题一览#悬想]]{{招聘合同|电弧|48}}{{道具图标|电弧的信物|5|48px}}{{道具图标|高级资深干员技巧集|1|48px}}{{道具图标|模组数据整合箱|1|48px}}{{道具图标|龙门币|135万|48px}}{{道具图标|高级作战记录|560|48px}}<br>
+{{道具图标|技巧概要·卷3|24|48px}}{{道具图标|技巧概要·卷2|80|48px}}{{道具图标|技巧概要·卷1|270|48px}}{{道具图标|重相位对映体|4|48px}}{{道具图标|烧结核凝晶|3|48px}}{{道具图标|D32钢|3|48px}}{{道具图标|晶体电子单元|4|48px}}{{道具图标|聚合剂|4|48px}}{{道具图标|转质盐聚块|6|48px}}{{道具图标|切削原液|6|48px}}{{道具图标|精炼溶剂|6|48px}}{{道具图标|晶体电路|6|48px}}{{道具图标|炽合金块|6|48px}}<br>{{道具图标|聚合凝胶|6|48px}}{{道具图标|手性屈光体|9|48px}}{{道具图标|环烃预制体|6|48px}}{{道具图标|五水研磨石|6|48px}}{{道具图标|RMA70-24|6|48px}}{{道具图标|提纯源岩|6|48px}}{{道具图标|固化纤维板|6|48px}}{{道具图标|异铁块|6|48px}}{{道具图标|酮阵列|6|48px}}{{道具图标|类凝结核|10|48px}}{{道具图标|化合切削液|10|48px}}{{道具图标|全新装置|10|48px}}
+|}
+
+==古今学识==
+* 可在此处消耗[[失落智识]]为探索提供永久增益。
+: 除“游人背囊”类节点仅限“常规行动”模式生效外，所有加成在本主题的任何模式均生效，探索途中无法升级节点。
+* 不同的节点能够带来不同方向上的加成：
+:* 有的节点能拓展探索功能、带来多样化的探索经历；
+:* 有的节点能增强属性或提升转换迷路幼伥的效率；
+:* 有的节点能解锁特殊的分队流派，让探索更加多样。
+:* 此外还有三个特殊的、不需要消耗失落智识升级的“游人背囊”类节点，其单个节点即拥有多种效果。<br>当玩家点亮其任意一个前置节点后，'''挑战对应难度时'''即自动生效。
+* 当所有节点都已点亮后，主界面入口处及该界面右上角将变为“全部解明”，且不再显示失落智识数量。同时在游戏结算页面相关信息会显示“MAX”，不再继续获得[[失落智识]]。
+
+<tabber>
+阶段·壹=
+<!--[[文件:岁的界园志异 古今学识 节点树 1.png|1000px]]-->
+{| class="wikitable prts-table-dark" style="text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px"
+|colspan=4 style="background:#14b4a3;color:#2f2f2f;text-align:left;width:30%"|'''本节合计加成'''<br><span style="color: #4cbfe6;background: #002a4f;border-radius: 2px;padding-inline: 2px;border: 1px solid #4cbfe6;">蓝色部分</span>为【内容拓展・Ⅰ】新增内容{{popup|内容=<span>这三个节点没有前置，可直接解锁</span>|颜色=white}}
+|-
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''属性'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''探索'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''分队'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''游人背囊'''
+|-
+|rowspan=3 style="text-align:left;"|我方单位生命值+6%<br><br>初始票券+1<br>初始源石锭+2<br>初始目标生命上限+1<br><br>转换迷路幼伥效率+2%
+|style="text-align:left;"|探索中自然出现“先行一步”节点<br>探索中自然出现“狭路相逢”节点
+|rowspan=3 style="text-align:left;"|——
+|rowspan=3 style="text-align:left;"|《筑经》：<br>{{mdi|circle-small}}指挥分队效果提升{{popup|内容=目标生命上限+2<span>{{mdi|arrow-right}}+4</span>、<span>初始携带“时光之末”</span>}}<br>{{mdi|circle-small}}初始护盾+1<br>{{mdi|circle-small}}转换迷路幼伥效率+2%<br>{{color|#14b4a3|<请君入园·3+>难度自动生效}}
+|-
+|style="text-align:left;"|“诡意行商”节点可刷新商品<br>“指点迷津”节点会出现额外选项
+|-
+|style="text-align:left;"|<span style="color: #4cbfe6;background: #002a4f;border-radius: 2px;padding-inline: 2px;border: 1px solid #4cbfe6;">洪陆楼、山水阁出现额外随机节点，始末陵必定出现“诡秘行商”和“指点迷津”</span><br><br><span style="color: #4cbfe6;background: #002a4f;border-radius: 2px;padding-inline: 2px;border: 1px solid #4cbfe6;">使每一层中，除初始节点和末尾节点外，所有非刷新节点生成的“指点迷津”和“误入奇境”节点的上下通路变为可通行</span><br><br><span style="color: #4cbfe6;background: #002a4f;border-radius: 2px;padding-inline: 2px;border: 1px solid #4cbfe6;">初始票券+1，每次进入“安全的角落”节点时，票券+2；每次通过结局后，前瞻性投资系统源石锭余额+15</span>
+|}
+|-|
+阶段·贰=
+<!--[[文件:岁的界园志异 古今学识 节点树 2.png|1000px]]-->
+{| class="wikitable prts-table-dark" style="text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px"
+|colspan=4 style="background:#14b4a3;color:#2f2f2f;text-align:left;width:30%"|'''本节合计加成'''
+|-
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''属性'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''探索'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''分队'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''游人背囊'''
+|-
+|rowspan=3 style="text-align:left;"|我方单位攻击力+2%<br>我方单位防御力+10%<br>我方单位生命值+6%<br><br>初始票券+1<br>初始源石锭+2<br><br>转换迷路幼伥效率+4%
+|rowspan=3 style="text-align:left;"|每次通过结局后，前瞻性投资系统源石锭余额+5
+|[[文件:集成战略 分队 30.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#14b4a3}} 解锁“天师府分队”
+|rowspan=3 style="text-align:left;"|《启工记》：<br>{{mdi|circle-small}}后勤分队效果提升{{popup|内容=<span>初始携带通宝“茧成绢”</span>}}<br>{{mdi|circle-small}}诡意行商中会额外出售两个商品<br>{{mdi|circle-small}}转换迷路幼伥效率+2%<br>{{color|#14b4a3|<请君入园·6+>难度自动生效}}
+|-
+|[[文件:集成战略 分队 28.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#14b4a3}} 解锁“游客分队”
+|-
+|[[文件:集成战略 分队 29.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#14b4a3}} 解锁“司岁台分队”
+|}
+|-|
+阶段·叁=
+<!--[[文件:岁的界园志异 古今学识 节点树 3.png|1000px]]-->
+{| class="wikitable prts-table-dark" style="text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px"
+|colspan=4 style="background:#14b4a3;color:#2f2f2f;text-align:left;width:30%"|'''本节合计加成'''
+|-
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''属性'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''探索'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''分队'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''游人背囊'''
+|-
+|rowspan=4 style="text-align:left;"|我方单位攻击力+10%<br>我方单位生命值+6%<br>战斗获取指挥经验+10%<br>战斗获取指挥经验+10%<br><br>初始源石锭+2<br>初始目标生命上限+1<br><br>转换迷路幼伥效率+2%
+|style="text-align:left;"|通宝掉落时可选项+1
+|rowspan=4 style="text-align:left;"|——
+|rowspan=4 style="text-align:left;"|《设园通鉴》：<br>{{mdi|circle-small}}高规格分队效果提升{{popup|内容=<span>初始招募时额外获得一张随机精锐招募券，4星干员招募时都为直升状态</span>}}<br>{{mdi|circle-small}}初始希望值+1<br>{{mdi|circle-small}}转换迷路幼伥效率+2%<br>{{color|#14b4a3|<请君入园·9+>难度自动生效}}
+|-
+|style="text-align:left;"|招募券留存上限+1
+|-
+|style="text-align:left;"|“易与”节点可刷新商品
+|-
+|style="text-align:left;"|首次进入岁兽残识时，剩余烛火+1
+|}
+|-|
+阶段·肆=
+<!--[[文件:岁的界园志异 古今学识 节点树 4.png|1000px]]-->
+{| class="wikitable prts-table-dark" style="text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px"
+|colspan=4 style="background:#14b4a3;color:#2f2f2f;text-align:left;width:30%"|'''本节合计加成'''
+|-
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''属性'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''探索'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''分队'''{{popup|内容=此处描述为分队新增效果，其中原分队已有的同类效果将被覆盖}}
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''游人背囊'''
+|-
+|rowspan=3 style="text-align:left;"|我方单位攻击力+8%<br>我方单位防御力+10%<br>我方单位生命值+6%<br>战斗获取指挥经验+10%<br>可携带人数+1<br>可部署人数+1<br><br>初始源石锭+4<br><br>转换迷路幼伥效率+2%
+|rowspan=3 style="text-align:left;"|——
+|[[文件:集成战略 分队 30.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#14b4a3}}“天师府分队”每次进入岁兽残识时，剩余烛火+1
+|rowspan=3 style="text-align:left;"|——
+|-
+|[[文件:集成战略 分队 28.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#14b4a3}}“游客分队”钱盒容量+2，投钱数量+2，初始票券+3
+|-
+|[[文件:集成战略 分队 29.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#14b4a3}} “司岁台分队”招募券留存上限+2，每进入新的一层，若招募券留存容量未满，则获得一张随机招募券并留存
+|-|
+阶段·伍（内容拓展Ⅱ追加）=
+<!--[[文件:岁的界园志异 古今学识 节点树 5.png|1000px]]-->
+{| class="wikitable prts-table-dark" style="text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px"
+|colspan=4 style="background:#14b4a3;color:#2f2f2f;text-align:left;width:30%"|'''本节合计加成'''
+|-
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''属性'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''探索'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''分队'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''游人背囊'''
+|-
+|rowspan=3 style="text-align:left;"|我方单位攻击力+6%<br>我方单位防御力+10%<br>我方单位生命值+16%
+|rowspan=3 style="text-align:left;"|进入“指点迷津”，希望+1<br>解锁留钱功能。重新投钱时，可留下已投出的通宝，留钱将保持已投出状态<br>战斗后有额外概率掉落一枚通宝{{popup|内容=本增益只可能掉落稀有度为普通的通宝，详细通宝稀有度请查阅[[岁的界园志异/藏钱木盒]]}}<br>[[便符]]{{修正|和[[受符]]|原因=7|name=注}}每秒流失1点生命<br>招募券留存上限+1
+|[[文件:集成战略 分队 30.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#14b4a3}}“天师府分队”每次进入岁兽残识时，剩余烛火+2。且完成所有拾遗、传说、杂疑、祸乱节点后分别获得收藏品奖励<br>※解锁《求道篇》后才可生效
+|rowspan=3 style="text-align:left;"|——
+|-
+|[[文件:集成战略 分队 28.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#14b4a3}}“游客分队”钱盒容量+2，投钱数量+3，初始票券+4，初始携带“花-烽火台”<br>※解锁《指南篇》后才可生效
+|-
+|[[文件:集成战略 分队 29.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#14b4a3}} “司岁台分队”招募券留存上限+3，每进入新的一层，若留存招募券数量未达到上限，则获得两张随机高级招募券并留存。进入指点迷津时，希望+2<br>※解锁《燃火篇》后才可生效
+|}
+</tabber>
+<hr>
+{| class="wikitable prts-table-dark" style="text-align:center;background:#1D1D1D;color:white;width:100%;max-width:1000px"
+|colspan=4 style="background:#14b4a3;color:#2f2f2f;text-align:left;width:30%"|<big>'''全部解明 TOTAL PREP.'''</big><br>'''合计加成效果''' {{mdi|checkbox-multiple-blank-circle|flip=h}} '''合计消耗：198=125 <span style="color: #4cbfe6;background: #002a4f;border-radius: 2px;padding-inline: 2px;border: 1px solid #4cbfe6;">+6</span><span style="color: #ff7f54;background: #4f1f00;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff7f54;">+67</span>'''<br><span style="color: #4cbfe6;background: #002a4f;border-radius: 2px;padding-inline: 2px;border: 1px solid #4cbfe6;">蓝色部分</span>为【内容拓展・Ⅰ】新增内容，<span style="color: #ff7f54;background: #4f1f00;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff7f54;">橙色部分</span>为【内容拓展・Ⅱ】新增内容
+|-
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''属性'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''探索'''
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''分队'''{{popup|内容=此处描述为分队新增效果，其中原分队已有的同类效果将被覆盖}}
+|style="color:white;text-align:left;font-size: large;width:25%;"|'''游人背囊'''
+|-
+|rowspan=3 style="text-align:left;"|我方单位攻击力+26%(=+20%<span style="color: #ff7f54;background: #4f1f00;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff7f54;">+6%</span>)<br>我方单位防御力+30%(=+20%<span style="color: #ff7f54;background: #4f1f00;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff7f54;">+10%</span>)<br>我方单位生命值+40%(=+24%<span style="color: #ff7f54;background: #4f1f00;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff7f54;">+16%</span>)<br>战斗获取指挥经验+33.1%（叠乘）<br>可携带人数+1<br>可部署人数+1<br><br>初始票券+3(=+2<span style="color: #4cbfe6;background: #002a4f;border-radius: 2px;padding-inline: 2px;border: 1px solid #4cbfe6;">+1</span>)<br>初始源石锭+10<br>初始目标生命上限+2<br><br>转换迷路幼伥效率+10%
+|style="text-align:left;"|探索中会出现“先行一步”节点<br>探索中会出现“狭路相逢”节点<br><br>“诡意行商”节点可刷新商品<br>“易与”节点可刷新商品<br><br>“指点迷津”节点会出现额外选项<br><span style="color: #ff7f54;background: #4f1f00;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff7f54;">进入“指点迷津”，希望+1</span><br><br>招募券留存上限+2(=+1<span style="color: #ff7f54;background: #4f1f00;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff7f54;">+1</span>)
+|[[文件:集成战略 分队 30.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#14b4a3}} 解锁“天师府分队”<br>{{mdi|share|flip=v|color=#14b4a3}}“天师府分队”每次进入岁兽残识时，剩余烛火+1<br><span style="color: #ff7f54;background: #4f1f00;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff7f54;">{{mdi|share|flip=v}}“天师府分队”每次进入岁兽残识时，剩余烛火+2。且完成所有拾遗、传说、杂疑、祸乱节点后分别获得收藏品奖励<br>※解锁《求道篇》后才可生效</span>
+|style="text-align:left;"|《筑经》：<br>{{mdi|circle-small}}指挥分队效果提升{{popup|内容=目标生命上限+2<span>{{mdi|arrow-right}}+4</span>、<span>初始携带“时光之末”</span>}}<br>{{mdi|circle-small}}初始护盾+1<br>{{mdi|circle-small}}转换迷路幼伥效率+2%<br>{{color|#14b4a3|<请君入园·3+>难度自动生效}}
+|-
+|style="text-align:left;"|通宝掉落时可选项+1<br><span style="color: #ff7f54;background: #4f1f00;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff7f54;">战斗后有额外概率掉落一枚通宝</span>{{popup|内容=本增益只可能掉落稀有度为普通的通宝，详细通宝稀有度请查阅[[岁的界园志异/藏钱木盒]]}}<br><br><span style="color: #ff7f54;background: #4f1f00;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff7f54;">[[便符]]{{修正|和[[受符]]|原因=7|name=注}}每秒流失1点生命</span><br><br>首次进入岁兽残识时，剩余烛火+1<br><br>每次通过结局后，前瞻性投资系统源石锭余额+20(=+5<span style="color: #4cbfe6;background: #002a4f;border-radius: 2px;padding-inline: 2px;border: 1px solid #4cbfe6;">+15</span>)
+|[[文件:集成战略 分队 28.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#14b4a3}} 解锁“游客分队”<br>{{mdi|share|flip=v|color=#14b4a3}}“游客分队”钱盒容量+2，投钱数量+2，初始票券+3<br><span style="color: #ff7f54;background: #4f1f00;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff7f54;">{{mdi|share|flip=v}}“游客分队”钱盒容量+2，投钱数量+3，初始票券+4，初始携带“花-烽火台”<br>※解锁《指南篇》后才可生效</span>
+|style="text-align:left;"|《启工记》：<br>{{mdi|circle-small}}后勤分队效果提升{{popup|内容=<span>初始携带通宝“茧成绢”</span>}}<br>{{mdi|circle-small}}诡意行商中会额外出售两个商品<br>{{mdi|circle-small}}转换迷路幼伥效率+2%<br>{{color|#14b4a3|<请君入园·6+>难度自动生效}}
+|-
+|style="text-align:left;"|<span style="color: #4cbfe6;background: #002a4f;border-radius: 2px;padding-inline: 2px;border: 1px solid #4cbfe6;">洪陆楼、山水阁出现额外随机节点，始末陵必定出现“诡秘行商”和“指点迷津”</span><br><br><span style="color: #4cbfe6;background: #002a4f;border-radius: 2px;padding-inline: 2px;border: 1px solid #4cbfe6;">使每一层中，除初始节点和末尾节点外，所有非刷新节点生成的“指点迷津”和“误入奇境”节点的上下通路变为可通行</span><br><br><span style="color: #4cbfe6;background: #002a4f;border-radius: 2px;padding-inline: 2px;border: 1px solid #4cbfe6;">每次进入“安全的角落”节点时，票券+2</span><br><br><span style="color: #ff7f54;background: #4f1f00;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff7f54;">解锁留钱功能。重新投钱时，可留下已投出的通宝，留钱将保持已投出状态</span>
+|[[文件:集成战略 分队 29.png|80px|link=]]<br><div style="text-align:left;">{{mdi|record-circle-outline|color=#14b4a3}} 解锁“司岁台分队”<br>{{mdi|share|flip=v|color=#14b4a3}} “司岁台分队”招募券留存上限+2，每进入新的一层，若招募券留存容量未满，则获得一张随机招募券并留存<br><span style="color: #ff7f54;background: #4f1f00;border-radius: 2px;padding-inline: 2px;border: 1px solid #ff7f54;">{{mdi|share|flip=v}} “司岁台分队”招募券留存上限+3，每进入新的一层，若留存招募券数量未达到上限，则获得两张随机高级招募券并留存。进入指点迷津时，希望+2<br>※解锁《燃火篇》后才可生效</span>
+|style="text-align:left;"|《设园通鉴》：<br>{{mdi|circle-small}}高规格分队效果提升{{popup|内容=<span>初始招募时额外获得一张随机精锐招募券，4星干员招募时都为直升状态</span>}}<br>{{mdi|circle-small}}初始希望值+1<br>{{mdi|circle-small}}转换迷路幼伥效率+2%<br>{{color|#14b4a3|<请君入园·9+>难度自动生效}}
+|}
+
+==见字图册==
+收录了所有本主题相关的内容详情，包括：
+* '''古韵今音：'''在本主题中所聆听过的音乐，可以设置心仪的音乐作为主界面背景音乐；
+* '''戏剧展演：'''本主题探索中经历的精彩瞬间；
+* '''珍玩集册：'''在本主题中获得过的收藏品；
+* '''藏钱木盒：'''在本主题中获得过的通宝；
+* '''秉烛岁谱：'''在本主题中可能出现的岁时；
+* '''游园访谈：'''本主题中游览者列表界园游客的游园访谈录；
+* '''界园秘辛：'''本主题中所有已经触发的结局；完成解锁条件后还可发掘更多的信息。
+另有由PRTS额外整理收录的：
+* '''探索情报板：'''和本主题相关的宣传资料和其它剧情信息。
+
+{{参阅|岁的界园志异/见字图册|见字图册（珍玩集册、藏钱木盒除外）的详细信息}}
+===珍玩集册（收藏品一览）===
+在本主题中每解锁一个收藏品可获得额外的25迷路幼伥奖励。
+
+※获得的迷路幼伥会因游园纪念等级限制而被丢弃。
+
+※战术道具亦收录于此处。
+{{参阅|岁的界园志异/珍玩集册|珍玩集册（收藏品一览）的详细信息}}
+{{#lsth:岁的界园志异/珍玩集册|收藏品导航}}
+
+===藏钱木盒（通宝一览）===
+<!--在本主题中每解锁一个通宝可获得额外的25迷路幼伥奖励。
+
+※获得的迷路幼伥会因游园纪念等级限制而被丢弃。-->
+{{参阅|岁的界园志异/藏钱木盒|藏钱木盒（通宝一览）的详细信息}}
+{{#lsth:岁的界园志异/藏钱木盒|通宝目录}}
+
+==关卡一览==
+{{#lsth:关卡一览/活动关卡|岁的界园志异}}
+{{参阅|岁的界园志异/雕伥速查|各关卡的雕伥在不同情况下的数量}}
+{{参阅|岁的界园志异/关卡敌人数量速查|当前关卡中是否随机刷新鸭爵/高普尼克/流泪小子/圆仔}}
+
+==蚀刻章套组==
+{{#widget:MedalShowcase}}
+{{蚀刻章展示|medalgroup=medalGroupRogue05}}
+
+==音乐鉴赏==
+{{#invoke:MusicTable|table|表格标题=[[文件:图标_岁的界园志异.png|link=]]
+|标题1=界园志异
+|样式1=
+|资源1=https://music.163.com/song/media/outer/url?id=3361684724
+
+|标题2=自有乾坤
+|样式2=
+|资源2=https://music.163.com/song/media/outer/url?id=3361684725
+
+|标题3=盘桓千古
+|样式3=
+|资源3=https://music.163.com/song/media/outer/url?id=3361683778
+
+|标题4=岁识气象
+|样式4=
+|资源4=https://music.163.com/song/media/outer/url?id=3361683782
+
+|标题5=枕景
+|样式5=
+|资源5=https://music.163.com/song/media/outer/url?id=3361683779
+
+|标题6=天不予
+|样式6=
+|资源6=https://music.163.com/song/media/outer/url?id=3361683780
+
+|标题7=逍遥难
+|样式7=Boss
+|资源7=https://music.163.com/song/media/outer/url?id=3361683781
+
+|标题8=叙苍茫
+|样式8=
+|资源8=https://music.163.com/song/media/outer/url?id=3361684726
+
+|标题9=巧筑八方
+|样式9=Boss
+|资源9=https://music.163.com/song/media/outer/url?id=3361683783
+
+|标题10=残卷
+|样式10=Boss
+|资源10=https://music.163.com/song/media/outer/url?id=3361683784
+
+|标题11=意难平
+|样式11=Boss
+|资源11=https://music.163.com/song/media/outer/url?id=3361688785
+
+|标题12=正当交易<ref name="正当交易">该曲目实际为诡意行商商店BGM《商人坎诺特》，但需要在商店战斗中解锁，疑似误植。</ref>
+|样式12=旧曲
+|资源12=https://static.prts.wiki/music/music/rogue_1/m_sys_rglk1shop_combine.mp3
+
+|标题13=岁陵漫步
+|样式13=
+|资源13=https://music.163.com/song/media/outer/url?id=3361688786
+
+|标题14=守矩为义
+|样式14=Boss
+|资源14=https://music.163.com/song/media/outer/url?id=3361684727
+
+|标题15=栖景室
+|样式15=Boss
+|资源15=https://music.163.com/song/media/outer/url?id=3361684728
+
+|标题16=破晦
+|样式16=Boss
+|资源16=https://music.163.com/song/media/outer/url?id=3361684729
+}}
+
+==注释与链接==
+<references/>
+<noinclude>{{Navbox 集成战略}}</noinclude>

@@ -1,0 +1,863 @@
+{
+  "entries": [
+    {
+      "id": "#1-1",
+      "title": "浊酒澄金",
+      "category": "其一 春游",
+      "unlock": "",
+      "quote": "这葫芦里的酒结了块，便是上好的金子。只是想要取用，还得废些脑子。",
+      "image": "集成战略_6_深入探索条目_1-1.png",
+      "initial_stats": {
+        "life": "6",
+        "hope": "6",
+        "silver": "0",
+        "operators": "6",
+        "tickets_retain": "",
+        "tickets": "",
+        "shield": "",
+        "candles": ""
+      },
+      "initial_coins": [
+        {
+          "id": "rogue_5_copper_S_3",
+          "name": "己任重",
+          "type": "花钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_B_06",
+          "name": "奇土生金",
+          "type": "衡钱",
+          "count": "4"
+        },
+        {
+          "id": "rogue_5_copper_R_04",
+          "name": "军屯垦",
+          "type": "衡钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_R_11",
+          "name": "火上之灶",
+          "type": "花钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_S_8",
+          "name": "孜孜不倦",
+          "type": "花钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_R_08",
+          "name": "茧成绢",
+          "type": "花钱",
+          "count": "1"
+        }
+      ],
+      "goal": "累计获得320源石锭",
+      "initial_recruit": "无限制",
+      "initial_collectibles": "",
+      "initial_collectibles_list": [
+        {
+          "id": "170",
+          "name": "金酒之杯",
+          "source_page": "岁的界园志异"
+        }
+      ],
+      "available_squads": "不包括下列分队：\n后勤 / 花团锦簇 / 棋行险着 / 岁影回音\n知学 / 商贾\n游客分队：上限升级①",
+      "special_environment": "宝葫芦/铁葫芦的生命值+200%",
+      "rewards": [
+        {
+          "name": "聚合剂",
+          "qty": "1"
+        },
+        {
+          "name": "炽合金块",
+          "qty": "2"
+        },
+        {
+          "name": "中级作战记录",
+          "qty": "12"
+        },
+        {
+          "name": "龙门币",
+          "qty": "1.2万"
+        },
+        {
+          "name": "技巧概要·卷1",
+          "qty": "18"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/深入探索#1-1_浊酒澄金"
+    },
+    {
+      "id": "#1-2",
+      "title": "炽吾通宝",
+      "category": "其一 春游",
+      "unlock": "",
+      "quote": "一把火烧红了通宝，也烧乱了界园。",
+      "image": "集成战略_6_深入探索条目_1-2.png",
+      "initial_stats": {
+        "life": "10",
+        "hope": "8",
+        "silver": "8",
+        "operators": "6",
+        "tickets_retain": "",
+        "tickets": "",
+        "shield": "",
+        "candles": ""
+      },
+      "initial_coins": [
+        {
+          "id": "rogue_5_copper_F_12",
+          "name": "寒窗志",
+          "type": "厉钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_F_15",
+          "name": "战血流",
+          "type": "厉钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_F_16",
+          "name": "遇良弈",
+          "type": "厉钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_F_17",
+          "name": "隐市忧",
+          "type": "厉钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_F_18",
+          "name": "法与律",
+          "type": "厉钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_F_19",
+          "name": "两江春",
+          "type": "厉钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_F_20",
+          "name": "凡物变",
+          "type": "厉钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_F_22",
+          "name": "神农守",
+          "type": "厉钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_F_24",
+          "name": "一字落",
+          "type": "厉钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_F_27",
+          "name": "恣狂情",
+          "type": "厉钱",
+          "count": "1"
+        }
+      ],
+      "goal": "遭遇紧急作战节点4次",
+      "initial_recruit": "无限制",
+      "initial_collectibles": "无",
+      "initial_collectibles_list": [
+        {
+          "id": "",
+          "name": "无"
+        }
+      ],
+      "available_squads": "指挥(固定初始) / 特勤(固定初始) / 所有职业战术·突破分队\n高规格分队(固定初始) / 游客分队(固定升级①)",
+      "special_environment": "紧急作战出现的概率提升\n岁兽残识：所有<筹谋>节点替换为<拾遗>",
+      "rewards": [
+        {
+          "name": "D32钢",
+          "qty": "1"
+        },
+        {
+          "name": "酮阵列",
+          "qty": "2"
+        },
+        {
+          "name": "中级作战记录",
+          "qty": "12"
+        },
+        {
+          "name": "龙门币",
+          "qty": "1.2万"
+        },
+        {
+          "name": "技巧概要·卷1",
+          "qty": "18"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/深入探索#1-2_炽吾通宝"
+    },
+    {
+      "id": "#2-1",
+      "title": "财如泉涌",
+      "category": "其二 夏游",
+      "unlock": "",
+      "quote": "把钱财花光，把钱眼堵上。",
+      "image": "集成战略_6_深入探索条目_2-1.png",
+      "initial_stats": {
+        "life": "6",
+        "hope": "6",
+        "silver": "200",
+        "operators": "6",
+        "tickets_retain": "",
+        "tickets": "",
+        "shield": "",
+        "candles": ""
+      },
+      "initial_coins": [
+        {
+          "id": "rogue_5_copper_R_14",
+          "name": "触锁代币",
+          "type": "衡钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_S_7",
+          "name": "商路难行",
+          "type": "厉钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_R_06",
+          "name": "诡意代币",
+          "type": "衡钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_E_28",
+          "name": "烽火台",
+          "type": "花钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_R_05",
+          "name": "安硕鼷",
+          "type": "厉钱",
+          "count": "1"
+        }
+      ],
+      "goal": "累计消耗200源石锭",
+      "initial_recruit": "无限制",
+      "initial_collectibles": "无",
+      "initial_collectibles_list": [
+        {
+          "id": "",
+          "name": "无"
+        }
+      ],
+      "available_squads": "不包括下列分队：\n花团锦簇 / 棋行险着 / 岁影回音\n知学 / 商贾\n游客分队：上限升级①",
+      "special_environment": "宝葫芦/铁葫芦的生命值-50%\n诡意行商出现的概率提升\n作战/紧急作战出现的概率降低",
+      "rewards": [
+        {
+          "name": "烧结核凝晶",
+          "qty": "1"
+        },
+        {
+          "name": "RMA70-24",
+          "qty": "3"
+        },
+        {
+          "name": "中级作战记录",
+          "qty": "12"
+        },
+        {
+          "name": "龙门币",
+          "qty": "1.2万"
+        },
+        {
+          "name": "技巧概要·卷1",
+          "qty": "18"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/深入探索#2-1_财如泉涌"
+    },
+    {
+      "id": "#2-2",
+      "title": "千秋满粟",
+      "category": "其二 夏游",
+      "unlock": "",
+      "quote": "若是吃好了，就来消消食吧。",
+      "image": "集成战略_6_深入探索条目_2-2.png",
+      "initial_stats": {
+        "life": "10",
+        "hope": "8",
+        "silver": "8",
+        "operators": "6",
+        "tickets_retain": "",
+        "tickets": "",
+        "shield": "",
+        "candles": ""
+      },
+      "initial_coins": [
+        {
+          "id": "rogue_5_copper_B_09",
+          "name": "火灼土沃",
+          "type": "花钱",
+          "count": "7"
+        },
+        {
+          "id": "rogue_5_copper_U_8",
+          "name": "修性情",
+          "type": "花钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_U_9",
+          "name": "心无患",
+          "type": "花钱",
+          "count": "1"
+        }
+      ],
+      "goal": "在非作战累计消耗24点目标生命",
+      "initial_recruit": "无限制",
+      "initial_collectibles": "",
+      "initial_collectibles_list": [
+        {
+          "id": "046",
+          "name": "长生者之证",
+          "source_page": "岁的界园志异"
+        }
+      ],
+      "available_squads": "不包括下列分队：\n花团锦簇 / 棋行险着 / 岁影回音\n知学 / 商贾\n游客分队：上限升级①",
+      "special_environment": "是非境发生变化：\n节点范围5×5，节点总数25\n所有<祸乱>和常规<杂疑>替换为<拾遗>",
+      "rewards": [
+        {
+          "name": "重相位对映体",
+          "qty": "1"
+        },
+        {
+          "name": "晶体电路",
+          "qty": "2"
+        },
+        {
+          "name": "中级作战记录",
+          "qty": "12"
+        },
+        {
+          "name": "龙门币",
+          "qty": "1.2万"
+        },
+        {
+          "name": "技巧概要·卷1",
+          "qty": "18"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/深入探索#2-2_千秋满粟"
+    },
+    {
+      "id": "#2-3",
+      "title": "花开富贵",
+      "category": "其二 夏游",
+      "unlock": "",
+      "quote": "落花盖住了青砖，想必这趟行仪是一路顺遂。",
+      "image": "集成战略_6_深入探索条目_2-3.png",
+      "initial_stats": {
+        "life": "4",
+        "hope": "6",
+        "silver": "6",
+        "operators": "4",
+        "tickets_retain": "",
+        "tickets": "",
+        "shield": "",
+        "candles": ""
+      },
+      "initial_coins": [],
+      "goal": "到达第四层【汝吾门】",
+      "initial_recruit": "无限制",
+      "initial_collectibles": "",
+      "initial_collectibles_list": [
+        {
+          "id": "191",
+          "name": "吉运有三",
+          "source_page": "岁的界园志异"
+        },
+        {
+          "id": "192",
+          "name": "酿山河",
+          "source_page": "岁的界园志异"
+        }
+      ],
+      "available_squads": "不包括下列分队：\n花团锦簇 / 棋行险着 / 岁影回音\n知学 / 商贾\n游客分队：上限升级①",
+      "special_environment": "常规获得的通宝必定附带品相【易花】",
+      "rewards": [
+        {
+          "name": "晶体电子单元",
+          "qty": "2"
+        },
+        {
+          "name": "精炼溶剂",
+          "qty": "3"
+        },
+        {
+          "name": "中级作战记录",
+          "qty": "12"
+        },
+        {
+          "name": "龙门币",
+          "qty": "1.2万"
+        },
+        {
+          "name": "技巧概要·卷1",
+          "qty": "18"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/深入探索#2-3_花开富贵"
+    },
+    {
+      "id": "#3-1",
+      "title": "厉兵秣驮",
+      "category": "其三 秋游",
+      "unlock": "",
+      "quote": "厉风吹倒了门扉，想必这趟行仪是凶险万分。",
+      "image": "集成战略_6_深入探索条目_3-1.png",
+      "initial_stats": {
+        "life": "10",
+        "hope": "6",
+        "silver": "6",
+        "operators": "6",
+        "tickets_retain": "",
+        "tickets": "",
+        "shield": "",
+        "candles": ""
+      },
+      "initial_coins": [],
+      "goal": "到达第四层【汝吾门】",
+      "initial_recruit": "无限制",
+      "initial_collectibles": "",
+      "initial_collectibles_list": [
+        {
+          "id": "190",
+          "name": "异食兽像",
+          "source_page": "岁的界园志异"
+        },
+        {
+          "id": "193",
+          "name": "旧烽遗梦",
+          "source_page": "岁的界园志异"
+        },
+        {
+          "id": "194",
+          "name": "铿金征鼓",
+          "source_page": "岁的界园志异"
+        }
+      ],
+      "available_squads": "不包括下列分队：\n花团锦簇 / 棋行险着 / 岁影回音\n知学 / 商贾\n游客分队：上限升级①",
+      "special_environment": "常规获得的通宝必定附带品相【易厉】",
+      "rewards": [
+        {
+          "name": "聚合剂",
+          "qty": "1"
+        },
+        {
+          "name": "聚合凝胶",
+          "qty": "2"
+        },
+        {
+          "name": "中级作战记录",
+          "qty": "12"
+        },
+        {
+          "name": "龙门币",
+          "qty": "1.2万"
+        },
+        {
+          "name": "技巧概要·卷1",
+          "qty": "18"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/深入探索#3-1_厉兵秣驮"
+    },
+    {
+      "id": "#3-2",
+      "title": "地生五霸",
+      "category": "其三 秋游",
+      "unlock": "",
+      "quote": "在“买通”小八界后，鸭爵开始环游界园，寻求新的投资项目。",
+      "image": "集成战略_6_深入探索条目_3-2.png",
+      "initial_stats": {
+        "life": "6",
+        "hope": "6",
+        "silver": "8",
+        "operators": "6",
+        "tickets_retain": "",
+        "tickets": "",
+        "shield": "",
+        "candles": ""
+      },
+      "initial_coins": [
+        {
+          "id": "rogue_5_copper_B_06",
+          "name": "奇土生金",
+          "type": "衡钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_B_07",
+          "name": "水生木护",
+          "type": "衡钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_B_08",
+          "name": "金寒水衍",
+          "type": "衡钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_B_09",
+          "name": "火灼土沃",
+          "type": "花钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_B_10",
+          "name": "投木炎延",
+          "type": "衡钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_S_1",
+          "name": "鸭爵金币·改",
+          "type": "花钱",
+          "count": "1"
+        }
+      ],
+      "goal": "击败流泪小子或鸭爵或高普尼克或圆仔或小八界，至少4次",
+      "initial_recruit": "无限制",
+      "initial_collectibles": "无",
+      "initial_collectibles_list": [
+        {
+          "id": "",
+          "name": "无"
+        }
+      ],
+      "available_squads": "不包括下列分队：\n花团锦簇 / 棋行险着 / 岁影回音\n知学 / 商贾\n游客分队：上限升级①",
+      "special_environment": "初始钱盒加入【鸭爵金币·改】\n（同原版，但：必定被投出；不会变为大炎通宝；不可用于交换）\n鸭爵、高普尼克、流泪小子和圆仔的属性提升",
+      "rewards": [
+        {
+          "name": "D32钢",
+          "qty": "1"
+        },
+        {
+          "name": "转质盐聚块",
+          "qty": "2"
+        },
+        {
+          "name": "中级作战记录",
+          "qty": "12"
+        },
+        {
+          "name": "龙门币",
+          "qty": "1.2万"
+        },
+        {
+          "name": "技巧概要·卷1",
+          "qty": "18"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/深入探索#3-2_地生五霸"
+    },
+    {
+      "id": "#3-3",
+      "title": "人隐晦明",
+      "category": "其三 秋游",
+      "unlock": "",
+      "quote": "来人助我！",
+      "image": "集成战略_6_深入探索条目_3-3.png",
+      "initial_stats": {
+        "life": "6",
+        "hope": "6",
+        "silver": "8",
+        "operators": "6",
+        "tickets_retain": "",
+        "tickets": "",
+        "shield": "",
+        "candles": ""
+      },
+      "initial_coins": [
+        {
+          "id": "rogue_5_copper_B_06",
+          "name": "奇土生金",
+          "type": "衡钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_B_07",
+          "name": "水生木护",
+          "type": "衡钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_B_08",
+          "name": "金寒水衍",
+          "type": "衡钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_B_09",
+          "name": "火灼土沃",
+          "type": "花钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_B_10",
+          "name": "投木炎延",
+          "type": "衡钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_S_4",
+          "name": "圣诏封神·改",
+          "type": "花钱",
+          "count": "1"
+        }
+      ],
+      "goal": "到达第四层【汝吾门】",
+      "initial_recruit": "无限制",
+      "initial_collectibles": "无",
+      "initial_collectibles_list": [
+        {
+          "id": "",
+          "name": "无"
+        }
+      ],
+      "available_squads": "不包括下列分队：\n花团锦簇 / 棋行险着 / 岁影回音\n知学 / 商贾\n游客分队：上限升级①",
+      "special_environment": "初始钱盒加入【圣诏封神·改】\n（同原版，但：必定被投出；不会变为大炎通宝；不可用于交换）\n燃烛时，招募与进阶干员需要的希望+2且不低于2",
+      "rewards": [
+        {
+          "name": "晶体电子单元",
+          "qty": "1"
+        },
+        {
+          "name": "提纯源岩",
+          "qty": "3"
+        },
+        {
+          "name": "中级作战记录",
+          "qty": "12"
+        },
+        {
+          "name": "龙门币",
+          "qty": "1.2万"
+        },
+        {
+          "name": "技巧概要·卷1",
+          "qty": "18"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/深入探索#3-3_人隐晦明"
+    },
+    {
+      "id": "#4-1",
+      "title": "园外有天",
+      "category": "其四 冬游",
+      "unlock": "",
+      "quote": "今日岁气正盛，正是神游天外的好时机。",
+      "image": "集成战略_6_深入探索条目_4-1.png",
+      "initial_stats": {
+        "life": "6",
+        "hope": "6",
+        "silver": "8",
+        "operators": "8",
+        "tickets_retain": "",
+        "tickets": "",
+        "shield": "",
+        "candles": ""
+      },
+      "initial_coins": [
+        {
+          "id": "rogue_5_copper_B_06",
+          "name": "奇土生金",
+          "type": "衡钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_B_07",
+          "name": "水生木护",
+          "type": "衡钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_B_08",
+          "name": "金寒水衍",
+          "type": "衡钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_B_09",
+          "name": "火灼土沃",
+          "type": "花钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_B_10",
+          "name": "投木炎延",
+          "type": "衡钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_U_6",
+          "name": "载道远",
+          "type": "花钱",
+          "count": "1"
+        }
+      ],
+      "goal": "探明35个岁兽残识中的节点\n※包括起点节点；仅需揭晓即可，无需前往",
+      "initial_recruit": "无限制",
+      "initial_collectibles": "",
+      "initial_collectibles_list": [
+        {
+          "id": "180",
+          "name": "引火兽筝",
+          "source_page": "岁的界园志异"
+        },
+        {
+          "id": "182",
+          "name": "家常小炒",
+          "source_page": "岁的界园志异"
+        }
+      ],
+      "available_squads": "不包括下列分队：\n花团锦簇 / 棋行险着 / 岁影回音\n知学 / 商贾\n游客分队：上限升级①",
+      "special_environment": "离开<是非境>时，剩余烛火保留为特殊烛火\n（仅可在<是非境>中使用，不优先消耗且不可在事件中消耗）\n是非境：含起点节点在内，节点总数固定为35",
+      "rewards": [
+        {
+          "name": "烧结核凝晶",
+          "qty": "1"
+        },
+        {
+          "name": "切削原液",
+          "qty": "2"
+        },
+        {
+          "name": "中级作战记录",
+          "qty": "12"
+        },
+        {
+          "name": "龙门币",
+          "qty": "1.2万"
+        },
+        {
+          "name": "技巧概要·卷1",
+          "qty": "18"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/深入探索#4-1_园外有天"
+    },
+    {
+      "id": "#4-2",
+      "title": "万象伶仃",
+      "category": "其四 冬游",
+      "unlock": "",
+      "quote": "易迎接大哥时为园子做的布置，你也要试试吗？",
+      "image": "集成战略_6_深入探索条目_4-2.png",
+      "initial_stats": {
+        "life": "6",
+        "hope": "6",
+        "silver": "8",
+        "operators": "8",
+        "tickets_retain": "",
+        "tickets": "",
+        "shield": "",
+        "candles": ""
+      },
+      "initial_coins": [
+        {
+          "id": "rogue_5_copper_F_14",
+          "name": "慧避灾",
+          "type": "衡钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_B_07",
+          "name": "水生木护",
+          "type": "衡钱",
+          "count": "6"
+        },
+        {
+          "id": "rogue_5_copper_R_02",
+          "name": "塞上月",
+          "type": "衡钱",
+          "count": "1"
+        },
+        {
+          "id": "rogue_5_copper_R_10",
+          "name": "平沙之盾",
+          "type": "花钱",
+          "count": "1"
+        }
+      ],
+      "goal": "使20个敌人进入目标点",
+      "initial_recruit": "无限制",
+      "initial_collectibles": "",
+      "initial_collectibles_list": [
+        {
+          "id": "190",
+          "name": "异食兽像",
+          "source_page": "岁的界园志异"
+        }
+      ],
+      "available_squads": "不包括下列分队：\n花团锦簇 / 棋行险着 / 岁影回音\n知学 / 商贾\n游客分队：上限升级①",
+      "special_environment": "所有敌人的防御力、法抗和移动速度上升",
+      "rewards": [
+        {
+          "name": "重相位对映体",
+          "qty": "2"
+        },
+        {
+          "name": "异铁块",
+          "qty": "3"
+        },
+        {
+          "name": "中级作战记录",
+          "qty": "12"
+        },
+        {
+          "name": "龙门币",
+          "qty": "1.2万"
+        },
+        {
+          "name": "技巧概要·卷1",
+          "qty": "18"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/深入探索#4-2_万象伶仃"
+    }
+  ],
+  "categories": [
+    {
+      "name": "其一 春游",
+      "unlock": "初始解锁"
+    },
+    {
+      "name": "其二 夏游",
+      "unlock": "通过【春游】中任意一个探索条目后解锁。"
+    },
+    {
+      "name": "其三 秋游",
+      "unlock": "通过【夏游】中任意一个探索条目后解锁。"
+    },
+    {
+      "name": "其四 冬游",
+      "unlock": "通过【秋游】中任意一个探索条目后解锁。"
+    }
+  ],
+  "count": 10
+}

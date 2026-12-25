@@ -1,0 +1,173 @@
+[
+  {
+    "name": "直面魂灵",
+    "level": 0,
+    "condition": "初始目标生命上限较高，不容易进入年代\n所有敌方单位的生命值-20%（仅限该难度）",
+    "score_efficiency": "±0%",
+    "enemy_difficulty": "——",
+    "era_progress": "成型期",
+    "thought_burden": "轻松"
+  },
+  {
+    "name": "直面魂灵·1",
+    "level": 1,
+    "condition": "初始目标生命上限-2\n所有敌方单位的生命值-15%（仅限该难度）",
+    "score_efficiency": "+5%",
+    "enemy_difficulty": "——",
+    "era_progress": "~",
+    "thought_burden": "~"
+  },
+  {
+    "name": "直面魂灵·2",
+    "level": 2,
+    "condition": "更容易进入年代\n所有敌方单位的生命值-10%（仅限该难度）",
+    "score_efficiency": "+10%",
+    "enemy_difficulty": "——",
+    "era_progress": "~",
+    "thought_burden": "~"
+  },
+  {
+    "name": "直面魂灵·3",
+    "level": 3,
+    "condition": "<年代之刺>与<饮泣之刺>的最大生命值+20%",
+    "score_efficiency": "+15%",
+    "enemy_difficulty": "——",
+    "era_progress": "~",
+    "thought_burden": "~"
+  },
+  {
+    "name": "直面魂灵·4",
+    "level": 4,
+    "condition": "精英和领袖敌人的生命值+20%",
+    "score_efficiency": "+20%",
+    "enemy_difficulty": "——",
+    "era_progress": "~",
+    "thought_burden": "~"
+  },
+  {
+    "name": "直面魂灵·5",
+    "level": 5,
+    "condition": "（思维负担变为标准）",
+    "score_efficiency": "+25%",
+    "enemy_difficulty": "+1",
+    "era_progress": "~",
+    "thought_burden": "标准"
+  },
+  {
+    "name": "直面魂灵·6",
+    "level": 6,
+    "condition": "（年代进入扩张期）",
+    "score_efficiency": "+30%",
+    "enemy_difficulty": "+2",
+    "era_progress": "扩张期",
+    "thought_burden": "~"
+  },
+  {
+    "name": "直面魂灵·7",
+    "level": 7,
+    "condition": "精英及领袖敌人的攻击力+10%",
+    "score_efficiency": "+35%",
+    "enemy_difficulty": "+3",
+    "era_progress": "~",
+    "thought_burden": "~"
+  },
+  {
+    "name": "直面魂灵·8",
+    "level": 8,
+    "condition": "初始目标生命上限-2",
+    "score_efficiency": "+40%",
+    "enemy_difficulty": "+5",
+    "era_progress": "~",
+    "thought_burden": "~"
+  },
+  {
+    "name": "直面魂灵·9",
+    "level": 9,
+    "condition": "我方单位受到的凋亡损伤提升30%",
+    "score_efficiency": "+45%",
+    "enemy_difficulty": "+6",
+    "era_progress": "~",
+    "thought_burden": "~"
+  },
+  {
+    "name": "直面魂灵·10",
+    "level": 10,
+    "condition": "可同时部署人数-1\n精英及领袖敌人受到的物理与法术伤害降低10%",
+    "score_efficiency": "+50%",
+    "enemy_difficulty": "+7",
+    "era_progress": "~",
+    "thought_burden": "~"
+  },
+  {
+    "name": "直面魂灵·11",
+    "level": 11,
+    "condition": "（思维负担变为沉重）",
+    "score_efficiency": "+50%",
+    "enemy_difficulty": "+8",
+    "era_progress": "~",
+    "thought_burden": "沉重"
+  },
+  {
+    "name": "直面魂灵·12",
+    "level": 12,
+    "condition": "（年代进入鼎盛期）",
+    "score_efficiency": "+50%",
+    "enemy_difficulty": "+10",
+    "era_progress": "鼎盛期",
+    "thought_burden": "~"
+  },
+  {
+    "name": "直面魂灵·13",
+    "level": 13,
+    "condition": "招募5星干员的希望消耗+1\n博卓卡斯替，圣卫铳骑的圣卫坚盾持续时间减少至80s",
+    "score_efficiency": "+50%",
+    "enemy_difficulty": "+13",
+    "era_progress": "~",
+    "thought_burden": "~"
+  },
+  {
+    "name": "直面魂灵·14",
+    "level": 14,
+    "condition": "处于年代印痕中的敌人受到的物理与法术伤害降低50%\n特雷西斯，黑冠尊主的最大生命值提升至150%",
+    "score_efficiency": "+50%",
+    "enemy_difficulty": "+16",
+    "era_progress": "~",
+    "thought_burden": "~"
+  },
+  {
+    "name": "直面魂灵·15",
+    "level": 15,
+    "condition": "招募6星干员的希望消耗+1\n“放逐的黑棺”的最大生命值提升至200%",
+    "score_efficiency": "+50%",
+    "enemy_difficulty": "+20",
+    "era_progress": "~",
+    "thought_burden": "~"
+  },
+  {
+    "name": "直面魂灵·16",
+    "level": 16,
+    "condition": "开通纵向通路消耗的构想+1",
+    "score_efficiency": "+50%",
+    "enemy_difficulty": "+21",
+    "era_progress": "~",
+    "thought_burden": "~"
+  },
+  {
+    "name": "直面魂灵·17",
+    "level": 17,
+    "condition": "进入灰铸迷城时，随机获得一个遭诅古物",
+    "score_efficiency": "+50%",
+    "enemy_difficulty": "+22",
+    "era_progress": "~",
+    "thought_burden": "~"
+  },
+  {
+    "name": "直面魂灵·18",
+    "level": 18,
+    "condition": "（思维负担变为崩溃）",
+    "score_efficiency": "+50%",
+    "enemy_difficulty": "+22",
+    "era_progress": "~",
+    "thought_burden": "崩溃"
+  }
+]

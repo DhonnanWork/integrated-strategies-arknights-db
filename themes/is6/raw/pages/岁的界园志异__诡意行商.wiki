@@ -1,0 +1,449 @@
+<templatestyles src="集成战略/诡意行商/styles.css" />
+== 互动记录 ==
+<div class="nomobile">[[文件:Avg avg npc 208.png|缩略图|<center>古怪商人 坎诺特</center>]]</div>
+* 带 {{fa|star}} 的语句或对话情景为本主题新增。
+{| class="wikitable" style="width:min(835px, 100%);max-width:100%;line-height:18px;display:table;white-space:normal;"
+! rowspan=12 style="width:120px;"|默认
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">早上好，中午好，以及晚上好。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">你给我源石，我给你货物，不用操心太多。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">虽然咱们是老朋友了，但是账还是要算清楚的。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">为什么要帮你？你就当这是投资吧。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">买进卖出，以小博大，咱们做的算是同一门生意。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">这不叫捡破烂，我只是拿走了别人不要的宝贝。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">想知道我的故事？朋友，好故事很贵的。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">咱们又见面了，我的朋友，这次想买点什么？</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">久违的再会，我的朋友，很高兴看到你安然无恙。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">{{fa|star}} 景区的买卖都宰人？哪里，我最注重的就是诚信。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">{{fa|star}} 你想要什么？生存用品，辟邪宝物，或者......一些炎国的秘闻。</p>
+|-
+| style="padding:0" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width:100%;margin:0;background:lightgrey;"
+| <p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;"> {{fa|trash}} '''已删除文本'''
+|-
+| <p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">你可以叫我古德因纳夫先生。
+|-
+| <p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">朋友之间要相互照应，对不对，买点什么呗？
+|-
+| <p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">哈，朋友，今天想买点什么？
+|-
+| <p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">这些年游荡在泰拉荒地，见识了不少趣事。
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">没想到能在这个城堡遇到你，是来寻宝的？还是来找人的？</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">提防你在这里遇到的所有人，剧团的成员就隐藏在其中。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">海洋充斥着冒险与财富，你来对地方了。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">我在这里确实有一些客户，你们一般称呼他们为“深海教徒”。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">罗德岛是企业，我是个生意人，咱们算同行。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">抓住难得的机会，冰原上可不是到处都有买卖。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">你想要什么？生存用品，防寒护具，或者......一些萨米的秘闻。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">别那么惊讶，朋友。故事里总得有些真实的成分，我就是其中之一。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">你想要什么？生存用品，仪式材料，或者......一些卡兹戴尔的秘闻。</p>
+|}
+|-
+! rowspan=12 style="width:120px;"|收藏品
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">别担心，消费能促进这个世界的进步。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">别嫌贵，收集这些破烂很费劲的。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">全副武装的社会一定是文明的社会。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">这东西有什么用？你买回去试试不就知道了！</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">我曾经买过一箱蜜饼，但是全被一个佩洛小姑娘抢走了。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">{{fa|star}} 开过光的商品有什么不同？你信，就买下它；不信，最好别碰。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">{{fa|star}} 试着把找零丢进池子里吧，反正不会有坏事发生——大多数情况下。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">{{fa|star}} 在炎国做生意讲感情，但谈钱却伤感情。哎呀，真是难办。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">{{fa|star}} 在界园买东西，得习惯见“怪”不怪。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">{{fa|star}} 放心，我检查过了，这个是“它”，不是“他”......应该吧。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">{{fa|star}} 在这里，你要么洞察真相，要么无视异象，你选哪一种？</p>
+|-
+| style="padding:0" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width:100%;margin:0;background:lightgrey;"
+| <p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;"> {{fa|trash}} '''已删除文本'''
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">莱塔尼亚有不少法术珍品，都很昂贵。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">你见过萨尔贡王酋的宫殿么？堆满金银珠宝！</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">有什么旅行小建议？别去伊比利亚。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">一把真正的东国武士刀可以卖到天价。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">猩红剧团？他们是一群发疯的艺术家，也是一群残忍的恶棍。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">你有个来自猩红剧团的朋友？那可真是交友不慎啊。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">与你同行的朋友身份很特殊......当然也有可能是我想多了。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">我不理解海嗣和恐鱼，同样地，我也无法奢望它们能够理解我们。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">想去萨米冰原深处旅游？那可是连乌萨斯帝国都畏惧三分的蛮荒之地。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">你感受到自然的注视了吗？</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">或许它能助你挺过冰雪的考验。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">人们说拉特兰是一个没有矛盾没有仇恨的城市，你信么，我不信。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">高卢早已不复存在，亡国的遗骸吸引了不少人铤而走险。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">十个叙拉古人里有五个都是“家族成员”，提防一点。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">在卡兹戴尔做生意总得多花些心思，因为那里最不值钱的就是“钱”本身。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">感受到它带着的气息了吗？多么美妙的时代。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">面对一扇推不开的门，有人翻找钥匙，有人拿起撬棍，你要哪一样？</p>
+|}
+|-
+! rowspan=4 style="width:120px;"|战术道具
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">有备无患，有备无患啊朋友。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">一点点垃圾，一点点恐怖的小玩意儿......</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">这东西有什么用？好问题，其实我也不知道。</p>
+|-
+! rowspan=4 style="width:120px;"|{{fa|star}} 通宝
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">搏一搏，说不定这一枚就能逆天改命！</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">它的效果如何？只能说，宁可信其有啊，朋友。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">或许你正需要这份好运。</p>
+|-
+! rowspan=4 style="width:120px;"|{{fa|star}} 票券
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">后悔药不一定能让事情变好，但至少有机会。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">这里卖的不是幸运，朋友，幸运本就属于你。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">不要抗拒改变，改变是成功的开始。</p>
+|-
+! rowspan=12 style="width:120px;"|招募券
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">你需要人手，我明白的，那就别犹豫了。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">这比你大老远找信使便宜多了。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">你们罗德岛还真是什么怪人都有啊......</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">大家都有要照顾的生意，我懂。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">你需要一点帮助，但找人帮忙不是免费的。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">能让我看看罗德岛的飞行器么？不行？太可惜了。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">{{fa|star}} “交情”是很贵的，这可讲不了价。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">{{fa|star}} 炎国的天师是好人选，目标一致时不请自来，反之，有钱也难请。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">{{fa|star}} 能走到这里，本身就代表着实力。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">{{fa|star}} 要是遇见过于热情的人，记得握握对方的手——是不是暖的。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">{{fa|star}} 想要跟谁一起游园呢？想让旅途更刺激，还是更——毛骨悚然？</p>
+|-
+| style="padding:0" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width:100%;margin:0;background:lightgrey;"
+| <p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;"> {{fa|trash}} '''已删除文本'''
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">这东西哪儿来的？我忘了，可能是捡的。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">我听说有一种能飞的交通工具，不可思议。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">看看古堡里这些被欲望吞噬的倒霉蛋，希望你不是这样。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">“迷茫的菲林被自己过去的阴影笼罩，在古堡中徒劳地寻找仇敌。”</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">听我一句劝，朋友，别对海上的活物太友好。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">“伊比利亚已然陷入沉寂，这是否正在昭示陆地的未来？”</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">希望冰雪带来的喻示能为你提供必要的帮助。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">“向枯竭的北方，向缄默的冰原，向黯然揭示的未知。”</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">要提防名字里带有“梅兰德”字样的哥伦比亚组织。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">想要找打手，萨卡兹人和黑钢都是不错的选择。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">荒地的生活充满痛苦，能活下去的都不简单。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">要是遇见熟悉的人长着一张陌生的脸，千万别上去搭话。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">是该撑撑场子了，热闹一点，故事才不会让人犯困。</p>
+|}
+|-
+! rowspan=3 style="width:120px;"|购买完成
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">好选择。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">很划算，不是么？</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">多谢惠顾，看看其他的吧。</p>
+|-
+! rowspan=7 style="width:120px;"|前瞻性<br>投资系统
+| style="padding:0" |
+{| class="wikitable" style="width:100%;margin:0;"
+! rowspan=4 style="width:120px;"| 欢迎
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">来看看这个新鲜玩意，前瞻性投资系统，用你多余的财富为未来铺路。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">远见的思维必不可少，花钱购买人生无尽的可能性，这都是好事啊朋友。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">{{fa|star}} 这是炎国人最认可的理财方式，家有余粮，心里不慌！</p>
+|-
+| style="padding:0" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width:100%;margin:0;background:lightgrey;"
+| <p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;"> {{fa|trash}} '''已删除文本'''
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">这是哥伦比亚的企业家们最喜欢兜售的概念，让商业精神叮咚作响！</p>
+|}
+|}
+|-
+| style="padding:0" |
+{| class="wikitable" style="width:100%;margin:0;"
+! rowspan=2 style="width:120px;"| 投资存款
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">你是个乐观的人，那么尝试对未来投资吧！会有好处的，朋友。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">别心疼这些钱，现在用不到，以后会用到。</p>
+|}
+|-
+| style="padding:0" |
+{| class="wikitable" style="width:100%;margin:0;"
+! rowspan=4 style="width:120px;"| 余额提取
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">此时此刻你要感谢自己之前的高瞻远瞩，没错吧朋友。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">有投资就有回报，虽然没那么简单，但是大家都喜欢这一套。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">曾经的一点点投资会成为当下披荆斩棘的快刀，都是好事。</p>
+|-
+| style="padding:0" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width:100%;margin:0;background:lightgrey;"
+| <p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;"> {{fa|trash}} '''已删除文本'''
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">悠着点，朋友，你还得为下次冒险做些准备，对吧？</p>
+|}
+|}
+|-
+| style="padding:0" |
+{| class="wikitable" style="width:100%;margin:0;"
+! rowspan=2 style="width:120px;"| 投资崩溃
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">取款有上限，我就能腾出位置给你带来更多实用的东西，理解万岁，朋友。</p>
+|-
+| style="padding:0" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width:100%;margin:0;background:lightgrey;"
+| <p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;"> {{fa|trash}} '''已删除文本'''
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">啊，看起来我们的回报系统出现了一点点小问题……</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">投资系统好像有一点BUG……要不你下次再来试试？</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">投资系统好像又出问题了，D先生提供的设备也不是那么稳定嘛。</p>
+|}
+|}
+|-
+| style="padding:0" |
+{| class="wikitable" style="width:100%;margin:0;"
+! rowspan=4 style="width:120px;"| 解锁投资奖赏
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">投资储备变多了，朋友，这都是好事。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">有了这些投资储备，你的冒险会更有底气的。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">干得漂亮！你的下一次冒险一定会顺利很多，大概？</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">啊，看得出来你一定是一个深谋远虑的人，就是有点太谨慎了。</p>
+|}
+|-
+| style="padding:0" |
+{| class="wikitable" style="width:100%;margin:0;"
+! rowspan=5 style="width:120px;"|非探索时<br>查看信息
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">你为今后的冒险投资，我只收取一些手续费，这很公平。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">炎国有句老话：“人无远虑必有近忧”。我觉得非常有道理。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">我又搞到一些新玩意，你会喜欢的。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">该准备为下一次冒险投资了！</p>
+|}
+|-
+| style="padding:0" |
+{| class="wikitable" style="width:100%;margin:0;"
+! rowspan=4 style="width:120px;"|非探索时<br>解锁奖赏
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">感谢你的大力支持，朋友，让我们继续合作吧。</p>
+|}
+|-
+! rowspan=5 style="width:120px;"|试探性<br>碰碰商品
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">指纹留多了商品会掉价的，朋友。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">要是先把源石锭交给我，这件商品你可以随便动。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">商品不喜欢？价格不合适？</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">哦，小心点，万一商品碎了，你就得全价购入了。</p>
+|-
+| style="padding:0" |
+{| class="wikitable mw-collapsible mw-collapsed" style="width:100%;margin:0;background:lightgrey;"
+| <p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;"> {{fa|trash}} '''已删除文本'''
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">商品不喜欢？价格不合适？要不丢个骰子？</p>
+|}
+|}<noinclude>{{#widget:style|style=
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output table[style*="background:lightgrey;" i] {
+  background: #383838 !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output table[style*="background:lightgrey;" i] {
+    background: #383838 !important;
+  }
+}
+/* theme-os:end */
+}}</noinclude>

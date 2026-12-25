@@ -1,0 +1,601 @@
+{{Cbox2|lv=1|mdi=true|icon=checkbox-marked|iconcolor=#c39864|bgleft=#375364|bg=#89140c|title={{color|white|本主题已完结。}}|text={{color|white|所有奇遇讲述者已全部回归，您可以任意选择心仪的奇遇讲述者游玩。<br>但您将无法获得未获得的魂灵书签，也无法再次获得已领取的奖励。}}}}
+{{Cbox2|lv=1|mdi=true|icon=information-variant-circle|title=讲述者列表的所有奇遇讲述者均为满属性。|text=若该干员拥有模组，还会自动装备模组。<br>※但所有干员依旧受到进阶限制。}}
+{{Cbox2|lv=1|mdi=true|icon=information-variant-circle|text=以下所有的初始状态值均为在没有“历史重构”的影响下的数值<br>即使未能在常规行动中解锁下方列出的分队，也能在本模式中选择使用。}}
+{{#vardefine:outdated|<div style="position:absolute;color: white;background: #000000a1;padding: 18% 20%;width: max-content;left: 50%;top: 50%;transform: translate(-50%, -50%);pointer-events: none;font-size: smaller;">'''已过期'''</div>}}
+
+==2024年7月 新生代的创想==
+'''Everyday New Ideas'''<br>''有的人称之为叛逆，可尝试总是叛逆的。''
+===奇遇讲述者===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 妮芙.png|100px|link=妮芙]]
+|style="text-align:left;"|[[文件:图标_职业_术师_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[妮芙]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| {{color|white|0}}
+|}
+====初始收藏品====
+{{收藏品
+|主题=萨卡兹的无终奇语
+|ID=212
+|名称=灾难之源
+|iconId=rogue_4_relic_fight_11
+|稀有度=1
+|效果=所有敌方单位受到的法术伤害+20%，受到的元素损伤+100%
+|描述=萨卡兹掘断了塔尔干主矿脉，源石结晶从卡兹戴尔喷涌而出。萨卡兹的败亡早已注定，于是他们要大地上的一切成为陪葬。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;6,堡垒战术分队;8,破坏战术分队;10,高规格分队;18,因地制宜分队}}
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===遐想交织录===
+{{#lsth:萨卡兹的无终奇语/巫仪档案库|2024年7月 新生代的创想}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计部署10次妮芙
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|魂灵书签|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|先锋芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2024年8月 带我进卡兹戴尔去==
+'''Bring Me to Kazdel'''<br>''她乐于助人，并不会去计数，也不会太在意帮助了谁。''
+===奇遇讲述者===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 泥岩.png|100px|link=泥岩]]
+|style="text-align:left;"|[[文件:图标_职业_重装_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[泥岩]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| {{color|white|0}}
+|}
+====初始收藏品====
+{{收藏品
+|主题=萨卡兹的无终奇语
+|ID=256
+|名称=“圣城之拥”
+|iconId=rogue_4_relic_fight_5
+|稀有度=0
+|效果=受到【萨卡兹】敌人的伤害降低35%
+|描述=“哦，神圣的卡兹戴尔啊！愿你祝福我的子弹，如同你祝福长存的盟约一样；愿你连结我的铳口和目标，如同你连结你的萨科塔和萨卡兹一般！”
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;6,堡垒战术分队;8,破坏战术分队;10,高规格分队;18,因地制宜分队}}
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===遐想交织录===
+{{#lsth:萨卡兹的无终奇语/巫仪档案库|2024年8月 带我进卡兹戴尔去}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计部署10次泥岩
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|魂灵书签|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|近卫芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2024年9月 提前述职==
+'''Early Debriefing'''<br>''在回归途中，锡人被梅兰德基金会的同事拦住了。''
+===奇遇讲述者===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 锡人.png|100px|link=锡人]]
+|style="text-align:left;"|[[文件:图标_职业_特种_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 4.png|link=]]<br><big>'''[[锡人]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| {{color|white|0}}
+|}
+====初始收藏品====
+{{收藏品
+|主题=萨卡兹的无终奇语
+|ID=255
+|名称=“讨魔义旗”
+|iconId=rogue_4_relic_fight_2
+|稀有度=2
+|效果=所有干员对【萨卡兹】敌人造成伤害时回复2点技力
+|描述=效忠伊比利亚的萨卡兹雇佣兵制作了它，用来屠戮效忠莱塔尼亚的萨卡兹雇佣兵。它现在的名字则是很多年后效忠维多利亚的萨卡兹雇佣兵捡到它时起的。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;6,堡垒战术分队;8,破坏战术分队;10,高规格分队;18,因地制宜分队}}
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===遐想交织录===
+{{#lsth:萨卡兹的无终奇语/巫仪档案库|2024年9月 提前述职}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计部署10次锡人
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|魂灵书签|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|重装芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2024年10月 非调谐回响的诗==
+'''Poems of The Non-Tuned Echo'''<br>''在年代的尽头，她决定将一段独一无二的诗占为己有。''
+===奇遇讲述者===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 魔王.png|100px|link=魔王]]
+|style="text-align:left;"|[[文件:图标_职业_辅助_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[魔王]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| {{color|white|0}}
+|}
+====初始收藏品====
+{{收藏品
+|主题=萨卡兹的无终奇语
+|ID=261
+|名称=“文明的存续”
+|iconId=rogue_4_relic_legacy_149
+|效果=所有敌方单位受到的真实伤害+150%
+|描述=小小的黑色王冠。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;6,堡垒战术分队;8,破坏战术分队;10,高规格分队;18,因地制宜分队}}
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===遐想交织录===
+{{#lsth:萨卡兹的无终奇语/巫仪档案库|2024年10月 非调谐回响的诗}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计开启10次魔王的“明日渺远不及”
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|魂灵书签|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|狙击芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2024年11月 阿纳萨的路==
+'''Leave Thy Root Behind'''<br>''截云踏上了一条通往那伽腊迦师坻耶的路。''
+===奇遇讲述者===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 截云.png|100px|link=截云]]
+|style="text-align:left;"|[[文件:图标_职业_狙击_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 4.png|link=]]<br><big>'''[[截云]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| {{color|white|0}}
+|}
+====初始收藏品====
+{{收藏品
+|主题=萨卡兹的无终奇语
+|ID=084
+|名称=损坏的左轮弹巢
+|iconId=rogue_4_relic_legacy_76
+|稀有度=2
+|效果=所有我方远程单位的攻击力+35%
+|描述=她行过刀山火海也不曾有一刻向奸邪低头，她枪口火舌焦灼好似怒阳，她头顶光芒炽烈几胜白昼。此处安葬着Outcast，我们的朋友。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;6,堡垒战术分队;8,破坏战术分队;10,高规格分队;18,因地制宜分队}}
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===遐想交织录===
+{{#lsth:萨卡兹的无终奇语/巫仪档案库|2024年11月 阿纳萨的路}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计开启10次截云的“掷旧尘”
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|魂灵书签|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|术师芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2024年12月 往诞律==
+'''Rhythm between Death and Life'''<br>''跨越死与生的桥梁。''
+===奇遇讲述者===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 逻各斯.png|100px|link=逻各斯]]
+|style="text-align:left;"|[[文件:图标_职业_术师_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[逻各斯]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| {{color|white|0}}
+|}
+====初始收藏品====
+{{收藏品
+|主题=萨卡兹的无终奇语
+|ID=258
+|名称=讴歌者面纱
+|iconId=rogue_4_relic_fight_19
+|稀有度=0
+|效果=所有敌方单位受到的法术伤害+10%，受到的元素损伤+50%
+|描述=前任女妖之主留给人一种亲切的印象，好似她从来都是如此......直到她拔出骨笔，轻声吟唱，将哀嚎钉入每一个入侵者的思维。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;6,堡垒战术分队;8,破坏战术分队;10,高规格分队;18,因地制宜分队}}
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===遐想交织录===
+{{#lsth:萨卡兹的无终奇语/巫仪档案库|2024年12月 往诞律}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计开启10次逻各斯的延异视阈
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|魂灵书签|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|医疗芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+==2025年1月 弯路的终点==
+'''the end of the wrong path'''<br>''通往故乡的步伐，也是远离故乡的步伐。远离故乡的步伐，也是通往故乡的步伐。''
+===奇遇讲述者===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 史尔特尔.png|100px|link=史尔特尔]]
+|style="text-align:left;"|[[文件:图标_职业_近卫_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[史尔特尔]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| {{color|white|0}}
+|}
+====初始收藏品====
+{{收藏品
+|主题=萨卡兹的无终奇语
+|ID=141
+|名称=文学的开端
+|iconId=rogue_4_relic_fight_3
+|稀有度=2
+|效果=对【萨卡兹】敌人造成的物理与法术伤害提升50%
+|描述=“阿卡姆·那坤·萨卡姆，那就是‘阿喃那’，是唯一的诅咒，是你未曾听见，便将要杀死你的语言。现在落泪吧！”
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;6,堡垒战术分队;8,破坏战术分队;10,高规格分队;18,因地制宜分队}}
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===遐想交织录===
+{{#lsth:萨卡兹的无终奇语/巫仪档案库|2025年1月 弯路的终点}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计部署10次史尔特尔
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|魂灵书签|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|辅助芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2025年2月 接触==
+'''Contact'''<br>''熔炉中的故事纷纷迎来结局，你会是炉熄之后“阿米娅”想要寻找的事物吗？''
+===奇遇讲述者===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 阿米娅(医疗).png|100px|link=阿米娅(医疗)]]
+|style="text-align:left;"|[[文件:图标_职业_医疗_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 4.png|link=]]<br><big>'''[[阿米娅(医疗)|阿米娅（医疗升变状态）]]'''</big>
+|-
+|colspan=2 style="text-align:left;"|※该奇遇讲述者不受自身持有的阿米娅升变状态影响固定职业状态<br>※允许通过升变职业招募进阶（以已解锁升变为准）
+|}
+
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" |  {{mdi|weight}} 思维负荷<br/>临界值
+| {{color|orange|3}}
+! style="background: #000;" |  {{mdi|thought-bubble}} 构想数量
+| {{color|white|0}}
+|}
+====初始收藏品====
+{{收藏品
+|主题=萨卡兹的无终奇语
+|ID=215
+|名称=魔王的旗帜
+|iconId=rogue_4_relic_fight_15
+|稀有度=1
+|效果=目标生命值达到上限时，所有干员的攻击速度+30
+|描述=身居此位者，抗争便会陨落。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;6,堡垒战术分队;8,破坏战术分队;10,高规格分队;18,因地制宜分队}}
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===遐想交织录===
+{{#lsth:萨卡兹的无终奇语/巫仪档案库|2025年2月 接触}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计部署10次阿米娅
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|魂灵书签|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|特种芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}<noinclude>{{#widget:style|style=
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#cf4242;" i] {
+  background: #933331 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: lightgrey;" i] {
+  background: #383838 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:grey;" i] {
+  color: #959595 !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#cf4242;" i] {
+    background: #933331 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: lightgrey;" i] {
+    background: #383838 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:grey;" i] {
+    color: #959595 !important;
+  }
+}
+/* theme-os:end */
+}}</noinclude>

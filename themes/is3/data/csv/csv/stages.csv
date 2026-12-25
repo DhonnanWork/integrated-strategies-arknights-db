@@ -1,0 +1,118 @@
+title,name,code,id,category,floor,dlc,difficulty,deploy_limit,initial_cost,cost_limit,life_points,enemy_count,map_size,min_time,desc,intel,has_emergency,emergency_count,enemy_kinds,devices,image_path,image_url,prts_url
+ISW-NO 蓄水池,蓄水池,ISW-NO,ro2_n_1_1,一般作战/紧急作战,I,,NORMAL,6,10,99,100,22~32,9×6,1分36秒,"争夺淡水资源分隔了曾经的信任，当淡水不再适合饮用时，恐慌便在所有人之中蔓延。
+场地内有使敌方变慢并持续流失生命的<深水区>。","场上初始的潜水员随机刷新在①中间高台右边一格②中间高台左边一格③右上角侵入点
+战斗末期出现的一名不法分子有33％概率被替换为五只源石虫，33％概率被替换为三名不法分子
+战斗末期出现的一名潜水员有33％概率被替换为六只源石虫·α，有33％概率被替换为两名不法分子",True,1,9,涨潮控制,assets/images/stages/ro2_n_1_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_1_1.png,https://prts.wiki/w/ISW-NO_蓄水池
+ISW-NO 虫群横行,虫群横行,ISW-NO,ro2_n_1_2,一般作战/紧急作战,I,,NORMAL,6,10,99,100,37~38,9×7,2分27秒,听说虫群比人类更擅长感知危险，那这群四处乱窜的虫子到底在逃避什么呢？,"初始出现的两只高能源石虫有
+①24％的概率刷新在战场正上方
+②24％概率刷新在战场右下角
+③52％概率分别刷新在正上方和右下角",True,1,11,,assets/images/stages/ro2_n_1_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_1_2.png,https://prts.wiki/w/ISW-NO_虫群横行
+ISW-NO 射手部队,射手部队,ISW-NO,ro2_n_1_3,一般作战/紧急作战,I,,NORMAL,6,10,99,100,28~29,9×7,1分58秒,一些射手结伴而行在海岸上捕猎。所有活物都是他们的猎物。,初始出场的狙击步兵有40％的概率刷新在左上角的可部署地面上，有60％概率刷新在左下角侵入点右边的第二格,True,1,8,,assets/images/stages/ro2_n_1_3.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_1_3.png,https://prts.wiki/w/ISW-NO_射手部队
+ISW-NO 共生,共生,ISW-NO,ro2_n_1_4,一般作战/紧急作战,I,,NORMAL,6,10,99,99,26~27,9×7,1分49秒,只要能够让集体更好地存活下去，大群会允许一些非海嗣个体栖息在族群中，必要时甚至可以提供帮助。,每名萨卡兹大剑手均有25％概率替换为提亚卡乌撕裂者,True,1,9,,assets/images/stages/ro2_n_1_4.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_1_4.png,https://prts.wiki/w/ISW-NO_共生
+ISW-NO 互助,互助,ISW-NO,ro2_n_1_5,一般作战/紧急作战,I,Ⅱ,NORMAL,6,10,99,100,21~25,9×7,2分22秒,当整个世界的常理变得支离破碎时，人们只能用最简单的方式来识别敌我——站身边的是朋友，站远方的是敌人。,整场战斗中有50％的概率出场13只骨海漂流体，50％概率出场10只富营养的滑动者,True,1,10,盾卫,assets/images/stages/ro2_n_1_5.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_1_5.png,https://prts.wiki/w/ISW-NO_互助
+ISW-NO 无声呼号,无声呼号,ISW-NO,ro2_n_2_1,一般作战/紧急作战,II,,NORMAL,6,10,99,100,26~27,9×6,2分3秒,"究竟是什么让一些人类能够使役恐鱼？还是说，这种使役本身只是人类的一厢情愿？
+场地内有使我方不会成为敌人远程攻击目标的<草丛>。",战斗中期出场的游击队突袭战士有50％概率刷新在草丛左下一格，50％概率刷新在地穴右下一格,True,1,9,,assets/images/stages/ro2_n_2_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_2_1.png,https://prts.wiki/w/ISW-NO_无声呼号
+ISW-NO 海神的信者,海神的信者,ISW-NO,ro2_n_2_2,一般作战/紧急作战,II,,NORMAL,6,10,99,100,27~28,9×7,2分49秒,"一些深海教徒听闻有位海神如同海上漂移的冰山，便自然而然地将之作为冰雪的象征顶礼膜拜。但他们从未见过，自然也不明白所谓“冰雪”的真正含义。
+场地中有持续施加【寒冷】效果的源石冰晶。",源石冰晶随机刷新于一侧的不可部署高台,True,1,10,源石冰晶,assets/images/stages/ro2_n_2_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_2_2.png,https://prts.wiki/w/ISW-NO_海神的信者
+ISW-NO 病症,病症,ISW-NO,ro2_n_2_3,一般作战/紧急作战,II,,NORMAL,6,10,99,100,15~16,9×7,2分5秒,"大地的病痛感染不了海洋，但水面上的那些岛屿，仍旧是它手中的玩物。
+场地中会出现周期性对我军与敌军造成伤害的<源石祭坛>。","初始左侧的变异岩蛛有40％概率刷新在左上角侵入点右侧两格，60％概率刷新在左下角侵入点右侧一格，右侧的变异岩蛛有40％概率刷新在源石祭坛正下方地面上，60％概率刷新在源石祭坛右上一格<!--实际偏移，并非格子正中心-->
+战斗末期出现的一名特工有50％概率沿上路走，50％概率沿下路走",True,1,10,源石祭坛,assets/images/stages/ro2_n_2_3.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_2_3.png,https://prts.wiki/w/ISW-NO_病症
+ISW-NO 征兆,征兆,ISW-NO,ro2_n_2_4,一般作战/紧急作战,II,,NORMAL,6,10,99,100,20～21,9×6,1分48秒,深海教徒将一只遵循繁殖本能的恐鱼带到了海岸上。如果不加以处理，不出几日，当地就将出现一轮小型恐鱼潮。,投嗣育母有70%概率出现于场地左侧，30%概率出现于场地右侧。战斗中期出现的一名敌人有70％概率为重装防御组长，30％概率为武装人员,True,1,11,,assets/images/stages/ro2_n_2_4.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_2_4.png,https://prts.wiki/w/ISW-NO_征兆
+ISW-NO 除暴安良,除暴安良,ISW-NO,ro2_n_3_1,一般作战/紧急作战,II,,NORMAL,6,19,99,3,47~48,9×6,3分16秒,流寇无法从恐鱼身上获取财富，便转而对着同胞痛下杀手。这次他们踢到了铁板。,"每名游击队狙击手均有30％概率替换为磐蟹
+战斗中期出现的一名敌人有50％概率为游击队传令兵，50％概率为游击队迫击炮兵
+游击队突袭战士组长受到<战术命令>影响时攻击力+100%",True,1,14,,assets/images/stages/ro2_n_3_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_3_1.png,https://prts.wiki/w/ISW-NO_除暴安良
+ISW-NO 回溯,回溯,ISW-NO,ro2_n_2_5,一般作战/紧急作战,II,,NORMAL,6,40,99,99,22~23,9×8,1分6秒,一些恐鱼遵循着潮起潮落的规律活动，有心的猎人便以此为突破口消灭恐鱼。,初始的每只固海凿石者会随机生成在地图下方每两个不可部署地块上的其中一格，战斗前期和后期的骨海漂流体均会随机在下方的可部署地块待机,True,1,7,,assets/images/stages/ro2_n_2_5.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_2_5.png,https://prts.wiki/w/ISW-NO_回溯
+ISW-NO 饥渴,饥渴,ISW-NO,ro2_n_2_6,一般作战/紧急作战,II,Ⅱ,NORMAL,6,10,99,100,22~23,8×8,1分19秒,当大地上没有足够的食粮，自然要去海边饱腹。,,True,1,9,,assets/images/stages/ro2_n_2_6.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_2_6.png,https://prts.wiki/w/ISW-NO_饥渴
+ISW-NO 原始部落,原始部落,ISW-NO,ro2_n_3_2,一般作战/紧急作战,III,,NORMAL,6,10,99,100,23~24,11×7,2分44秒,"他们比萨尔贡的同族更残忍，更顽固，更好斗。所以不要浪费口舌了，举起武器吧。
+场地中有会损失生命但大幅提升攻击力和攻击速度的<活性源石>。",,True,1,9,,assets/images/stages/ro2_n_3_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_3_2.png,https://prts.wiki/w/ISW-NO_原始部落
+ISW-NO 精酿杀手,精酿杀手,ISW-NO,ro2_n_3_3,一般作战/紧急作战,III,,NORMAL,6,12,99,99,19~20,9×7,2分5秒,眼见订单逾期，车辆抛锚，运送的精酿啤酒还被恐鱼喝了个精光。就此疯癫也算情有可原。,战斗中后期出场的一名敌人有50％概率为底海滑动者，50％概率为富营养的滑动者,True,1,11,,assets/images/stages/ro2_n_3_3.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_3_3.png,https://prts.wiki/w/ISW-NO_精酿杀手
+ISW-NO 据险固守,据险固守,ISW-NO,ro2_n_3_5,一般作战/紧急作战,III,,NORMAL,6,10,99,100,47~48,10×8,3分27秒,在正确的战术抉择与众人的互帮互助下，我们或许能从兽性与癫狂中求得生路。,,True,1,12,,assets/images/stages/ro2_n_3_5.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_3_5.png,https://prts.wiki/w/ISW-NO_据险固守
+ISW-NO 巢穴,巢穴,ISW-NO,ro2_n_3_6,一般作战/紧急作战,III,,NORMAL,6,15,99,100,45~46,12×8,2分29秒,恐鱼巢穴四通八达，入侵者很快就会受到两面夹击。当他们杀死自愿留下迎敌的恐鱼时，巢穴中的其他同族早就转移到了别处。,初始中间的固海凿石者有50％概率生成在中间高台右上角一格，50％概率生成在正下方，战斗前期和中期均有一只壳海狂奔者会沿上路或沿下路进攻,True,1,10,,assets/images/stages/ro2_n_3_6.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_3_6.png,https://prts.wiki/w/ISW-NO_巢穴
+ISW-NO 漩涡,漩涡,ISW-NO,ro2_n_3_7,一般作战/紧急作战,III,,NORMAL,6,10,99,99,24~25,10×7,1分52秒,海洋想要吞噬一切，深海教徒便唤起漩涡，恐鱼快乐地涌入，捕食着卷入其中的食物。,初始的控潮术师有60％的概率生成在地图最左侧的不可部署地块上，40％的概率生成在地图右下角,True,1,10,,assets/images/stages/ro2_n_3_7.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_3_7.png,https://prts.wiki/w/ISW-NO_漩涡
+ISW-NO 大君遗脉,大君遗脉,ISW-NO,ro2_n_3_4,一般作战/紧急作战,III,,NORMAL,6,10,99,100,31~32,11×7,2分38秒,血液与海水在形式上或许没那么多区别。所以碧波荡漾之处，血魔大君的子嗣们仍能生存。,战斗前期出现的四名萨卡兹子裔战士中，前两名随机生成于上方最左边或最右边的侵入点，后两名随机生成于中间两个侵入点，战斗末期的两只大君之赐会从相邻两个侵入点间随机生成,True,1,10,,assets/images/stages/ro2_n_3_4.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_3_4.png,https://prts.wiki/w/ISW-NO_大君遗脉
+ISW-NO 瞻前顾后,瞻前顾后,ISW-NO,ro2_n_3_8,一般作战/紧急作战,III,Ⅱ,NORMAL,6,12,99,100,24~25,9×7,2分44秒,"前有敌手，后有追兵。人们争斗至此，或许只是为了一小块未被海嗣侵扰的土地。
+场地中有会损失生命但大幅提升攻击力和攻击速度的<活性源石>。",,True,1,11,弩炮,assets/images/stages/ro2_n_3_8.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_3_8.png,https://prts.wiki/w/ISW-NO_瞻前顾后
+ISW-NO 地下天途,地下天途,ISW-NO,ro2_n_4_1,一般作战/紧急作战,IV,,NORMAL,6,14,99,100,37~38,12×7,2分32秒,一些海嗣已经初步进化出了飞行的能力，其子代虽无法翱翔蓝天，但也已经能够飞跃人类一生都无法跨过的沟壑。,初始生成的两只固海凿石者均有50％概率生成在上方不可部署地块上，50％概率生成在地穴上方一格,True,1,8,,assets/images/stages/ro2_n_4_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_4_1.png,https://prts.wiki/w/ISW-NO_地下天途
+ISW-NO 火之骄子,火之骄子,ISW-NO,ro2_n_4_2,一般作战/紧急作战,IV,,NORMAL,6,20,99,100,23~24,11×7,2分54秒,"精神炙烤有时比肉体灼烧更加可怖，而塔拉人的领袖即是那焚人灵魂的不熄烈火。
+场地内有间断对其上单位造成伤害的<热泵通道>。",,True,1,10,,assets/images/stages/ro2_n_4_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_4_2.png,https://prts.wiki/w/ISW-NO_火之骄子
+ISW-NO 领地意识,领地意识,ISW-NO,ro2_n_4_3,一般作战/紧急作战,IV,,NORMAL,6,20,99,99,41~42,9×7,2分55秒,"这些性格暴躁的源石虫一生都在这里过活，对于它们而言，外来生物只有两种身份：食物，以及入侵者。
+场地内有间断对其上单位造成伤害的<热泵通道>。",战斗后期出场的两架暴鸰均有50％概率被替换为暴鸰·G,True,1,12,,assets/images/stages/ro2_n_4_3.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_4_3.png,https://prts.wiki/w/ISW-NO_领地意识
+ISW-NO 海窟沙暴,海窟沙暴,ISW-NO,ro2_n_4_4,一般作战/紧急作战,IV,,NORMAL,6,10,99,100,34~35,11×7,3分13秒,"自然并未赋予沙暴在洞窟中形成的条件，但源石技艺可以做到这一点。
+场地中有使我方单位防御力减半的<腐蚀地面>。",初始的末路狂徒有70％概率生成在战场右侧第二格<腐蚀地面>，30％概率生成在战场左侧第二格<腐蚀地面>，每名灰尾有30％概率被替换为灰尾香主，战斗后期的两名精锐西西里人有40％概率被替换为灰尾，每名欺凌者均有30％概率被替换为倾轧者,True,1,15,,assets/images/stages/ro2_n_4_4.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_4_4.png,https://prts.wiki/w/ISW-NO_海窟沙暴
+ISW-NO 溟痕乐园,溟痕乐园,ISW-NO,ro2_n_4_5,一般作战/紧急作战,IV,,NORMAL,6,10,99,100,28~29,10×8,2分14秒,"对于恐鱼来说，这里当然是乐园，若是可能，它们要将溟痕铺遍泰拉。
+场地中遍布会造成伤害和神经损伤且不断试图扩散的<溟痕>，但好在还有<应急救治设施>和<活性源石>。","富营养的收割者处于【待命】状态时，出场0秒内无法移动
+应急救治设施随机生成于三个固定位置",True,1,9,溟痕; 应急救治设施,assets/images/stages/ro2_n_4_5.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_4_5.png,https://prts.wiki/w/ISW-NO_溟痕乐园
+ISW-NO 狩猎场,狩猎场,ISW-NO,ro2_n_4_6,一般作战/紧急作战,IV,,NORMAL,6,10,99,100,42~43,12×8,2分45秒,从情境上看，谁是猎物很明显。从结果上看，谁是猎人也很明显。,初始的投嗣育母有50％概率生成在战场左上方空缺处，50％概率生成在战场右下角，战斗中期的一只投嗣育母随机从左上角或左下角的侵入点生成,True,1,11,,assets/images/stages/ro2_n_4_6.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_4_6.png,https://prts.wiki/w/ISW-NO_狩猎场
+ISW-NO 崇敬深海,崇敬深海,ISW-NO,ro2_n_4_7,一般作战/紧急作战,IV,,NORMAL,6,10,99,100,23~24,10×7,3分14秒,"如果海嗣会和深海教徒和平相处，那它们确实也有与人类全体共存的可能性。
+场地中有被摧毁时扣除目标生命的<指挥终端>和发射敌方佣兵无人机的<可移动战术机库>。",可移动战术机库随机生成于左下角或左上角的不可部署位,True,1,10,指挥终端; 可移动战术机库,assets/images/stages/ro2_n_4_7.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_4_7.png,https://prts.wiki/w/ISW-NO_崇敬深海
+ISW-NO 铳与秩序,铳与秩序,ISW-NO,ro2_n_4_8,一般作战/紧急作战,IV,Ⅱ,NORMAL,6,8,99,100,30~31,9×9,3分11秒,"古老准则不适用时，必然会催生出新的秩序。枪铳与蚀刻弹药，则能暂时保证秩序的稳定性。
+场地内有夺取后回复周围友方单位技力的<“冰淇淋机”>。",,True,1,10,“冰淇淋机”,assets/images/stages/ro2_n_4_8.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_4_8.png,https://prts.wiki/w/ISW-NO_铳与秩序
+ISW-NO 机械之灾,机械之灾,ISW-NO,ro2_n_5_1,一般作战/紧急作战,V,,NORMAL,6,14,99,3,43~44,12×7,3分18秒,为了阻止恐鱼泛滥，人类为无人机群设计了一整套生物灭绝级别的攻击性指令。这确实能暂时有效清理恐鱼，可一旦失控......,初始的帝国炮火先兆者随机在左下靠右高台和右上靠左高台生成,True,1,16,,assets/images/stages/ro2_n_5_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_5_1.png,https://prts.wiki/w/ISW-NO_机械之灾
+ISW-NO 教徒居所,教徒居所,ISW-NO,ro2_n_5_2,一般作战/紧急作战,V,,NORMAL,6,20,99,100,32~33,11×7,2分56秒,"当恐鱼在大地上捕食人类时，一些人类则在海洋深处崇敬并保护着恐鱼。这确实反映了人类这一种族的特质——无论你将之称为劣根性还是多样性。
+场地中有发射敌方佣兵无人机的<可移动战术机库>。","初始的一名战术防御者组长随机生成在可移动战术机库右侧两格或左下侵入点右侧两格
+战斗中期出现的妖怪会随机沿左侧战场边缘或右侧战场边缘飞行",True,1,14,可移动战术机库,assets/images/stages/ro2_n_5_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_5_2.png,https://prts.wiki/w/ISW-NO_教徒居所
+ISW-NO 失控,失控,ISW-NO,ro2_n_5_3,一般作战/紧急作战,V,,NORMAL,6,18,99,99,51~53,12×8,3分29秒,矿石病末期的深海教徒将源石所能造成的威胁完全展现给了大群。大群终会适应，只是仍需时间。,战斗后期有50％概率出现一名狂暴宿主组长,True,1,10,,assets/images/stages/ro2_n_5_3.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_5_3.png,https://prts.wiki/w/ISW-NO_失控
+ISW-NO 吹笛人的号召,吹笛人的号召,ISW-NO,ro2_n_5_4,一般作战/紧急作战,V,,NORMAL,6,10,99,100,24~25,10×7,2分11秒,海嗣不需要进化出鉴赏和演奏音乐的能力，但部分个体确实希望知道人类为何会对音乐着迷。,"初始战场右侧的投嗣育母会随机生成在右上角或右下角
+战斗中出现的残党萨克斯手和残党正式萨克斯手均会随机生成于左侧两个侵入点
+残党萨克斯手和残党正式萨克斯手的技能周期冷却变为10秒",True,1,11,,assets/images/stages/ro2_n_5_4.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_5_4.png,https://prts.wiki/w/ISW-NO_吹笛人的号召
+ISW-NO 好梦在何方,好梦在何方,ISW-NO,ro2_n_5_5,一般作战/紧急作战,V,,NORMAL,6,10,99,100,43~44,12×9,2分28秒,"海嗣会做梦吗？它们梦里有什么？这些我们还不得而知，我们只知道，它们休眠时不喜欢被打扰。
+场地中有可以阻挡敌人行进路线的<碎石>。","富营养的收割者处于【待命】状态时，出场180秒内无法移动
+左右两个围栏上方的富营养的收割者均有30％的概率被替换为富营养的巢涌者",True,1,11,碎石,assets/images/stages/ro2_n_5_5.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_5_5.png,https://prts.wiki/w/ISW-NO_好梦在何方
+ISW-NO 育生池,育生池,ISW-NO,ro2_n_5_6,一般作战/紧急作战,V,,NORMAL,6,10,99,99,49~50,11×8,3分13秒,进化是一个循序渐进的过程，当一只海嗣不断适应并去除自己本身的缺憾后，它会变得如海神一般完美。,,True,1,10,,assets/images/stages/ro2_n_5_6.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_5_6.png,https://prts.wiki/w/ISW-NO_育生池
+ISW-NO 蔓延,蔓延,ISW-NO,ro2_n_5_7,一般作战/紧急作战,V,,NORMAL,6,10,99,100,46~47,11×8,3分55秒,"生存是海嗣永恒的母题，因此无论在其他种群眼中它们显示出了怎样的侵略与扩张能力，于它们而言，其行为本身，仍是为了存活。
+场地中有会造成伤害和神经损伤且不断试图扩散的<溟痕>。",富营养的引痕者有60%概率出现在场地左上，40%概率出现在场地右侧,True,1,9,溟痕,assets/images/stages/ro2_n_5_7.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_5_7.png,https://prts.wiki/w/ISW-NO_蔓延
+ISW-NO 余烬方阵,余烬方阵,ISW-NO,ro2_n_5_8,一般作战/紧急作战,V,Ⅱ,NORMAL,6,10,99,100,25~26,11×7,3分23秒,亡者的行列已行进到海洋深处，他们在生死状态上的不确定性引来了海嗣徘徊观测。,初始的掠海漂移体有50％概率生成在左上角不可部署地块，50％概率生成在右上角不可部署地块,True,1,9,,assets/images/stages/ro2_n_5_8.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_5_8.png,https://prts.wiki/w/ISW-NO_余烬方阵
+ISW-NO 水火相容,水火相容,ISW-NO,ro2_n_6_1,一般作战/紧急作战,VI,,NORMAL,6,10,99,99,71~72,11×8,3分25.5秒,"火山喷发，海洋颤动，沉眠的生物尽皆苏醒。在熔岩与水寒间，生命仍将延续。
+场地中有使我方单位防御力减半的<腐蚀地面>。","战斗中期<!--
+1分38秒-->，左上角侵入点出现的高能源石虫均有25％的概率被替换为高能源石虫·α，战斗后期<!--
+2分28秒-->，右侧侵入点出现的高能源石虫均有25％的概率被替换为高能源石虫·α",True,1,12,,assets/images/stages/ro2_n_6_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_6_1.png,https://prts.wiki/w/ISW-NO_水火相容
+ISW-NO 深度认知,深度认知,ISW-NO,ro2_n_6_2,一般作战/紧急作战,VI,,NORMAL,6,10,99,99,43~44,10×7,3分29秒,"一些海嗣个体已模拟成人类假想敌加入对外冲突，以它们的学习能力与团结效率，人类所谓的兵种搭配与战术策略很快将变得毫无意义。
+提供部署以后可以阻挡敌人的行进路线的<障碍物>。",战斗中期出现的两只掠海漂移体会随机从右侧三个入侵点之一生成，战斗末期出现的五名敌人均有50％概率为深池伙友卫队精英，50％概率为深池伙友影刃精英,True,1,9,障碍物,assets/images/stages/ro2_n_6_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_n_6_2.png,https://prts.wiki/w/ISW-NO_深度认知
+ISW-NO 永恒安息,永恒安息,ISW-NO,ro2_b_1,险路恶敌,III,,NORMAL,6,10,99,100,27,11×7,2分51秒,"伊比利亚分崩离析，圣徒的生命也即将走到尽头，他已说不清话语，但只要海浪中异响不息，他就仍将战斗。
+场地内有使我方不会成为敌人远程攻击目标的<草丛>。",,False,0,6,,assets/images/stages/ro2_b_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_b_1.png,https://prts.wiki/w/ISW-NO_永恒安息
+ISW-NO 分离与统一,分离与统一,ISW-NO,ro2_b_2,险路恶敌,III,,NORMAL,6,20,99,100,21~23,10×8,2分45秒,经过先进的阿戈尔科学技术改造，这位深海主教拥有了两副躯体与统一意志。他创造了一种全新的生命形式。,"战斗中期有①1/3概率在左侧入侵点生成固海凿石者
+②1/3概率在左下入侵点生成固海凿石者
+③1/3概率在右下入侵点生成两只骨海漂流体
+战斗后期有50％概率在左侧入侵点生成一只固海凿石者，50％概率生成两只骨海漂流体，战斗末期出现的一只固海凿石者随机生成于左侧或左下入侵点",False,0,5,,assets/images/stages/ro2_b_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_b_2.png,https://prts.wiki/w/ISW-NO_分离与统一
+ISW-NO 纠错,纠错,ISW-NO,ro2_b_3,险路恶敌,III,,NORMAL,6,10,99,100,32,10×7,2分56秒,"无论与你的对抗成功与否，大群都将吸取教训，随后在进化之路上更进一步。
+场地中有可以阻挡敌人行进路线的<碎石>。","根据路径不同，塑路者会先尝试破坏中间的碎石，再尝试破坏右侧的碎石
+或者会先尝试破坏右侧的碎石，再尝试破坏中间的碎石
+塑路者每受到5次伤害召唤一只塑路者分形",False,0,5,碎石,assets/images/stages/ro2_b_3.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_b_3.png,https://prts.wiki/w/ISW-NO_纠错
+ISW-NO 永恒愤怒,永恒愤怒,ISW-NO,ro2_b_1_b,险路恶敌,III,,NORMAL,6,10,99,100,27,11×7,2分51秒,"一位老人眼见家园二度毁灭，心中苦恨与怒意彻底抹灭了理性。杀戮将是他仅存的表达。
+只装填一发弹药。
+场地内有使我方不会成为敌人远程攻击目标的<草丛>。",相较于圣徒卡门，圣徒伊比利亚将拥有更短更直接的行进路线。,False,0,6,,assets/images/stages/ro2_b_1_b.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_b_1_b.png,https://prts.wiki/w/ISW-NO_永恒愤怒
+ISW-NO 异体同心,异体同心,ISW-NO,ro2_b_2_b,险路恶敌,III,,NORMAL,6,20,99,100,21~23,10×8,2分45秒,"一位深海主教将自己的骨血转化成了与大群联结的海嗣，这样他就同时拥有了人类与海嗣两种身份。
+海嗣体生命值减少，但更加狂暴。","战斗中期有①1/3概率在左侧入侵点生成固海凿石者
+②1/3概率在左下入侵点生成固海凿石者
+③1/3概率在右下入侵点生成两只骨海漂流体
+战斗后期有50％概率在左侧入侵点生成一只固海凿石者，50％概率生成两只骨海漂流体，战斗末期出现的一只固海凿石者随机生成于左侧或左下入侵点",False,0,5,,assets/images/stages/ro2_b_2_b.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_b_2_b.png,https://prts.wiki/w/ISW-NO_异体同心
+ISW-NO 订正,订正,ISW-NO,ro2_b_3_b,险路恶敌,III,,NORMAL,6,10,99,100,32,10×7,2分53秒,"海嗣不是先知，它们的进化路线中满是错误与损耗，因此它们进化出专门试错的个体，并力求整个族群不在同一处失误两次。
+召唤分形所需受击次数减少。
+场地中有可以阻挡敌人行进路线的<碎石>。","根据路径不同，延命塑路者会先尝试破坏中间的碎石，再尝试破坏右侧的碎石
+或者会先尝试破坏右侧的碎石，再尝试破坏中间的碎石",False,0,5,碎石,assets/images/stages/ro2_b_3_b.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_b_3_b.png,https://prts.wiki/w/ISW-NO_订正
+ISW-DF 认知即重担,认知即重担,ISW-DF,ro2_b_4,险路恶敌,V,,NORMAL,6,10,99,100,88,12×8,4分35.5秒,世间万事两难全，游荡于认知边界的个体注定崩毁。在重新确认自身存在的意义前，她将是本我的奴隶。,战斗前期上面入侵点出现的两组骨海漂流体会随机从左侧，中间或右侧游出,False,0,6,,assets/images/stages/ro2_b_4.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_b_4.png,https://prts.wiki/w/ISW-DF_认知即重担
+ISW-DF “命运的宠儿”,“命运的宠儿”,ISW-DF,ro2_b_5,险路恶敌,V,,NORMAL,6,10,99,100,65,13×9,3分19秒,"正因为他总是抗争，所以命运总是垂青，不断将苦厄灾难加诸其身，并殷切盼望着他崩溃。
+场地中有可以阻挡敌人行进路线的<碎石>。",,False,0,8,碎石,assets/images/stages/ro2_b_5.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_b_5.png,https://prts.wiki/w/ISW-DF_“命运的宠儿”
+ISW-DF 大群所向,大群所向,ISW-DF,ro2_b_6,险路恶敌,VI,,NORMAL,6,10,99,100,46,12×8,4分25秒,人类、海嗣、泰拉以及斯卡蒂残留人性所盼之人的命运，将在此刻敲定。,,False,0,7,,assets/images/stages/ro2_b_6.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_b_6.png,https://prts.wiki/w/ISW-DF_大群所向
+ISW-DF 人之光辉,人之光辉,ISW-DF,ro2_b_7,险路恶敌,VI,Ⅱ,NORMAL,6,10,99,100,41,13×9,3分21秒,在伊祖米克唤回子代并进行族群星海化基因修饰的时刻，水月将为自己，也为整个海嗣族群昭示，为人的潜能与灵性。,"除伊祖米克，生态泉源，伊祖米克的子代，掠海漂移体外的所有敌人
+均以伊祖米克的子代形式出场(关卡情报将给出这些敌人数量)
+关卡中存在4只原生掠海漂移体，它们将正常出场",False,0,17,,assets/images/stages/ro2_b_7.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_b_7.png,https://prts.wiki/w/ISW-DF_人之光辉
+ISW-DF 荒地群猎,荒地群猎,ISW-DF,ro2_b_8,险路恶敌,未知,,NORMAL,7,0,99,100,111,12×8,5分17秒,你遇到了一群正在狩猎的荒地人，领队的暴徒将猎弩对准了你，他似乎不在乎自己的猎物是什么。,,False,0,7,,assets/images/stages/ro2_b_8.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_b_8.png,https://prts.wiki/w/ISW-DF_荒地群猎
+ISW-DF 寒灾之咒,寒灾之咒,ISW-DF,ro2_b_9,险路恶敌,未知,,NORMAL,6,10,99,100,45,12×8,4分28秒,残酷的霜冻，纯真的歌谣，无尽冰原的诅咒渗透在“寒灾”中，吞噬了万物。场地中有持续施加【寒冷】效果的源石冰晶。,雪怪术师组长技能所需技力降低至50%,False,0,6,源石冰晶,assets/images/stages/ro2_b_9.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_b_9.png,https://prts.wiki/w/ISW-DF_寒灾之咒
+ISW-DF 险路勿近,险路勿近,ISW-DF,ro2_b_10,险路恶敌,未知,,NORMAL,6,10,99,100,53,12×8,3分38秒,这场阴谋与罪恶的尽头，“墓碑”在等着你，是时候结束这一切了。我方单位的攻击力、防御力、部署费用回复大幅度降低，再部署时间加倍。,"部署费用的自然回复速度降低至50%
+角色类单位的攻击力、防御力降低至50%
+角色类单位再部署时间提升至200%
+战斗末期出现的两名敌人均有50％概率为萨卡兹大剑手，50％概率为萨卡兹穿刺手组长",False,0,6,,assets/images/stages/ro2_b_10.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_b_10.png,https://prts.wiki/w/ISW-DF_险路勿近
+ISW-DU 犹豫不决,犹豫不决,ISW-DU,ro2_t_1,鸭爵与雇员,,,NORMAL,6,10,99,100,31,9×7,1分31秒,他没什么主观能动性，要是眼前的路口有分岔，他就连决定走哪条路都得想个半天。,,False,0,3,,assets/images/stages/ro2_t_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_t_1.png,https://prts.wiki/w/ISW-DU_犹豫不决
+ISW-DU 监工现场,监工现场,ISW-DU,ro2_t_2,鸭爵与雇员,,,NORMAL,6,15,99,100,5,11×7,0分33秒,"这些员工在干活之余还不忘帮老板解决麻烦，作为奖励，鸭爵或许会允许他们在工作时间自由上厕所？
+场地中有可以阻挡敌人行进路线的<碎石>。",,False,0,2,碎石,assets/images/stages/ro2_t_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_t_2.png,https://prts.wiki/w/ISW-DU_监工现场
+ISW-DU 拳拳到肉,拳拳到肉,ISW-DU,ro2_t_3,鸭爵与雇员,,,NORMAL,6,10,99,100,11,11×7,2分3秒,"穿刺手的长枪和育母的拟嗣再疼，能有高普尼克一拳疼吗？
+场地中有会损失生命但大幅提升攻击力和攻击速度的<活性源石>。",初始下方的投嗣育母会随机向左侧或右侧移动,False,0,5,,assets/images/stages/ro2_t_3.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_t_3.png,https://prts.wiki/w/ISW-DU_拳拳到肉
+ISW-DU 抱头狗窜,抱头狗窜,ISW-DU,ro2_t_4,鸭爵与雇员,,,NORMAL,6,10,99,99,35,11×7,1分46秒,虽然这个爱哭鬼很烦人，但你也不得不承认，他真的很懂逃跑。场地中有使周围敌军的隐匿效果失效的<侦测器>。,,False,0,3,侦测器,assets/images/stages/ro2_t_4.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_t_4.png,https://prts.wiki/w/ISW-DU_抱头狗窜
+ISW-DU 鸭本运作,鸭本运作,ISW-DU,ro2_t_5,鸭爵与雇员,,,NORMAL,6,10,99,100,35,11×8,2分38秒,从何时开始，你和它之间的“小小”摩擦成为了一件自然且稀松平常的事呢？,,False,0,7,,assets/images/stages/ro2_t_5.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_t_5.png,https://prts.wiki/w/ISW-DU_鸭本运作
+ISW-SP 真相,真相,ISW-SP,ro2_ev_1,特殊挑战,,,NORMAL,6,20,99,100,15,11×7,1分50秒,每个人都有自己的立场与坚持。既然已做出选择，就必须承担与之相应的后果。,锋盔骑士团精锐技能【削弱斗志】的初始冷却降低至5秒，周期冷却提升至40秒，技能施加的【锋盔削弱】持续时间提升至40秒,False,0,4,,assets/images/stages/ro2_ev_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_ev_1.png,https://prts.wiki/w/ISW-SP_真相
+ISW-SP 狂信如火,狂信如火,ISW-SP,ro2_ev_2,特殊挑战,,,NORMAL,6,20,99,100,6,11×7,0分0秒,火焰熊熊燃烧，一如他们脱逸的理智，一如你心中的怒意。,,False,0,4,,assets/images/stages/ro2_ev_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_ev_2.png,https://prts.wiki/w/ISW-SP_狂信如火
+ISW-SP “喜”从箱来,“喜”从箱来,ISW-SP,ro2_ev_3,特殊挑战,,,NORMAL,6,10,99,100,12,12×8,0分3秒,哦，恐鱼金币，不错，箱子里还会有更有意思的东西吗？比如说吐金币的雕像？或者......赤金恐鱼之类的？,"每个萨卡兹恶咒者有90%概率改为萨卡兹积怨者
+位于场地上方右侧的2名/上方左侧的2名/左侧的2名/下方的4名萨卡兹积怨者&萨卡兹恶咒者处于【待命】状态时，出场70秒/110秒/160秒/200秒内无法移动",False,0,5,,assets/images/stages/ro2_ev_3.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_ev_3.png,https://prts.wiki/w/ISW-SP_“喜”从箱来
+ISW-SP 竭泽而渔,竭泽而渔,ISW-SP,ro2_ev_4,坎诺特的挑战,,,NORMAL,6,20,99,100,42,11×7,3分37秒,俗话说：“做人留一面，日后好相见。”但你倒觉得，没有必要卖坎诺特这个面子。胜利后可洗劫坎诺特的商店。,,False,0,9,,assets/images/stages/ro2_ev_4.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_ev_4.png,https://prts.wiki/w/ISW-SP_竭泽而渔
+ISW-SP 图穷匕见,图穷匕见,ISW-SP,ro2_ev_5,坎诺特的挑战,,,NORMAL,6,20,99,100,41,11×7,3分21秒,旅途已近终点，一切都将画上句号，在这时候榨干商人最后的价值，也不失为一种选择。胜利后可洗劫坎诺特的商店。,,False,0,6,,assets/images/stages/ro2_ev_5.jpg,https://torappu.prts.wiki/assets/map_preview/ro2_ev_5.png,https://prts.wiki/w/ISW-SP_图穷匕见

@@ -1,0 +1,51 @@
+﻿id,title,category,unlock,quote,goal,initial_stats,initial_coins,initial_recruit,initial_collectibles,available_squads,special_environment,rewards,prts_url
+#1-1,浊酒澄金,其一 春游,,这葫芦里的酒结了块，便是上好的金子。只是想要取用，还得废些脑子。,累计获得320源石锭,"{""life"": ""6"", ""hope"": ""6"", ""silver"": ""0"", ""operators"": ""6"", ""tickets_retain"": """", ""tickets"": """", ""shield"": """", ""candles"": """"}","{'id': 'rogue_5_copper_S_3', 'name': '己任重', 'type': '花钱', 'count': '1'}; {'id': 'rogue_5_copper_B_06', 'name': '奇土生金', 'type': '衡钱', 'count': '4'}; {'id': 'rogue_5_copper_R_04', 'name': '军屯垦', 'type': '衡钱', 'count': '1'}; {'id': 'rogue_5_copper_R_11', 'name': '火上之灶', 'type': '花钱', 'count': '1'}; {'id': 'rogue_5_copper_S_8', 'name': '孜孜不倦', 'type': '花钱', 'count': '1'}; {'id': 'rogue_5_copper_R_08', 'name': '茧成绢', 'type': '花钱', 'count': '1'}",无限制,,"不包括下列分队：
+后勤 / 花团锦簇 / 棋行险着 / 岁影回音
+知学 / 商贾
+游客分队：上限升级①",宝葫芦/铁葫芦的生命值+200%,"{'name': '聚合剂', 'qty': '1'}; {'name': '炽合金块', 'qty': '2'}; {'name': '中级作战记录', 'qty': '12'}; {'name': '龙门币', 'qty': '1.2万'}; {'name': '技巧概要·卷1', 'qty': '18'}",https://prts.wiki/w/岁的界园志异/深入探索#1-1_浊酒澄金
+#1-2,炽吾通宝,其一 春游,,一把火烧红了通宝，也烧乱了界园。,遭遇紧急作战节点4次,"{""life"": ""10"", ""hope"": ""8"", ""silver"": ""8"", ""operators"": ""6"", ""tickets_retain"": """", ""tickets"": """", ""shield"": """", ""candles"": """"}","{'id': 'rogue_5_copper_F_12', 'name': '寒窗志', 'type': '厉钱', 'count': '1'}; {'id': 'rogue_5_copper_F_15', 'name': '战血流', 'type': '厉钱', 'count': '1'}; {'id': 'rogue_5_copper_F_16', 'name': '遇良弈', 'type': '厉钱', 'count': '1'}; {'id': 'rogue_5_copper_F_17', 'name': '隐市忧', 'type': '厉钱', 'count': '1'}; {'id': 'rogue_5_copper_F_18', 'name': '法与律', 'type': '厉钱', 'count': '1'}; {'id': 'rogue_5_copper_F_19', 'name': '两江春', 'type': '厉钱', 'count': '1'}; {'id': 'rogue_5_copper_F_20', 'name': '凡物变', 'type': '厉钱', 'count': '1'}; {'id': 'rogue_5_copper_F_22', 'name': '神农守', 'type': '厉钱', 'count': '1'}; {'id': 'rogue_5_copper_F_24', 'name': '一字落', 'type': '厉钱', 'count': '1'}; {'id': 'rogue_5_copper_F_27', 'name': '恣狂情', 'type': '厉钱', 'count': '1'}",无限制,无,"指挥(固定初始) / 特勤(固定初始) / 所有职业战术·突破分队
+高规格分队(固定初始) / 游客分队(固定升级①)","紧急作战出现的概率提升
+岁兽残识：所有<筹谋>节点替换为<拾遗>","{'name': 'D32钢', 'qty': '1'}; {'name': '酮阵列', 'qty': '2'}; {'name': '中级作战记录', 'qty': '12'}; {'name': '龙门币', 'qty': '1.2万'}; {'name': '技巧概要·卷1', 'qty': '18'}",https://prts.wiki/w/岁的界园志异/深入探索#1-2_炽吾通宝
+#2-1,财如泉涌,其二 夏游,,把钱财花光，把钱眼堵上。,累计消耗200源石锭,"{""life"": ""6"", ""hope"": ""6"", ""silver"": ""200"", ""operators"": ""6"", ""tickets_retain"": """", ""tickets"": """", ""shield"": """", ""candles"": """"}","{'id': 'rogue_5_copper_R_14', 'name': '触锁代币', 'type': '衡钱', 'count': '1'}; {'id': 'rogue_5_copper_S_7', 'name': '商路难行', 'type': '厉钱', 'count': '1'}; {'id': 'rogue_5_copper_R_06', 'name': '诡意代币', 'type': '衡钱', 'count': '1'}; {'id': 'rogue_5_copper_E_28', 'name': '烽火台', 'type': '花钱', 'count': '1'}; {'id': 'rogue_5_copper_R_05', 'name': '安硕鼷', 'type': '厉钱', 'count': '1'}",无限制,无,"不包括下列分队：
+花团锦簇 / 棋行险着 / 岁影回音
+知学 / 商贾
+游客分队：上限升级①","宝葫芦/铁葫芦的生命值-50%
+诡意行商出现的概率提升
+作战/紧急作战出现的概率降低","{'name': '烧结核凝晶', 'qty': '1'}; {'name': 'RMA70-24', 'qty': '3'}; {'name': '中级作战记录', 'qty': '12'}; {'name': '龙门币', 'qty': '1.2万'}; {'name': '技巧概要·卷1', 'qty': '18'}",https://prts.wiki/w/岁的界园志异/深入探索#2-1_财如泉涌
+#2-2,千秋满粟,其二 夏游,,若是吃好了，就来消消食吧。,在非作战累计消耗24点目标生命,"{""life"": ""10"", ""hope"": ""8"", ""silver"": ""8"", ""operators"": ""6"", ""tickets_retain"": """", ""tickets"": """", ""shield"": """", ""candles"": """"}","{'id': 'rogue_5_copper_B_09', 'name': '火灼土沃', 'type': '花钱', 'count': '7'}; {'id': 'rogue_5_copper_U_8', 'name': '修性情', 'type': '花钱', 'count': '1'}; {'id': 'rogue_5_copper_U_9', 'name': '心无患', 'type': '花钱', 'count': '1'}",无限制,,"不包括下列分队：
+花团锦簇 / 棋行险着 / 岁影回音
+知学 / 商贾
+游客分队：上限升级①","是非境发生变化：
+节点范围5×5，节点总数25
+所有<祸乱>和常规<杂疑>替换为<拾遗>","{'name': '重相位对映体', 'qty': '1'}; {'name': '晶体电路', 'qty': '2'}; {'name': '中级作战记录', 'qty': '12'}; {'name': '龙门币', 'qty': '1.2万'}; {'name': '技巧概要·卷1', 'qty': '18'}",https://prts.wiki/w/岁的界园志异/深入探索#2-2_千秋满粟
+#2-3,花开富贵,其二 夏游,,落花盖住了青砖，想必这趟行仪是一路顺遂。,到达第四层【汝吾门】,"{""life"": ""4"", ""hope"": ""6"", ""silver"": ""6"", ""operators"": ""4"", ""tickets_retain"": """", ""tickets"": """", ""shield"": """", ""candles"": """"}",,无限制,,"不包括下列分队：
+花团锦簇 / 棋行险着 / 岁影回音
+知学 / 商贾
+游客分队：上限升级①",常规获得的通宝必定附带品相【易花】,"{'name': '晶体电子单元', 'qty': '2'}; {'name': '精炼溶剂', 'qty': '3'}; {'name': '中级作战记录', 'qty': '12'}; {'name': '龙门币', 'qty': '1.2万'}; {'name': '技巧概要·卷1', 'qty': '18'}",https://prts.wiki/w/岁的界园志异/深入探索#2-3_花开富贵
+#3-1,厉兵秣驮,其三 秋游,,厉风吹倒了门扉，想必这趟行仪是凶险万分。,到达第四层【汝吾门】,"{""life"": ""10"", ""hope"": ""6"", ""silver"": ""6"", ""operators"": ""6"", ""tickets_retain"": """", ""tickets"": """", ""shield"": """", ""candles"": """"}",,无限制,,"不包括下列分队：
+花团锦簇 / 棋行险着 / 岁影回音
+知学 / 商贾
+游客分队：上限升级①",常规获得的通宝必定附带品相【易厉】,"{'name': '聚合剂', 'qty': '1'}; {'name': '聚合凝胶', 'qty': '2'}; {'name': '中级作战记录', 'qty': '12'}; {'name': '龙门币', 'qty': '1.2万'}; {'name': '技巧概要·卷1', 'qty': '18'}",https://prts.wiki/w/岁的界园志异/深入探索#3-1_厉兵秣驮
+#3-2,地生五霸,其三 秋游,,在“买通”小八界后，鸭爵开始环游界园，寻求新的投资项目。,击败流泪小子或鸭爵或高普尼克或圆仔或小八界，至少4次,"{""life"": ""6"", ""hope"": ""6"", ""silver"": ""8"", ""operators"": ""6"", ""tickets_retain"": """", ""tickets"": """", ""shield"": """", ""candles"": """"}","{'id': 'rogue_5_copper_B_06', 'name': '奇土生金', 'type': '衡钱', 'count': '1'}; {'id': 'rogue_5_copper_B_07', 'name': '水生木护', 'type': '衡钱', 'count': '1'}; {'id': 'rogue_5_copper_B_08', 'name': '金寒水衍', 'type': '衡钱', 'count': '1'}; {'id': 'rogue_5_copper_B_09', 'name': '火灼土沃', 'type': '花钱', 'count': '1'}; {'id': 'rogue_5_copper_B_10', 'name': '投木炎延', 'type': '衡钱', 'count': '1'}; {'id': 'rogue_5_copper_S_1', 'name': '鸭爵金币·改', 'type': '花钱', 'count': '1'}",无限制,无,"不包括下列分队：
+花团锦簇 / 棋行险着 / 岁影回音
+知学 / 商贾
+游客分队：上限升级①","初始钱盒加入【鸭爵金币·改】
+（同原版，但：必定被投出；不会变为大炎通宝；不可用于交换）
+鸭爵、高普尼克、流泪小子和圆仔的属性提升","{'name': 'D32钢', 'qty': '1'}; {'name': '转质盐聚块', 'qty': '2'}; {'name': '中级作战记录', 'qty': '12'}; {'name': '龙门币', 'qty': '1.2万'}; {'name': '技巧概要·卷1', 'qty': '18'}",https://prts.wiki/w/岁的界园志异/深入探索#3-2_地生五霸
+#3-3,人隐晦明,其三 秋游,,来人助我！,到达第四层【汝吾门】,"{""life"": ""6"", ""hope"": ""6"", ""silver"": ""8"", ""operators"": ""6"", ""tickets_retain"": """", ""tickets"": """", ""shield"": """", ""candles"": """"}","{'id': 'rogue_5_copper_B_06', 'name': '奇土生金', 'type': '衡钱', 'count': '1'}; {'id': 'rogue_5_copper_B_07', 'name': '水生木护', 'type': '衡钱', 'count': '1'}; {'id': 'rogue_5_copper_B_08', 'name': '金寒水衍', 'type': '衡钱', 'count': '1'}; {'id': 'rogue_5_copper_B_09', 'name': '火灼土沃', 'type': '花钱', 'count': '1'}; {'id': 'rogue_5_copper_B_10', 'name': '投木炎延', 'type': '衡钱', 'count': '1'}; {'id': 'rogue_5_copper_S_4', 'name': '圣诏封神·改', 'type': '花钱', 'count': '1'}",无限制,无,"不包括下列分队：
+花团锦簇 / 棋行险着 / 岁影回音
+知学 / 商贾
+游客分队：上限升级①","初始钱盒加入【圣诏封神·改】
+（同原版，但：必定被投出；不会变为大炎通宝；不可用于交换）
+燃烛时，招募与进阶干员需要的希望+2且不低于2","{'name': '晶体电子单元', 'qty': '1'}; {'name': '提纯源岩', 'qty': '3'}; {'name': '中级作战记录', 'qty': '12'}; {'name': '龙门币', 'qty': '1.2万'}; {'name': '技巧概要·卷1', 'qty': '18'}",https://prts.wiki/w/岁的界园志异/深入探索#3-3_人隐晦明
+#4-1,园外有天,其四 冬游,,今日岁气正盛，正是神游天外的好时机。,"探明35个岁兽残识中的节点
+※包括起点节点；仅需揭晓即可，无需前往","{""life"": ""6"", ""hope"": ""6"", ""silver"": ""8"", ""operators"": ""8"", ""tickets_retain"": """", ""tickets"": """", ""shield"": """", ""candles"": """"}","{'id': 'rogue_5_copper_B_06', 'name': '奇土生金', 'type': '衡钱', 'count': '1'}; {'id': 'rogue_5_copper_B_07', 'name': '水生木护', 'type': '衡钱', 'count': '1'}; {'id': 'rogue_5_copper_B_08', 'name': '金寒水衍', 'type': '衡钱', 'count': '1'}; {'id': 'rogue_5_copper_B_09', 'name': '火灼土沃', 'type': '花钱', 'count': '1'}; {'id': 'rogue_5_copper_B_10', 'name': '投木炎延', 'type': '衡钱', 'count': '1'}; {'id': 'rogue_5_copper_U_6', 'name': '载道远', 'type': '花钱', 'count': '1'}",无限制,,"不包括下列分队：
+花团锦簇 / 棋行险着 / 岁影回音
+知学 / 商贾
+游客分队：上限升级①","离开<是非境>时，剩余烛火保留为特殊烛火
+（仅可在<是非境>中使用，不优先消耗且不可在事件中消耗）
+是非境：含起点节点在内，节点总数固定为35","{'name': '烧结核凝晶', 'qty': '1'}; {'name': '切削原液', 'qty': '2'}; {'name': '中级作战记录', 'qty': '12'}; {'name': '龙门币', 'qty': '1.2万'}; {'name': '技巧概要·卷1', 'qty': '18'}",https://prts.wiki/w/岁的界园志异/深入探索#4-1_园外有天
+#4-2,万象伶仃,其四 冬游,,易迎接大哥时为园子做的布置，你也要试试吗？,使20个敌人进入目标点,"{""life"": ""6"", ""hope"": ""6"", ""silver"": ""8"", ""operators"": ""8"", ""tickets_retain"": """", ""tickets"": """", ""shield"": """", ""candles"": """"}","{'id': 'rogue_5_copper_F_14', 'name': '慧避灾', 'type': '衡钱', 'count': '1'}; {'id': 'rogue_5_copper_B_07', 'name': '水生木护', 'type': '衡钱', 'count': '6'}; {'id': 'rogue_5_copper_R_02', 'name': '塞上月', 'type': '衡钱', 'count': '1'}; {'id': 'rogue_5_copper_R_10', 'name': '平沙之盾', 'type': '花钱', 'count': '1'}",无限制,,"不包括下列分队：
+花团锦簇 / 棋行险着 / 岁影回音
+知学 / 商贾
+游客分队：上限升级①",所有敌人的防御力、法抗和移动速度上升,"{'name': '重相位对映体', 'qty': '2'}; {'name': '异铁块', 'qty': '3'}; {'name': '中级作战记录', 'qty': '12'}; {'name': '龙门币', 'qty': '1.2万'}; {'name': '技巧概要·卷1', 'qty': '18'}",https://prts.wiki/w/岁的界园志异/深入探索#4-2_万象伶仃

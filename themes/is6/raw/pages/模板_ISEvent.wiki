@@ -1,0 +1,5 @@
+<includeonly><div id="IS-event-nav"></div><div id="IS-event-data-root" {{#if:{{{theme|}}}|data-theme="{{{theme|}}}"}}>{{#forargs:事件
+|eventkey
+|eventData
+|<div class="IS-event-data">{{#var:eventData}}</div>
+}}</div>{{#vardefine:theme|{{{theme|}}}}}{{#vardefine:link|{{{link|}}}}}{{#vardefine:sceneCounter|0}}</includeonly><noinclude>{{doc}}</noinclude>

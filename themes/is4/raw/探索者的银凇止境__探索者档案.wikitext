@@ -1,0 +1,651 @@
+{{Cbox2|lv=1|mdi=true|icon=checkbox-marked|iconcolor=#373737|bgleft=#aec5d7|bg=#536d7e|title={{color|white|本主题已完结。}}|text={{color|white|所有访谈对象已全部回归，您可以任意选择心仪的访谈对象游玩。<br>但您将无法获得未获得的生态标本，也无法再次获得已领取的奖励。}}}}
+{{Cbox2|lv=1|mdi=true|icon=information-variant-circle|title=探索者档案的所有访谈对象均为满属性。|text=若该干员拥有模组，还会自动装备模组。<br>※但所有干员依旧受到进阶限制。}}
+{{Cbox2|lv=1|mdi=true|icon=information-variant-circle|text=以下所有的初始状态值均为在没有“文化比较”的影响下的数值<br>即使未能在常规行动中解锁下方列出的分队，也能在本模式中选择使用。}}
+{{#vardefine:outdated|<div style="position:absolute;color: white;background: #000000a1;padding: 18% 20%;width: max-content;left: 50%;top: 50%;transform: translate(-50%, -50%);pointer-events: none;font-size: smaller;">'''已过期'''</div>}}
+==2023年7月 探足==
+'''FEEL BY YOUR FEET'''<br><small>Finna vid foetr thina</small><br>''即将抵达时，才记起起点在何处。''
+===访谈对象===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 麦哲伦.png|100px|link=麦哲伦]]
+|style="text-align:left;"|[[文件:图标_职业_辅助_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[麦哲伦]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|compass-outline}} 抗干扰指数
+| {{color|white|3}}
+! style="background: #000;" | 
+| 
+|}
+====初始收藏品====
+{{收藏品
+|主题=探索者的银凇止境
+|ID=166
+|名称=支柱-勤奋
+|iconId=rogue_3_relic_legacy_122
+|稀有度=1
+|效果=所有【辅助】干员的技力消耗-40%
+|描述=即使是看似最微小的工作，干员们也会全力以赴。何况事实上，一点也不微小。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;17,特训分队;14,永恒狩猎分队;15,生活至上分队;16,科学主义分队}}
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #77a3bd;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #77a3bd;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+====专属命运所指====
+{| class="wikitable prts-table-dark" style="background-color:#212121;color:white;white-space:normal; width:min(500px, 100%);display:table;"
+|style="width:250px; text-align:center; background:linear-gradient(90deg, #368791, transparent 15%, transparent 85%, #368791);"|[[文件:Avg_pic_rogue_2_46.png|250px|link=探索者的银凇止境/事件一览#科考站]]
+|-
+|''原型：安全的角落''<br><span style="font-size: x-large;">[[探索者的银凇止境/事件一览#科考站|{{color|#b4f7ff|'''科考站'''}}]]</span><br/>※插入至第3层第2~3个节点之间
+|}
+
+===队员访谈录===
+{{#lsth:探索者的银凇止境/冬夜展览馆|2023年7月 探足}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计使用25个麦哲伦的召唤物
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|生态标本|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|先锋芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2023年8月 直视==
+'''FIX ON IT'''<br><small>Mæna gegn</small><br>''梦是萨米赠予的另一段旅程。''
+===访谈对象===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 提丰.png|100px|link=提丰]]
+|style="text-align:left;"|[[文件:图标_职业_狙击_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[提丰]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|compass-outline}} 抗干扰指数
+| {{color|white|3}}
+! style="background: #000;" | 
+| 
+|}
+====初始收藏品====
+{{收藏品
+|主题=探索者的银凇止境
+|ID=185
+|名称=溃决之手
+|iconId=rogue_3_relic_hand_3
+|稀有度=2
+|效果=【重射手】、【神射手】和【攻城手】的攻击伤害随目标生命下降而提升最高50%，并对生命20%以下的敌人强制击杀
+|描述=砸开每一道裂痕，或者制造第一道裂痕。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;17,特训分队;14,永恒狩猎分队;15,生活至上分队;16,科学主义分队}}
+====初始干员招募券====
+
+在以下招募券中随机抽取两张（可能出现两张同一职业的招募券）：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+====专属命运所指====
+{| class="wikitable prts-table-dark" style="background-color:#212121;color:white;white-space:normal; width:min(500px, 100%);display:table;"
+|style="width:250px; text-align:center; background:linear-gradient(90deg, #368791, transparent 15%, transparent 85%, #368791);"|[[文件:Avg_pic_rogue_3_8.png|250px|link=探索者的银凇止境/事件一览#昏黑之室]]
+|-
+|''原型：不期而遇''<br><span style="font-size: x-large;">[[探索者的银凇止境/事件一览#昏黑之室|{{color|#b4f7ff|'''昏黑之室'''}}]]</span><br/>※插入至第4层第4~5个节点之间
+|}
+
+===队员访谈录===
+{{#lsth:探索者的银凇止境/冬夜展览馆|2023年8月 直视}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计部署10次提丰
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|生态标本|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|近卫芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+==2023年9月 告别==
+'''PARTING'''<br><small>Faravel, báze dearvan</small><br>''来自过往的，将要离开了。''
+===访谈对象===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 寒檀.png|100px|link=寒檀]]
+|style="text-align:left;"|[[文件:图标_职业_术师_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 4.png|link=]]<br><big>'''[[寒檀]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|compass-outline}} 抗干扰指数
+| {{color|white|3}}
+! style="background: #000;" | 
+| 
+|}
+====初始收藏品====
+{{收藏品
+|主题=探索者的银凇止境
+|ID=103
+|名称=迷梦香精
+|iconId=rogue_3_relic_legacy_143
+|稀有度=2
+|效果=所有自然回复技能的技力恢复+0.5/秒
+|描述=据说女妖们制作的香氛只会送给心上之人，只需一滴，就能令人如痴如醉，而艺术家们的灵感与创意也随之而来。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;17,特训分队;14,永恒狩猎分队;15,生活至上分队;16,科学主义分队}}
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #77a3bd;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #77a3bd;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+====专属命运所指====
+{| class="wikitable prts-table-dark" style="background-color:#212121;color:white;white-space:normal; width:min(500px, 100%);display:table;"
+|style="width:250px; text-align:center; background:linear-gradient(90deg, #368791, transparent 15%, transparent 85%, #368791);"|[[文件:Avg_pic_rogue_3_9.png|250px|link=探索者的银凇止境/事件一览#黑色足迹]]
+|-
+|''原型：不期而遇''<br><span style="font-size: x-large;">[[探索者的银凇止境/事件一览#黑色足迹|{{color|#b4f7ff|'''黑色足迹'''}}]]</span><br/>※插入至第4层第2~3个节点之间
+|}
+
+===队员访谈录===
+{{#lsth:探索者的银凇止境/冬夜展览馆|2023年9月 告别}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计开启10次寒檀的“女巫之泪”
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|生态标本|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|重装芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2023年10月 未见终局==
+'''PAST THE EYE COULD SEE'''<br><small>Fyrir Handan Sjounina</small><br>''独眼巨人所见皆是厄运。''
+===访谈对象===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 凛视.png|100px|link=凛视]]
+|style="text-align:left;"|[[文件:图标_职业_辅助_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 4.png|link=]]<br><big>'''[[凛视]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|compass-outline}} 抗干扰指数
+| {{color|white|3}}
+! style="background: #000;" | 
+| 
+|}
+====初始收藏品====
+{{收藏品
+|主题=探索者的银凇止境
+|ID=211
+|名称=指路藤偶
+|iconId=rogue_3_relic_explore_3
+|稀有度=1
+|效果=通过纵向通路时有概率不降低抗干扰指数
+|描述=萨满们用藤蔓制作的小傀儡，时常被用于在林间寻路。虽然不是很准确，但要是找对了，也能为勘察机器节省大量能耗。
+|备注=※有30%的概率不降低抗干扰指数
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;17,特训分队;14,永恒狩猎分队;15,生活至上分队;16,科学主义分队}}
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #77a3bd;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #77a3bd;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+====专属命运所指====
+{| class="wikitable prts-table-dark" style="background-color:#212121;color:white;white-space:normal; width:min(500px, 100%);display:table;"
+|style="width:250px; text-align:center; background:linear-gradient(90deg, #368791, transparent 15%, transparent 85%, #368791);"|[[文件:Avg_pic_rogue_3_13.png|250px|link=探索者的银凇止境/事件一览#远见所向]]
+|-
+|''原型：不期而遇''<br><span style="font-size: x-large;">[[探索者的银凇止境/事件一览#远见所向|{{color|#b4f7ff|'''远见所向'''}}]]</span><br/>※插入至第3层第2~3个节点之间
+|}
+
+===队员访谈录===
+{{#lsth:探索者的银凇止境/冬夜展览馆|2023年10月 未见终局}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计开启10次凛视的“我见枯朽之后”
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|生态标本|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|狙击芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2023年11月 没有终点的小径==
+'''THE PATHWAY WITH NO END'''<br><small>Leidin aun Enda</small><br>''明知没有终点，我们是否还要继续前进？''
+===访谈对象===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 史尔特尔.png|100px|link=史尔特尔]]
+|style="text-align:left;"|[[文件:图标_职业_近卫_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[史尔特尔]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|compass-outline}} 抗干扰指数
+| {{color|white|3}}
+! style="background: #000;" | 
+| 
+|}
+====初始收藏品====
+{{收藏品
+|主题=探索者的银凇止境
+|ID=229
+|名称=“岁怒”
+|iconId=rogue_3_relic_legacy_157
+|稀有度=2
+|效果=每次部署我方单位时，对场上随机一个敌人及其周围造成3000点法术伤害
+|描述=巨兽昂首，天地惊。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;17,特训分队;14,永恒狩猎分队;15,生活至上分队;16,科学主义分队}}
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #77a3bd;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|-
+|style="background: #77a3bd;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|}
+====专属命运所指====
+{| class="wikitable prts-table-dark" style="background-color:#212121;color:white;white-space:normal; width:min(500px, 100%);display:table;"
+|style="width:250px; text-align:center; background:linear-gradient(90deg, #368791, transparent 15%, transparent 85%, #368791);"|[[文件:Avg_pic_rogue_3_18.png|250px|link=探索者的银凇止境/事件一览#萨米之语]]
+|-
+|''原型：不期而遇''<br><span style="font-size: x-large;">[[探索者的银凇止境/事件一览#萨米之语|{{color|#b4f7ff|'''萨米之语'''}}]]</span><br/>※插入至第1层第2~3个节点之间
+|}
+
+===队员访谈录===
+{{#lsth:探索者的银凇止境/冬夜展览馆|2023年11月 没有终点的小径}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计部署10次史尔特尔
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|生态标本|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|术师芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2023年12月 血脉==
+'''KIN'''<br><small>kyn</small><br>''过去与未来在此交会。''
+===访谈对象===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 缪尔赛思.png|100px|link=缪尔赛思]]
+|style="text-align:left;"|[[文件:图标_职业_先锋_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[缪尔赛思]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|compass-outline}} 抗干扰指数
+| {{color|white|3}}
+! style="background: #000;" | 
+| 
+|}
+====初始收藏品====
+{{收藏品
+|主题=探索者的银凇止境
+|ID=138
+|名称=空羽兽
+|iconId=rogue_3_relic_fight_18
+|稀有度=2
+|效果=【召唤物】生命值+30%，攻击力+30%，且在场时使它所属的干员攻击力+60%
+|描述=肉体早已消逝，灵魂于壳中永驻。枝叶间的不融生灵，带着冰凌于林中展翅。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;17,特训分队;14,永恒狩猎分队;15,生活至上分队;16,科学主义分队}}
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #77a3bd;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|-
+|style="background: #77a3bd;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|}
+====专属命运所指====
+{| class="wikitable prts-table-dark" style="background-color:#212121;color:white;white-space:normal; width:min(500px, 100%);display:table;"
+|style="width:250px; text-align:center; background:linear-gradient(90deg, #368791, transparent 15%, transparent 85%, #368791);"|[[文件:Avg_pic_rogue_3_3.png|250px|link=探索者的银凇止境/事件一览#深渊入口]]
+|-
+|''原型：兴致盎然''<br><span style="font-size: x-large;">[[探索者的银凇止境/事件一览#深渊入口|{{color|#b4f7ff|'''深渊入口'''}}]]</span><br/>※插入至第4层第2~3个节点之间
+|}
+
+===队员访谈录===
+{{#lsth:探索者的银凇止境/冬夜展览馆|2023年12月 血脉}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计部署10次缪尔赛思的战术点
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|生态标本|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|医疗芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+==2024年1月 使命==
+'''MISSION'''<br><small>Skyldan</small><br>''她早已做不到控制天平的平衡，然而她的砝码，仍是分量十足。''
+===访谈对象===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 凯尔希.png|100px|link=凯尔希]]
+|style="text-align:left;"|[[文件:图标_职业_医疗_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[凯尔希]]'''</big>
+|}
+
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|compass-outline}} 抗干扰指数
+| {{color|white|3}}
+! style="background: #000;" | 
+| 
+|}
+====初始收藏品====
+{{收藏品
+|主题=探索者的银凇止境
+|ID=230
+|名称=“文明的存续”
+|iconId=rogue_3_relic_legacy_161
+|稀有度=2
+|效果=所有敌方单位受到的真实伤害+150%
+|描述=小小的黑色王冠。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;17,特训分队;14,永恒狩猎分队;15,生活至上分队;16,科学主义分队}}
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #77a3bd;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|-
+|style="background: #77a3bd;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|}
+====专属命运所指====
+{| class="wikitable prts-table-dark" style="background-color:#212121;color:white;white-space:normal; width:min(500px, 100%);display:table;"
+|style="width:250px; text-align:center; background:linear-gradient(90deg, #368791, transparent 15%, transparent 85%, #368791);"|[[文件:Avg_pic_rogue_3_12.png|250px|link=探索者的银凇止境/事件一览#在地公共信号放大站756号]]
+|-
+|''原型：不期而遇''<br><span style="font-size: x-large;">[[探索者的银凇止境/事件一览#在地公共信号放大站756号|{{color|#b4f7ff|'''在地公共信号放大站756号'''}}]]</span><br/>※插入至第3层第2~3个节点之间
+|}
+===队员访谈录===
+{{#lsth:探索者的银凇止境/冬夜展览馆|2024年1月 使命}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计部署20次Mon3tr
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|生态标本|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|辅助芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+==2024年2月 恒在==
+'''SYMMETRIA'''<br><small>Or Timinn</small><br>''时间其实没有方向，当然，一名小小的信使眼下不会知道这件事。''
+===访谈对象===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 安洁莉娜.png|100px|link=安洁莉娜]]
+|style="text-align:left;"|[[文件:图标_职业_辅助_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[安洁莉娜]]'''</big>
+|}
+
+===初始附加条件===
+
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|compass-outline}} 抗干扰指数
+| {{color|white|3}}
+! style="background: #000;" | 
+| 
+|}
+====初始收藏品====
+{{收藏品
+|主题=探索者的银凇止境
+|ID=144
+|名称=移云者图腾
+|iconId=rogue_3_relic_fight_26
+|稀有度=2
+|效果=所有敌方单位移动速度-15%，且失重时重量额外下降2个等级
+|描述=信奉着羽兽之王的萨米部落制作了这个图腾，据说只要诚心呼唤，它就会鼓动双翼扬起风暴，让大地为之震颤。
+}}
+====分队限制====
+仅可选择以下分队：
+{{月度小队分队限制|1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;17,特训分队;14,永恒狩猎分队;15,生活至上分队;16,科学主义分队}}
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #77a3bd;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|-
+|style="background: #77a3bd;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|}
+====专属命运所指====
+{| class="wikitable prts-table-dark" style="background-color:#212121;color:white;white-space:normal; width:min(500px, 100%);display:table;"
+|style="width:250px; text-align:center; background:linear-gradient(90deg, #368791, transparent 15%, transparent 85%, #368791);"|[[文件:Avg_pic_rogue_3_14.png|250px|link=探索者的银凇止境/事件一览#在地公共移动站N6号]]
+|-
+|''原型：不期而遇''<br><span style="font-size: x-large;">[[探索者的银凇止境/事件一览#在地公共移动站N6号|{{color|#b4f7ff|'''在地公共移动站N6号'''}}]]</span><br/>※插入至第4层第2~3个节点之间
+|}
+===队员访谈录===
+{{#lsth:探索者的银凇止境/冬夜展览馆|2024年2月 恒在}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计部署10次安洁莉娜
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|生态标本|1000|50px}}{{#var:outdated}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|特种芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}<noinclude>{{#widget:style|style=
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: #77a3bd;" i] {
+  background: #3a5d71 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="background:#77a3bd;" i] {
+  background: #3a5d71 !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: lightgrey;" i] {
+  background: #383838 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#9266b2;" i] {
+  background: #694683 !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: #77a3bd;" i] {
+    background: #3a5d71 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="background:#77a3bd;" i] {
+    background: #3a5d71 !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: lightgrey;" i] {
+    background: #383838 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#9266b2;" i] {
+    background: #694683 !important;
+  }
+}
+/* theme-os:end */
+}}</noinclude>

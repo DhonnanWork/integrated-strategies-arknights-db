@@ -1,0 +1,194 @@
+[
+ {
+  "month": "2023年7月",
+  "title": "探足",
+  "subtitle_en": "Finna vid foetr thina",
+  "quote": "即将抵达时，才记起起点在何处。",
+  "operator": "麦哲伦",
+  "starting_stats": {
+   "life": "4",
+   "hope": "6",
+   "gold": "6",
+   "squad_size": "6",
+   "interference": "3"
+  },
+  "initial_collectibles": [
+   {
+    "id": "166",
+    "name": "支柱-勤奋",
+    "effect": "所有【辅助】干员的技力消耗-40%"
+   }
+  ],
+  "squad_restriction_raw": "1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;17,特训分队;14,永恒狩猎分队;15,生活至上分队;16,科学主义分队",
+  "exclusive_destiny_event": "科考站",
+  "task": "累计使用25个麦哲伦的召唤物"
+ },
+ {
+  "month": "2023年8月",
+  "title": "直视",
+  "subtitle_en": "Mæna gegn",
+  "quote": "梦是萨米赠予的另一段旅程。",
+  "operator": "提丰",
+  "starting_stats": {
+   "life": "4",
+   "hope": "6",
+   "gold": "6",
+   "squad_size": "6",
+   "interference": "3"
+  },
+  "initial_collectibles": [
+   {
+    "id": "185",
+    "name": "溃决之手",
+    "effect": "【重射手】、【神射手】和【攻城手】的攻击伤害随目标生命下降而提升最高50%，并对生命20%以下的敌人强制击杀"
+   }
+  ],
+  "squad_restriction_raw": "1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;17,特训分队;14,永恒狩猎分队;15,生活至上分队;16,科学主义分队",
+  "exclusive_destiny_event": "昏黑之室",
+  "task": "累计部署10次提丰"
+ },
+ {
+  "month": "2023年9月",
+  "title": "告别",
+  "subtitle_en": "Faravel, báze dearvan",
+  "quote": "来自过往的，将要离开了。",
+  "operator": "寒檀",
+  "starting_stats": {
+   "life": "4",
+   "hope": "6",
+   "gold": "6",
+   "squad_size": "6",
+   "interference": "3"
+  },
+  "initial_collectibles": [
+   {
+    "id": "103",
+    "name": "迷梦香精",
+    "effect": "所有自然回复技能的技力恢复+0.5/秒"
+   }
+  ],
+  "squad_restriction_raw": "1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;17,特训分队;14,永恒狩猎分队;15,生活至上分队;16,科学主义分队",
+  "exclusive_destiny_event": "黑色足迹",
+  "task": "累计开启10次寒檀的“女巫之泪”"
+ },
+ {
+  "month": "2023年10月",
+  "title": "未见终局",
+  "subtitle_en": "Fyrir Handan Sjounina",
+  "quote": "独眼巨人所见皆是厄运。",
+  "operator": "凛视",
+  "starting_stats": {
+   "life": "4",
+   "hope": "6",
+   "gold": "6",
+   "squad_size": "6",
+   "interference": "3"
+  },
+  "initial_collectibles": [
+   {
+    "id": "211",
+    "name": "指路藤偶",
+    "effect": "通过纵向通路时有概率不降低抗干扰指数"
+   }
+  ],
+  "squad_restriction_raw": "1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;17,特训分队;14,永恒狩猎分队;15,生活至上分队;16,科学主义分队",
+  "exclusive_destiny_event": "远见所向",
+  "task": "累计开启10次凛视的“我见枯朽之后”"
+ },
+ {
+  "month": "2023年11月",
+  "title": "没有终点的小径",
+  "subtitle_en": "Leidin aun Enda",
+  "quote": "明知没有终点，我们是否还要继续前进？",
+  "operator": "史尔特尔",
+  "starting_stats": {
+   "life": "4",
+   "hope": "6",
+   "gold": "6",
+   "squad_size": "6",
+   "interference": "3"
+  },
+  "initial_collectibles": [
+   {
+    "id": "229",
+    "name": "“岁怒”",
+    "effect": "每次部署我方单位时，对场上随机一个敌人及其周围造成3000点法术伤害"
+   }
+  ],
+  "squad_restriction_raw": "1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;17,特训分队;14,永恒狩猎分队;15,生活至上分队;16,科学主义分队",
+  "exclusive_destiny_event": "萨米之语",
+  "task": "累计部署10次史尔特尔"
+ },
+ {
+  "month": "2023年12月",
+  "title": "血脉",
+  "subtitle_en": "kyn",
+  "quote": "过去与未来在此交会。",
+  "operator": "缪尔赛思",
+  "starting_stats": {
+   "life": "4",
+   "hope": "6",
+   "gold": "6",
+   "squad_size": "6",
+   "interference": "3"
+  },
+  "initial_collectibles": [
+   {
+    "id": "138",
+    "name": "空羽兽",
+    "effect": "【召唤物】生命值+30%，攻击力+30%，且在场时使它所属的干员攻击力+60%"
+   }
+  ],
+  "squad_restriction_raw": "1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;17,特训分队;14,永恒狩猎分队;15,生活至上分队;16,科学主义分队",
+  "exclusive_destiny_event": "深渊入口",
+  "task": "累计部署10次缪尔赛思的战术点"
+ },
+ {
+  "month": "2024年1月",
+  "title": "使命",
+  "subtitle_en": "Skyldan",
+  "quote": "她早已做不到控制天平的平衡，然而她的砝码，仍是分量十足。",
+  "operator": "凯尔希",
+  "starting_stats": {
+   "life": "4",
+   "hope": "6",
+   "gold": "6",
+   "squad_size": "6",
+   "interference": "3"
+  },
+  "initial_collectibles": [
+   {
+    "id": "230",
+    "name": "“文明的存续”",
+    "effect": "所有敌方单位受到的真实伤害+150%"
+   }
+  ],
+  "squad_restriction_raw": "1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;17,特训分队;14,永恒狩猎分队;15,生活至上分队;16,科学主义分队",
+  "exclusive_destiny_event": "在地公共信号放大站756号",
+  "task": "累计部署20次Mon3tr"
+ },
+ {
+  "month": "2024年2月",
+  "title": "恒在",
+  "subtitle_en": "Or Timinn",
+  "quote": "时间其实没有方向，当然，一名小小的信使眼下不会知道这件事。",
+  "operator": "安洁莉娜",
+  "starting_stats": {
+   "life": "4",
+   "hope": "6",
+   "gold": "6",
+   "squad_size": "6",
+   "interference": "3"
+  },
+  "initial_collectibles": [
+   {
+    "id": "144",
+    "name": "移云者图腾",
+    "effect": "所有敌方单位移动速度-15%，且失重时重量额外下降2个等级"
+   }
+  ],
+  "squad_restriction_raw": "1,指挥分队;2,集群分队;3,后勤分队;4,矛头分队;17,特训分队;14,永恒狩猎分队;15,生活至上分队;16,科学主义分队",
+  "exclusive_destiny_event": "在地公共移动站N6号",
+  "task": "累计部署10次安洁莉娜"
+ }
+]

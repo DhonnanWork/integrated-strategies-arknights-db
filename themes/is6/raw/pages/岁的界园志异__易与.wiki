@@ -1,0 +1,118 @@
+== 互动记录 ==
+<div class="nomobile">[[文件:Avg avg npc 1236 1-1$1.png|缩略图|<center>绩</center>]]</div>
+{| class="wikitable" style="width:min(835px, 100%);max-width:100%;line-height:18px;display:table;white-space:normal;"
+! rowspan=10 style="width:120px;"|默认
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">久闻大名，很早以前我就想与你交朋友了。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">这些货是我走遍天南地北带回来的，什么都有，慢慢看。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">此处并非人人都能来，不带点有趣的东西走吗？</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">我知道弟弟妹妹们对我有些微词，只当是玩笑便好。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">放心，双赢才叫生意，我也很在意你的利益。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">有人的地方，就有生意。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">要点什么？店里什么都卖，只要你开口。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">给你的当然是实价，毕竟我是诚心想交朋友。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">我就知道，我们会再见面的。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">算着时间你快来了，茶已备好。</p>
+|-
+! rowspan=5 style="width:120px;"|收藏品
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">不必惊讶，店里摆出来的都能卖，无非是拿什么来买的问题。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">慧眼识珠，做生意的最喜欢你这样的客人。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">我答应了那位已故的卖家，将其珍藏卖与良人，平时可不会随便拿出来的。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">看起来像我弟弟的收藏品？多虑了。在我这里买东西，麻烦找不到你头上。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">物不可貌相。卖给你的向来是真品。</p>
+|-
+! rowspan=4 style="width:120px;"|战术道具
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">无趣但实用。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">未雨绸缪，以备不时之需。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">处变不惊者，必有先谋。</p>
+|-
+! rowspan=4 style="width:120px;"|通宝
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">它选中了你。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">出价对了，运气也能靠钱来买。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">它的作用？试试便知。机窍泄露，就不有趣了。</p>
+|-
+! rowspan=4 style="width:120px;"|票券
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">给你的一点......特殊待遇。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">将“变化”握在自己手中，你已了解此间生存之道。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">前路未卜，逸兴俱怀——那便祝你尽兴而归。</p>
+|-
+! rowspan=5 style="width:120px;"|招募券
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">也是时候热闹热闹了。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">你的干员颇为有趣，难怪我的那些兄弟姐妹爱去你那里。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">用人不疑，知人之智。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">你在找的人我自然会以礼相邀。安心，目前为止还未有失手。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">替你算了一笔账，用对了人，只盈不亏。</p>
+|-
+! rowspan=6 style="width:120px;"|购买完成
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">此番下来，我们也算是“过命”的交情了。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">这交易只在你我之间。旁人给我这样的“报酬”，我也不一定想要的。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">如此险招......你的棋风一定和某人很合得来。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">爽快人。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">我说过，这是双赢的买卖。</p>
+|-
+| style="text-align:left;"|<p style="margin:5px;margin-bottom:10px"></p>
+<p style="margin:5px;">现在，我们对对方的了解又深入一分。</p>
+|}

@@ -1,0 +1,389 @@
+﻿title,code,name,id,category,floor,floor_name,dlc_label,bullseye,stage_type,difficulty,difficulty_label,deploy_limit,initial_cost,cost_limit,life_points,enemy_count,enemy_count_note,map_size,min_time,desc,intel,special_terrain,terrain_tag,quickcheck_enemy_base,quickcheck_enemy_with_extra18,quickcheck_diaochang,enemy_rows,device_count,emergency_count,image_path,image_url,prts_url
+ISW-DF 天数将易,ISW-DF,天数将易,ro5_b_4_b,险路恶敌,5,见字祠,内容拓展·I（无中生有）,True,活动,NORMAL,普通,6,0,99,100,58~59,,13×9,2分27秒,"易很乐意放你们过去，但是在更进一步前，你们得先完成自己的职责。
+<晦明之印>部署在其上的干员获得晦明属性","<请君入园·18>追加敌人：第一波次：山海众连阵者×3、山海众秘使×6
+以时间顺序介绍各种出怪概率，开局中心场地四角与中间出现：
+新硎×4+心涛×2 (5/13)
+山海众连阵者×4+山海众司魅人×2 (5/13)
+不动的“偷闲”×4+复杂的“妒”×2 (3/13)
+易于中心场地沿着：
+顺时针行走一圈进入传送门(5/11)，逆时针行走一圈进入传送门(1/11)，行至底部后顺时针行走半圈进入传送门(5/11)
+第二波次中出现：
+左侧：平剑客×5，皮书生×13，右侧：似兽×12 (1/2)
+追加敌人：中心：复杂的“妒”×4、似兽×5
+左侧：山海众秘使×5，躁怒谛兽×13，右侧：心涛×6，山海众游勇×5 (1/2)
+追加敌人：中心：心涛×4、新硎×5","晦明之印
+置于其中的干员获得与其相同的明晦属性
+对同属性单位进行攻击时，攻击力降低至60%；对异属性单位进行攻击时，攻击力提高至140%",,,,,19,0,0,assets/images/stages/ro5_b_4_b.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_b_4_b.png,https://prts.wiki/w/ISW-DF 天数将易
+ISW-DF 定乾坤(定本源),ISW-DF,定乾坤,ro5_b_10_b,险路恶敌,1102,来去处,内容拓展·II（落子无悔）,False,活动,NORMAL,普通,6,10,99,150,104,,13×9,6分50秒,"人所能见，能及，能定的尽头。
+“身形”反弹部分受到的伤害；所有敌人攻击力、防御力、生命值提升且“敛傲”“愠怒”最大生命值额外提升；“朔壳”“妄躯”技能释放更加频繁","敌人类单位的攻击力、防御力和生命值都提升至120%
+敛傲与愠怒的生命值额外提升至150%
+身形/身形sp受到伤害时反弹伤害量20%的真实伤害
+身形sp会被视为远程而非不攻击
+玩家持有【不赦】时，身形sp每45s召唤一次敌人
+朔壳与妄躯技能的周期冷却降低至80%
+<请君入园·18>追加敌人：“碎壁”×6",,rogue_yan,,,,47,2,0,assets/images/stages/ro5_b_10_b.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_b_10_b.png,https://prts.wiki/w/ISW-DF 定乾坤(定本源)
+ISW-DF 定乾坤,ISW-DF,定乾坤,ro5_b_10,险路恶敌,1102,来去处,内容拓展·II（落子无悔）,False,活动,NORMAL,普通,6,10,99,150,122,,13×9,6分50秒,人所能见，能及，能定的尽头。,"身形s1/身形sp会被视为远程而非不攻击
+玩家持有【不赦】时，身形sp每45s召唤一次敌人
+【晦】属性恍惚的“得意”天赋中的所有倍率失效（变为100%）
+<请君入园·18>追加敌人：恍惚的“得意”×12、恍惚的“得意”(晦)×12、山海众司魅人×5、不动的“偷闲”×3、“盛怒”×6",,rogue_yan,,,,26,2,0,assets/images/stages/ro5_b_10.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_b_10.png,https://prts.wiki/w/ISW-DF 定乾坤
+ISW-DF 录忆,ISW-DF,录忆,ro5_b_8,特殊挑战,,,内容拓展·II（落子无悔）,False,活动,NORMAL,普通,6,0,99,3,57,,11×7,3分11秒,岁兽代理人的回忆让墨成仪器有了化伥的迹象，但点睛的一着，仍需由人来行。,<请君入园·18>追加敌人：“碎壁”×7,,rogue_yan,,,,10,1,0,assets/images/stages/ro5_b_8.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_b_8.png,https://prts.wiki/w/ISW-DF 录忆
+ISW-DF 往昔难忆,ISW-DF,往昔难忆,ro5_b_5_b,险路恶敌,5,见字祠,内容拓展·I（无中生有）,True,活动,NORMAL,普通,6,10,99,150,75,,15×8,4分22.1秒,当不可着墨的长卷遇上不可记述的过往。,"战斗中期，左侧场地的左下化境地块与右上化境地块各自在左右相邻的不可部署地块部署1个雕伥（共2个）
+本关卡的遗物中枢位于右上角侵入点的右侧一格处（“岁”的部分技能可选择其作为目标）
+<请君入园·18>追加敌人：赤霞×5、新硎×4、山海众秘使×2",,,,,,12,1,0,assets/images/stages/ro5_b_5_b.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_b_5_b.png,https://prts.wiki/w/ISW-DF 往昔难忆
+ISW-DF 昔字如烟,ISW-DF,昔字如烟,ro5_b_5,险路恶敌,5,见字祠,基础,False,活动,NORMAL,普通,6,10,99,150,55,,13×7,4分23秒,究竟是什么使得岁兽再次苏醒，而后又随之覆灭，没在人世间留下半分痕迹？,"战斗开始后出现1个雕伥，随机位于战场下方的一处不可部署化境地块
+本关卡的遗物中枢位于右侧保护目标的右侧一格处（“岁”的部分技能可选择其作为目标）
+<请君入园·18>追加敌人：新硎×1、恶语×6、飘香×8",,,,,1,9,1,0,assets/images/stages/ro5_b_5.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_b_5.png,https://prts.wiki/w/ISW-DF 昔字如烟
+ISW-DF 末狩,ISW-DF,末狩,ro5_b_7,险路恶敌,12,明灭顶,内容拓展·I（无中生有）,False,活动,NORMAL,普通,6,10,99,100,45,,14×9,3分55秒,岁兽记忆中最为鲜明的战争，祂将胜利，亦将失败。,"后兽登场后进入第二阶段，技能【返璞】的周期冷却为
+亢角兽处于【休憩】状态时，出场0秒内无法移动
+<请君入园·18>追加敌人：“碎壁”×12、“越长尘”×3、山海众秘使×12",,,,,,12,2,0,assets/images/stages/ro5_b_7.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_b_7.png,https://prts.wiki/w/ISW-DF 末狩
+ISW-DF 止变(役群兽),ISW-DF,止变,ro5_b_9_e,险路恶敌,1102,来去处,内容拓展·II（落子无悔）,False,活动,NORMAL,普通,6,10,99,150,48,,13×9,7分51秒,"让无休止的演化，留驻于此。
+“身形”反弹部分受到的伤害；所有敌人攻击力、防御力、生命值提升且“敛傲”“愠怒”最大生命值额外提升；“朔壳”“妄躯”技能释放更加频繁","敌人类单位的攻击力、防御力和生命值都提升至120%
+敛傲与愠怒的生命值额外提升至150%
+身形/身形sp受到伤害时反弹伤害量20%的真实伤害
+身形sp会被视为远程而非不攻击
+玩家持有【不赦】时，身形sp每8s召唤一次敌人
+朔壳与妄躯的周期技能冷却时间降低至80%
+<请君入园·18>追加敌人：桓君、昭烈君、文衡君
+昭烈君/文衡君/桓君出场80秒后解除石化",,rogue_yan,,,,56,3,0,assets/images/stages/ro5_b_9_e.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_b_9_e.png,https://prts.wiki/w/ISW-DF 止变(役群兽)
+ISW-DF 止变,ISW-DF,止变,ro5_b_9_a,险路恶敌,1102,来去处,内容拓展·II（落子无悔）,False,活动,NORMAL,普通,6,10,99,150,208~210,,13×9,7分51秒,"让无休止的演化，留驻于此。
+“身形”反弹部分受到的伤害；“敛傲”“愠怒”最大生命值提升","敛傲与愠怒的生命值额外提升至150%
+身形/身形sp受到伤害时反弹伤害量10%的真实伤害
+身形sp会被视为远程而非不攻击
+玩家持有【不赦】时，身形sp每30s召唤一次敌人
+<请君入园·18>追加敌人：桓君、昭烈君、文衡君
+昭烈君/文衡君/桓君出场180秒/60秒/120秒后解除石化
+四种选项对应的是不同的关卡，没有随机出怪，除特定敌人外其余出怪完全相同，本页面进行统合处理
+化镇抚：固定出现易
+溯承形：固定出现“岁”和妄躯，朔壳召唤的敌人有所不同
+改对弈：固定出现“望”
+塑旧历：没有额外出现的固定敌人，最上与最下可部署高台所在行与上方中间的3个侵入点所在列的相交处出现雕伥（共6个）",,rogue_yan,,,,46,3,0,assets/images/stages/ro5_b_9_a.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_b_9_a.png,https://prts.wiki/w/ISW-DF 止变
+ISW-DF 破岁阵祀,ISW-DF,破岁阵祀,ro5_b_4,险路恶敌,5,见字祠,基础,False,活动,NORMAL,普通,6,0,99,100,,内容=注：本关卡由于待处理敌方目标数量的上限与下限存在较大的随机性差距，请以每次作战的实际情况为准,13×8,3分58秒,"诸物皆可为梁柱，然承界之重，赋园以格，唯一，唯易。撼动了他，大炎才会心安。
+<晦明之印>部署在其上的干员获得晦明属性","<请君入园·18>追加敌人：第一波次：认真的“阿咬”×1
+以时间顺序介绍各种出怪概率，开局中心场地出现：
+不动的“偷闲”×6 (50/160)
+言省×6并追加敌人：言省×3 (50/160)
+“饱食”×6并追加敌人：“饱食”×3 (35/160)
+招财×6并追加敌人：招财×3 (10/160)
+飘香×6并追加敌人：飘香×3 (15/160)
+易于中心场地沿着：
+顺时针行走一圈半进入传送门 (5/11)
+逆时针行走一圈半进入传送门 (1/11)
+行至底部后顺时针行走一圈进入传送门 (5/11)
+右侧出现，且战斗末期再次出现(追加敌人独立)：
+不歇的“遮目”×5并追加敌人：不歇的“遮目”×8 (5/10)
+无羁的“盛怒”×5并追加敌人：无羁的“盛怒”×10 (3/10)
+新硎×5并追加敌人：新硎×5，铁矛头×5 (1/10)
+什么都不出(1/10)
+左侧出现：
+无羁的“盛怒”×3 (5/10)，平剑客×3 (1/10)
+什么都不出(4/10)
+右侧出现：
+似兽×3 (5/8)，靳天师×2 (3/8)","晦明之印
+置于其中的干员获得与其相同的明晦属性
+对同属性单位进行攻击时，攻击倍率降低至60%；对异属性单位进行攻击时，攻击倍率提高至140%",,,,0,20,0,0,assets/images/stages/ro5_b_4.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_b_4.png,https://prts.wiki/w/ISW-DF 破岁阵祀
+ISW-DF 硕果累累,ISW-DF,硕果累累,ro5_t_7,特殊挑战,,,基础,False,活动,NORMAL,普通,6,10,99,99,16,,11×9,0分0秒,"天地精华结成的果实都囤积在这里，由食肉作物层层看守。它们没等来栽种的农人，只等来了你。
+<树丛>不会受到攻击，遮挡我方单位的视野","钵海收割者处于【待命】状态时，出场200秒内无法移动
+1、3、5行的左右两侧必定刷新宝葫芦
+2、4行的左右两侧各有5%概率刷新宝葫芦，5%概率刷新铁葫芦",,,,,0/0,6,1,1,assets/images/stages/ro5_t_7.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_t_7.png,https://prts.wiki/w/ISW-DF 硕果累累
+ISW-DF 谋岁者,ISW-DF,谋岁者,ro5_b_6,险路恶敌,6,始末陵,基础,False,活动,NORMAL,普通,6,0,99,150,57,,11×9,5分31秒,与其年复一年行仪自欺，不如直捣岁躯以定万安。有“人”也是这么谋算的，他认可你们的锐气，但决不饶恕你们扰他亲族安眠。,"所有靳天师获得ba.invisible
+战斗前期的一名山海众窥魅人和战斗中期的山海众窥魅人×3各有50％的概率沿中上路或中下路走
+初始将在中心化境地块部署一名预备干员-术师，随后其周围四格会依次部署四枚瑕
+<请君入园·18>追加情报：初始额外部署7枚包围右上和右中高台的瑕
+追加敌人：山海众头目×12、山海众窥魅人×6、“破坚”×16",,,,,0,12,1,0,assets/images/stages/ro5_b_6.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_b_6.png,https://prts.wiki/w/ISW-DF 谋岁者
+ISW-NO 不成烟火,ISW-NO,不成烟火,ro5_n_5_6,一般作战/紧急作战,5,见字祠,基础,False,活动,NORMAL,普通,6,10,99,99,37~38,,12×8,3分46秒,"此处尽是自被人厌弃的饮食中诞生的化物，易收集它们也不是为了收藏。若是“无谓”能成“饮啄”，那它们或许也有生出滋味的可能。
+<火灶>召唤“人间烟火”对沿途所有敌方单位造成真实伤害。
+<废弃火灶>召唤“饮露餐风”对所有沿途我方单位造成真实伤害。","<鸭爵金币>固定出现圆仔
+<请君入园·18>追加敌人：招财×9、无谓×20",,,41或43或57/51或53或67,70或72或86/80或82或96,0/2,20,3,1,assets/images/stages/ro5_n_5_6.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_5_6.png,https://prts.wiki/w/ISW-NO 不成烟火
+ISW-NO 不鉴,ISW-NO,不鉴,ro5_sv_7,祸乱,0,今昔境/是非境（岁兽残识）,基础,False,活动,NORMAL,普通,6,10,99,1,5 / 4,,9×7,1分40秒,"惟余复哀。
+胜利后获得收藏品及其他奖励
+场地中有夺取后可以治疗友方单位并对敌方造成法术伤害的<""留声机"">",,,,,,0,17,4,0,assets/images/stages/ro5_sv_7.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_sv_7.png,https://prts.wiki/w/ISW-NO 不鉴
+ISW-NO 人镇,ISW-NO,人镇,ro5_n_6_2,一般作战/紧急作战,6,始末陵,基础,False,活动,NORMAL,普通,6,10,99,100,37~38,,11×8,3分33秒,"岁陵之上建城以聚来客。以八方运势为镇，唯余一口，设仪削势。”
+<作战专用掩体>可遮挡敌人视线使其无法“直击”","初始刷新1个雕伥，位于最左上角化境地块
+初始有三名马特奥的近卫随机位于地图最左侧或地图最右侧
+<鸭爵金币>固定出现流泪小子
+<请君入园·18>追加敌人：竞赛级沙滩车×3、马特奥的近卫×3",,,37/40,43/46,1/1,15,2,1,assets/images/stages/ro5_n_6_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_6_2.png,https://prts.wiki/w/ISW-NO 人镇
+ISW-NO 仁·义·武,ISW-NO,仁·义·武,ro5_b_2_b,险路恶敌,3,云瓦亭,基础,False,活动,NORMAL,普通,6,20,99,150,35,,11×8,2分33秒,贤者以仁德先行，义因仁起，武为后用，是以虽未安定天下却也流芳后世。,,,,,,0,9,0,0,assets/images/stages/ro5_b_2_b.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_b_2_b.png,https://prts.wiki/w/ISW-NO 仁·义·武
+ISW-NO 借力打力,ISW-NO,借力打力,ro5_n_7_2,一般作战/紧急作战,6,始末陵,内容拓展·I（无中生有）,False,活动,NORMAL,普通,6,10,99,100,55~56,,11×8,3分34秒,"以其兽之道还治其兽之身，这便是大炎在对抗神明时最重要的发现。
+<火灶>召唤“人间烟火”对沿途所有敌方单位造成真实伤害。
+<废弃火灶>召唤“饮露餐风”对所有沿途我方单位造成真实伤害。","<鸭爵金币>固定出现高普尼克
+<请君入园·18>追加敌人：“饱食”×6、飘香×6、招财×3、无谓×30",,,105/108,151/154,,19,2,1,assets/images/stages/ro5_n_7_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_7_2.png,https://prts.wiki/w/ISW-NO 借力打力
+ISW-NO 凭器,ISW-NO,凭器,ro5_sv_2,祸乱,0,今昔境/是非境（岁兽残识）,基础,False,活动,NORMAL,普通,6,10,99,1,14 / 13 / 8,,11×7,0分0秒,"是否有一日，伥也会想要脱去自己的皮囊，随着时代变迁，将意识附于全新的造物上？
+场地中有使我方不会成为敌人远程攻击目标的<排气格栅>
+胜利后获得收藏品及其他奖励",,,,,,帝国炮火先兆者差分 1，其他差分 0,22,2,0,assets/images/stages/ro5_sv_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_sv_2.png,https://prts.wiki/w/ISW-NO 凭器
+ISW-NO 凭票入内,ISW-NO,凭票入内,ro5_n_1_6,一般作战/紧急作战,1,洪陆楼,内容拓展·I（无中生有）,False,活动,NORMAL,普通,6,10,99,100,24~25,,9×7,2分19秒,开园时人声鼎沸的场景仿佛印刻在了界园入口，以至于闭园时不懂事的伥怪们会争相模仿挤在一处检票的游客并乐在其中。,"5个无名精锐骑士各自有50%概率替换为提亚卡乌好战者
+<鸭爵金币>固定出现流泪小子",,,24,24,,13,1,1,assets/images/stages/ro5_n_1_6.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_1_6.png,https://prts.wiki/w/ISW-NO 凭票入内
+ISW-NO 分明,ISW-NO,分明,ro5_dv_5,特殊挑战,,,基础,False,活动,NORMAL,普通,6,0,99,150,30,,11×7,1分51秒,某人在这明暗黑白交错间为你置了一副棋局，以防你真要对弈时手忙脚乱。,"战斗开始后，左侧化境地块周围四格，右侧化境地块周围四格，最左下角地面，最右上角高台将依次部署瑕，若部署的位置已有角色类单位，使其强制退场
+枣大刀/炭长矛出场后立即解除封印",,,,,0,7,1,0,assets/images/stages/ro5_dv_5.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_dv_5.png,https://prts.wiki/w/ISW-NO 分明
+ISW-NO 剑·刀·矛,ISW-NO,剑·刀·矛,ro5_b_2,险路恶敌,3,云瓦亭,基础,False,活动,NORMAL,普通,6,10,99,150,28,,11×8,1分46秒,"壮志未酬身已死。三英遗留之兵刃曾亲历百氏干戈，见今日之大炎，是否会感到宽慰？
+<活性源石>部署于其上的我军和经过的敌军持续受到伤害，但攻击力和攻速大幅度提升",恐怖厨子有50％的概率生成在左上化境地块左下一格，50％的概率生成在左下化境地块左上一格,"活性源石
+部署于其上的我军和经过的敌军在300s内
+每秒受到100真实伤害，攻击力提升50%，攻击速度增加50",,,,0,10,1,0,assets/images/stages/ro5_b_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_b_2.png,https://prts.wiki/w/ISW-NO 剑·刀·矛
+ISW-NO 南武约,ISW-NO,南武约,ro5_duel_4,狭路相逢,,,内容拓展·I（无中生有）,False,活动,NORMAL,普通,6,20,99,1,18,,18×6,0分0秒,"既已立约，唯有胜利。
+{{color|#FF4C22|选择对手进行战斗，失败不会扣除目标生命值，在限定时间内击败越难的对手将会获得更好的奖励}}","狭路相逢：2 vs 2
+战斗胜利后，参战的干员成为伺烛客
+所有难度等级内的敌人等概率刷新
+※本擂台具有固定的可上场队伍：远程+近战",,,,,,58,4,0,assets/images/stages/ro5_duel_4.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_duel_4.png,https://prts.wiki/w/ISW-NO 南武约
+ISW-NO 南武群英会,ISW-NO,南武群英会,ro5_duel_2,狭路相逢,,,基础,False,活动,NORMAL,普通,6,20,99,1,18,,18×6,0分0秒,"拔得头筹只是这场江湖盛会的前奏，不然你以为南武这么多的门派和镖局是怎么来的？
+{{color|#FF4C22|使用 远程位/远程位和近战位/近战位 干员选择对手进行战斗，失败不会扣除目标生命值，在限定时间内击败越难的对手将会获得更好的奖励}}","狭路相逢：2 vs 2
+所有难度等级内的敌人等概率刷新
+※本擂台具有三种差分，其对应不同的可上场队伍（按上述关卡描述顺序，敌人难度从低到高）：
+①仅近战、仅远程、仅远程
+②均为1名近战+1名远程
+③仅远程、仅近战、仅近战",,,,,0,78,3,0,assets/images/stages/ro5_duel_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_duel_2.png,https://prts.wiki/w/ISW-NO 南武群英会
+ISW-NO 去晦,ISW-NO,去晦,ro5_n_3_4,一般作战/紧急作战,3,云瓦亭,基础,False,活动,NORMAL,普通,6,10,99,150,38~39,,10×7,2分57秒,"园中规矩，每到月初便持火例行“去晦”之务。至于被烧的究竟是什么，最好别过问。
+场地中有可以阻挡敌人行进路线的<碎石>","初始两名深池焚毁者会随机生成于左侧围栏上方一格及其左侧一格或下方一格及其左侧一格
+<鸭爵金币>固定出现流泪小子",,,38,38,0/1,14,2,1,assets/images/stages/ro5_n_3_4.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_3_4.png,https://prts.wiki/w/ISW-NO 去晦
+ISW-NO 啖之以利,ISW-NO,啖之以利,ro5_n_3_1,一般作战/紧急作战,3,云瓦亭,基础,False,活动,NORMAL,普通,6,10,99,3,46,,9×8,2分58秒,于界园中才能看到这些绝迹的似兽。因贪欲被诱入园中，多年来却也不愁吃喝。易与似兽皆觉自己得了便宜。,<鸭爵金币>固定出现高普尼克,,,46,46,0/1,12,2,1,assets/images/stages/ro5_n_3_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_3_1.png,https://prts.wiki/w/ISW-NO 啖之以利
+ISW-NO 四方,ISW-NO,四方,ro5_sv_12,祸乱,0,今昔境/是非境（岁兽残识）,内容拓展·I（无中生有）,False,活动,NORMAL,普通,6,10,99,1,8,,11×9,0分40秒,求同，祛异。,精锐圣堂剑士初始技力为0,,,,,,5,0,0,assets/images/stages/ro5_sv_12.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_sv_12.png,https://prts.wiki/w/ISW-NO 四方
+ISW-NO 地有四难,ISW-NO,地有四难,ro5_sv_1,祸乱,0,今昔境/是非境（岁兽残识）,基础,False,活动,NORMAL,普通,6,20,99,1,1 / 4,,11×9,0分0秒,出人头地，难；学以致用，难；繁衍生息，难；免于沉湎，难。,"流泪小子近战攻击使目标晕眩时间提升至12秒
+关卡差分(其二)的作战中，所有化境地块处均会出现铁葫芦",,,,,0,24,0,0,assets/images/stages/ro5_sv_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_sv_1.png,https://prts.wiki/w/ISW-NO 地有四难
+ISW-NO 夕娥忆,ISW-NO,夕娥忆,ro5_b_1_b,险路恶敌,3,云瓦亭,基础,False,活动,NORMAL,普通,6,10,99,99,36,,12×8,3分14秒,人只道她双月寻夫，却不知晓她缘何如此——严冬乍暖，寒冰初融，纵使时光流逝，这份回忆也无法被抹去。,,,,,,0,11,0,0,assets/images/stages/ro5_b_1_b.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_b_1_b.png,https://prts.wiki/w/ISW-NO 夕娥忆
+ISW-NO 夕江对擂,ISW-NO,夕江对擂,ro5_duel_1,狭路相逢,,,基础,False,活动,NORMAL,普通,6,20,99,1,1,,18×6,0分0秒,"既然费了口舌还是要上拳脚，为何不直接上拳脚呢？
+{{color|#FF4C22|使用 远程位/近战位 干员选择对手进行战斗，失败不会扣除目标生命值，在限定时间内击败越难的对手将会获得更好的奖励}}","狭路相逢：1 vs 1
+简单难度有2/10概率刷新弧光镜卫，其他人为1/10
+除此以外，所有难度等级内的敌人等概率刷新
+※本擂台具有二种差分，其对应不同的可上场队伍（按上述关卡描述顺序，敌人难度从低到高）：
+①近战、远程、远程
+②远程、近战、近战",,,,,0,49,3,0,assets/images/stages/ro5_duel_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_duel_1.png,https://prts.wiki/w/ISW-NO 夕江对擂
+ISW-NO 夕江诀,ISW-NO,夕江诀,ro5_duel_3,狭路相逢,,,内容拓展·I（无中生有）,False,活动,NORMAL,普通,6,20,99,1,9,,18×6,0分0秒,"事已至此，定分生死。
+{{color|#FF4C22|选择对手进行战斗，失败不会扣除目标生命值，在限定时间内击败越难的对手将会获得更好的奖励}}","狭路相逢：1 vs 1
+战斗胜利后，参战的干员成为伺烛客
+普通难度有2/13概率刷新平剑客，其他人为1/13
+除此以外，所有难度等级内的敌人等概率刷新
+※本擂台具有固定的可上场队伍：远程、近战、远程/近战",,,,,,31,4,0,assets/images/stages/ro5_duel_3.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_duel_3.png,https://prts.wiki/w/ISW-NO 夕江诀
+ISW-NO 奇谭,ISW-NO,奇谭,ro5_sv_5,祸乱,0,今昔境/是非境（岁兽残识）,基础,False,活动,NORMAL,普通,6,10,99,1,4 / 10,,8×7,0分0秒,"东游的萨科塔叫什么？也会有如同阿纳萨一般的名号吗？——在如是虚幻的想象中，时光流逝殆尽。
+胜利后获得收藏品及其他奖励",奇谭(其二)不出现“冰淇淋机”及相应关卡描述,,,,,0,10,1,0,assets/images/stages/ro5_sv_5.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_sv_5.png,https://prts.wiki/w/ISW-NO 奇谭
+ISW-NO 山海必争,ISW-NO,山海必争,ro5_n_4_1,一般作战/紧急作战,4,汝吾门,基础,False,活动,NORMAL,普通,6,10,998,99,28~29,,11×8,2分33秒,"“八个不要”已犯四条，于是，走路路不通，寻物物不见，混入园中的山海众被伥“教了规矩”。把他们提溜去司岁台前，还是先帮他们脱困吧。
+场地中有阻挡敌人的<城防路障>","<鸭爵金币>固定出现高普尼克
+<请君入园·18>追加敌人：提亚卡乌冠军×2、山海众连阵者×2、山海众头目×2、山海众窥魅人×3、朗姆酒推荐者×6",,,28,43,0/1,18,2,1,assets/images/stages/ro5_n_4_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_4_1.png,https://prts.wiki/w/ISW-NO 山海必争
+ISW-NO 峥嵘战功,ISW-NO,峥嵘战功,ro5_n_4_5,一般作战/紧急作战,4,汝吾门,基础,False,活动,NORMAL,普通,6,20,99,99,22~31,,12×8,2分30秒,"一身铠甲的怪人枕山而眠，十年来纹丝不动。你路过其身侧，忽觉黄沙漫天，回过神来已立身钢铁城门之前。兵临城下，战鼓震天，昔日战功是梦亦是牢笼。
+场地中有阻挡敌人的<城防路障>","左侧从上往下的第三个侵入点出场的第一个敌人有①4/9的权重出现身观，②1/9的权重出现沉沙，③4/9的权重不会出现（当有“岁躯”干扰时，③的“不会出现”改为出现“岁躯”）
+左侧中间的2个侵入点出场的每名沉沙各有80％的概率替换为身观（不包括上文的沉沙）
+左侧上方和下方的另外2个侵入点出场的每名沉沙各有40％的概率替换为身观，战斗中期出场的每组言省×2各有30％的概率被替换为新硎×2，战斗后期各有①1/3的权重出现2名新硎，②1/3的权重出现1名新硎，③1/3的权重不出现敌人（<请君入园·18>追加敌人时，③的“不出现敌人”改为出现1名新硎）
+最晚出场的2名清明各有30％的概率替换为堂皇
+战斗的最后阶段有①20％的权重出现明鉴+新硎，②20％的权重出现新硎×2，③60％的权重不出现任何敌人
+<鸭爵金币>固定出现高普尼克
+<请君入园·18>追加敌人：沉沙×4（各有同上文所述的概率替换为身观）、新硎×2~4、竞赛级沙滩车×5",,,25-29,36-40,0/2,25,2,1,assets/images/stages/ro5_n_4_5.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_4_5.png,https://prts.wiki/w/ISW-NO 峥嵘战功
+ISW-NO 往事喑哑,ISW-NO,往事喑哑,ro5_n_5_4,一般作战/紧急作战,5,见字祠,基础,False,活动,NORMAL,普通,6,10,99,99,42~45,,12×8,3分35秒,弹不出音的破烂吉他换给易后却在他手中奏响了最本真的曲调，萨卡兹们为了抢回这段旋律，从西边一路追着他进了园子。,"战斗前期和中期各有50％的概率额外出现一名“飞鞋党”精锐佣兵
+战斗后期出场的一名萨卡兹穿刺手组长有50％的概率被替换为赏金猎人“大骑士”
+<鸭爵金币>固定出现高普尼克
+<请君入园·18>追加敌人：腐败之种×36、高准度伦蒂尼姆城防自行炮×7、腐败萃聚使徒×3
+初始的三台高准度伦蒂尼姆城防自行炮有
+①1/7的权重不刷新在侵入点左下一格
+②1/7的权重不刷新在侵入点右下一格
+③5/14的权重不刷新在侵入点左上一格
+④5/14的权重不刷新在侵入点右上一格",,,42-44/52-54,88-90/98-100,0/2,18,1,1,assets/images/stages/ro5_n_5_4.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_5_4.png,https://prts.wiki/w/ISW-NO 往事喑哑
+ISW-NO 御外侮,ISW-NO,御外侮,ro5_n_3_6,一般作战/紧急作战,3,云瓦亭,内容拓展·II（落子无悔）,False,活动,NORMAL,普通,6,10,99,1,28~29,,12×8,2分7秒,许多人一生都没离开过家园，他们会，也愿为这个概念付出一切。,<鸭爵金币>固定出现流泪小子,,rogue_yan,34,34,,15,1,1,assets/images/stages/ro5_n_3_6.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_3_6.png,https://prts.wiki/w/ISW-NO 御外侮
+ISW-NO 忍气不吞声,ISW-NO,忍气不吞声,ro5_n_4_7,一般作战/紧急作战,4,汝吾门,内容拓展·II（落子无悔）,False,活动,NORMAL,普通,6,10,99,1,37~38,,11×8,3分0.5秒,易有些懊悔，或许当初就不该让伥们有机会阅读那些他收藏的东国流行小说，现在这些扮作忍者的伥只学了点皮毛就四处横行，比那些聒噪的乐师闹出的动静还要大。,"初始的三名节日爵士乐手有两种不同的位置:
+①中部左上角的不可部署地块，中部高台右上一格，中部高台左下一格
+②中部右上角的不可部署地块，中部高台左上一格，中部高台右下一格
+土遁宗师随机选择生成在中部上方三格可部署地块中的一格
+<鸭爵金币>固定出现小八界
+<请君入园·18>追加敌人：压力归零帮手×5",,rogue_yan,37,42,,15,1,1,assets/images/stages/ro5_n_4_7.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_4_7.png,https://prts.wiki/w/ISW-NO 忍气不吞声
+ISW-NO 忘形,ISW-NO,忘形,ro5_sv_3,祸乱,0,今昔境/是非境（岁兽残识）,基础,False,活动,NORMAL,普通,6,10,99,1,25 / 17,,12×8,2分25秒,"世上有两种得意：一种高高在上，有恃无恐；一种从口而出，真假难辨。
+胜利后获得收藏品及其他奖励",,,,,,4,19,2,0,assets/images/stages/ro5_sv_3.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_sv_3.png,https://prts.wiki/w/ISW-NO 忘形
+ISW-NO 愠怒,ISW-NO,愠怒,ro5_sv_9,祸乱,0,今昔境/是非境（岁兽残识）,基础,False,活动,NORMAL,普通,6,10,99,100,5 / 14 / 5,,10×7,0分0秒,"拆毁所有理性，也得不到宣泄后的自由。
+胜利后获得收藏品及其他奖励",,,,,,0,17,0,0,assets/images/stages/ro5_sv_9.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_sv_9.png,https://prts.wiki/w/ISW-NO 愠怒
+ISW-NO 所守者，义,ISW-NO,所守者，义,ro5_n_2_3,一般作战/紧急作战,2,山水阁,基础,False,活动,NORMAL,普通,6,10,99,99,20~21,,11×7,2分21秒,"侠士为一场对决等了十年，直至一小童前来：“别等了，十年前那人就死了。看，我找你这么多年，都长这么大了。”语毕消失不见，只留一把佩刀在地。
+场地中有夺取后可以治疗友方单位并对敌方造成法术伤害的<""留声机"">","L-44""留声机""随机出现于右侧斜向三连不可部署地块之一，2名平剑客的位置也会随之改变
+<鸭爵金币>固定出现高普尼克",,,20,20,0/0,14,1,1,assets/images/stages/ro5_n_2_3.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_2_3.png,https://prts.wiki/w/ISW-NO 所守者，义
+ISW-NO 救援行动,ISW-NO,救援行动,ro5_n_2_5,一般作战/紧急作战,2,山水阁,内容拓展·I（无中生有）,False,活动,NORMAL,普通,6,20,99,100,25~26,,10×7,2分55秒,"总有那么些游客闭园了还不想离开，你不仅要将他们送出去，还得解决他们惹出的乱子。
+<道路障碍物>可以阻挡乌萨斯平民与斗士塔露拉前进，可被我方单位击毁。
+<乌萨斯平民>被敌人击杀时扣除关卡生命值","可移动战术机库的左下一格和右下一格初始出现2个道路障碍物
+<鸭爵金币>固定出现圆仔",,,25,25,,15,3,1,assets/images/stages/ro5_n_2_5.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_2_5.png,https://prts.wiki/w/ISW-NO 救援行动
+ISW-NO 斥洪(其二),ISW-NO,斥洪,ro5_fs_5_b,明烛试炼,,,基础,False,活动,NORMAL,普通,4,999,99,1,2~3,,9×9,1分40秒,"水行乱，人自改之。
+明烛台-斥洪：位于其上的我方干员更易受到敌人攻击，且受到物理与法术伤害增加。若战斗结束时未撤退，则获得秉烛状态。","便符x10从上方入场
+100/1064概率：左侧出现沉沙x3
+666/1064概率：左侧出现“独轮车玩具”x3
+66/1064概率：左侧出现节日爵士乐手x3
+66/1064概率：左侧出现美声水手长x2
+66/1064概率：左侧出现固化源石巨像x3
+100/1064概率：左侧出现靳天师x2，暴走食人花x3
+便符x1在试炼结束后出现",,,,,,11,1,0,assets/images/stages/ro5_fs_5_b.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_fs_5_b.png,https://prts.wiki/w/ISW-NO 斥洪(其二)
+ISW-NO 斥洪,ISW-NO,斥洪,ro5_fs_5,明烛试炼,,,基础,False,活动,NORMAL,普通,4,999,99,1,6~18,,11×11,2分30秒,"水行乱，人自改之。
+明烛台-斥洪：位于其上的我方干员更易受到敌人攻击，且受到物理与法术伤害增加。若战斗结束时未撤退，则获得秉烛状态。","1/4概率：左下，右上出现帝国炮火中枢先兆者x4，马特奥的近卫x2从左下出现
+1/4概率：左下，下方出现殉亡魂灵圣杯x2，无胄盟第三小队x11从左下出现
+1/4概率：上方，下方出现靳天师x2，明烛台及其周围出现，且后续不断出现便符x26，暴走食人花x4从左下出现，萨卡兹枯朽吸纳者x2从左下出现
+1/4概率：左下出现陶醉的“酩酊”x2，左侧赏金猎人“大骑士”x8从左下出现，下方狂暴凶豕兽x8从左下出现
+便符x1在试炼结束后出现",,,,,,12,1,0,assets/images/stages/ro5_fs_5.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_fs_5.png,https://prts.wiki/w/ISW-NO 斥洪
+ISW-NO 时封,ISW-NO,时封,ro5_sv_13,祸乱,0,今昔境/是非境（岁兽残识）,内容拓展·II（落子无悔）,False,活动,NORMAL,普通,6,10,99,99,28,,11×9,0分0秒,时光定格在了群兽起乱的那一刻，但封禁总有尽头，赶快寻找出路吧。,,,rogue_yan,,,,7,1,0,assets/images/stages/ro5_sv_13.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_sv_13.png,https://prts.wiki/w/ISW-NO 时封
+ISW-NO 明抢暗偷,ISW-NO,明抢暗偷,ro5_n_2_4,一般作战/紧急作战,2,山水阁,基础,False,活动,NORMAL,普通,6,10,99,100,12~13,,9×7,1分40秒,江湖规矩，打赢我俩，东西都归你——盗贼双子正义凛然，试图掩护那些正偷偷溜走的同伙。,"初始的血腥厨子有75％的概率刷新在中央不可部署地块上，有25％的概率刷新于中央不可部署地块左侧一格
+<鸭爵金币>固定出现流泪小子",,,12/16,12/16,0/1,12,1,1,assets/images/stages/ro5_n_2_4.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_2_4.png,https://prts.wiki/w/ISW-NO 明抢暗偷
+ISW-NO 暗箭难防,ISW-NO,暗箭难防,ro5_n_4_6,一般作战/紧急作战,4,汝吾门,基础,False,活动,NORMAL,普通,6,10,99,100,23~24,,11×8,2分10秒,左右两条道，均有“安全须知”。提及的明贼似不难防，却有一条令人不安：小心阴影中的■■。字迹模糊，难以辨识。,"<鸭爵金币>固定出现圆仔
+<请君入园·18>追加敌人：倾轧者×5、家族恫吓者×4、重弩猎杀者×2、灰烬造物×2",,,23/25,36/38,0/1,15,1,1,assets/images/stages/ro5_n_4_6.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_4_6.png,https://prts.wiki/w/ISW-NO 暗箭难防
+ISW-NO 月华寒,ISW-NO,月华寒,ro5_b_1,险路恶敌,3,云瓦亭,基础,False,活动,NORMAL,普通,6,10,99,99,30,,11×8,3分14秒,"任谁寻了那么久的人，脾气都好不到哪里去。至极的冷冽，正是她坚毅的映照——即使这只是她的一尊塑像。
+<源石冰晶>周期性地释放对我方单位施加【寒冷】的范围性寒流",,,,,,0,9,1,0,assets/images/stages/ro5_b_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_b_1.png,https://prts.wiki/w/ISW-NO 月华寒
+ISW-NO 有教无类,ISW-NO,有教无类,ro5_n_2_1,一般作战/紧急作战,2,山水阁,基础,False,活动,NORMAL,普通,6,10,99,150,17~18,,10×7,2分43秒,修葺工地上，工人们津津有味地听“天师”讲课。“人而不学，与伥何异！”途经此处的你被那位义正词严的“天师”训斥着拉入了“课堂”。,<鸭爵金币>固定出现鸭爵,,,17/18,17/18,0/1,13,1,1,assets/images/stages/ro5_n_2_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_2_1.png,https://prts.wiki/w/ISW-NO 有教无类
+ISW-NO 正经生意,ISW-NO,正经生意,ro5_n_1_3,一般作战/紧急作战,1,洪陆楼,基础,False,活动,NORMAL,普通,6,10,99,100,13~20,,9×6,1分31秒,"要守住生意，靠的可不只是一张嘴。只不过，鲍老板对你的来意似乎有些误会？
+场地中有阻挡敌人的<城防路障>","战斗开始后出现1个雕伥，随机位于上方的地面化境地块
+左中右的萨卡兹大剑手各自有95%，90%，41.6%的概率替换为3只源石虫·β
+<鸭爵金币>固定出现高普尼克",,,13或15或17或19,13或15或17或19,1/1,12,1,1,assets/images/stages/ro5_n_1_3.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_1_3.png,https://prts.wiki/w/ISW-NO 正经生意
+ISW-NO 求道,ISW-NO,求道,ro5_b_3_b,险路恶敌,3,云瓦亭,基础,False,活动,NORMAL,普通,6,10,99,150,21,,11×8,2分29秒,尝尽世间纷扰，他自世外逍遥。来此一叙者既见得和风细雨，自然也要见得暴风雷霆。,太公将在5分钟后消失，此时将扣除5目标生命值,,,,,0,8,0,0,assets/images/stages/ro5_b_3_b.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_b_3_b.png,https://prts.wiki/w/ISW-NO 求道
+ISW-NO 炎灼,ISW-NO,炎灼,ro5_n_6_1,一般作战/紧急作战,6,始末陵,基础,False,活动,NORMAL,普通,6,20,99,99,47~48,,12×8,3分33秒,"一灼矿脉延绵天灾匿伏，二灼地下恶兽浅眠将醒。与天争时，与地争生。
+<火灶>召唤“人间烟火”对沿途所有敌方单位造成真实伤害。
+<废弃火灶>召唤“饮露餐风”对所有沿途我方单位造成真实伤害。","战斗开始后，废弃火灶右侧侵入点的下方一格，和该侵入点的左侧（或右侧）一格各出现1只飘香
+<鸭爵金币>固定出现高普尼克
+<请君入园·18>追加敌人：飘香×4、平剑客×2",,,58/61,65/68,0/1,20,3,1,assets/images/stages/ro5_n_6_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_6_1.png,https://prts.wiki/w/ISW-NO 炎灼
+ISW-NO 点化,ISW-NO,点化,ro5_b_3,险路恶敌,3,云瓦亭,基础,False,活动,NORMAL,普通,6,10,99,150,39,,12×7,3分6秒,云深之处，你的脚步惊扰了池鳞。眼前大炎千年，脚下山河万载，端坐的老者放下手中钓竿，等着机缘相合者上前一叙。,师祖将在5分钟后消失，此时将扣除5目标生命值,,,,,0,8,0,0,assets/images/stages/ro5_b_3.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_b_3.png,https://prts.wiki/w/ISW-NO 点化
+ISW-NO 狡鼷三窟,ISW-NO,狡鼷三窟,ro5_n_1_1,一般作战/紧急作战,1,洪陆楼,基础,False,活动,NORMAL,普通,6,10,99,3,38~39,,10×8,1分29秒,传说，界园里的鼷兽喜啃古籍诗书。有游客吟出酸诗俗句，听到阴暗处的嘻嘻嘲笑，追之则匿迹穴中，勃然大怒与之大战。,"战斗开始后出现1个雕伥，随机位于地图上方的地面化境地块
+<鸭爵金币>固定出现鸭爵",,,38,38,1/1,11,1,1,assets/images/stages/ro5_n_1_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_1_1.png,https://prts.wiki/w/ISW-NO 狡鼷三窟
+ISW-NO 玩具兵将,ISW-NO,玩具兵将,ro5_n_2_6,一般作战/紧急作战,2,山水阁,内容拓展·I（无中生有）,False,活动,NORMAL,普通,6,10,99,150,13~14,,10×7,2分18秒,曾经有位外国游客将一套玩具小人遗留在了园内，如今，它们已经在这里站稳了脚跟。,"战斗开始后出现1个雕伥，位于保护目标点上方两格处
+<鸭爵金币>固定出现流泪小子",,,13/12,13/12,,13,1,1,assets/images/stages/ro5_n_2_6.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_2_6.png,https://prts.wiki/w/ISW-NO 玩具兵将
+ISW-NO 相合,ISW-NO,相合,ro5_sv_15,祸乱,0,今昔境/是非境（岁兽残识）,内容拓展·II（落子无悔）,False,活动,NORMAL,普通,6,10,99,1,27,,11×8,2分29秒,左行人，右行伥，远伐近攻，至尽而相合。,"恐怖厨子随机生成在左侧从上往下第二个化境地块左侧一格或第三个化境地块左侧一格
+重弩猎杀者×2随机生成在第三个化境地块左侧两格或第四个化境地块左侧两格",,rogue_yan,,,,11,0,0,assets/images/stages/ro5_sv_15.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_sv_15.png,https://prts.wiki/w/ISW-NO 相合
+ISW-NO 破局,ISW-NO,破局,ro5_sv_6,祸乱,0,今昔境/是非境（岁兽残识）,基础,False,活动,NORMAL,普通,6,10,99,1,6 / 35,,9×7,0分0秒,"选择众多，生路只有一条。
+胜利后获得收藏品及其他奖励",,,,,,0,12,1,0,assets/images/stages/ro5_sv_6.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_sv_6.png,https://prts.wiki/w/ISW-NO 破局
+ISW-NO 砺锋,ISW-NO,砺锋,ro5_n_5_7,一般作战/紧急作战,5,见字祠,内容拓展·II（落子无悔）,False,活动,NORMAL,普通,6,10,99,1,31,,12×8,3分18秒,藏品经过维护方可彰显其价值，而这批藏品的维护方式，是以不停息的争斗磨砺其血性与锐意。,"战斗开始后刷新1个雕伥，随机分布于最左侧化境地块
+<鸭爵金币>固定出现鸭爵
+<请君入园·18>追加敌人：游击队传令兵组长×5、皮书生×10",,rogue_yan,31,46,,16,1,1,assets/images/stages/ro5_n_5_7.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_5_7.png,https://prts.wiki/w/ISW-NO 砺锋
+ISW-NO 离域检查,ISW-NO,离域检查,ro5_n_5_2,一般作战/紧急作战,5,见字祠,基础,False,活动,NORMAL,普通,6,10,99,99,54~55,,12×8,3分17秒,对离开禁入区域的游客，司岁台将安排额外检查，确保你还是你，离开的只有你。,"两个诺伯特暗探有50%概率替换为寻路密探长
+萨卡兹恶咒者处于【待命】状态时，出场200秒内无法移动
+<鸭爵金币>固定出现流泪小子
+<请君入园·18>追加敌人：萨卡兹哨兵组长×1、萨卡兹恶咒者×4",,,54,59,0/1,19,1,1,assets/images/stages/ro5_n_5_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_5_2.png,https://prts.wiki/w/ISW-NO 离域检查
+ISW-NO 老戏骨,ISW-NO,老戏骨,ro5_n_1_4,一般作战/紧急作战,1,洪陆楼,基础,False,活动,NORMAL,普通,6,10,99,99,13~14,,11×7,2分18秒,你被热情地邀来看戏，却见戏院已是人去楼空。破败的戏台上忽然响起了唱曲声，似在挽留你，却让此景更显诡异。,<鸭爵金币>固定出现圆仔,,,18,18,0/1,12,1,1,assets/images/stages/ro5_n_1_4.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_1_4.png,https://prts.wiki/w/ISW-NO 老戏骨
+ISW-NO 背山面水,ISW-NO,背山面水,ro5_n_3_3,一般作战/紧急作战,3,云瓦亭,基础,False,活动,NORMAL,普通,6,10,99,99,20~23,,13×7,1分54秒,"伥心惶惶，四处乱窜。细观此景——开门见山，路出反弓，源石虫都待不住！也该为它们调一调风水布局了。
+提供部署以后可以阻挡敌人的行进路线的<障碍物>。","战斗初期分别有等概率随机生成便符/便符×2/便符×3
+战斗中期有50％的概率额外生成一只明鉴
+战斗末期出场的烹泉有50％的概率被替换为墨浪，心涛有50％的概率被替换为两只墨浪
+<鸭爵金币>固定出现鸭爵",,,28-32/30-34,28-32/30-34,0/1,19,2,1,assets/images/stages/ro5_n_3_3.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_3_3.png,https://prts.wiki/w/ISW-NO 背山面水
+ISW-NO 落叶归根,ISW-NO,落叶归根,ro5_n_3_5,一般作战/紧急作战,3,云瓦亭,基础,False,活动,NORMAL,普通,6,10,99,3,24~25,,12×8,2分23秒,"时移世易，钢铁之城崛起。家乡早已不在，但它们总想摸索出一条归乡路。
+<盾与墙>遮挡我方单位的视野","战斗初期的靳天师有50％的概率在右侧侵入点上方待机，50％的概率在右侧侵入点上方两格，左侧一格待机
+<鸭爵金币>固定出现圆仔",,,24,24,0/1,14,2,1,assets/images/stages/ro5_n_3_5.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_3_5.png,https://prts.wiki/w/ISW-NO 落叶归根
+ISW-NO 蔑震(其二),ISW-NO,蔑震,ro5_fs_3_b,明烛试炼,,,基础,False,活动,NORMAL,普通,4,999,99,1,2~4,,9×9,1分40秒,"地生祸，人自除之。
+明烛台-蔑震：位于其上的我方干员每隔一段受到自身攻击力一定比例的物理伤害。若战斗结束时未撤退，则获得秉烛状态。","1/4概率：左侧，上方出现提亚卡乌撕裂者x4
+1/4概率：左侧，右下出现提亚卡乌冠军x2
+1/4概率：左上，右下出现领潮员x2
+1/4概率：上方，右下出现无胄盟第三小队x2
+便符在试炼结束后出现",,,,,,6,1,0,assets/images/stages/ro5_fs_3_b.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_fs_3_b.png,https://prts.wiki/w/ISW-NO 蔑震(其二)
+ISW-NO 蔑震,ISW-NO,蔑震,ro5_fs_3,明烛试炼,,,基础,False,活动,NORMAL,普通,4,999,99,1,1~6,,11×11,1分39秒,"地生祸，人自除之。
+明烛台-蔑震：位于其上的我方干员每隔一段受到自身攻击力一定比例的物理伤害。若战斗结束时未撤退，则获得秉烛状态。","1/5概率：左侧出现提亚卡乌撕裂者x3，右侧出现提亚卡乌撕裂者x3
+1/5概率：左侧出现提亚卡乌冠军x2，下方出现提亚卡乌冠军x1
+1/5概率：左侧出现提亚卡乌冠军x1，下方出现提亚卡乌冠军x2
+1/5概率：左侧出现青金，莫妮克x1
+1/5概率：下方出现青金，罗伊x1
+便符在试炼结束后出现",,,,,,6,1,0,assets/images/stages/ro5_fs_3.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_fs_3.png,https://prts.wiki/w/ISW-NO 蔑震
+ISW-NO 薄礼一份,ISW-NO,薄礼一份,ro5_n_5_3,一般作战/紧急作战,5,见字祠,基础,False,活动,NORMAL,普通,6,10,99,150,32~33,,11×7,2分27秒,弟弟要收哥哥托人送来的货，这自然没有问题。可他们一个叫易，一个叫绩，那往山上送的东西，秉烛人没有不查的理。,"战斗开始后刷新1个雕伥，随机位于蓝色通道出/入口或绿色通道出/入口之间的高台
+<鸭爵金币>固定出现圆仔
+<请君入园·18>追加敌人：全封闭沙滩车×4、翻新投石机×2",,,32/34,38/40,1/1,16,1,1,assets/images/stages/ro5_n_5_3.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_5_3.png,https://prts.wiki/w/ISW-NO 薄礼一份
+ISW-NO 识文,ISW-NO,识文,ro5_n_4_3,一般作战/紧急作战,4,汝吾门,基础,False,活动,NORMAL,普通,6,10,99,99,50~51,,12×8,4分18秒,此地的海嗣都在涂涂画画，这让你松了口气。而后你就看到了墙上的“天涯何处无芳”——以及歪歪斜斜、遍布各处、各式各样的“草”。,"战斗开始后出现1个雕伥，位于左上高台上方一格
+<鸭爵金币>固定出现流泪小子
+<请君入园·18>追加敌人：微核沉积者×10、复核洋流使者×2、似兽×4",,,50,66,1/1,17,2,1,assets/images/stages/ro5_n_4_3.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_4_3.png,https://prts.wiki/w/ISW-NO 识文
+ISW-NO 谤天(其二),ISW-NO,谤天,ro5_fs_1_b,明烛试炼,,,基础,False,活动,NORMAL,普通,4,999,99,1,2,,9×9,1分40秒,"天不与，人自取之。
+明烛台-谤天：位于其上及周围四格的我方干员每隔一段时间受到递增的高额法术伤害。若战斗结束时未撤退，则获得秉烛状态。","1/3概率：上方，左上出现重弩猎杀者x2
+1/3概率：上方，下方出现“弹跳独轮车”x2
+1/3概率：上方，下方出现街头火舞明星x2
+便符在试炼结束后出现",,,,,,5,1,0,assets/images/stages/ro5_fs_1_b.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_fs_1_b.png,https://prts.wiki/w/ISW-NO 谤天(其二)
+ISW-NO 谤天,ISW-NO,谤天,ro5_fs_1,明烛试炼,,,基础,False,活动,NORMAL,普通,4,999,99,1,1~2,,11×11,1分40秒,"天不与，人自取之。
+明烛台-谤天：位于其上及周围四格的我方干员每隔一段时间受到递增的高额法术伤害。若战斗结束时未撤退，则获得秉烛状态。","1/6概率：左侧，下方出现锋盔骑士团精锐x2
+1/6概率：左侧出现暴走食人花x2
+1/6概率：左侧出现“慰朽灵幛”x2
+1/6概率：左侧，下方出现活性态萨卡兹术师结晶x2
+1/6概率：左侧出现“遗弃者”x1
+1/6概率：下方出现“遗弃者”x1
+便符在试炼结束后出现",,,,,,7,1,0,assets/images/stages/ro5_fs_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_fs_1.png,https://prts.wiki/w/ISW-NO 谤天
+ISW-NO 贪妄,ISW-NO,贪妄,ro5_sv_4,祸乱,0,今昔境/是非境（岁兽残识）,基础,False,活动,NORMAL,普通,6,10,99,1,9,,12×8,2分20秒,"燃烧不尽，生长不息，饥渴不止。长此以往，通常只会迎来自毁的结局。
+胜利后获得收藏品及其他奖励","“襁褓”位于角色类单位有效视野范围外且未被阻挡时，部分属性在线性提升，最高提升至：最大生命值+、攻击力+，位于角色类单位有效视野范围内或被阻挡时，上述属性暂停提升
+每次作战中，便符从空袭侵入点出发到达中间三个高台的所在列时，会沿着其中随机的一列向下移动，后续路径均相同",,,,,0,7,0,0,assets/images/stages/ro5_sv_4.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_sv_4.png,https://prts.wiki/w/ISW-NO 贪妄
+ISW-NO 贪饵,ISW-NO,贪饵,ro5_n_4_2,一般作战/紧急作战,4,汝吾门,基础,False,活动,NORMAL,普通,6,10,99,150,15~21,,12×7,2分25秒,"投喂了池鳞，竟被弹射出八丈远！为了让池鳞满意，这些游客吸取教训，积极反思——决定奋力研制更大、更香甜的饵。
+场地中有夺取后回复周围友方单位技力的<“冰淇淋机”>
+场地中有阻挡敌人的<城防路障>","整场战斗中有
+①1/3概率出场寻路者术师×3
+②1/3概率出场寻路者突击手×4
+③1/3概率出场寻路者战士×6+寻路者突击手×2
+以上三种情况出场的寻路者信使和寻路者阵地撕裂者依次为左上，中，右上的侵入点
+<鸭爵金币>固定出现圆仔
+<请君入园·18>追加敌人：寻路者突击手×8、寻路者阵地撕裂者×4",,,15-16或20,27-28或32,0/1,19,3,1,assets/images/stages/ro5_n_4_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_4_2.png,https://prts.wiki/w/ISW-NO 贪饵
+ISW-NO 赴陨(其二),ISW-NO,赴陨,ro5_fs_4_b,明烛试炼,,,基础,False,活动,NORMAL,普通,4,999,99,1,0~6,,9×9,1分40秒,"源石落，人自平之。
+明烛台-赴陨：位于其上的我方干员每隔一段时间受到数次法术伤害，每拥有4枚源石锭，受到法术伤害次数+1。若战斗结束时未撤退，则获得秉烛状态。","1/4概率：左下，右上出现寒霜x2
+1/4概率：上方，中间，下方一行由左至右出现虚幻x6
+1/4概率：左下，右上出现重弩突袭者x2
+1/4概率：明烛台周围八格出现便符x8
+便符x1在试炼结束后出现",,,,,,5,1,0,assets/images/stages/ro5_fs_4_b.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_fs_4_b.png,https://prts.wiki/w/ISW-NO 赴陨(其二)
+ISW-NO 赴陨,ISW-NO,赴陨,ro5_fs_4,明烛试炼,,,基础,False,活动,NORMAL,普通,4,999,99,1,2~6,,11×11,1分40秒,"源石落，人自平之。
+明烛台-赴陨：位于其上的我方干员每隔一段时间受到数次法术伤害，每拥有4枚源石锭，受到法术伤害次数+1。若战斗结束时未撤退，则获得秉烛状态。","1/4概率：左侧，下方出现萨卡兹术师x2
+1/4概率：左上，右上，左下，右下出现寒霜x4
+1/4概率：两个明烛台的左右出现寒霜x4
+1/4概率：“十”字形出现重弩突袭者x6
+便符在试炼结束后出现",,,,,,5,1,0,assets/images/stages/ro5_fs_4.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_fs_4.png,https://prts.wiki/w/ISW-NO 赴陨
+ISW-NO 赶场戏班,ISW-NO,赶场戏班,ro5_n_4_4,一般作战/紧急作战,4,汝吾门,基础,False,活动,NORMAL,普通,6,10,99,1,52~53,,10×9,2分49.3秒,即便是人们已不常看戏的年代，它们仍执着地认为自己还有待出演的场子要赶。有的伥无法走出自己的时代，这点倒与人无异。,"中间两个入侵点战斗中期有
+①50％的概率左侧出场血腥厨子×2，右侧出场皮书生×2
+②50％概率左侧出场皮书生×2，右侧出场血腥厨子×2
+中间两个入侵点战斗后期有
+①5/12的概率左侧出场血腥厨子×2，右侧出场战线推进者×2
+②5/12的概率左侧出场战线推进者×2，右侧出场血腥厨子×2
+③2/12的概率左侧出场血腥厨子×2，右侧出场战线突破者×2
+<鸭爵金币>固定出现鸭爵
+<请君入园·18>追加敌人：寻路者术师×2、战线推进者×4、战线突破者×4、爆炸追寻者×1、压力舒缓帮手×4",,,52/53,67/68,0/2,16,1,1,assets/images/stages/ro5_n_4_4.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_4_4.png,https://prts.wiki/w/ISW-NO 赶场戏班
+ISW-NO 赶集,ISW-NO,赶集,ro5_n_1_2,一般作战/紧急作战,1,洪陆楼,基础,False,活动,NORMAL,普通,6,10,99,3,30~31,,9×7,2分0秒,偶见人群方方正正地列在空地。问之，答：“去赶集。”铜锣一响，摇摇晃晃行走起来，路遇障碍则除之。见者无不心惊。,"最左/正中/最右的不可部署化境地块之一初始不会出现速射轻弩手
+<鸭爵金币>固定出现流泪小子",,,30/26,30/26,0/1,13,1,1,assets/images/stages/ro5_n_1_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_1_2.png,https://prts.wiki/w/ISW-NO 赶集
+ISW-NO 越山海,ISW-NO,越山海,ro5_n_7_1,一般作战/紧急作战,6,始末陵,内容拓展·I（无中生有）,False,活动,NORMAL,普通,6,10,99,99,79~80,,13×9,3分52秒,历史被当下所诱引，展现出了融合古今的往昔。,"战斗开始后，在战场右侧的2个地面化境地块处各生成1个雕伥
+<鸭爵金币>固定出现鸭爵
+<请君入园·18>追加敌人：山海众秘使×1",,,79/87,80/88,,19,1,1,assets/images/stages/ro5_n_7_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_7_1.png,https://prts.wiki/w/ISW-NO 越山海
+ISW-NO 迎雷(其二),ISW-NO,迎雷,ro5_fs_2_b,明烛试炼,,,基础,False,活动,NORMAL,普通,4,999,99,1,1,,9×9,1分40秒,"雷云集，人自拾之。
+明烛台-迎雷：位于其上的我方干员每隔一段时间受到自身最大生命值一定比例的真实伤害。若战斗结束时未撤退，则获得秉烛状态。","100/401概率：左侧出现狂暴宿主士兵x1
+100/401概率：左侧出现泥岩巨像x1
+100/401概率：左上出现枯朽萃聚使徒x1
+100/401概率：左侧出现温顺的武装大驮兽x1
+1/401概率：左侧出现高普尼克x1
+便符在试炼结束后出现",,,,,,8,1,0,assets/images/stages/ro5_fs_2_b.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_fs_2_b.png,https://prts.wiki/w/ISW-NO 迎雷(其二)
+ISW-NO 迎雷,ISW-NO,迎雷,ro5_fs_2,明烛试炼,,,基础,False,活动,NORMAL,普通,4,999,99,1,1,,11×11,1分40秒,"雷云集，人自拾之。
+明烛台-迎雷：位于其上的我方干员每隔一段时间受到自身最大生命值一定比例的真实伤害。若战斗结束时未撤退，则获得秉烛状态。","100/403概率：左侧出现泥岩巨像x1
+100/403概率：右侧出现泥岩巨像x1
+100/403概率：大容量物资运输艇x1从左下停驻至中央围墙
+100/403概率：左侧出现活性源石巨像x1
+1/403概率：右侧出现活性源石巨像x1
+1/403概率：左侧出现高普尼克x1
+1/403概率：右侧出现高普尼克x1
+便符在试炼结束后出现",,,,,,9,1,0,assets/images/stages/ro5_fs_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_fs_2.png,https://prts.wiki/w/ISW-NO 迎雷
+ISW-NO 迷惘,ISW-NO,迷惘,ro5_sv_10,祸乱,0,今昔境/是非境（岁兽残识）,基础,False,活动,NORMAL,普通,6,10,99,1,4 / 8,,12×9,0分0秒,"别被蛛网困住。当断则断，当立则立。
+胜利后获得收藏品及其他奖励
+场地中有可以阻挡敌人行进路线的<碎石>",敌方情报(其二)不出现火灶/废弃火灶及相应关卡描述,,,,,9,23,6,0,assets/images/stages/ro5_sv_10.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_sv_10.png,https://prts.wiki/w/ISW-NO 迷惘
+ISW-NO 遍地福音,ISW-NO,遍地福音,ro5_sv_14,祸乱,0,今昔境/是非境（岁兽残识）,内容拓展·II（落子无悔）,False,活动,NORMAL,普通,6,10,99,1,19,,12×8,1分25秒,无论被何人收藏，无论被置于何处，拉特兰圣像那照拂一切的光芒都无法掩盖。,"3个圣徒祈祷像以相等的概率随机分布在4个<围墙>中的3个内
+6只亢角兽处于【休憩】状态时，出场0秒内无法移动
+田鼷大盗不会给予我方阻流阀",,rogue_yan,,,,7,0,0,assets/images/stages/ro5_sv_14.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_sv_14.png,https://prts.wiki/w/ISW-NO 遍地福音
+ISW-NO 邙山镇地方志,ISW-NO,邙山镇地方志,ro5_n_5_5,一般作战/紧急作战,5,见字祠,基础,False,活动,NORMAL,普通,6,10,99,100,29～30,,13×9,3分19秒,“百器......苏醒......沿街奔袭......灾祸......毁......”余下字迹，皆为暗红色旧渍所覆盖，无法看清。,"战斗开始后刷新2个雕伥，随机分布于最右侧化境地块
+<鸭爵金币>固定出现流泪小子
+<请君入园·18>追加情报：上述区域内额外刷新1个雕伥
+追加敌人：殉亡魂灵圣杯×5",,,29/32,34/37,2/2,16,1,1,assets/images/stages/ro5_n_5_5.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_5_5.png,https://prts.wiki/w/ISW-NO 邙山镇地方志
+ISW-NO 长驱不复,ISW-NO,长驱不复,ro5_n_3_2,一般作战/紧急作战,3,云瓦亭,基础,False,活动,NORMAL,普通,6,10,99,100,22~23,,11×7,2分35秒,此地转不过身，扭不过头。于是想要追逐尾巴的兽只好不停向前奔跑，不仅把所有挡路的东西撞了个稀烂，也让一旁的雕伥张嘴笑了好久。,"战斗开始后刷新1个雕伥，随机位于最左侧的化境地块
+初始生成的三只箭棘兽会随机正向朝左或正向朝右
+本关的便符×15都会从左侧空袭侵入点之一生成
+角兽处于【休憩】状态时，出场0秒内无法移动
+<鸭爵金币>固定出现圆仔",,,37,37,1/1,14,1,1,assets/images/stages/ro5_n_3_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_3_2.png,https://prts.wiki/w/ISW-NO 长驱不复
+ISW-NO 震坎,ISW-NO,震坎,ro5_sv_11,祸乱,0,今昔境/是非境（岁兽残识）,内容拓展·I（无中生有）,False,活动,NORMAL,普通,6,10,99,1,8~18,,9×8,1分28秒,惊雷移，涡旋停。,"雷遁宗师的技能冷却时间提升至999s
+土遁宗师将于100s后解除伪装，每位土遁宗师各有70％的概率不会出现
+一位水遁宗师生成于从上往下第一个目标点右侧一格或第二个目标点左侧一格；另一位水遁宗师生成于第三个目标点右侧一格或第四个目标点左侧一格",,,,,,10,0,0,assets/images/stages/ro5_sv_11.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_sv_11.png,https://prts.wiki/w/ISW-NO 震坎
+ISW-NO 青山不语,ISW-NO,青山不语,ro5_n_5_1,一般作战/紧急作战,5,见字祠,基础,False,活动,NORMAL,普通,6,10,99,150,90~91,,12×8,3分13秒,“你压着我了。”此处似乎并无易的藏品，但山石众多，正好坐下休憩。“你压着我了！”声音又响起，你四处张望，与身下巨石对上了视线。,"【晦】属性“得意”天赋中的所有倍率失效（变为100%）
+初始四只“偷闲”有50％概率生成在左右两侧化境地块，50％的概率生成在中间化境高台上下方共四个不可部署地块上
+战斗前期“得意”×7和“得意”(晦)×7会随机选择左中右三条路
+<请君入园·18>两组“得意”×7和“得意”(晦)×7会随机选择左中，中右，左右
+<鸭爵金币>固定出现鸭爵
+<请君入园·18>追加敌人：“偷闲”×4、“得意”×7、“得意”(晦)×7",,,90,108,0/1,15,1,1,assets/images/stages/ro5_n_5_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_5_1.png,https://prts.wiki/w/ISW-NO 青山不语
+ISW-NO 靡靡之音,ISW-NO,靡靡之音,ro5_sv_8,祸乱,0,今昔境/是非境（岁兽残识）,基础,False,活动,NORMAL,普通,6,10,99,1,10 / 4,,9×8,2分18秒,"人心如曲，积重难调。
+胜利后获得收藏品及其他奖励
+场地中有使我方单位防御力减半的<腐蚀地面>。",,,,,,0,12,0,0,assets/images/stages/ro5_sv_8.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_sv_8.png,https://prts.wiki/w/ISW-NO 靡靡之音
+ISW-NO 飞来横祸,ISW-NO,飞来横祸,ro5_n_2_2,一般作战/紧急作战,2,山水阁,基础,False,活动,NORMAL,普通,6,10,99,15,15~16,,10×8,1分17秒,"满天飞的鬣犄兽与四处奔逃的角兽将园内搅得一团乱。那台引起骚乱的投掷机从何而来？角落里巧手的伥拍拍身上的木屑，满意离去。
+<盐坨子炮>周期性发射炮弹造成物理溅射伤害，可以将周围1名重量小于等于3的地面敌人传送至爆炸中心","4只/4只角兽处于【休憩】状态时，出场115秒/0秒内无法移动
+<鸭爵金币>固定出现圆仔",,,15,15,1/2,13,3,1,assets/images/stages/ro5_n_2_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_2_2.png,https://prts.wiki/w/ISW-NO 飞来横祸
+ISW-NO 驱虫,ISW-NO,驱虫,ro5_n_1_5,一般作战/紧急作战,1,洪陆楼,内容拓展·I（无中生有）,False,活动,NORMAL,普通,6,20,99,100,15~17,,10×7,2分23秒,在界园，驱虫这件事一般是由作物自己完成的，而在它们的认知里，只要不是农人，都可以归类为虫。,"巡游草叶初始随机出现于保护目标点右边两格或右上侵入点左边两格
+初始有50％概率刷新两只浆果虫在战场正上方，50％概率刷新一只浆果虫在目标点左侧两格，浆果虫不会给予我方闪亮果实
+<鸭爵金币>固定出现圆仔",,,15-16,15-16,,14,1,1,assets/images/stages/ro5_n_1_5.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_n_1_5.png,https://prts.wiki/w/ISW-NO 驱虫
+ISW-SP 为崖作伥,ISW-SP,为崖作伥,ro5_t_10,特殊挑战,,,基础,False,活动,NORMAL,普通,6,10,99,99,25,,11×8,2分0秒,经过此处天险之地的人总是怒气冲冲，丝毫不肯退缩，殊不知绝壁两边尽是失足落崖的伥怪，这没来由的怒气，正是它们的杰作。,战斗中每有1个敌人坠入地穴则在关卡结算时带来3源石锭的奖励，以“无主的财富”方式显示,,,,,0/0,6,0,1,assets/images/stages/ro5_t_10.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_t_10.png,https://prts.wiki/w/ISW-SP 为崖作伥
+ISW-SP 以逸待劳,ISW-SP,以逸待劳,ro5_t_8,特殊挑战,,,基础,False,活动,NORMAL,普通,6,10,99,3,22,,11×9,3分11秒,电弧在进行侦察作业时会布下“岗哨”与大部队串联到一起，没有讯息与事件逃得过她的罗网。,地图中存在4个桑特拉（作为我方地图装置）,,,,,0/0,12,1,1,assets/images/stages/ro5_t_8.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_t_8.png,https://prts.wiki/w/ISW-SP 以逸待劳
+ISW-SP 作壁上观,ISW-SP,作壁上观,ro5_ev_2,坎诺特的挑战,,,基础,False,活动,NORMAL,普通,6,20,99,100,27,,12×9,4分25秒,为了应对你的任性他已经想了诸多方法，最新的这一招叫做：“以毒攻毒”。反正财物指定没救了，不如喝口茶，放任你们互相撕咬。,坎某人登场110秒后将雕伥变为似兽,,,,,2,11,1,0,assets/images/stages/ro5_ev_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_ev_2.png,https://prts.wiki/w/ISW-SP 作壁上观
+ISW-SP 劫罚,ISW-SP,劫罚,ro5_t_5,特殊挑战,,,基础,False,活动,NORMAL,普通,6,20,99,99,12,,10×9,0分0秒,"惹了大士清修，自然要遭点罪。想必经历这一劫，也就知道乱动手脚是什么后果了。
+<火灶>召唤“人间烟火”对沿途所有敌方单位造成真实伤害。
+<废弃火灶>召唤“饮露餐风”对所有沿途我方单位造成真实伤害。",,,,,,0/0,8,2,1,assets/images/stages/ro5_t_5.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_t_5.png,https://prts.wiki/w/ISW-SP 劫罚
+ISW-SP 喜从驮来,ISW-SP,喜从驮来,ro5_t_9_a,特殊挑战,,,基础,False,活动,NORMAL,普通,6,18,99,99,1,,12×8,0分0秒,寓意生长的棋局。“战略家”说生长就如驮兽散步，温驯而绵长。,关卡中可能会额外出现鸭爵/高普尼克/流泪小子/圆仔的其中1个，出场位置为第一行正数第二格，投出<鸭爵金币>进入此关不会出现以上敌人,,,,,0,9,0,0,assets/images/stages/ro5_t_9_a.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_t_9_a.png,https://prts.wiki/w/ISW-SP 喜从驮来
+ISW-SP 彻底失控,ISW-SP,彻底失控,ro5_t_9_c,特殊挑战,,,基础,False,活动,NORMAL,普通,6,18,99,99,51~52,,12×8,3分25秒,寓意存续的棋局。“战略家”说存续就如感染者悖论，想要活着，就免不了牺牲。,"地图原型参见：ISW-NO 失控
+投出<鸭爵金币>进入此关不再生成鸭爵/高普尼克/流泪小子/圆仔",,,,,0/0,13,0,1,assets/images/stages/ro5_t_9_c.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_t_9_c.png,https://prts.wiki/w/ISW-SP 彻底失控
+ISW-SP 循循善诱,ISW-SP,循循善诱,ro5_t_3,鸭爵与雇员,,,基础,False,活动,NORMAL,普通,6,10,99,100,14,,11×9,2分0秒,界园内严禁无证经商，正好抓这鼠辈去做典型案例。,,,,,,0/0,12,0,1,assets/images/stages/ro5_t_3.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_t_3.png,https://prts.wiki/w/ISW-SP 循循善诱
+ISW-SP 易易鸭鸭,ISW-SP,易易鸭鸭,ro5_t_4,鸭爵与雇员,,,基础,False,活动,NORMAL,普通,6,20,99,3,32,,13×9,3分27秒,这上架的鸭子一定暗中和易做了什么买卖，赶紧从实招来！,,,,,,0/0,16,0,1,assets/images/stages/ro5_t_4.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_t_4.png,https://prts.wiki/w/ISW-SP 易易鸭鸭
+ISW-SP 源源不断,ISW-SP,源源不断,ro5_t_1,鸭爵与雇员,,,基础,False,活动,NORMAL,普通,6,10,99,100,30,,10×7,1分34.5秒,"这熊霸乱丢的食物残渣吸引来许多源石虫，赶紧来个人告诉他，在界园不要乱扔垃圾！
+场地中有可以阻挡敌人行进路线的<碎石>
+场地中有夺取后可以治疗友方单位并对敌方造成法术伤害的<""留声机"">","L-44""留声机""技力上限提升至150",,,,,0/0,6,1,1,assets/images/stages/ro5_t_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_t_1.png,https://prts.wiki/w/ISW-SP 源源不断
+ISW-SP 生百相,ISW-SP,生百相,ro5_t_6,特殊挑战,,,基础,False,活动,NORMAL,普通,6,10,99,150,37,,10×7,1分30秒,在文明之中，坎诺特会用文明的手段待你。可如果你非要看他另一副面貌，他也会勉为其难应了你的请求。,坎某人登场90秒后将雕伥变为似兽,,,,,6,9,1,0,assets/images/stages/ro5_t_6.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_t_6.png,https://prts.wiki/w/ISW-SP 生百相
+ISW-SP 硅基伥的宴席,ISW-SP,硅基伥的宴席,ro5_t_9_b,特殊挑战,,,基础,False,活动,NORMAL,普通,6,10,99,100,25~27,,11×8,2分38秒,寓意繁殖的棋局。“战略家”说繁殖就如人造物成伥，即使拼劲全力，后果也难以预测。,"地图原型参见：ISW-NO 人造物狂欢节
+投出<鸭爵金币>进入此关不再生成鸭爵/高普尼克/流泪小子/圆仔",,,,,0/0,14,0,1,assets/images/stages/ro5_t_9_b.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_t_9_b.png,https://prts.wiki/w/ISW-SP 硅基伥的宴席
+ISW-SP 神游天外,ISW-SP,神游天外,ro5_ev_1,坎诺特的挑战,,,基础,False,活动,NORMAL,普通,6,10,99,150,31~32,,12×7,2分21秒,为什么梦中也有这位好商人，他是来赠送珍宝的吗？为什么笑纳了这些馈赠，他反而不开心？,坎某人登场158秒后将雕伥变为似兽,,,,,1,13,1,0,assets/images/stages/ro5_ev_1.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_ev_1.png,https://prts.wiki/w/ISW-SP 神游天外
+ISW-SP 闪闪发光,ISW-SP,闪闪发光,ro5_t_2,鸭爵与雇员,,,基础,False,活动,NORMAL,普通,6,10,99,100,27,,11×7,1分10秒,别以为靠虫子打掩护就能逃走，抓住那狗子！,浆果虫不会给予我方闪亮果实,,,,,0/0,7,0,1,assets/images/stages/ro5_t_2.jpg,https://torappu.prts.wiki/assets/map_preview/ro5_t_2.png,https://prts.wiki/w/ISW-SP 闪闪发光

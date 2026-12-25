@@ -1,0 +1,626 @@
+{{cbox2|lv=1|title=本页面的初始状态值不计入初始收藏品、固定分队与古今学识的影响。|text=正式开始调查时，由于分队选择和初始藏品会造成实际的初始状态值与原值有出入。}}
+{{cbox2|lv=1|text=除非特殊标注升级状态，可升级的分队效果不受难度限制，自动使用已解锁且可用的最高等级效果。}}
+{{#vardefine:lookbox|<span style="background: #15463b;color:#fff;padding-inline: 1em;border-radius: 50px;cursor: help;box-shadow: 0 2px 5px #15463b96;white-space: nowrap;">{{mdi|stop-circle}} 查看钱盒</span>}}
+==其一 春游==
+初始解锁
+===#1-1 浊酒澄金===
+<div class="nomobile">[[文件:集成战略_6_深入探索条目_1-1.png|缩略图]]</div>
+''这葫芦里的酒结了块，便是上好的金子。只是想要取用，还得废些脑子。''
+
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:#fff;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|6}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|0}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 初始钱盒
+|-
+! style="background: #000;" colspan=4|{{:岁的界园志异/通宝图标|rogue_5_copper_S_3|己任重|花钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_B_06|奇土生金|衡钱|数量=4}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_R_04|军屯垦|衡钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_R_11|火上之灶|花钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_S_8|孜孜不倦|花钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_R_08|茧成绢|花钱}}<br>+分队提供的通宝<hr>{{popup|图标={{#var:lookbox}}|交互=1|宽度=800|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=3|钱盒宽度=200|钱盒背景=#FDF7EE|分队通宝=yes
+|通宝2名称=己任重|通宝2图标=rogue_5_copper_S_3|通宝2币制=花钱
+|通宝3名称=奇土生金|通宝3图标=rogue_5_copper_B_06|通宝3币制=衡钱
+|通宝4名称=奇土生金|通宝4图标=rogue_5_copper_B_06|通宝4币制=衡钱
+|通宝5名称=奇土生金|通宝5图标=rogue_5_copper_B_06|通宝5币制=花钱
+|通宝6名称=奇土生金|通宝6图标=rogue_5_copper_B_06|通宝6币制=衡钱
+|通宝7名称=军屯垦|通宝7图标=rogue_5_copper_R_04|通宝7币制=衡钱
+|通宝8名称=火上之灶|通宝8图标=rogue_5_copper_R_11|通宝8币制=花钱
+|通宝9名称=孜孜不倦|通宝9图标=rogue_5_copper_S_8|通宝9币制=花钱
+|通宝10名称=茧成绢|通宝10图标=rogue_5_copper_R_08|通宝10币制=花钱
+}}}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;--color-base:white;white-space:normal; width:min(500px, 100%);--theme-color:#6be9c8;--change-color:#1f8874;"
+|-
+|colspan = 2 style="color:var(--theme-color);"|'''调查条件'''
+|-
+|style="background: var(--theme-color); color: #2f2f2f;" width=120px|'''调查目标'''
+|累计获得320源石锭
+|-
+|style="color:var(--theme-color);"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:var(--theme-color);"|'''初始持有收藏品'''
+|style="background:var(--change-color);"|{{收藏品/快捷图标|170|岁的界园志异|width=40|relink=珍玩集册|iconId=rogue_5_relic_legacy_41}}
+|-
+|style="color:var(--theme-color);"|'''可用分队'''
+|style="background:var(--change-color);"|{{mdi|cancel}} 不包括下列分队：<br>后勤 / 花团锦簇 / 棋行险着 / 岁影回音<br>知学 / 商贾<br>{{mdi|pin|rotate=45}} 游客分队：上限升级①
+|-
+|style="color:var(--theme-color);"|'''特殊环境'''
+|style="background:var(--change-color);"|{{mdi|medical-bag}} 宝葫芦/铁葫芦的生命值+200%
+|-
+|colspan = 2 style="color:var(--theme-color); font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|聚合剂|1|50px}}{{道具图标|炽合金块|2|50px}}{{道具图标|中级作战记录|12|50px}}{{道具图标|龙门币|1.2万|50px}}{{道具图标|技巧概要·卷1|18|50px}}
+|}
+
+===#1-2 炽吾通宝===
+<div class="nomobile">[[文件:集成战略_6_深入探索条目_1-2.png|缩略图]]</div>
+''一把火烧红了通宝，也烧乱了界园。''
+
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:#fff;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|10}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|8}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 初始钱盒
+|-
+! style="background: #000;" colspan=4|{{:岁的界园志异/通宝图标|link=岁的界园志异/藏钱木盒#寒窗志|rogue_5_copper_F_12|寒窗志|厉钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_F_15|战血流|厉钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_F_16|遇良弈|厉钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_F_17|隐市忧|厉钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_F_18|法与律|厉钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_F_19|两江春|厉钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_F_20|凡物变|厉钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_F_22|神农守|厉钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_F_24|一字落|厉钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_F_27|恣狂情|厉钱}}<br>+分队提供的通宝<hr>{{popup|图标={{#var:lookbox}}|交互=1|宽度=800|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=4|钱盒宽度=200|钱盒背景=#FDF7EE|分队通宝=yes
+|通宝2名称=寒窗志|通宝2图标=rogue_5_copper_F_12|通宝2币制=厉钱
+|通宝3名称=战血流|通宝3图标=rogue_5_copper_F_15|通宝3币制=厉钱
+|通宝4名称=遇良弈|通宝4图标=rogue_5_copper_F_16|通宝4币制=厉钱
+|通宝5名称=隐市忧|通宝5图标=rogue_5_copper_F_17|通宝5币制=厉钱
+|通宝6名称=法与律|通宝6图标=rogue_5_copper_F_18|通宝6币制=厉钱
+|通宝7名称=两江春|通宝7图标=rogue_5_copper_F_19|通宝7币制=厉钱
+|通宝8名称=凡物变|通宝8图标=rogue_5_copper_F_20|通宝8币制=厉钱
+|通宝9名称=神农守|通宝9图标=rogue_5_copper_F_22|通宝9币制=厉钱
+|通宝10名称=一字落|通宝10图标=rogue_5_copper_F_24|通宝10币制=厉钱
+|通宝11名称=恣狂情|通宝11图标=rogue_5_copper_F_27|通宝11币制=厉钱
+}}}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;--color-base:white;white-space:normal; width:min(500px, 100%);--theme-color:#6be9c8;--change-color:#1f8874;"
+|-
+|colspan = 2 style="color:var(--theme-color);"|'''调查条件'''
+|-
+|style="background: var(--theme-color); color: #2f2f2f;" width=120px|'''调查目标'''
+|遭遇{{修正|原文=紧急作战|紧急作战节点|group=注|原因=6}}4次
+|-
+|style="color:var(--theme-color);"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:var(--theme-color);"|'''初始持有收藏品'''
+|style="background:var(--change-color);"|无
+|-
+|style="color:var(--theme-color);"|'''可用分队'''
+|style="background:var(--change-color);"|{{mdi|pin|rotate=45}} 指挥(固定初始) / 特勤(固定初始) / 所有职业战术·突破分队<br>高规格分队(固定初始) / 游客分队(固定升级①)
+|-
+|style="color:var(--theme-color);"|'''特殊环境'''
+|style="background:var(--change-color);"|{{mdi|arrow-up}} 紧急作战出现的概率提升<br>{{mdi|hand-extended|rotate=180}} 岁兽残识：所有<筹谋>节点替换为<拾遗>
+|-
+|colspan = 2 style="color:var(--theme-color); font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|D32钢|1|50px}}{{道具图标|酮阵列|2|50px}}{{道具图标|中级作战记录|12|50px}}{{道具图标|龙门币|1.2万|50px}}{{道具图标|技巧概要·卷1|18|50px}}
+|}
+<references group=注/>
+
+==其二 夏游==
+{{mdi|lock-open-variant}} 通过【春游】中任意一个探索条目后解锁。
+===#2-1 财如泉涌===
+<div class="nomobile">[[文件:集成战略_6_深入探索条目_2-1.png|缩略图]]</div>
+''把钱财花光，把钱眼堵上。''
+
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:#fff;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|6}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|200}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 初始钱盒
+|-
+! style="background: #000;" colspan=4|{{:岁的界园志异/通宝图标|rogue_5_copper_R_14|触锁代币|衡钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_S_7|商路难行|厉钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_R_06|诡意代币|衡钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_E_28|烽火台|花钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_R_05|安硕鼷|厉钱}}<br>（均附有品相【巡游】）<br>+分队提供的通宝<hr>{{popup|图标={{#var:lookbox}}|交互=1|宽度=800|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=200|钱盒背景=#FDF7EE|分队通宝=yes
+|通宝2名称=触锁代币|通宝2图标=rogue_5_copper_R_14|通宝2币制=衡钱|通宝2品相=巡游
+|通宝3名称=商路难行|通宝3图标=rogue_5_copper_S_7|通宝3币制=厉钱|通宝3品相=巡游
+|通宝4名称=诡意代币|通宝4图标=rogue_5_copper_R_06|通宝4币制=衡钱|通宝4品相=巡游
+|通宝5名称=烽火台|通宝5图标=rogue_5_copper_E_28|通宝5币制=花钱|通宝5品相=巡游
+|通宝6名称=安硕鼷|通宝6图标=rogue_5_copper_R_05|通宝6币制=厉钱|通宝6品相=巡游
+}}}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;--color-base:white;white-space:normal; width:min(500px, 100%);--theme-color:#6be9c8;--change-color:#1f8874;"
+|-
+|colspan = 2 style="color:var(--theme-color);"|'''调查条件'''
+|-
+|style="background: var(--theme-color); color: #2f2f2f;" width=120px|'''调查目标'''
+|累计消耗200源石锭
+|-
+|style="color:var(--theme-color);"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:var(--theme-color);"|'''初始持有收藏品'''
+|style="background:var(--change-color);"|无
+|-
+|style="color:var(--theme-color);"|'''可用分队'''
+|style="background:var(--change-color);"|{{mdi|cancel}} 不包括下列分队：<br>花团锦簇 / 棋行险着 / 岁影回音<br>知学 / 商贾<br>{{mdi|pin|rotate=45}} 游客分队：上限升级①
+|-
+|style="color:var(--theme-color);"|'''特殊环境'''
+|style="background:var(--change-color);"|{{mdi|image-broken-variant}} 宝葫芦/铁葫芦的生命值-50%<br>{{mdi|arrow-up}} 诡意行商出现的概率提升<br>{{mdi|arrow-down}} 作战/紧急作战出现的概率降低
+|-
+|colspan = 2 style="color:var(--theme-color); font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|烧结核凝晶|1|50px}}{{道具图标|RMA70-24|3|50px}}{{道具图标|中级作战记录|12|50px}}{{道具图标|龙门币|1.2万|50px}}{{道具图标|技巧概要·卷1|18|50px}}
+|}
+
+===#2-2 千秋满粟===
+<div class="nomobile">[[文件:集成战略_6_深入探索条目_2-2.png|缩略图]]</div>
+''若是吃好了，就来消消食吧。''
+
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:#fff;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|10}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|8}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 初始钱盒
+|-
+! style="background: #000;" colspan=4|{{:岁的界园志异/通宝图标|rogue_5_copper_B_09|火灼土沃|花钱|数量=7}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_U_8|修性情|花钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_U_9|心无患|花钱}}<br>+分队提供的通宝<hr>{{popup|图标={{#var:lookbox}}|交互=1|宽度=800|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=3|钱盒宽度=200|钱盒背景=#FDF7EE|分队通宝=yes
+|通宝2名称=火灼土沃|通宝2图标=rogue_5_copper_B_09|通宝2币制=花钱
+|通宝3名称=火灼土沃|通宝3图标=rogue_5_copper_B_09|通宝3币制=花钱
+|通宝4名称=火灼土沃|通宝4图标=rogue_5_copper_B_09|通宝4币制=花钱
+|通宝5名称=火灼土沃|通宝5图标=rogue_5_copper_B_09|通宝5币制=花钱
+|通宝6名称=火灼土沃|通宝6图标=rogue_5_copper_B_09|通宝6币制=花钱
+|通宝7名称=火灼土沃|通宝7图标=rogue_5_copper_B_09|通宝7币制=花钱
+|通宝8名称=火灼土沃|通宝8图标=rogue_5_copper_B_09|通宝8币制=花钱
+|通宝9名称=修性情|通宝9图标=rogue_5_copper_U_8|通宝9币制=花钱
+|通宝10名称=心无患|通宝10图标=rogue_5_copper_U_9|通宝10币制=花钱
+}}}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;--color-base:white;white-space:normal; width:min(500px, 100%);--theme-color:#6be9c8;--change-color:#1f8874;"
+|-
+|colspan = 2 style="color:var(--theme-color);"|'''调查条件'''
+|-
+|style="background: var(--theme-color); color: #2f2f2f;" width=120px|'''调查目标'''
+|在{{修正|原文=非作战节点|非作战|group=注|原因=6}}累计消耗24点目标生命
+|-
+|style="color:var(--theme-color);"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:var(--theme-color);"|'''初始持有收藏品'''
+|style="background:var(--change-color);"|{{收藏品/快捷图标|046|岁的界园志异|width=40|relink=珍玩集册|iconId=rogue_5_relic_legacy_128}}
+|-
+|style="color:var(--theme-color);"|'''可用分队'''
+|style="background:var(--change-color);"|{{mdi|cancel}} 不包括下列分队：<br>花团锦簇 / 棋行险着 / 岁影回音<br>知学 / 商贾<br>{{mdi|pin|rotate=45}} 游客分队：上限升级①
+|-
+|style="color:var(--theme-color);"|'''特殊环境'''
+|style="background:var(--change-color);"|{{mdi|dots-grid}} 是非境发生变化：<br>节点范围5×5，节点总数25<br>所有<祸乱>和常规<杂疑>替换为<拾遗>
+|-
+|colspan = 2 style="color:var(--theme-color); font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|重相位对映体|1|50px}}{{道具图标|晶体电路|2|50px}}{{道具图标|中级作战记录|12|50px}}{{道具图标|龙门币|1.2万|50px}}{{道具图标|技巧概要·卷1|18|50px}}
+|}
+<references group=注/>
+
+===#2-3 花开富贵===
+<div class="nomobile">[[文件:集成战略_6_深入探索条目_2-3.png|缩略图]]</div>
+''落花盖住了青砖，想必这趟行仪是一路顺遂。''
+
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:#fff;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|4}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 初始钱盒
+|-
+! style="background: #000;" colspan=4|<请君入园·3~6>初始钱盒，除分队通宝外均附有品相【易花】<br>+分队提供的通宝<hr>{{popup|图标={{#var:lookbox}}|交互=1|宽度=800|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=3|钱盒宽度=200|钱盒背景=#FDF7EE|分队通宝=yes
+|通宝2名称=奇土生金|通宝2图标=rogue_5_copper_B_06|通宝2币制=衡钱|通宝2品相=易花
+|通宝3名称=水生木护|通宝3图标=rogue_5_copper_B_07|通宝3币制=衡钱|通宝3品相=易花
+|通宝4名称=金寒水衍|通宝4图标=rogue_5_copper_B_08|通宝4币制=衡钱|通宝4品相=易花
+|通宝5名称=火灼土沃|通宝5图标=rogue_5_copper_B_09|通宝5币制=花钱|通宝5品相=易花
+|通宝6名称=大炎通宝|通宝6图标=rogue_5_copper_B_01|通宝6币制=衡钱|通宝6品相=易花
+|通宝7名称=大炎通宝|通宝7图标=rogue_5_copper_B_01|通宝7币制=衡钱|通宝7品相=易花
+|通宝8名称=大炎通宝|通宝8图标=rogue_5_copper_B_01|通宝8币制=衡钱|通宝8品相=易花
+|通宝9名称=大炎通宝|通宝9图标=rogue_5_copper_B_01|通宝9币制=衡钱|通宝9品相=易花
+|通宝10名称=投木炎延|通宝10图标=rogue_5_copper_B_10|通宝10币制=衡钱|通宝10品相=易花
+}}}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;--color-base:white;white-space:normal; width:min(500px, 100%);--theme-color:#6be9c8;--change-color:#1f8874;"
+|-
+|colspan = 2 style="color:var(--theme-color);"|'''调查条件'''
+|-
+|style="background: var(--theme-color); color: #2f2f2f;" width=120px|'''调查目标'''
+|到达第四层【汝吾门】
+|-
+|style="color:var(--theme-color);"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:var(--theme-color);"|'''初始持有收藏品'''
+|style="background:var(--change-color);"|{{收藏品/快捷图标|191|岁的界园志异|width=40|relink=珍玩集册|iconId=rogue_5_relic_speg_3}}{{收藏品/快捷图标|192|岁的界园志异|width=40|relink=珍玩集册|iconId=rogue_5_relic_speg_4}}
+|-
+|style="color:var(--theme-color);"|'''可用分队'''
+|style="background:var(--change-color);"|{{mdi|cancel}} 不包括下列分队：<br>花团锦簇 / 棋行险着 / 岁影回音<br>知学 / 商贾<br>{{mdi|pin|rotate=45}} 游客分队：上限升级①
+|-
+|style="color:var(--theme-color);"|'''特殊环境'''
+|style="background:var(--change-color);"|{{mdi|flower-poppy}} 常规获得的通宝必定附带品相【易花】
+|-
+|colspan = 2 style="color:var(--theme-color); font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|晶体电子单元|2|50px}}{{道具图标|精炼溶剂|3|50px}}{{道具图标|中级作战记录|12|50px}}{{道具图标|龙门币|1.2万|50px}}{{道具图标|技巧概要·卷1|18|50px}}
+|}
+
+==其三 秋游==
+{{mdi|lock-open-variant}} 通过【夏游】中任意一个探索条目后解锁。
+===#3-1 厉兵秣驮===
+<div class="nomobile">[[文件:集成战略_6_深入探索条目_3-1.png|缩略图]]</div>
+''厉风吹倒了门扉，想必这趟行仪是凶险万分。''
+
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:#fff;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|10}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|6}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 初始钱盒
+|-
+! style="background: #000;" colspan=4|<请君入园·3~6>初始钱盒，除分队通宝外均附有品相【易厉】<br>※其中一枚大炎通宝附有品相【易花】<br>+分队提供的通宝<hr>{{popup|图标={{#var:lookbox}}|交互=1|宽度=800|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=3|钱盒宽度=200|钱盒背景=#FDF7EE|分队通宝=yes
+|通宝2名称=奇土生金|通宝2图标=rogue_5_copper_B_06|通宝2币制=衡钱|通宝2品相=易厉
+|通宝3名称=水生木护|通宝3图标=rogue_5_copper_B_07|通宝3币制=衡钱|通宝3品相=易厉
+|通宝4名称=金寒水衍|通宝4图标=rogue_5_copper_B_08|通宝4币制=衡钱|通宝4品相=易厉
+|通宝5名称=火灼土沃|通宝5图标=rogue_5_copper_B_09|通宝5币制=花钱|通宝5品相=易厉
+|通宝6名称=大炎通宝|通宝6图标=rogue_5_copper_B_01|通宝6币制=衡钱|通宝6品相=易花
+|通宝7名称=大炎通宝|通宝7图标=rogue_5_copper_B_01|通宝7币制=衡钱|通宝7品相=易厉
+|通宝8名称=大炎通宝|通宝8图标=rogue_5_copper_B_01|通宝8币制=衡钱|通宝8品相=易厉
+|通宝9名称=大炎通宝|通宝9图标=rogue_5_copper_B_01|通宝9币制=衡钱|通宝9品相=易厉
+|通宝10名称=投木炎延|通宝10图标=rogue_5_copper_B_10|通宝10币制=衡钱|通宝10品相=易厉
+}}}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;--color-base:white;white-space:normal; width:min(500px, 100%);--theme-color:#6be9c8;--change-color:#1f8874;"
+|-
+|colspan = 2 style="color:var(--theme-color);"|'''调查条件'''
+|-
+|style="background: var(--theme-color); color: #2f2f2f;" width=120px|'''调查目标'''
+|到达第四层【汝吾门】
+|-
+|style="color:var(--theme-color);"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:var(--theme-color);"|'''初始持有收藏品'''
+|style="background:var(--change-color);"|{{收藏品/快捷图标|190|岁的界园志异|width=40|relink=珍玩集册|iconId=rogue_5_relic_speg_2}}{{收藏品/快捷图标|193|岁的界园志异|width=40|relink=珍玩集册|iconId=rogue_5_relic_speg_5}}{{收藏品/快捷图标|194|岁的界园志异|width=40|relink=珍玩集册|iconId=rogue_5_relic_speg_6}}
+|-
+|style="color:var(--theme-color);"|'''可用分队'''
+|style="background:var(--change-color);"|{{mdi|cancel}} 不包括下列分队：<br>花团锦簇 / 棋行险着 / 岁影回音<br>知学 / 商贾<br>{{mdi|pin|rotate=45}} 游客分队：上限升级①
+|-
+|style="color:var(--theme-color);"|'''特殊环境'''
+|style="background:var(--change-color);"|{{mdi|knife}} 常规获得的通宝必定附带品相【易厉】
+|-
+|colspan = 2 style="color:var(--theme-color); font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|聚合剂|1|50px}}{{道具图标|聚合凝胶|2|50px}}{{道具图标|中级作战记录|12|50px}}{{道具图标|龙门币|1.2万|50px}}{{道具图标|技巧概要·卷1|18|50px}}
+|}
+
+===#3-2 地生五霸===
+<div class="nomobile">[[文件:集成战略_6_深入探索条目_3-2.png|缩略图]]</div>
+''在“买通”小八界后，鸭爵开始环游界园，寻求新的投资项目。''
+
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:#fff;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|6}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 初始钱盒
+|-
+! style="background: #000;" colspan=4|{{:岁的界园志异/通宝图标|rogue_5_copper_B_06|奇土生金|衡钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_B_07|水生木护|衡钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_B_08|金寒水衍|衡钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_B_09|火灼土沃|花钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_B_10|投木炎延|衡钱}}
+{{:岁的界园志异/通宝图标|link=岁的界园志异/藏钱木盒#鸭爵金币|rogue_5_copper_S_1|鸭爵金币·改|花钱|bg=linear-gradient(90deg, #e25884, #399383)}}<br>+分队提供的通宝<hr>{{popup|图标={{#var:lookbox}}|交互=1|宽度=800|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=200|钱盒背景=#FDF7EE|分队通宝=yes
+|通宝2名称=奇土生金|通宝2图标=rogue_5_copper_B_06|通宝2币制=衡钱
+|通宝3名称=水生木护|通宝3图标=rogue_5_copper_B_07|通宝3币制=衡钱
+|通宝4名称=金寒水衍|通宝4图标=rogue_5_copper_B_08|通宝4币制=衡钱
+|通宝5名称=火灼土沃|通宝5图标=rogue_5_copper_B_09|通宝5币制=花钱
+|通宝6名称=投木炎延|通宝6图标=rogue_5_copper_B_10|通宝6币制=衡钱
+|通宝7名称=鸭爵金币·改|通宝7图标=rogue_5_copper_S_1|通宝7币制=花钱|通宝7link=岁的界园志异/藏钱木盒#鸭爵金币
+}}}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;--color-base:white;white-space:normal; width:min(500px, 100%);--theme-color:#6be9c8;--change-color:#1f8874;"
+|-
+|colspan = 2 style="color:var(--theme-color);"|'''调查条件'''
+|-
+|style="background: var(--theme-color); color: #2f2f2f;" width=120px|'''调查目标'''
+|击败流泪小子或鸭爵或高普尼克或圆仔或小八界，至少4次
+|-
+|style="color:var(--theme-color);"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:var(--theme-color);"|'''初始持有收藏品'''
+|style="background:var(--change-color);"|无
+|-
+|style="color:var(--theme-color);"|'''可用分队'''
+|style="background:var(--change-color);"|{{mdi|cancel}} 不包括下列分队：<br>花团锦簇 / 棋行险着 / 岁影回音<br>知学 / 商贾<br>{{mdi|pin|rotate=45}} 游客分队：上限升级①
+|-
+|style="color:var(--theme-color);"|'''特殊环境'''
+|style="background:var(--change-color);"|{{mdi|stop-circle}} 初始钱盒加入【鸭爵金币·改】<br>（同原版，但：必定被投出；不会变为大炎通宝；不可用于交换）<br>{{mdi|duck}} 鸭爵、高普尼克、流泪小子和圆仔的属性提升
+|-
+|colspan = 2 style="color:var(--theme-color); font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|D32钢|1|50px}}{{道具图标|转质盐聚块|2|50px}}{{道具图标|中级作战记录|12|50px}}{{道具图标|龙门币|1.2万|50px}}{{道具图标|技巧概要·卷1|18|50px}}
+|}
+
+===#3-3 人隐晦明===
+<div class="nomobile">[[文件:集成战略_6_深入探索条目_3-3.png|缩略图]]</div>
+''来人助我！''
+
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:#fff;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|6}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 初始钱盒
+|-
+! style="background: #000;" colspan=4|{{:岁的界园志异/通宝图标|rogue_5_copper_B_06|奇土生金|衡钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_B_07|水生木护|衡钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_B_08|金寒水衍|衡钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_B_09|火灼土沃|花钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_B_10|投木炎延|衡钱}}
+{{:岁的界园志异/通宝图标|link=岁的界园志异/藏钱木盒#圣诏封神|rogue_5_copper_S_4|圣诏封神·改|花钱|bg=linear-gradient(90deg, #e25884, #399383)}}<br>+分队提供的通宝<hr>{{popup|图标={{#var:lookbox}}|交互=1|宽度=800|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=200|钱盒背景=#FDF7EE|分队通宝=yes
+|通宝2名称=奇土生金|通宝2图标=rogue_5_copper_B_06|通宝2币制=衡钱
+|通宝3名称=水生木护|通宝3图标=rogue_5_copper_B_07|通宝3币制=衡钱
+|通宝4名称=金寒水衍|通宝4图标=rogue_5_copper_B_08|通宝4币制=衡钱
+|通宝5名称=火灼土沃|通宝5图标=rogue_5_copper_B_09|通宝5币制=花钱
+|通宝6名称=投木炎延|通宝6图标=rogue_5_copper_B_10|通宝6币制=衡钱
+|通宝7名称=圣诏封神·改|通宝7图标=rogue_5_copper_S_4|通宝7币制=花钱|通宝7link=岁的界园志异/藏钱木盒#圣诏封神
+}}}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;--color-base:white;white-space:normal; width:min(500px, 100%);--theme-color:#6be9c8;--change-color:#1f8874;"
+|-
+|colspan = 2 style="color:var(--theme-color);"|'''调查条件'''
+|-
+|style="background: var(--theme-color); color: #2f2f2f;" width=120px|'''调查目标'''
+|到达第四层【汝吾门】
+|-
+|style="color:var(--theme-color);"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:var(--theme-color);"|'''初始持有收藏品'''
+|style="background:var(--change-color);"|无
+|-
+|style="color:var(--theme-color);"|'''可用分队'''
+|style="background:var(--change-color);"|{{mdi|cancel}} 不包括下列分队：<br>花团锦簇 / 棋行险着 / 岁影回音<br>知学 / 商贾<br>{{mdi|pin|rotate=45}} 游客分队：上限升级①
+|-
+|style="color:var(--theme-color);"|'''特殊环境'''
+|style="background:var(--change-color);"|{{mdi|stop-circle}} 初始钱盒加入【圣诏封神·改】<br>（同原版，但：必定被投出；不会变为大炎通宝；不可用于交换）<br>{{mdi|alert-rhombus-outline}} 燃烛时，招募与进阶干员需要的希望+2且不低于2
+|-
+|colspan = 2 style="color:var(--theme-color); font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|晶体电子单元|1|50px}}{{道具图标|提纯源岩|3|50px}}{{道具图标|中级作战记录|12|50px}}{{道具图标|龙门币|1.2万|50px}}{{道具图标|技巧概要·卷1|18|50px}}
+|}
+
+==其四 冬游==
+{{mdi|lock-open-variant}} 通过【秋游】中任意一个探索条目后解锁。
+===#4-1 园外有天===
+<div class="nomobile">[[文件:集成战略_6_深入探索条目_4-1.png|缩略图]]</div>
+''今日岁气正盛，正是神游天外的好时机。''
+
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:#fff;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|6}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|8}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 初始钱盒
+|-
+! style="background: #000;" colspan=4|{{:岁的界园志异/通宝图标|rogue_5_copper_B_06|奇土生金|衡钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_B_07|水生木护|衡钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_B_08|金寒水衍|衡钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_B_09|火灼土沃|花钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_B_10|投木炎延|衡钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_U_6|载道远|花钱}}<br>+分队提供的通宝<hr>{{popup|图标={{#var:lookbox}}|交互=1|宽度=800|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=2|钱盒宽度=200|钱盒背景=#FDF7EE|分队通宝=yes
+|通宝2名称=奇土生金|通宝2图标=rogue_5_copper_B_06|通宝2币制=衡钱
+|通宝3名称=水生木护|通宝3图标=rogue_5_copper_B_07|通宝3币制=衡钱
+|通宝4名称=金寒水衍|通宝4图标=rogue_5_copper_B_08|通宝4币制=衡钱
+|通宝5名称=火灼土沃|通宝5图标=rogue_5_copper_B_09|通宝5币制=花钱
+|通宝6名称=投木炎延|通宝6图标=rogue_5_copper_B_10|通宝6币制=衡钱
+|通宝7名称=载道远|通宝7图标=rogue_5_copper_U_6|通宝7币制=花钱
+}}}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;--color-base:white;white-space:normal; width:min(500px, 100%);--theme-color:#6be9c8;--change-color:#1f8874;"
+|-
+|colspan = 2 style="color:var(--theme-color);"|'''调查条件'''
+|-
+|style="background: var(--theme-color); color: #2f2f2f;" width=120px|'''调查目标'''
+|探明35个岁兽残识中的节点<br>※包括起点节点；仅需揭晓即可，无需前往
+|-
+|style="color:var(--theme-color);"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:var(--theme-color);"|'''初始持有收藏品'''
+|style="background:var(--change-color);"|{{收藏品/快捷图标|180|岁的界园志异|width=40|relink=珍玩集册|iconId=rogue_5_relic_explore_1}}{{收藏品/快捷图标|182|岁的界园志异|width=40|relink=珍玩集册|iconId=rogue_5_relic_explore_3}}
+|-
+|style="color:var(--theme-color);"|'''可用分队'''
+|style="background:var(--change-color);"|{{mdi|cancel}} 不包括下列分队：<br>花团锦簇 / 棋行险着 / 岁影回音<br>知学 / 商贾<br>{{mdi|pin|rotate=45}} 游客分队：上限升级①
+|-
+|style="color:var(--theme-color);"|'''特殊环境'''
+|style="background:var(--change-color);"|{{mdi|fire}} 离开<是非境>时，剩余烛火保留为特殊烛火<br>（仅可在<是非境>中使用，不优先消耗且不可在事件中消耗）<br>{{mdi|dots-grid}} 是非境：含起点节点在内，节点总数固定为35
+|-
+|colspan = 2 style="color:var(--theme-color); font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|烧结核凝晶|1|50px}}{{道具图标|切削原液|2|50px}}{{道具图标|中级作战记录|12|50px}}{{道具图标|龙门币|1.2万|50px}}{{道具图标|技巧概要·卷1|18|50px}}
+|}
+
+===#4-2 万象伶仃===
+<div class="nomobile">[[文件:集成战略_6_深入探索条目_4-2.png|缩略图]]</div>
+''易迎接大哥时为园子做的布置，你也要试试吗？''
+
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:#fff;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|6}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|8}}
+|-
+! style="background: #000;" colspan=4| {{mdi|stop-circle|color=#73e5c2}} 初始钱盒
+|-
+! style="background: #000;" colspan=4|{{:岁的界园志异/通宝图标|rogue_5_copper_F_14|慧避灾|衡钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_B_07|水生木护|衡钱|数量=6}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_R_02|塞上月|衡钱}}
+{{:岁的界园志异/通宝图标|rogue_5_copper_R_10|平沙之盾|花钱}}<br>+分队提供的通宝<hr>{{popup|图标={{#var:lookbox}}|交互=1|宽度=800|内容=
+{{:岁的界园志异/钱盒预览|钱盒长度=3|钱盒宽度=200|钱盒背景=#FDF7EE|分队通宝=yes
+|通宝2名称=塞上月|通宝2图标=rogue_5_copper_R_02|通宝2币制=衡钱
+|通宝3名称=水生木护|通宝3图标=rogue_5_copper_B_07|通宝3币制=衡钱
+|通宝4名称=水生木护|通宝4图标=rogue_5_copper_B_07|通宝4币制=衡钱
+|通宝5名称=水生木护|通宝5图标=rogue_5_copper_B_07|通宝5币制=衡钱
+|通宝6名称=水生木护|通宝6图标=rogue_5_copper_B_07|通宝6币制=衡钱
+|通宝7名称=水生木护|通宝7图标=rogue_5_copper_B_07|通宝7币制=衡钱
+|通宝8名称=水生木护|通宝8图标=rogue_5_copper_B_07|通宝8币制=衡钱
+|通宝9名称=慧避灾|通宝9图标=rogue_5_copper_F_14|通宝9币制=衡钱
+|通宝10名称=平沙之盾|通宝10图标=rogue_5_copper_R_10|通宝10币制=花钱
+}}}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;--color-base:white;white-space:normal; width:min(500px, 100%);--theme-color:#6be9c8;--change-color:#1f8874;"
+|-
+|colspan = 2 style="color:var(--theme-color);"|'''调查条件'''
+|-
+|style="background: var(--theme-color); color: #2f2f2f;" width=120px|'''调查目标'''
+|使20个敌人进入目标点
+|-
+|style="color:var(--theme-color);"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:var(--theme-color);"|'''初始持有收藏品'''
+|style="background:var(--change-color);"|{{收藏品/快捷图标|190|岁的界园志异|width=40|relink=珍玩集册|iconId=rogue_5_relic_speg_2}}
+|-
+|style="color:var(--theme-color);"|'''可用分队'''
+|style="background:var(--change-color);"|{{mdi|cancel}} 不包括下列分队：<br>花团锦簇 / 棋行险着 / 岁影回音<br>知学 / 商贾<br>{{mdi|pin|rotate=45}} 游客分队：上限升级①
+|-
+|style="color:var(--theme-color);"|'''特殊环境'''
+|style="background:var(--change-color);"|{{mdi|emoticon-devil}} 所有敌人的防御力、法抗和移动速度上升
+|-
+|colspan = 2 style="color:var(--theme-color); font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|重相位对映体|2|50px}}{{道具图标|异铁块|3|50px}}{{道具图标|中级作战记录|12|50px}}{{道具图标|龙门币|1.2万|50px}}{{道具图标|技巧概要·卷1|18|50px}}
+|}<noinclude>{{#widget:style|style=
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*=";color: #2f2f2f;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*=" color: #2f2f2f;" i]:not([style*="background" i]),
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*="; color: #2f2f2f;" i]:not([style*="background" i]) {
+  color: #f0f0f0 !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*=";color: #2f2f2f;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*=" color: #2f2f2f;" i]:not([style*="background" i]),
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*="; color: #2f2f2f;" i]:not([style*="background" i]) {
+    color: #f0f0f0 !important;
+  }
+}
+/* theme-os:end */
+}}</noinclude>

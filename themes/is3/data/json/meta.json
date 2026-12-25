@@ -1,0 +1,52 @@
+{
+  "theme_cn": "水月与深蓝之树",
+  "theme_en": "Mizuki & Caerula Arbor",
+  "subtitle": "MIZUKI & CAERULA ARBOR",
+  "abbrev": "IS3 / 集成战略 #3",
+  "cn_release": "2022-09-27 16:00:00",
+  "cn_end": "2023-06-01 03:59:59",
+  "final_update_cn": "2025-02-20（集成回顾：潮起潮又起）",
+  "unlock": "通关主线关卡 3-8",
+  "prts_url": "https://prts.wiki/w/水月与深蓝之树",
+  "sources": [
+    "PRTS Wiki (中文, primary): https://prts.wiki/w/水月与深蓝之树 (action=parse wikitext+text)",
+    "PRTS Wiki 子页面: /事件一览, /生物制品陈设, /深蓝记录仪, /深入探索, /追忆映射, /关卡敌人数量速查",
+    "PRTS Wiki 关卡一览/活动关卡#水月与深蓝之树 (60 stage pages)",
+    "PRTS Wiki API action=query allpages/prefix discovery + imageinfo for image URLs"
+  ],
+  "source_urls": [
+    "https://prts.wiki/w/水月与深蓝之树",
+    "https://prts.wiki/w/水月与深蓝之树/事件一览",
+    "https://prts.wiki/w/水月与深蓝之树/生物制品陈设",
+    "https://prts.wiki/w/水月与深蓝之树/深蓝记录仪",
+    "https://prts.wiki/w/水月与深蓝之树/深入探索",
+    "https://prts.wiki/w/水月与深蓝之树/追忆映射",
+    "https://prts.wiki/w/水月与深蓝之树/关卡敌人数量速查",
+    "https://prts.wiki/w/关卡一览/活动关卡"
+  ],
+  "counts": {
+    "events": 53,
+    "event_scenes": 210,
+    "event_options_all_scenes": 266,
+    "collectibles": 262,
+    "stages": 60,
+    "stage_enemy_entries": 523,
+    "unique_enemies": 202,
+    "endings": 4,
+    "regions": 7,
+    "difficulties": 20,
+    "squads": 13,
+    "inspirations": 7,
+    "rejections_base": 4,
+    "rejections_combo": 6,
+    "calls": 8,
+    "inspirations_plus": 8,
+    "rejections_plus": 4,
+    "deep_exploration_entries": 12,
+    "monthly_mappings": 8,
+    "ecology_reward_levels": 170,
+    "images_in_manifest": 363
+  },
+  "image_manifest": "assets/images/manifest.json",
+  "notes": "Feeds: PRTS Chinese wikitext archived under raw/. Content reflects final state of the theme (including 2025-02-20 集成回顾 update). Text/values should be verified against in-game screens where PRTS marks data as inferred (e.g. prices)."
+}

@@ -1,0 +1,750 @@
+{{cbox2|lv=1|title=本页面的初始状态值不计入初始收藏品、固定分队与认知塑造的影响。|text=正式开始调查时，由于分队选择和初始藏品会造成实际的初始状态值与原值有出入。}}
+==Set 1 深度排异==
+===#1-1 感知流逝===
+<div class="nomobile">[[文件:集成战略_3_深入调查条目_1-1.png|缩略图]]</div>
+''直到伤口开始愈合，疼痛的信号才刚刚传递到脑中。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#94bcff;"|'''调查条件'''
+|-
+|style="background: #94bcff; color: #2f2f2f;" width=120px|'''调查目标'''
+|到达第五层
+|-
+|style="color:#94bcff;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#94bcff;"|'''初始持有收藏品'''
+|style="background:#00348b;"|{{收藏品/快捷图标|115|水月与深蓝之树|width=40|relink=生物制品陈设}}
+|-
+|style="color:#94bcff;"|'''可用分队'''
+|无限制
+|-
+|style="color:#94bcff;"|'''特殊环境'''
+|style="background:#00348b;"|{{fa|bolt}} 排异反应【神经退行】升级为【神经退行+】<br>出现排异反应的场合必定会出现【神经退行+】<br>{{fa|fire}} 初始灯火-30，战斗损伤结算后额外-5灯火
+|-
+|colspan = 2 style="color:#94bcff; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|聚合剂|1|50px}}{{道具图标|精炼溶剂|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#1-2 畸变加剧===
+<div class="nomobile">[[文件:集成战略_3_深入调查条目_1-2.png|缩略图]]</div>
+''畸变程度加深，思维仍旧敏锐。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#94bcff;"|'''调查条件'''
+|-
+|style="background: #94bcff; color: #2f2f2f;" width=120px|'''调查目标'''
+|累计招募15名干员
+|-
+|style="color:#94bcff;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#94bcff;"|'''初始持有收藏品'''
+|style="background:#00348b;"|{{收藏品/快捷图标|189|水月与深蓝之树|width=40|relink=生物制品陈设}}{{收藏品/快捷图标|190|水月与深蓝之树|width=40|relink=生物制品陈设}}
+|-
+|style="color:#94bcff;"|'''可用分队'''
+|无限制
+|-
+|style="color:#94bcff;"|'''特殊环境'''
+|style="background:#00348b;"|{{fa|bolt}} 排异反应【血肉畸变】升级为【血肉畸变+】<br>出现排异反应的场合必定会出现【血肉畸变+】<br>{{fa|fire}} 初始灯火-30，战斗损伤结算后额外-5灯火
+|-
+|colspan = 2 style="color:#94bcff; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|双极纳米片|1|50px}}{{道具图标|酮阵列|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#1-3 肾上腺素飙升===
+<div class="nomobile">[[文件:集成战略_3_深入调查条目_1-3.png|缩略图]]</div>
+''血液流失激发生存本能，胜利与溃退仅有一线之隔。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|32}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#94bcff;"|'''调查条件'''
+|-
+|style="background: #94bcff; color: #2f2f2f;" width=120px|'''调查目标'''
+|累计获得50源石锭
+|-
+|style="color:#94bcff;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#94bcff;"|'''初始持有收藏品'''
+|style="background:#00348b;"|{{收藏品/快捷图标|207|水月与深蓝之树|width=40|relink=生物制品陈设}}{{收藏品/快捷图标|208|水月与深蓝之树|width=40|relink=生物制品陈设}}
+|-
+|style="color:#94bcff;"|'''可用分队'''
+|无限制
+|-
+|style="color:#94bcff;"|'''特殊环境'''
+|style="background:#00348b;"|{{fa|bolt}} 排异反应【造血障碍】升级为【造血障碍+】<br>出现排异反应的场合必定会出现【造血障碍+】<br>{{fa|fire}} 初始灯火-30，战斗损伤结算后额外-5灯火
+|-
+|colspan = 2 style="color:#94bcff; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|D32钢|1|50px}}{{道具图标|晶体电路|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#1-4 躁狂===
+<div class="nomobile">[[文件:集成战略_3_深入调查条目_1-4.png|缩略图]]</div>
+''当有序成为一种假说……''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#94bcff;"|'''调查条件'''
+|-
+|style="background: #94bcff; color: #2f2f2f;" width=120px|'''调查目标'''
+|累计使用三把钥匙
+|-
+|style="color:#94bcff;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#94bcff;"|'''初始持有收藏品'''
+|style="background:#00348b;"|{{收藏品/快捷图标|194|水月与深蓝之树|width=40|relink=生物制品陈设}}
+|-
+|style="color:#94bcff;"|'''可用分队'''
+|无限制
+|-
+|style="color:#94bcff;"|'''特殊环境'''
+|style="background:#00348b;"|{{fa|bolt}} 排异反应【专注失调】升级为【专注失调+】<br>出现排异反应的场合必定会出现【专注失调+】<br>{{fa|fire}} 初始灯火-30，战斗损伤结算后额外-5灯火
+|-
+|colspan = 2 style="color:#94bcff; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|晶体电子单元|1|50px}}{{道具图标|三水锰矿|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+==Set 2 倾听呼唤==
+{{Cbox2|lv=1|title=本类别调查条目的【深入海洋】判定调整为更容易获得{{color|#1C77A2|启示}}的情形：|text=
+<div class="ak-table-scroll">
+{{{!}} class="wikitable" style="text-align:center;white-space:normal;display:table;"
+!colspan=2{{!}}深入海洋：掷骰检定+
+!colspan=12{{!}}骰子点数范围
+{{!}}-
+!灯火值 {{!}}{{!}} 灯火状态
+! 1 {{!}}{{!}} 2 {{!}}{{!}} 3 {{!}}{{!}} 4 {{!}}{{!}} 5 {{!}}{{!}}style="background:#99FFFF;"{{!}}6{{!}}{{!}} 7 {{!}}{{!}}style="background:#0033FF;"{{!}}{{color|white|8}}{{!}}{{!}} 9 {{!}}{{!}} 10 {{!}}{{!}} 11 {{!}}{{!}}style="background:#FF6600;"{{!}}{{color|white|12}}
+{{!}}-
+{{!}} 100 {{!}}{{!}} '''通明'''
+{{!}} colspan=5 {{!}} {{color|#008093|'''一帆风顺'''}}
+{{!}} colspan=7 {{!}} {{color|#008093|'''好运相随'''}}
+{{!}}-
+{{!}} 50~99 {{!}}{{!}} '''摇曳''' 
+{{!}} colspan=3 {{!}} {{color|#814fb4|'''一波三折'''}}
+{{!}} colspan=2 {{!}} {{color|#008093|'''一帆风顺'''}}
+{{!}} colspan=7 {{!}} {{color|#008093|'''好运相随'''}}
+{{!}}-
+{{!}} 1~49 {{!}}{{!}} '''暗淡'''
+{{!}} colspan=5 {{!}} {{color|#814fb4|'''一波三折'''}}
+{{!}} colspan=7 {{!}} {{color|#008093|'''好运相随'''}}
+{{!}}-
+{{!}} 0 {{!}}{{!}} '''寂灭'''
+{{!}} colspan=5 {{!}} {{color|#814fb4|'''厄运缠身'''}}
+{{!}} colspan=2 {{!}} {{color|#814fb4|'''一波三折'''}}
+{{!}} colspan=5 {{!}} {{color|#008093|'''好运相随'''}}
+{{!}}}
+</div>
+{{{!}} class="wikitable" style="text-align:center;white-space:normal;display:table;"
+!colspan=2{{!}}检定结果与符号认知
+{{!}}-
+{{!}}{{color|#008093|'''好运相随'''}}
+{{!}}获得1个{{color|#1C77A2|'''启示'''}}（优先获得{{color|#1C77A2|'''启示+'''}}）
+{{!}}-
+{{!}}{{color|#008093|'''一帆风顺'''}}
+{{!}}''无事发生''
+{{!}}-
+{{!}}{{color|#814fb4|'''一波三折'''}}
+{{!}}1名未受影响的干员产生{{color|#9167A8|'''排异反应'''}}
+{{!}}-
+{{!}}{{color|#814fb4|'''厄运缠身'''}}
+{{!}}2名未受影响的干员产生{{color|#9167A8|'''排异反应'''}}
+{{!}}}
+}}
+===#2-1 泰拉的晨曦===
+<div class="nomobile">[[文件:集成战略_3_深入调查条目_2-1.png|缩略图]]</div>
+''愿泰拉赐予我们眺望远方的勇气。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|16}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#94bcff;"|'''调查条件'''
+|-
+|style="background: #94bcff; color: #2f2f2f;" width=120px|'''调查目标'''
+|累计消耗7枚骰子
+|-
+|style="color:#94bcff;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#94bcff;"|'''初始持有收藏品'''
+|style="background:#00348b;"|{{收藏品/快捷图标|196|水月与深蓝之树|width=40|relink=生物制品陈设}}
+|-
+|style="color:#94bcff;"|'''可用分队'''
+|无限制
+|-
+|style="color:#94bcff;"|'''特殊环境'''
+|style="background:#00348b;"|{{fa|sun}} 所有【启示】升级为【启示+】<br>{{fa|dice-d6}}【深入海洋】判定调整，更容易获得启示
+|-
+|colspan = 2 style="color:#94bcff; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|D32钢|1|50px}}{{道具图标|提纯源岩|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+===#2-2 议会使者===
+<div class="nomobile">[[文件:集成战略_3_深入调查条目_2-2.png|缩略图]]</div>
+''根据议员们的一致决议——''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#94bcff;"|'''调查条件'''
+|-
+|style="background: #94bcff; color: #2f2f2f;" width=120px|'''调查目标'''
+|累计获得30希望
+|-
+|style="color:#94bcff;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#94bcff;"|'''初始持有收藏品'''
+|style="background:#00348b;"|{{收藏品/快捷图标|053|水月与深蓝之树|width=40|relink=生物制品陈设}}
+|-
+|style="color:#94bcff;"|'''可用分队'''
+|无限制
+|-
+|style="color:#94bcff;"|'''特殊环境'''
+|style="background:#00348b;"|{{fa|sun}} 所有【启示】升级为【启示+】<br>初始即获得【维多利亚的荣耀+】<br>{{fa|dice-d6}}【深入海洋】判定调整，更容易获得启示
+|-
+|colspan = 2 style="color:#94bcff; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|晶体电子单元|1|50px}}{{道具图标|聚合凝胶|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+===#2-3 女皇之声===
+<div class="nomobile">[[文件:集成战略_3_深入调查条目_2-3.png|缩略图]]</div>
+''谨代表女皇，为海洋带来一条讯息——''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#94bcff;"|'''调查条件'''
+|-
+|style="background: #94bcff; color: #2f2f2f;" width=120px|'''调查目标'''
+|累计获得15个收藏品（不计初始）
+|-
+|style="color:#94bcff;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#94bcff;"|'''初始持有收藏品'''
+|style="background:#00348b;"|{{收藏品/快捷图标|152|水月与深蓝之树|width=40|relink=生物制品陈设}}{{收藏品/快捷图标|154|水月与深蓝之树|width=40|relink=生物制品陈设}}
+|-
+|style="color:#94bcff;"|'''可用分队'''
+|无限制
+|-
+|style="color:#94bcff;"|'''特殊环境'''
+|style="background:#00348b;"|{{fa|sun}} 所有【启示】升级为【启示+】<br>初始即获得【莱塔尼亚的优雅+】和另一个随机【启示+】<br>{{fa|dice-d6}}【深入海洋】判定调整，更容易获得启示
+|-
+|colspan = 2 style="color:#94bcff; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|聚合剂|1|50px}}{{道具图标|切削原液|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#2-4 加冕===
+<div class="nomobile">[[文件:集成战略_3_深入调查条目_2-4.png|缩略图]]</div>
+''浪花将为你戴上冠冕。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|1}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#94bcff;"|'''调查条件'''
+|-
+|style="background: #94bcff; color: #2f2f2f;" width=120px|'''调查目标'''
+|通过任意结局
+|-
+|style="color:#94bcff;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#94bcff;"|'''初始持有收藏品'''
+|style="background:#00348b;"|{{收藏品/快捷图标|114|水月与深蓝之树|width=40|relink=生物制品陈设}}{{收藏品/快捷图标|127|水月与深蓝之树|width=40|relink=生物制品陈设}}{{收藏品/快捷图标|128|水月与深蓝之树|width=40|relink=生物制品陈设}}
+|-
+|style="color:#94bcff;"|'''可用分队'''
+|无限制
+|-
+|style="color:#94bcff;"|'''特殊环境'''
+|style="background:#00348b;"|{{fa|sun}} 所有【启示】升级为【启示+】<br>初始即获得4个随机【启示+】<br>{{fa|dice-d6}}【深入海洋】判定调整，更容易获得启示
+|-
+|colspan = 2 style="color:#94bcff; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|烧结核凝晶|1|50px}}{{道具图标|五水研磨石|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+==Set 3 抓取胜利==
+===#3-1 全副武装===
+<div class="nomobile">[[文件:集成战略_3_深入调查条目_3-1.png|缩略图]]</div>
+''坚实的城墙能排拒一切威胁。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#94bcff;"|'''调查条件'''
+|-
+|style="background: #94bcff; color: #2f2f2f;" width=120px|'''调查目标'''
+|遭遇作战类节点8次
+|-
+|style="color:#94bcff;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#94bcff;"|'''初始持有收藏品'''
+|style="background:#00348b;"|{{收藏品/快捷图标|146|水月与深蓝之树|width=40|relink=生物制品陈设}}{{收藏品/快捷图标|168|水月与深蓝之树|width=40|relink=生物制品陈设}}{{收藏品/快捷图标|171|水月与深蓝之树|width=40|relink=生物制品陈设}}
+|-
+|style="color:#94bcff;"|'''可用分队'''
+|无限制
+|-
+|style="color:#94bcff;"|'''特殊环境'''
+|style="background:#00348b;"|{{fa|user-tie}} 临时招募概率增加<br>{{fa|water}}【大群的呼唤】出现概率增加
+|-
+|colspan = 2 style="color:#94bcff; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|晶体电子单元|1|50px}}{{道具图标|转质盐聚块|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#3-2 妙手回春===
+<div class="nomobile">[[文件:集成战略_3_深入调查条目_3-2.png|缩略图]]</div>
+''医人者更易伤人。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|4}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#94bcff;"|'''调查条件'''
+|-
+|style="background: #94bcff; color: #2f2f2f;" width=120px|'''调查目标'''
+|遭遇紧急作战节点4次
+|-
+|style="color:#94bcff;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#94bcff;"|'''初始持有收藏品'''
+|style="background:#00348b;"|{{收藏品/快捷图标|070|水月与深蓝之树|width=40|relink=生物制品陈设}}{{收藏品/快捷图标|102|水月与深蓝之树|width=40|relink=生物制品陈设}}{{收藏品/快捷图标|174|水月与深蓝之树|width=40|relink=生物制品陈设}}
+|-
+|style="color:#94bcff;"|'''可用分队'''
+|无限制
+|-
+|style="color:#94bcff;"|'''特殊环境'''
+|style="background:#00348b;"|{{fa|user-tie}} 临时招募概率增加<br>{{fa|water}}【大群的呼唤】出现概率增加
+|-
+|colspan = 2 style="color:#94bcff; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|双极纳米片|1|50px}}{{道具图标|异铁块|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#3-3 出其不意===
+<div class="nomobile">[[文件:集成战略_3_深入调查条目_3-3.png|缩略图]]</div>
+''各自为战也可成军。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|6}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#94bcff;"|'''调查条件'''
+|-
+|style="background: #94bcff; color: #2f2f2f;" width=120px|'''调查目标'''
+|携带至少3名特种干员通过结局
+|-
+|style="color:#94bcff;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#94bcff;"|'''初始持有收藏品'''
+|style="background:#00348b;"|{{收藏品/快捷图标|172|水月与深蓝之树|width=40|relink=生物制品陈设}}{{收藏品/快捷图标|165|水月与深蓝之树|width=40|relink=生物制品陈设}}{{收藏品/快捷图标|167|水月与深蓝之树|width=40|relink=生物制品陈设}}
+|-
+|style="color:#94bcff;"|'''可用分队'''
+|无限制
+|-
+|style="color:#94bcff;"|'''特殊环境'''
+|style="background:#00348b;"|{{fa|user-tie}} 临时招募概率增加<br>{{fa|arrow-up}} 特种招募券出现概率大幅提升<br/>{{fa|water}}【大群的呼唤】出现概率增加
+|-
+|colspan = 2 style="color:#94bcff; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|D32钢|1|50px}}{{道具图标|炽合金块|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+===#3-4 旁敲侧击===
+<div class="nomobile">[[文件:集成战略_3_深入调查条目_3-4.png|缩略图]]</div>
+''成功存于细节之中。''
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; color:white;"
+! style="background: #000;" colspan=4 | 初始状态值
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|6}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|yellow|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|16}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]]可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{fa|dice-d6}} 骰子
+| {{color|white|1}}
+! style="background: #000;" | [[文件:集成战略_选项_key.png|x12px|link=]] 钥匙
+| {{color|dodgerblue|0}}
+|}
+
+{| class="wikitable prts-table-dark" style="display:table; text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|colspan = 2 style="color:#94bcff;"|'''调查条件'''
+|-
+|style="background: #94bcff; color: #2f2f2f;" width=120px|'''调查目标'''
+|携带至少3名辅助干员通过结局
+|-
+|style="color:#94bcff;"|'''初始招募与干员'''
+|无限制
+|-
+|style="color:#94bcff;"|'''初始持有收藏品'''
+|style="background:#00348b;"|{{收藏品/快捷图标|170|水月与深蓝之树|width=40|relink=生物制品陈设}}{{收藏品/快捷图标|157|水月与深蓝之树|width=40|relink=生物制品陈设}}{{收藏品/快捷图标|156|水月与深蓝之树|width=40|relink=生物制品陈设}}
+|-
+|style="color:#94bcff;"|'''可用分队'''
+|无限制
+|-
+|style="color:#94bcff;"|'''特殊环境'''
+|style="background:#00348b;"|{{fa|user-tie}} 临时招募概率增加<br>{{fa|arrow-up}} 辅助招募券出现概率大幅提升<br/>{{fa|water}}【大群的呼唤】出现概率增加
+|-
+|colspan = 2 style="color:#94bcff; font-size:12pt"|'''调查报酬'''
+|-
+|colspan = 2|{{道具图标|烧结核凝晶|1|50px}}{{道具图标|RMA70-24|2|50px}}{{道具图标|中级作战记录|10|50px}}{{道具图标|龙门币|1万|50px}}{{道具图标|技巧概要·卷1|15|50px}}
+|}
+
+==启示+与排异反应+ ==
+仅在本模式的部分调查条目出现的、在原版{{color|#1C77A2|'''启示'''}}和{{color|#9167A8|'''排异反应'''}}基础上效果增强的版本。
+
+※不会收录至【深蓝记录仪】的【[[水月与深蓝之树/深蓝记录仪#符号认知空间|符号认知空间]]】。
+===启示+===
+{| class="wikitable" style="display:table; white-space:normal"
+! 图标 !! 详情
+|-
+|style="background:#0098dc; text-align:center;"|[[文件:集成战略 3 启示 1.png|x60px|link=]]
+|<big>乌萨斯的'''怒号+'''</big>
+----
+'''战斗开始后{{color|#0098DC|300}}秒内，所有敌人攻击力-30%，移动速度-30%'''<br>''“冬雷轰鸣，那是乌萨斯胜利的呼喊。”''
+|-
+|style="background:#0098dc; text-align:center;"|[[文件:集成战略 3 启示 2.png|x60px|link=]]
+|<big>大炎的'''沧桑+'''</big>
+----
+'''场上最大生命值最高的我方干员每秒额外回复{{color|#0098DC|4}}点技力'''<br>※同时应用于所有满足条件的目标<br>''“岁月如梭，织就大炎锦绣山河。”''
+|-
+|style="background:#0098dc; text-align:center;"|[[文件:集成战略 3 启示 3.png|x60px|link=]]
+|<big>哥伦比亚的'''创想+'''</big>
+----
+'''下次战斗结束时额外获得{{color|#0098DC|120}}点指挥等级经验（仅触发一次）'''<br>''“这片大地仍被过往束缚，哥伦比亚已在创造未来。”''
+|-
+|style="background:#0098dc; text-align:center;"|[[文件:集成战略 3 启示 4.png|x60px|link=]]
+|<big>萨米的'''坚韧+'''</big>
+----
+'''场上当前生命比例最低的我方干员获得{{color|#0098DC|100}}点生命回复'''<br>※同时应用于所有满足条件的目标<br>''“只要自然一息尚存，萨米的血脉便不会断绝。”''
+|-
+|style="background:#0098dc; text-align:center;"|[[文件:集成战略 3 启示 5.png|x60px|link=]]
+|<big>维多利亚的'''荣耀+'''</big>
+----
+'''所有友方近战单位获得{{color|#0098DC|55%}}物理和法术闪避'''<br>''“历史见证了维多利亚的崛起，它仍将见证。”''
+|-
+|style="background:#0098dc; text-align:center;"|[[文件:集成战略 3 启示 6.png|x60px|link=]]
+|<big>莱塔尼亚的'''优雅+'''</big>
+----
+'''所有友方远程单位防御力{{color|#0098DC|+500}}，法术抗性{{color|#0098DC|+50}}'''<br>''“如果心中没有艺术与情感，我们与磐蟹又有什么不同？”''
+|-
+|style="background:#0098dc; text-align:center;"|[[文件:集成战略 3 启示 7.png|x60px|link=]]
+|<big>萨尔贡的'''慷慨+'''</big>
+----
+'''获得时随机获得{{color|#0098DC|4}}个收藏品'''<br>''“黄金之城的财富落入风沙，萨尔贡就此闪闪发亮。”''
+|-
+|style="background:#0098dc; text-align:center;"|[[文件:集成战略 3 启示 7.png|x60px|link=]]
+|<big>萨尔贡的'''慷慨'''</big>
+----
+'''获得时随机获得2个收藏品'''<br>※获得过全部7个启示+的场合，后续获得启示时固定出现'''慷慨'''<br>''“黄金之城的财富落入风沙，萨尔贡就此闪闪发亮。”''
+|}
+
+===排异反应+===
+{| class="wikitable" style="display:table; white-space:normal"
+! 图标 !! 详情
+|-
+|style="background:#9266b2; text-align:center;"|[[文件:集成战略 3 排异 1.png|x60px|link=]]
+|<big>造血障碍+</big>
+----
+'''产生排异反应的干员在血量未满时不断流失生命值，{{color|#FF6237|但生命值越低，攻击力越高}}'''<br>※生命值未满时每秒受到{{color|#FF6237|300}}点无来源真实普通伤害，不会致命且最低保留1生命值；<br>※每损失1%生命值，攻击力+1.2%<br>''血细胞凋亡加速，骨髓造血机能受抑制''
+|-
+|style="background:#9266b2; text-align:center;"|[[文件:集成战略 3 排异 2.png|x60px|link=]]
+|<big>专注失调+</big>
+----
+'''产生排异反应的干员的所有技能自动开启，{{color|#FF6237|但未开启时攻击力逐渐提升，攻击速度逐渐降低，技能结束时效果重置}}'''<br>※技能未开启时：每秒攻击力+2%但攻击速度-2，30秒后达到最大叠加攻击力+60%，攻击速度-60<br>※攻击力提升同类效果不叠加<br>''感知机能减弱，丧失协调性，应激机制失控''
+|-
+|style="background:#9266b2; text-align:center;"|[[文件:集成战略 3 排异 3.png|x60px|link=]]
+|<big>神经退行+</big>
+----
+'''产生排异反应的干员部署后陷入冻结，持续{{color|#FF6237|30}}秒，{{color|#FF6237|但期间攻击力和防御力+200%}}（每名干员退场前只会生效一次）'''<br>该冻结被提前解除的场合攻防增益也会被提前解除<br>''大脑神经元萎缩，反应迟缓，意识游离''
+|-
+|style="background:#9266b2; text-align:center;"|[[文件:集成战略 3 排异 4.png|x60px|link=]]
+|<big>血肉畸变+</big>
+----
+'''产生排异反应的干员生命上限、防御力、攻击力、部署费用和再部署时间{{color|#FF6237|-75%，但初始技力+80}}'''<br>''体外细胞进入循环系统，电信号传递异位，体组织全面收缩''
+|}<noinclude>{{#widget:style|style=
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: #94bcff;" i] {
+  background: #254171 !important;
+  color: #f0f0f0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#99FFFF;" i] {
+  background: #003434 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#FF6600;" i] {
+  background: #903908 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#0098dc;" i] {
+  background: #015e8b !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background:#9266b2;" i] {
+  background: #694683 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#1C77A2;" i] {
+  color: #5a9ec4 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#008093;" i] {
+  color: #50a0b0 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#814fb4;" i] {
+  color: #ae85de !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#9167A8;" i] {
+  color: #ad88c1 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#0098DC;" i] {
+  color: #3d9ed7 !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: #94bcff;" i] {
+    background: #254171 !important;
+    color: #f0f0f0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#99FFFF;" i] {
+    background: #003434 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#FF6600;" i] {
+    background: #903908 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#0098dc;" i] {
+    background: #015e8b !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background:#9266b2;" i] {
+    background: #694683 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#1C77A2;" i] {
+    color: #5a9ec4 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#008093;" i] {
+    color: #50a0b0 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#814fb4;" i] {
+    color: #ae85de !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#9167A8;" i] {
+    color: #ad88c1 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#0098DC;" i] {
+    color: #3d9ed7 !important;
+  }
+}
+/* theme-os:end */
+}}</noinclude>

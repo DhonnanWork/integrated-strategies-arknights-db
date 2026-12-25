@@ -1,0 +1,2441 @@
+{
+  "coins": [
+    {
+      "id": "rogue_5_copper_B_01",
+      "name": "大炎通宝",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "随盒赠钱",
+      "price_silver": "",
+      "price_life": "",
+      "effect": "普通又空白，什么也没有",
+      "description": "熔铸技兴　炎币一统　曰之通宝　随处可见",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "noexchangeget",
+          "label": "不可在【筹谋】节点交换得到"
+        },
+        {
+          "code": "nosell",
+          "label": "不在诡意行商和易与中出售"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#大炎通宝",
+      "image_path": "assets/images/coins/rogue_5_copper_B_01.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_B_01.png"
+    },
+    {
+      "id": "rogue_5_copper_B_02",
+      "name": "西廉贞",
+      "coin_type": "厉钱",
+      "rarity": "普通",
+      "category": "随盒赠钱",
+      "price_silver": "",
+      "price_life": "",
+      "effect": "投出时，精英及领袖敌人的生命值、攻击力+10%，在险路恶敌及岁兽残识中攻击力、生命值额外+20％",
+      "description": "西靠穷山　怪石嶙峋　小人得势　祸心包藏",
+      "condition": "",
+      "acquisition": "堡垒战术分队及<请君入园·7+>难度的初始装钱",
+      "note": "",
+      "badges": [
+        {
+          "code": "noexchangeget",
+          "label": "不可在【筹谋】节点交换得到"
+        },
+        {
+          "code": "nosell",
+          "label": "不在诡意行商和易与中出售"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#西廉贞",
+      "image_path": "assets/images/coins/rogue_5_copper_B_02.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_B_02.png"
+    },
+    {
+      "id": "rogue_5_copper_B_03",
+      "name": "北刺面",
+      "coin_type": "厉钱",
+      "rarity": "普通",
+      "category": "随盒赠钱",
+      "price_silver": "",
+      "price_life": "",
+      "effect": "投出时，精英及领袖敌人的移动速度+10%，在险路恶敌及岁兽残识中移动速度额外+20％",
+      "description": "北窗有松　峥峥如怪　其枝冲面　唯有避之",
+      "condition": "",
+      "acquisition": "突击战术分队及<请君入园·7+>难度的初始装钱",
+      "note": "",
+      "badges": [
+        {
+          "code": "noexchangeget",
+          "label": "不可在【筹谋】节点交换得到"
+        },
+        {
+          "code": "nosell",
+          "label": "不在诡意行商和易与中出售"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#北刺面",
+      "image_path": "assets/images/coins/rogue_5_copper_B_03.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_B_03.png"
+    },
+    {
+      "id": "rogue_5_copper_B_04",
+      "name": "南见山",
+      "coin_type": "厉钱",
+      "rarity": "普通",
+      "category": "随盒赠钱",
+      "price_silver": "",
+      "price_life": "",
+      "effect": "投出时，精英及领袖敌人的防御力+15%，在险路恶敌及岁兽残识中防御力额外+35％",
+      "description": "坐北朝南　开门见山　重峦叠嶂　且挡其势",
+      "condition": "",
+      "acquisition": "远程战术分队及<请君入园·7+>难度的初始装钱",
+      "note": "",
+      "badges": [
+        {
+          "code": "noexchangeget",
+          "label": "不可在【筹谋】节点交换得到"
+        },
+        {
+          "code": "nosell",
+          "label": "不在诡意行商和易与中出售"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#南见山",
+      "image_path": "assets/images/coins/rogue_5_copper_B_04.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_B_04.png"
+    },
+    {
+      "id": "rogue_5_copper_B_05",
+      "name": "东缺角",
+      "coin_type": "厉钱",
+      "rarity": "普通",
+      "category": "随盒赠钱",
+      "price_silver": "",
+      "price_life": "",
+      "effect": "投出时，精英及领袖敌人的法术抗性+10，在险路恶敌及岁兽残识中法术抗性额外+20",
+      "description": "天圆地方　东缺一角　言不入耳　家宅不宁",
+      "condition": "",
+      "acquisition": "破坏战术分队及<请君入园·7+>难度的初始装钱",
+      "note": "",
+      "badges": [
+        {
+          "code": "noexchangeget",
+          "label": "不可在【筹谋】节点交换得到"
+        },
+        {
+          "code": "nosell",
+          "label": "不在诡意行商和易与中出售"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#东缺角",
+      "image_path": "assets/images/coins/rogue_5_copper_B_05.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_B_05.png"
+    },
+    {
+      "id": "rogue_5_copper_B_06",
+      "name": "奇土生金",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "随盒赠钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，立即获得源石锭+4（下次投钱前变化为-大炎通宝）",
+      "description": "奇土覆币　闻有金臭　盈盈聚财　土亦消匿",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#奇土生金",
+      "image_path": "assets/images/coins/rogue_5_copper_B_06.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_B_06.png"
+    },
+    {
+      "id": "rogue_5_copper_B_07",
+      "name": "水生木护",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "随盒赠钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，立即获得护盾值+2（下次投钱前变化为-大炎通宝）",
+      "description": "埋之地下　可见水光　生木护宅　水光渐散",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#水生木护",
+      "image_path": "assets/images/coins/rogue_5_copper_B_07.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_B_07.png"
+    },
+    {
+      "id": "rogue_5_copper_B_08",
+      "name": "金寒水衍",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "随盒赠钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，立即获得希望+1（下次投钱前变化为-大炎通宝）",
+      "description": "币掺异金　抚之极寒　凝露其上　盈盈水色",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#金寒水衍",
+      "image_path": "assets/images/coins/rogue_5_copper_B_08.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_B_08.png"
+    },
+    {
+      "id": "rogue_5_copper_B_09",
+      "name": "火灼土沃",
+      "coin_type": "花钱",
+      "rarity": "普通",
+      "category": "随盒赠钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，立即获得目标生命上限+1（下次投钱前变化为-大炎通宝）",
+      "description": "灼烫难触　落地即燃　火熄烟灭　土肥草长",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#火灼土沃",
+      "image_path": "assets/images/coins/rogue_5_copper_B_09.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_B_09.png"
+    },
+    {
+      "id": "rogue_5_copper_B_10",
+      "name": "投木炎延",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "随盒赠钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，所有敌人最大生命值-30%（下次投钱前变化为-大炎通宝）",
+      "description": "嵌于柴中　无可取下　投之敌营　猛火不灭",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#投木炎延",
+      "image_path": "assets/images/coins/rogue_5_copper_B_10.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_B_10.png"
+    },
+    {
+      "id": "rogue_5_copper_F_01",
+      "name": "苦寒",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，使战斗中位于最右边一列可部署化境地块上的干员攻击力+60%",
+      "description": "冽彼冬风　冰雪其雱　任力者苦　移城志高",
+      "condition": "",
+      "acquisition": "",
+      "note": "※生效的地块将出现山云纹样",
+      "badges": [
+        {
+          "code": "lucky_tile",
+          "label": "与化境地块存在特殊关联"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#苦寒",
+      "image_path": "assets/images/coins/rogue_5_copper_F_01.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_01.png"
+    },
+    {
+      "id": "rogue_5_copper_F_02",
+      "name": "匪风",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，使战斗中位于最右边一列可部署化境地块上的干员攻击速度+60",
+      "description": "匪风发发　其流荡荡　两江之渔　以待风息",
+      "condition": "",
+      "acquisition": "",
+      "note": "※生效的地块将出现山云纹样",
+      "badges": [
+        {
+          "code": "lucky_tile",
+          "label": "与化境地块存在特殊关联"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#匪风",
+      "image_path": "assets/images/coins/rogue_5_copper_F_02.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_02.png"
+    },
+    {
+      "id": "rogue_5_copper_F_03",
+      "name": "霖雨",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，使战斗中位于最右边一列可部署化境地块上的干员生命值+100%",
+      "description": "霖雨霏霏　疏渠活水　润叶泽茎　风雨时也",
+      "condition": "",
+      "acquisition": "",
+      "note": "※生效的地块将出现山云纹样",
+      "badges": [
+        {
+          "code": "lucky_tile",
+          "label": "与化境地块存在特殊关联"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#霖雨",
+      "image_path": "assets/images/coins/rogue_5_copper_F_03.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_03.png"
+    },
+    {
+      "id": "rogue_5_copper_F_04",
+      "name": "霹雳",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，使战斗中位于最右边一列可部署化境地块上的干员防御力+100%",
+      "description": "惊雷坠地　百工奔忙　引电疏霆　逢凶化吉",
+      "condition": "",
+      "acquisition": "",
+      "note": "※生效的地块将出现山云纹样",
+      "badges": [
+        {
+          "code": "lucky_tile",
+          "label": "与化境地块存在特殊关联"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#霹雳",
+      "image_path": "assets/images/coins/rogue_5_copper_F_04.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_04.png"
+    },
+    {
+      "id": "rogue_5_copper_F_05",
+      "name": "旱热",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，使战斗中位于最左边一列可部署化境地块上的干员防御力+100%",
+      "description": "朝霞暮霞　无水煎茶　牧草盈仓　有备无患",
+      "condition": "",
+      "acquisition": "",
+      "note": "※生效的地块将出现山云纹样",
+      "badges": [
+        {
+          "code": "lucky_tile",
+          "label": "与化境地块存在特殊关联"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#旱热",
+      "image_path": "assets/images/coins/rogue_5_copper_F_05.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_05.png"
+    },
+    {
+      "id": "rogue_5_copper_F_06",
+      "name": "虹霓",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，使战斗中位于最左边一列可部署化境地块上的干员攻击速度+60",
+      "description": "虹首坠江　饮江皋霁　祸不妄至　谋事在人",
+      "condition": "",
+      "acquisition": "",
+      "note": "※生效的地块将出现山云纹样",
+      "badges": [
+        {
+          "code": "lucky_tile",
+          "label": "与化境地块存在特殊关联"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#虹霓",
+      "image_path": "assets/images/coins/rogue_5_copper_F_06.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_06.png"
+    },
+    {
+      "id": "rogue_5_copper_F_07",
+      "name": "雾凇",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，使战斗中位于最左边一列可部署化境地块上的干员生命值+100%",
+      "description": "冽彼冰花　太平佳兆　其始播谷　风调雨顺",
+      "condition": "",
+      "acquisition": "",
+      "note": "※生效的地块将出现山云纹样",
+      "badges": [
+        {
+          "code": "lucky_tile",
+          "label": "与化境地块存在特殊关联"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#雾凇",
+      "image_path": "assets/images/coins/rogue_5_copper_F_07.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_07.png"
+    },
+    {
+      "id": "rogue_5_copper_F_08",
+      "name": "霜雪",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，使战斗中位于最左边一列可部署化境地块上的干员攻击力+60%",
+      "description": "冰封霜降　驰道难行　川流车乘　让礼三分",
+      "condition": "",
+      "acquisition": "",
+      "note": "※生效的地块将出现山云纹样",
+      "badges": [
+        {
+          "code": "lucky_tile",
+          "label": "与化境地块存在特殊关联"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#霜雪",
+      "image_path": "assets/images/coins/rogue_5_copper_F_08.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_08.png"
+    },
+    {
+      "id": "rogue_5_copper_F_09",
+      "name": "驰道长",
+      "coin_type": "花钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，使战斗中位于最左边和最右边一列可部署化境地块上的干员攻击力+30%，攻击速度+30",
+      "description": "求工求学　驰道疏通　归程无阻　离多返少",
+      "condition": "",
+      "acquisition": "",
+      "note": "※生效的地块将出现山云纹样\n※最左边和最右边独立判定，可叠加（意味着最左边和最右边为同一列时，受益者可以受到两次加成）",
+      "badges": [
+        {
+          "code": "lucky_tile",
+          "label": "与化境地块存在特殊关联"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#驰道长",
+      "image_path": "assets/images/coins/rogue_5_copper_F_09.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_09.png"
+    },
+    {
+      "id": "rogue_5_copper_F_10",
+      "name": "武人之争",
+      "coin_type": "花钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，所有我方单位的攻击力+20%，每额外投出一次，所有我方单位的攻击力额外+20％（最多叠加两次）",
+      "description": "东拳西腿　争胜永日　好事者众　各学几分",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#武人之争",
+      "image_path": "assets/images/coins/rogue_5_copper_F_10.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_10.png"
+    },
+    {
+      "id": "rogue_5_copper_F_11",
+      "name": "百业俱兴",
+      "coin_type": "花钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，所有我方单位的生命值+25%，每额外投出一次，所有我方单位的生命值额外+25％（最多叠加三次）",
+      "description": "两江汤汤　孕彼百氏　百业争发　愈渐繁华",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#百业俱兴",
+      "image_path": "assets/images/coins/rogue_5_copper_F_11.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_11.png"
+    },
+    {
+      "id": "rogue_5_copper_F_12",
+      "name": "寒窗志",
+      "coin_type": "厉钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，所有我方单位的防御力+200，但我方干员部署后冻结5秒。每额外投出一次，所有我方单位的防御力额外+100",
+      "description": "繁霜覆窗　萧萧其风　灯下苦读　志高凌云",
+      "condition": "",
+      "acquisition": "",
+      "note": "※额外投出的效果最多叠加998次（含基础，最多叠加至防御力+100000）",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#寒窗志",
+      "image_path": "assets/images/coins/rogue_5_copper_F_12.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_12.png"
+    },
+    {
+      "id": "rogue_5_copper_F_13",
+      "name": "志欲遂",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，所有我方单位的攻击速度+80，每额外投出一次，攻击速度加成效果-20（最多减少至0）",
+      "description": "老树开花　心顽志坚　耄儒看榜　今年中乎",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#志欲遂",
+      "image_path": "assets/images/coins/rogue_5_copper_F_13.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_13.png"
+    },
+    {
+      "id": "rogue_5_copper_F_14",
+      "name": "慧避灾",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，所有我方单位在部署时获得4层护盾，每额外投出一次，获得护盾层数-1（最多减少至0）",
+      "description": "钦天之眼　目光炯炯　防灾其冗　化繁为简",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#慧避灾",
+      "image_path": "assets/images/coins/rogue_5_copper_F_14.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_14.png"
+    },
+    {
+      "id": "rogue_5_copper_F_15",
+      "name": "战血流",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，所有敌方单位的最大生命值-45%，我方单位的最大生命值-25%",
+      "description": "烽动鼓鸣　千军即发　武极弭乱　亦能致乱",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#战血流",
+      "image_path": "assets/images/coins/rogue_5_copper_F_15.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_15.png"
+    },
+    {
+      "id": "rogue_5_copper_F_16",
+      "name": "遇良弈",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，所有敌方单位的攻击力+25%，我方单位的攻击力+60%",
+      "description": "棋逢对手　相与有成　弈枰胜负　谋定看天",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#遇良弈",
+      "image_path": "assets/images/coins/rogue_5_copper_F_16.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_16.png"
+    },
+    {
+      "id": "rogue_5_copper_F_17",
+      "name": "隐市忧",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，所有我方单位获得55%的物理法术闪避，所有敌人攻击速度+25",
+      "description": "柴米油盐　隐市之逸　喜怒哀乐　亦有纷扰",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#隐市忧",
+      "image_path": "assets/images/coins/rogue_5_copper_F_17.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_17.png"
+    },
+    {
+      "id": "rogue_5_copper_F_18",
+      "name": "法与律",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，所有我方单位再部署时间-65％，但我方可同时部署人数-2",
+      "description": "法之为公　情无可恕　律之悦情　翩翾若舞",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#法与律",
+      "image_path": "assets/images/coins/rogue_5_copper_F_18.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_18.png"
+    },
+    {
+      "id": "rogue_5_copper_F_19",
+      "name": "两江春",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，所有敌人的最大生命值+50%，但受到阻挡时每秒受到5%当前生命值的法术伤害",
+      "description": "散仙妙手　春回两江　青山有碍　心摧不弃",
+      "condition": "",
+      "acquisition": "",
+      "note": "※无视可选性\n※造成无来源法术持续伤害",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#两江春",
+      "image_path": "assets/images/coins/rogue_5_copper_F_19.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_19.png"
+    },
+    {
+      "id": "rogue_5_copper_F_20",
+      "name": "凡物变",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，每5秒，所有敌人的移动速度+35％或-70％",
+      "description": "凡物之变　日夜不息　泡影无踪　唯付一笑",
+      "condition": "",
+      "acquisition": "",
+      "note": "※实现方式为使遗物中枢获得能力：每5秒清除凡物变效果，随后执行一次50%概率的判定，基于判定的结果给予所有敌方阵营单位加速/减速的凡物变效果\n※给予凡物变效果仅检测阵营，不检测目标可选性等其他条件；清除凡物变效果不检测任何条件",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#凡物变",
+      "image_path": "assets/images/coins/rogue_5_copper_F_20.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_20.png"
+    },
+    {
+      "id": "rogue_5_copper_F_21",
+      "name": "人间长存",
+      "coin_type": "厉钱",
+      "rarity": "绝世",
+      "category": "砺武兵钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "投出时，干员首次被击倒不撤退，原地再部署并随机选择部署方向",
+      "description": "钢铁拟心　岂能久乎　欲存于世　砥砺必行",
+      "condition": "",
+      "acquisition": "",
+      "note": "※受到致命伤害时生效，各干员每次战斗仅可触发1次",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#人间长存",
+      "image_path": "assets/images/coins/rogue_5_copper_F_21.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_21.png"
+    },
+    {
+      "id": "rogue_5_copper_F_22",
+      "name": "神农守",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，所有我方干员造成伤害时获得2点技力，但技力恢复速度-1/秒",
+      "description": "枯田万亩　静守千年　壤成膏沃　百谷丰登",
+      "condition": "",
+      "acquisition": "",
+      "note": "※技力恢复速度的实现方式为减少受益者的“技力自然回复速度”属性",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#神农守",
+      "image_path": "assets/images/coins/rogue_5_copper_F_22.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_22.png"
+    },
+    {
+      "id": "rogue_5_copper_F_23",
+      "name": "梦奇物",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，所有我方干员的技力消耗-40%，但技能会自动开启",
+      "description": "笔自成书　无人茶沸　垂帘拂面　觉来知梦",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#梦奇物",
+      "image_path": "assets/images/coins/rogue_5_copper_F_23.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_23.png"
+    },
+    {
+      "id": "rogue_5_copper_F_24",
+      "name": "一字落",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，初始的部署费用+99，费用自然回复速度降低50%",
+      "description": "教而化之　民识愈开　无字无念　了了忘缘",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#一字落",
+      "image_path": "assets/images/coins/rogue_5_copper_F_24.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_24.png"
+    },
+    {
+      "id": "rogue_5_copper_F_25",
+      "name": "待机缘",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，击败敌人后获得10点部署费用，费用自然回复速度降低50%",
+      "description": "好物有价　至情无市　因时施宜　静待佳音",
+      "condition": "",
+      "acquisition": "",
+      "note": "※获得部署费用的效果在各目标死亡时触发，可被目标的重生清除导致无法触发",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#待机缘",
+      "image_path": "assets/images/coins/rogue_5_copper_F_25.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_25.png"
+    },
+    {
+      "id": "rogue_5_copper_F_26",
+      "name": "画人间",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "在界园投出时，所有我方单位的攻击速度-20；在岁兽残识投出时，所有我方单位的攻击速度+60",
+      "description": "良辰美景　自有去时　未若画中　墨香长留",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#画人间",
+      "image_path": "assets/images/coins/rogue_5_copper_F_26.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_26.png"
+    },
+    {
+      "id": "rogue_5_copper_F_27",
+      "name": "恣狂情",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，每10秒，所有我方干员获得20点技力或失去10点技力",
+      "description": "酒至酣处　诗兴亦狂　或邀双月　或闻征鼓",
+      "condition": "",
+      "acquisition": "",
+      "note": "※实现方式为使遗物中枢获得能力：每10秒执行一次50%概率的判定，基于判定的结果使所有非无职业的干员获得技力/失去技力（仅检测职业，不检测目标可选性等其他条件）",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#恣狂情",
+      "image_path": "assets/images/coins/rogue_5_copper_F_27.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_27.png"
+    },
+    {
+      "id": "rogue_5_copper_F_28",
+      "name": "挪移",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，化境地块上的干员撤离时返还的部署费用变为100%",
+      "description": "借土挪移　天师妙法　纵有天险　须臾即至",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc1",
+          "label": "【内容拓展·Ⅰ】加入的通宝"
+        },
+        {
+          "code": "lucky_tile",
+          "label": "与化境地块存在特殊关联"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#挪移",
+      "image_path": "assets/images/coins/rogue_5_copper_F_28.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_28.png"
+    },
+    {
+      "id": "rogue_5_copper_F_29",
+      "name": "迅步",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，化境地块上的干员被击倒或撤离时，再部署时间-30%",
+      "description": "轻身迅步　天师妙法　避障离害　日行千里",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc1",
+          "label": "【内容拓展·Ⅰ】加入的通宝"
+        },
+        {
+          "code": "lucky_tile",
+          "label": "与化境地块存在特殊关联"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#迅步",
+      "image_path": "assets/images/coins/rogue_5_copper_F_29.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_29.png"
+    },
+    {
+      "id": "rogue_5_copper_F_30",
+      "name": "生材百相",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "投出时，战斗开始时打乱所有干员的攻击力",
+      "description": "可成玩物　可成器具　可成武备　可成栋梁",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc1",
+          "label": "【内容拓展·Ⅰ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#生材百相",
+      "image_path": "assets/images/coins/rogue_5_copper_F_30.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_30.png"
+    },
+    {
+      "id": "rogue_5_copper_F_31",
+      "name": "重铠",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，所有我方干员防御力+50%，生命+50%，但部署费用+5",
+      "description": "精铁百炼　披覆周身　兵灾难侵　寸步难移",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc1",
+          "label": "【内容拓展·Ⅰ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#重铠",
+      "image_path": "assets/images/coins/rogue_5_copper_F_31.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_31.png"
+    },
+    {
+      "id": "rogue_5_copper_F_32",
+      "name": "火机",
+      "coin_type": "厉钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，所有我方干员攻击力+30%，但再部署时间+30%",
+      "description": "人有巧械　可撼群兽　以火为引　地动山摇",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc1",
+          "label": "【内容拓展·Ⅰ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#火机",
+      "image_path": "assets/images/coins/rogue_5_copper_F_32.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_F_32.png"
+    },
+    {
+      "id": "rogue_5_copper_P_01",
+      "name": "岁醒天时",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "",
+      "price_life": "",
+      "effect": "投出时，除部署在化境上的我方单位外，所有其他我方单位和敌方单位每秒受到100点真实伤害",
+      "description": "岁识即醒　天地震荡　伥气起兮　难捱此难",
+      "condition": "",
+      "acquisition": "",
+      "note": "※为无来源真实普通伤害",
+      "badges": [
+        {
+          "code": "notrade",
+          "label": "不可在【筹谋】节点用于交换"
+        },
+        {
+          "code": "lucky_tile",
+          "label": "与化境地块存在特殊关联"
+        },
+        {
+          "code": "noexchangeget",
+          "label": "不可在【筹谋】节点交换得到"
+        },
+        {
+          "code": "nosell",
+          "label": "不在诡意行商和易与中出售"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#岁醒天时",
+      "image_path": "assets/images/coins/rogue_5_copper_P_01.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_P_01.png"
+    },
+    {
+      "id": "rogue_5_copper_P_02",
+      "name": "无皎之昧",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "",
+      "price_life": "",
+      "effect": "投出时，战斗中刮起随机方向的沙尘暴，位于沙尘暴中的我方单位攻击力降低60％。所有我方单位攻击速度+80",
+      "description": "有神无形　浊水晦冥　岁识怨怒　乱流相击",
+      "condition": "",
+      "acquisition": "",
+      "note": "※处于最前端的我方单位可以遮挡沙尘暴：使身后行/列区域的其他我方单位不受沙尘暴的影响",
+      "badges": [
+        {
+          "code": "notrade",
+          "label": "不可在【筹谋】节点用于交换"
+        },
+        {
+          "code": "noexchangeget",
+          "label": "不可在【筹谋】节点交换得到"
+        },
+        {
+          "code": "nosell",
+          "label": "不在诡意行商和易与中出售"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#无皎之昧",
+      "image_path": "assets/images/coins/rogue_5_copper_P_02.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_P_02.png"
+    },
+    {
+      "id": "rogue_5_copper_E_03",
+      "name": "贵有衡",
+      "coin_type": "衡钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，我方单位攻击力+10％。钱盒里每有一枚其他衡钱，我方单位攻击力额外+10％",
+      "description": "花愿难长　厉愿艰险　唯有衡久　方得始终",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#贵有衡",
+      "image_path": "assets/images/coins/rogue_5_copper_E_03.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_03.png"
+    },
+    {
+      "id": "rogue_5_copper_E_05",
+      "name": "分久必合",
+      "coin_type": "花钱",
+      "rarity": "绝世",
+      "category": "砺武兵钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "投出时，使战斗中最后部署的干员攻击力+50％，攻击速度+50，生命值+50％，初始技力+10",
+      "description": "百氏兴乱　神明睥睨　英杰出世　炎祚久续",
+      "condition": "",
+      "acquisition": "",
+      "note": "※我方干员登场时获得分久必合效果并解除场上其他我方干员持有的分久必合效果（无视孤立）",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#分久必合",
+      "image_path": "assets/images/coins/rogue_5_copper_E_05.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_05.png"
+    },
+    {
+      "id": "rogue_5_copper_E_12",
+      "name": "溯外道",
+      "coin_type": "衡钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，我方攻击速度+80。每次交换通宝时，攻击速度加成效果-10（至多减少至0）",
+      "description": "外力易得　欲壑难填　一步登天　终坠深渊",
+      "condition": "",
+      "acquisition": "",
+      "note": "※基础的攻击速度+80仅对我方干员生效；每次交换通宝时的攻击速度-10对所有我方单位生效（不含基础，最多叠加至攻击速度-80）",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#溯外道",
+      "image_path": "assets/images/coins/rogue_5_copper_E_12.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_12.png"
+    },
+    {
+      "id": "rogue_5_copper_E_13",
+      "name": "溯正道",
+      "coin_type": "衡钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，我方攻击速度+10。每次交换通宝时，攻击速度加成效果+10（至多叠加至+90）",
+      "description": "克己养心　循序渐进　步步为营　终得完满",
+      "condition": "",
+      "acquisition": "",
+      "note": "※基础的攻击速度+10仅对我方干员生效；每次交换通宝时的攻击速度+10对所有我方单位生效（不含基础，最多叠加至攻击速度+80）",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#溯正道",
+      "image_path": "assets/images/coins/rogue_5_copper_E_13.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_13.png"
+    },
+    {
+      "id": "rogue_5_copper_E_15",
+      "name": "右迁",
+      "coin_type": "花钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，所有干员的部署费用-5",
+      "description": "心系民生　时和岁丰　为官有治　便得拔擢",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#右迁",
+      "image_path": "assets/images/coins/rogue_5_copper_E_15.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_15.png"
+    },
+    {
+      "id": "rogue_5_copper_E_16",
+      "name": "录武官",
+      "coin_type": "花钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，敌方单位每次受到伤害时，法术抗性-2",
+      "description": "笔录百事　心解万难　触类旁通　制币为念",
+      "condition": "",
+      "acquisition": "",
+      "note": "※法术抗性降低效果至多叠加50层",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#录武官",
+      "image_path": "assets/images/coins/rogue_5_copper_E_16.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_16.png"
+    },
+    {
+      "id": "rogue_5_copper_E_17",
+      "name": "柳伥作",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，所有我方干员攻击力-35％，攻速+60",
+      "description": "妙手巧思　艺高胆大　化蝶塑碑　制币为念",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#柳伥作",
+      "image_path": "assets/images/coins/rogue_5_copper_E_17.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_17.png"
+    },
+    {
+      "id": "rogue_5_copper_E_19",
+      "name": "捕风",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，干员部署方向朝左时，攻速+40",
+      "description": "天威难测　顺风难求　封之以瓶　伺机而用",
+      "condition": "",
+      "acquisition": "",
+      "note": "※仅在干员登场时检测一次部署方向",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        },
+        {
+          "code": "notrade",
+          "label": "不可在【筹谋】节点用于交换"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#捕风",
+      "image_path": "assets/images/coins/rogue_5_copper_E_19.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_19.png"
+    },
+    {
+      "id": "rogue_5_copper_E_20",
+      "name": "捕风",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，干员部署方向朝右时，攻速+40",
+      "description": "天威难测　顺风难求　封之以瓶　伺机而用",
+      "condition": "",
+      "acquisition": "",
+      "note": "※仅在干员登场时检测一次部署方向",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        },
+        {
+          "code": "notrade",
+          "label": "不可在【筹谋】节点用于交换"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#捕风",
+      "image_path": "assets/images/coins/rogue_5_copper_E_20.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_20.png"
+    },
+    {
+      "id": "rogue_5_copper_E_21",
+      "name": "捕风",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，干员部署方向朝上时，攻速+40",
+      "description": "天威难测　顺风难求　封之以瓶　伺机而用",
+      "condition": "",
+      "acquisition": "",
+      "note": "※仅在干员登场时检测一次部署方向",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        },
+        {
+          "code": "notrade",
+          "label": "不可在【筹谋】节点用于交换"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#捕风",
+      "image_path": "assets/images/coins/rogue_5_copper_E_21.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_21.png"
+    },
+    {
+      "id": "rogue_5_copper_E_22",
+      "name": "捕风",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，干员部署方向朝下时，攻速+40",
+      "description": "天威难测　顺风难求　封之以瓶　伺机而用",
+      "condition": "",
+      "acquisition": "",
+      "note": "※仅在干员登场时检测一次部署方向",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        },
+        {
+          "code": "notrade",
+          "label": "不可在【筹谋】节点用于交换"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#捕风",
+      "image_path": "assets/images/coins/rogue_5_copper_E_22.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_22.png"
+    },
+    {
+      "id": "rogue_5_copper_E_25",
+      "name": "左秉烛",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，目标生命值-2，我方单位攻击力+200。每额外投出一次，我方单位攻击力额外+100（最多叠加至+1000）",
+      "description": "少年英才　初见锋芒　贵而知事　制币为念",
+      "condition": "",
+      "acquisition": "",
+      "note": "※含基础，最多叠加至攻击力+1000",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#左秉烛",
+      "image_path": "assets/images/coins/rogue_5_copper_E_25.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_25.png"
+    },
+    {
+      "id": "rogue_5_copper_E_26",
+      "name": "药食",
+      "coin_type": "厉钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "4",
+      "price_life": "2",
+      "effect": "投出时，我方干员生命值-45％，但部署时获得6层护盾",
+      "description": "体虚乏力　进食以补　阴阳可知　六气可定",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#药食",
+      "image_path": "assets/images/coins/rogue_5_copper_E_26.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_26.png"
+    },
+    {
+      "id": "rogue_5_copper_E_28",
+      "name": "烽火台",
+      "coin_type": "花钱",
+      "rarity": "普通",
+      "category": "砺武兵钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "不会被投出。离开钱盒时，获得4目标生命值、4希望及4票券",
+      "description": "昔时传讯　临高积薪　若见烽燧　千里驰援",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        },
+        {
+          "code": "notrade",
+          "label": "不可在【筹谋】节点用于交换"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#烽火台",
+      "image_path": "assets/images/coins/rogue_5_copper_E_28.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_28.png"
+    },
+    {
+      "id": "rogue_5_copper_E_29",
+      "name": "孤芳自赏",
+      "coin_type": "厉钱",
+      "rarity": "绝世",
+      "category": "砺武兵钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "投出时，敌人重量-1，所有我方单位技能结束时较大力度推开攻击范围内的目标",
+      "description": "力震山河　天师妙法　斥凶绝险　以求清净",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#孤芳自赏",
+      "image_path": "assets/images/coins/rogue_5_copper_E_29.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_29.png"
+    },
+    {
+      "id": "rogue_5_copper_E_30",
+      "name": "天命难违",
+      "coin_type": "厉钱",
+      "rarity": "绝世",
+      "category": "砺武兵钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "投出时，敌人重量-1，所有我方单位技能开启时较大力度将攻击范围内的目标拖拽至自己面前",
+      "description": "隔空聚物　天师妙法　祸乱自现　无处可逃",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#天命难违",
+      "image_path": "assets/images/coins/rogue_5_copper_E_30.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_30.png"
+    },
+    {
+      "id": "rogue_5_copper_R_01",
+      "name": "庆丰收",
+      "coin_type": "衡钱",
+      "rarity": "稀有",
+      "category": "富贵商钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "加入钱盒时，立即获得目标生命上限+2，投出时，安全的角落出现额外选项",
+      "description": "农忙事毕　影戏喧喧　祈愿来年　时和岁丰",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#庆丰收",
+      "image_path": "assets/images/coins/rogue_5_copper_R_01.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_R_01.png"
+    },
+    {
+      "id": "rogue_5_copper_R_02",
+      "name": "塞上月",
+      "coin_type": "衡钱",
+      "rarity": "稀有",
+      "category": "富贵商钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，立即获得护盾值+1，每次战斗后目标生命-1，护盾值+1",
+      "description": "漠上圆月　寒沙白草　将士出塞　铁衣如雪",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#塞上月",
+      "image_path": "assets/images/coins/rogue_5_copper_R_02.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_R_02.png"
+    },
+    {
+      "id": "rogue_5_copper_R_03",
+      "name": "聚力则强",
+      "coin_type": "花钱",
+      "rarity": "绝世",
+      "category": "富贵商钱",
+      "price_silver": "",
+      "price_life": "",
+      "effect": "投出时，进入战斗后获得一个特殊的战术道具",
+      "description": "广厦亭亭　驰道交通　八方施力　大业既成",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "nosell",
+          "label": "不在诡意行商和易与中出售"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#聚力则强",
+      "image_path": "assets/images/coins/rogue_5_copper_R_03.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_R_03.png"
+    },
+    {
+      "id": "rogue_5_copper_R_04",
+      "name": "军屯垦",
+      "coin_type": "衡钱",
+      "rarity": "稀有",
+      "category": "富贵商钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，每次经过非战斗节点，获得3点源石锭及1点希望",
+      "description": "执刃之手　挥锄不辍　良田郁郁　谷仓盈盈",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#军屯垦",
+      "image_path": "assets/images/coins/rogue_5_copper_R_04.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_R_04.png"
+    },
+    {
+      "id": "rogue_5_copper_R_05",
+      "name": "安硕鼷",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "富贵商钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，击败雕伥后，额外获得票券。雕伥最大生命值大幅提升",
+      "description": "戾彼硕鼷　横行纵暴　食以好麦　无食我苗",
+      "condition": "",
+      "acquisition": "",
+      "note": "※击败雕伥后，额外获得2票券\n※雕伥的最大生命值+200%",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#安硕鼷",
+      "image_path": "assets/images/coins/rogue_5_copper_R_05.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_R_05.png"
+    },
+    {
+      "id": "rogue_5_copper_R_06",
+      "name": "诡意代币",
+      "coin_type": "衡钱",
+      "rarity": "稀有",
+      "category": "富贵商钱",
+      "price_silver": "",
+      "price_life": "",
+      "effect": "加入钱盒时，立即获得源石锭+10。投出时，诡意行商及易与节点更易出现稀有商品且商品售价降低",
+      "description": "您有需求　他有答案　若有诚意　交个朋友",
+      "condition": "",
+      "acquisition": "在<不期而遇>催债鬼夜叉事件中选择还清债款的选项",
+      "note": "※购买商品所需的源石锭/目标生命值降低至50%",
+      "badges": [
+        {
+          "code": "noexchangeget",
+          "label": "不可在【筹谋】节点交换得到"
+        },
+        {
+          "code": "nosell",
+          "label": "不在诡意行商和易与中出售"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#诡意代币",
+      "image_path": "assets/images/coins/rogue_5_copper_R_06.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_R_06.png"
+    },
+    {
+      "id": "rogue_5_copper_R_07",
+      "name": "合乎礼",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "富贵商钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "加入钱盒时，立即获得源石锭+30，每次投出时，源石锭-10",
+      "description": "喜宴嘉宾　厚礼相赠　还礼与否　忧以忘喜",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#合乎礼",
+      "image_path": "assets/images/coins/rogue_5_copper_R_07.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_R_07.png"
+    },
+    {
+      "id": "rogue_5_copper_R_08",
+      "name": "茧成绢",
+      "coin_type": "花钱",
+      "rarity": "绝世",
+      "category": "富贵商钱",
+      "price_silver": "",
+      "price_life": "",
+      "effect": "投出时，每有4点源石锭，获得1点源石锭",
+      "description": "茧能成绢　故得青目　天下熙熙　惟利是营",
+      "condition": "",
+      "acquisition": "",
+      "note": "※单次投出最多获得99点源石锭",
+      "badges": [
+        {
+          "code": "nosell",
+          "label": "不在诡意行商和易与中出售"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#茧成绢",
+      "image_path": "assets/images/coins/rogue_5_copper_R_08.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_R_08.png"
+    },
+    {
+      "id": "rogue_5_copper_R_09",
+      "name": "黑子伏",
+      "coin_type": "厉钱",
+      "rarity": "绝世",
+      "category": "富贵商钱",
+      "price_silver": "",
+      "price_life": "",
+      "effect": "位于钱盒内时，战斗后获得的指挥经验+30%；投出时，所有敌人的移动速度+30%，攻击力+30%（下次投钱前变化为-大炎通宝）",
+      "description": "诸事顺遂　似有天助　一子既落　已在局中",
+      "condition": "",
+      "acquisition": "",
+      "note": "※仅对<作战><紧急作战><险路恶敌>生效",
+      "badges": [
+        {
+          "code": "nosell",
+          "label": "不在诡意行商和易与中出售"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#黑子伏",
+      "image_path": "assets/images/coins/rogue_5_copper_R_09.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_R_09.png"
+    },
+    {
+      "id": "rogue_5_copper_R_10",
+      "name": "平沙之盾",
+      "coin_type": "花钱",
+      "rarity": "绝世",
+      "category": "富贵商钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "投出时，每有1点护盾值，所有我方单位的最大生命值+5%",
+      "description": "边城屡覆　寇乱沙碛　终得一城　走沙御敌",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#平沙之盾",
+      "image_path": "assets/images/coins/rogue_5_copper_R_10.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_R_10.png"
+    },
+    {
+      "id": "rogue_5_copper_R_11",
+      "name": "火上之灶",
+      "coin_type": "花钱",
+      "rarity": "绝世",
+      "category": "富贵商钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "投出时，每有2点源石锭，所有我方单位的攻速+3",
+      "description": "矿以为火　城以为灶　化灾为宜　进取奇速",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#火上之灶",
+      "image_path": "assets/images/coins/rogue_5_copper_R_11.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_R_11.png"
+    },
+    {
+      "id": "rogue_5_copper_R_12",
+      "name": "界园行",
+      "coin_type": "花钱",
+      "rarity": "稀有",
+      "category": "富贵商钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "位于钱盒内时，从先行一步返回的干员带回更多票券；在界园投出时可以刷新节点且必定出现先行一步，可使用1次",
+      "description": "上游岁识　下览亭园　此间之乐　没齿难忘",
+      "condition": "",
+      "acquisition": "",
+      "note": "※普通版先行一步额外带回4票券，燃烛版先行一步额外带回6票券\n※可用次数在下次加入钱盒时重置",
+      "badges": [
+        {
+          "code": "dlc1",
+          "label": "【内容拓展·Ⅰ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#界园行",
+      "image_path": "assets/images/coins/rogue_5_copper_R_12.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_R_12.png"
+    },
+    {
+      "id": "rogue_5_copper_R_13",
+      "name": "债难偿",
+      "coin_type": "衡钱",
+      "rarity": "稀有",
+      "category": "富贵商钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "加入钱盒时，获得6目标生命值上限；投出时，每经过一个非战斗节点，失去1目标生命值上限（不会低于1）",
+      "description": "一时之利　目眩神移　代代清偿　无边无际",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc1",
+          "label": "【内容拓展·Ⅰ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#债难偿",
+      "image_path": "assets/images/coins/rogue_5_copper_R_13.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_R_13.png"
+    },
+    {
+      "id": "rogue_5_copper_R_14",
+      "name": "触锁代币",
+      "coin_type": "衡钱",
+      "rarity": "稀有",
+      "category": "富贵商钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "在界园投出时可以刷新节点且必定出现诡意行商，可使用1次",
+      "description": "诡秘商贾　行销万物　以币为信　抛之即至",
+      "condition": "",
+      "acquisition": "",
+      "note": "※未投出时不触发（必）刷新效果\n※可用次数在下次加入钱盒时重置",
+      "badges": [
+        {
+          "code": "dlc1",
+          "label": "【内容拓展·Ⅰ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#触锁代币",
+      "image_path": "assets/images/coins/rogue_5_copper_R_14.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_R_14.png"
+    },
+    {
+      "id": "rogue_5_copper_R_15",
+      "name": "延识镇木",
+      "coin_type": "花钱",
+      "rarity": "绝世",
+      "category": "富贵商钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "在界园投出时可以刷新节点且必定出现一个进入是非境的误入奇境，可使用1次",
+      "description": "园有奇木　可通岁识　塑之为币　抛之即用",
+      "condition": "",
+      "acquisition": "",
+      "note": "※未投出时不触发（必）刷新效果\n※可用次数在下次加入钱盒时重置",
+      "badges": [
+        {
+          "code": "dlc1",
+          "label": "【内容拓展·Ⅰ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#延识镇木",
+      "image_path": "assets/images/coins/rogue_5_copper_R_15.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_R_15.png"
+    },
+    {
+      "id": "rogue_5_copper_E_01",
+      "name": "争商机",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "富贵商钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，源石锭-30。每投出一枚厉钱，源石锭+15。",
+      "description": "横财难居　时利难算　血本难回　人心难知",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#争商机",
+      "image_path": "assets/images/coins/rogue_5_copper_E_01.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_01.png"
+    },
+    {
+      "id": "rogue_5_copper_E_02",
+      "name": "诸灾有迹",
+      "coin_type": "厉钱",
+      "rarity": "绝世",
+      "category": "富贵商钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "投出时，使钱盒里未被投出的通宝变化为随机厉钱，回到钱盒时变化为大炎通宝",
+      "description": "天地异动　大灾将至　辨兆以备　绝处逢生",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#诸灾有迹",
+      "image_path": "assets/images/coins/rogue_5_copper_E_02.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_02.png"
+    },
+    {
+      "id": "rogue_5_copper_E_04",
+      "name": "得见繁花",
+      "coin_type": "花钱",
+      "rarity": "绝世",
+      "category": "富贵商钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "回到钱盒时，使当前已投出的通宝变化为随机花钱",
+      "description": "衡不现益　祸有行时　若得花迹　福慧将至",
+      "condition": "",
+      "acquisition": "",
+      "note": "※不会对因其他原因发生变化的通宝生效",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#得见繁花",
+      "image_path": "assets/images/coins/rogue_5_copper_E_04.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_04.png"
+    },
+    {
+      "id": "rogue_5_copper_E_06",
+      "name": "兴水利",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "富贵商钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "加入钱盒时，目标生命值-10。投出时，目标生命上限+3",
+      "description": "分洪抗旱　矫患为惠　劳在当下　利在千秋",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#兴水利",
+      "image_path": "assets/images/coins/rogue_5_copper_E_06.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_06.png"
+    },
+    {
+      "id": "rogue_5_copper_E_07",
+      "name": "南武盛景",
+      "coin_type": "厉钱",
+      "rarity": "绝世",
+      "category": "富贵商钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "投出时，敌方单位攻击力+20％。携带期间每经过一个战斗节点，失去时可获得一个收藏品（最多获得5个）",
+      "description": "落于炎南　山高林险　以技傍身　以力伏患",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#南武盛景",
+      "image_path": "assets/images/coins/rogue_5_copper_E_07.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_07.png"
+    },
+    {
+      "id": "rogue_5_copper_E_08",
+      "name": "百灶盛景",
+      "coin_type": "花钱",
+      "rarity": "绝世",
+      "category": "富贵商钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "投出时，希望+1。携带期间每经过一个非战斗节点，失去时可获得一个收藏品（最多获得5个）",
+      "description": "国都既建　社稷乃成　裁断万策　节制诸司",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#百灶盛景",
+      "image_path": "assets/images/coins/rogue_5_copper_E_08.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_08.png"
+    },
+    {
+      "id": "rogue_5_copper_E_09",
+      "name": "龙门盛景",
+      "coin_type": "花钱",
+      "rarity": "绝世",
+      "category": "富贵商钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "投出时，源石锭+8。失去时，消耗至多60源石锭，每消耗12源石锭，获得一个随机收藏品",
+      "description": "落于炎西　灯火不熄　惠商聚财　通联大地",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#龙门盛景",
+      "image_path": "assets/images/coins/rogue_5_copper_E_09.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_09.png"
+    },
+    {
+      "id": "rogue_5_copper_E_10",
+      "name": "勾吴盛景",
+      "coin_type": "厉钱",
+      "rarity": "普通",
+      "category": "富贵商钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "失去时，获得3个收藏品。每投出一次，使失去时获得的收藏品数量-1（最多减至0）",
+      "description": "落于炎东　烟雨漫江　珍奇难得　巧工难寻",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        },
+        {
+          "code": "notrade",
+          "label": "不可在【筹谋】节点用于交换"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#勾吴盛景",
+      "image_path": "assets/images/coins/rogue_5_copper_E_10.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_10.png"
+    },
+    {
+      "id": "rogue_5_copper_E_11",
+      "name": "大荒盛景",
+      "coin_type": "花钱",
+      "rarity": "绝世",
+      "category": "富贵商钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "每投出一次，失去时可获得一个收藏品（最多获得5个）",
+      "description": "落于炎北　荒僻无际　深耕苦种　乃得丰泽",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#大荒盛景",
+      "image_path": "assets/images/coins/rogue_5_copper_E_11.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_11.png"
+    },
+    {
+      "id": "rogue_5_copper_E_14",
+      "name": "麟天师",
+      "coin_type": "花钱",
+      "rarity": "稀有",
+      "category": "富贵商钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，目标生命值+2且每场战斗获得1点临时生命值",
+      "description": "守心明性　天雷昭昭　破邪正律　制币为念",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#麟天师",
+      "image_path": "assets/images/coins/rogue_5_copper_E_14.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_14.png"
+    },
+    {
+      "id": "rogue_5_copper_E_18",
+      "name": "备用梁",
+      "coin_type": "花钱",
+      "rarity": "稀有",
+      "category": "富贵商钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，在失与得交换收藏品时可获得额外收藏品",
+      "description": "世事繁杂　备梁以御　偶有遗躯　还之必报",
+      "condition": "",
+      "acquisition": "",
+      "note": "※在失与得交换收藏品时，每次交换可额外获得2个随机的收藏品",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#备用梁",
+      "image_path": "assets/images/coins/rogue_5_copper_E_18.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_18.png"
+    },
+    {
+      "id": "rogue_5_copper_E_23",
+      "name": "钱盒底板",
+      "coin_type": "衡钱",
+      "rarity": "普通",
+      "category": "富贵商钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "加入钱盒时，源石锭+2。不会被投出",
+      "description": "旧底有裂　新底已接　严丝合缝　用料敦实",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        },
+        {
+          "code": "notrade",
+          "label": "不可在【筹谋】节点用于交换"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#钱盒底板",
+      "image_path": "assets/images/coins/rogue_5_copper_E_23.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_23.png"
+    },
+    {
+      "id": "rogue_5_copper_E_24",
+      "name": "锦囊秒购",
+      "coin_type": "花钱",
+      "rarity": "绝世",
+      "category": "富贵商钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "投出时，至多消耗999生命值。每失去2目标生命值，获得一个随机收藏品。回到钱盒时变为大炎通宝",
+      "description": "易与之便　自在其中　抛之即成　钱货两清",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#锦囊秒购",
+      "image_path": "assets/images/coins/rogue_5_copper_E_24.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_24.png"
+    },
+    {
+      "id": "rogue_5_copper_E_27",
+      "name": "见灵光",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "富贵商钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "位于钱盒中时，战斗不再获得指挥经验。投出时，指挥等级+1",
+      "description": "思绪滞涩　杂疑难解　火花乍现　茅塞顿开",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc2",
+          "label": "【内容拓展·Ⅱ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#见灵光",
+      "image_path": "assets/images/coins/rogue_5_copper_E_27.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_E_27.png"
+    },
+    {
+      "id": "rogue_5_copper_U_1",
+      "name": "移山难",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "待铸子钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，所有敌方单位防御力+2000，但每次受到伤害时防御力-100（最多叠加25次），可在筹谋中升级",
+      "description": "土木学子　念彼高山　移城在即　技犹不及",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#移山难",
+      "image_path": "assets/images/coins/rogue_5_copper_U_1.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_U_1.png"
+    },
+    {
+      "id": "rogue_5_copper_U_2",
+      "name": "移山繁",
+      "coin_type": "衡钱",
+      "rarity": "稀有",
+      "category": "待铸子钱",
+      "price_silver": "",
+      "price_life": "",
+      "effect": "投出时，所有敌方单位防御力+2000，但每次受到伤害时防御力-150（最多叠加25次）",
+      "description": "彼山崔崔　乡心眷眷　移山迢迢　将勤补拙",
+      "condition": "",
+      "acquisition": "在<筹谋>中交换通宝【移山难】升级",
+      "note": "",
+      "badges": [
+        {
+          "code": "nosell",
+          "label": "不在诡意行商和易与中出售"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#移山繁",
+      "image_path": "assets/images/coins/rogue_5_copper_U_2.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_U_2.png"
+    },
+    {
+      "id": "rogue_5_copper_U_3",
+      "name": "朝闻道",
+      "coin_type": "厉钱",
+      "rarity": "稀有",
+      "category": "待铸子钱",
+      "price_silver": "",
+      "price_life": "",
+      "effect": "投出时，每场战斗使随机一名干员的生命值、攻击力、初始技力、部署费用+100%。可在筹谋中升级",
+      "description": "天师学徒　难得贤才　朝起闻道　惺忪思眠",
+      "condition": "",
+      "acquisition": "在<传说>应“蕴”而生事件中通过0厉1花的投钱检定的“信你一回”选项概率获得",
+      "note": "",
+      "badges": [
+        {
+          "code": "noexchangeget",
+          "label": "不可在【筹谋】节点交换得到"
+        },
+        {
+          "code": "nosell",
+          "label": "不在诡意行商和易与中出售"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#朝闻道",
+      "image_path": "assets/images/coins/rogue_5_copper_U_3.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_U_3.png"
+    },
+    {
+      "id": "rogue_5_copper_U_4",
+      "name": "天下先",
+      "coin_type": "衡钱",
+      "rarity": "稀有",
+      "category": "待铸子钱",
+      "price_silver": "",
+      "price_life": "",
+      "effect": "投出时，每场战斗开始时使随机两名干员的生命值、攻击力、初始技力、部署费用+100%",
+      "description": "一朝出师　自树其帜　心怀天下　少年壮志",
+      "condition": "",
+      "acquisition": "在<筹谋>中交换通宝【朝闻道】升级",
+      "note": "",
+      "badges": [
+        {
+          "code": "nosell",
+          "label": "不在诡意行商和易与中出售"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#天下先",
+      "image_path": "assets/images/coins/rogue_5_copper_U_4.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_U_4.png"
+    },
+    {
+      "id": "rogue_5_copper_U_5",
+      "name": "初有文",
+      "coin_type": "衡钱",
+      "rarity": "稀有",
+      "category": "待铸子钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "在界园投出时，生效期间可刷新节点一次。可在筹谋中升级",
+      "description": "炎字为首　千字呼出　同文同心　百氏共荣",
+      "condition": "",
+      "acquisition": "",
+      "note": "※未投出时不触发刷新效果\n※可用次数在下次投出时重置\n※不可刷新对象：<命运所指>/<指点迷津>/<误入奇境>/每层的最后一个节点\n※可刷出对象：<作战>/<紧急作战>/<不期而遇>/<安全的角落>/<失与得>/<先行一步>",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#初有文",
+      "image_path": "assets/images/coins/rogue_5_copper_U_5.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_U_5.png"
+    },
+    {
+      "id": "rogue_5_copper_U_6",
+      "name": "载道远",
+      "coin_type": "花钱",
+      "rarity": "稀有",
+      "category": "待铸子钱",
+      "price_silver": "",
+      "price_life": "",
+      "effect": "每次投出时，使下次进入岁兽残识时随机一个节点变为已探索状态。在界园投出时，生效期间可刷新节点两次",
+      "description": "著文载道　行以文传　彼江杳杳　有光始清",
+      "condition": "",
+      "acquisition": "在<筹谋>中交换通宝【初有文】升级",
+      "note": "※未投出时不触发刷新效果\n※可用次数在下次投出时重置\n※不可刷新对象：<命运所指>/<指点迷津>/<误入奇境>/每层的最后一个节点\n※可刷出对象：<作战>/<紧急作战>/<不期而遇>/<安全的角落>/<失与得>/<先行一步>",
+      "badges": [
+        {
+          "code": "nosell",
+          "label": "不在诡意行商和易与中出售"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#载道远",
+      "image_path": "assets/images/coins/rogue_5_copper_U_6.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_U_6.png"
+    },
+    {
+      "id": "rogue_5_copper_U_7",
+      "name": "勤运体",
+      "coin_type": "衡钱",
+      "rarity": "稀有",
+      "category": "待铸子钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，战斗结束后额外掉落1点目标生命值，可在筹谋中升级",
+      "description": "轻舞缓行　习拳蹬腿　晨园熙攘　日日不倦",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#勤运体",
+      "image_path": "assets/images/coins/rogue_5_copper_U_7.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_U_7.png"
+    },
+    {
+      "id": "rogue_5_copper_U_8",
+      "name": "修性情",
+      "coin_type": "花钱",
+      "rarity": "稀有",
+      "category": "待铸子钱",
+      "price_silver": "",
+      "price_life": "",
+      "effect": "投出时，目标生命值上限+2，战斗结束后额外掉落2点目标生命值",
+      "description": "吹呼吐纳　凝思冥想　静以养性　防患未然",
+      "condition": "",
+      "acquisition": "在<筹谋>中交换通宝【勤运体】升级之一",
+      "note": "",
+      "badges": [
+        {
+          "code": "nosell",
+          "label": "不在诡意行商和易与中出售"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#修性情",
+      "image_path": "assets/images/coins/rogue_5_copper_U_8.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_U_8.png"
+    },
+    {
+      "id": "rogue_5_copper_U_9",
+      "name": "心无患",
+      "coin_type": "花钱",
+      "rarity": "稀有",
+      "category": "待铸子钱",
+      "price_silver": "",
+      "price_life": "",
+      "effect": "投出时，战斗结束后额外掉落1点目标生命值，经过非战斗节点时目标生命值上限+1",
+      "description": "澹然忘忧　琐事无争　心闲自乐　陶然成趣",
+      "condition": "",
+      "acquisition": "在<筹谋>中交换通宝【勤运体】升级之一",
+      "note": "",
+      "badges": [
+        {
+          "code": "nosell",
+          "label": "不在诡意行商和易与中出售"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#心无患",
+      "image_path": "assets/images/coins/rogue_5_copper_U_9.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_U_9.png"
+    },
+    {
+      "id": "rogue_5_copper_S_1",
+      "name": "鸭爵金币",
+      "coin_type": "花钱",
+      "rarity": "绝世",
+      "category": "天师奇钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "投出时，使作战及紧急作战战斗中必定出现一名属性大幅度提升的鸭爵、高普尼克、流泪小子或圆仔。（下次投钱前变化为-大炎通宝）",
+      "description": "东西不错　千金不换　哈哈哈哈　再加个零",
+      "condition": "",
+      "acquisition": "",
+      "note": "※投出后实际上分为“强化”与“额外出现”两个效果：\n* 强化：对所有目标奖励敌人生效，其中：\n** 鸭爵/流泪小子：生命值+150%，移动速度+150%\n** 高普尼克：生命值+200%，攻击力+150%\n** 圆仔：生命值+200%，移动速度+150%\n* 额外出现：每场<作战>和<紧急作战>都不再会出现随机的奖励敌人，改为以特定路径与时间生成特定的奖励敌人，对部分非<作战>和<紧急作战>关卡有特殊效果",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#鸭爵金币",
+      "image_path": "assets/images/coins/rogue_5_copper_S_1.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_S_1.png"
+    },
+    {
+      "id": "rogue_5_copper_S_2",
+      "name": "鸿蒙开荒",
+      "coin_type": "衡钱",
+      "rarity": "绝世",
+      "category": "天师奇钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "在界园投出时，立即获得4张票券。在岁兽残识投出时，剩余烛火+2（下次投钱前变化为-大炎通宝）",
+      "description": "百氏从炎　避祸迁徙　两江之畔　垦墟为田",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#鸿蒙开荒",
+      "image_path": "assets/images/coins/rogue_5_copper_S_2.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_S_2.png"
+    },
+    {
+      "id": "rogue_5_copper_S_3",
+      "name": "己任重",
+      "coin_type": "花钱",
+      "rarity": "稀有",
+      "category": "天师奇钱",
+      "price_silver": "8",
+      "price_life": "3",
+      "effect": "投出时，非因指挥等级提升获得源石锭，护盾值，希望时，获得数量+1（下次投钱前变化为-大炎通宝）",
+      "description": "平步青云　志在万里　云浮霞动　且兢其步",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#己任重",
+      "image_path": "assets/images/coins/rogue_5_copper_S_3.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_S_3.png"
+    },
+    {
+      "id": "rogue_5_copper_S_4",
+      "name": "圣诏封神",
+      "coin_type": "花钱",
+      "rarity": "稀有",
+      "category": "天师奇钱",
+      "price_silver": "",
+      "price_life": "",
+      "effect": "投出时，使战斗结束后获得的招募券变化为6星随机直升临时招募券（下次投钱前变化为-大炎通宝）",
+      "description": "悠悠上古　群英争辉　圣诏赫赫　一举逐神",
+      "condition": "",
+      "acquisition": "※在烟火漫天事件中：\n<不期而遇>版本：选择消耗所有源石锭的“承担费用”选项\n<传说>版本：选择消耗一半源石锭的“散家财”选项必定获得，或是选择进行1厉投钱检定的“赴前线”选项概率获得",
+      "note": "",
+      "badges": [
+        {
+          "code": "noexchangeget",
+          "label": "不可在【筹谋】节点交换得到"
+        },
+        {
+          "code": "nosell",
+          "label": "不在诡意行商和易与中出售"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#圣诏封神",
+      "image_path": "assets/images/coins/rogue_5_copper_S_4.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_S_4.png"
+    },
+    {
+      "id": "rogue_5_copper_S_5",
+      "name": "神秘商贾",
+      "coin_type": "花钱",
+      "rarity": "绝世",
+      "category": "天师奇钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "加入钱盒时，票券+4。投出时，购买道具及在失与得交换收藏品时，希望+1（下次投钱前变化为-大炎通宝）",
+      "description": "革旧之机　从新之望　非无可买　愿以何换",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#神秘商贾",
+      "image_path": "assets/images/coins/rogue_5_copper_S_5.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_S_5.png"
+    },
+    {
+      "id": "rogue_5_copper_S_6",
+      "name": "诛邪雷法",
+      "coin_type": "厉钱",
+      "rarity": "绝世",
+      "category": "天师奇钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "投出时，战斗中对随机一格可部署化境降下落雷，对首个部署在该地块上的干员和周围敌人造成9次伤害。落雷结束后若该干员未被击倒，则战斗结束后成为伺烛客",
+      "description": "其心昭明　有思则悟　诛恶及本　雷撼天地",
+      "condition": "",
+      "acquisition": "",
+      "note": "※目标地块将出现向内收缩的波纹特效\n※在该地块首次部署干员后对该干员开始“试炼”：每秒降下1道落雷（共9道），每道对该干员和周围8格的敌方单位造成400无来源法术普通伤害（对我方干员的9道落雷为同一buff，期间不进行可选性判定；对敌方单位的伤害无视可选性，可对空）\n※第九道落雷劈下后，若试炼干员存活，该干员在本次战斗结束后成为伺烛客\n※试炼干员退场时，若未完成试炼，则立刻终止落雷",
+      "badges": [
+        {
+          "code": "lucky_tile",
+          "label": "与化境地块存在特殊关联"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#诛邪雷法",
+      "image_path": "assets/images/coins/rogue_5_copper_S_6.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_S_6.png"
+    },
+    {
+      "id": "rogue_5_copper_S_7",
+      "name": "商路难行",
+      "coin_type": "厉钱",
+      "rarity": "绝世",
+      "category": "天师奇钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "位于钱盒内时，当前节点获得纵向通路。投出时，源石锭-5",
+      "description": "国之初开　荒路匪起　出金买路　镖匪同存",
+      "condition": "",
+      "acquisition": "",
+      "note": "※若当前节点事件在获得该通宝前结束，则不对该节点生效",
+      "badges": [],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#商路难行",
+      "image_path": "assets/images/coins/rogue_5_copper_S_7.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_S_7.png"
+    },
+    {
+      "id": "rogue_5_copper_S_8",
+      "name": "孜孜不倦",
+      "coin_type": "花钱",
+      "rarity": "绝世",
+      "category": "天师奇钱",
+      "price_silver": "12",
+      "price_life": "4",
+      "effect": "位于钱盒内时，每经过一个节点，获得2源石锭（下次投钱前变化为-大炎通宝）",
+      "description": "跬步千里　聚沙成塔　稍有懈怠　再难复返",
+      "condition": "",
+      "acquisition": "",
+      "note": "",
+      "badges": [
+        {
+          "code": "dlc1",
+          "label": "【内容拓展·Ⅰ】加入的通宝"
+        }
+      ],
+      "prts_url": "https://prts.wiki/w/岁的界园志异/藏钱木盒#孜孜不倦",
+      "image_path": "assets/images/coins/rogue_5_copper_S_8.png",
+      "image_url": "https://torappu.prts.wiki/assets/roguelike_topic_itempic/rogue_5_copper_S_8.png"
+    }
+  ],
+  "coin_quality": {
+    "types": [
+      {
+        "id": "花钱",
+        "name": "花钱",
+        "description": "此类币制的通宝，能带来稳定收益。",
+        "motto": "祥运天和，吉无不利。"
+      },
+      {
+        "id": "衡钱",
+        "name": "衡钱",
+        "description": "此类币制的通宝，效果较为均衡。",
+        "motto": "水静则衡，无灾则安。"
+      },
+      {
+        "id": "厉钱",
+        "name": "厉钱",
+        "description": "此类币制的通宝，较为激进，效果将难以捉摸。",
+        "motto": "福祸相生，不可测也。"
+      }
+    ],
+    "qualities": [
+      {
+        "iconId": "锈色",
+        "name": "锈色",
+        "effect": "投出时，每经过一个节点，获得源石锭+1"
+      },
+      {
+        "iconId": "存护",
+        "name": "存护",
+        "effect": "加入钱盒时，获得护盾值+2"
+      },
+      {
+        "iconId": "入幻",
+        "name": "入幻",
+        "effect": "加入钱盒时，获得希望+1"
+      },
+      {
+        "iconId": "引光",
+        "name": "引光",
+        "effect": "加入钱盒时，获得烛火+1\n※在岁兽残识外获得该品相通宝时，烛火叠加至下次进入岁兽残识"
+      },
+      {
+        "iconId": "巡游",
+        "name": "巡游",
+        "effect": "投出时，每完成一场战斗，获得票券+1"
+      },
+      {
+        "iconId": "相合",
+        "name": "相合",
+        "effect": "同时被视为花钱、衡钱、厉钱"
+      },
+      {
+        "iconId": "易变",
+        "name": "易变",
+        "effect": "通宝回到钱盒时，变化为随机通宝"
+      },
+      {
+        "iconId": "易花",
+        "name": "易花",
+        "effect": "通宝回到钱盒时，变化为随机花钱"
+      },
+      {
+        "iconId": "易厉",
+        "name": "易厉",
+        "effect": "通宝回到钱盒时，变化为随机厉钱"
+      },
+      {
+        "iconId": "受引",
+        "name": "受引",
+        "effect": "通宝有概率被额外投出\n※自身未被投出时，立即进行一次30%概率的判定，成功后投出自身"
+      }
+    ],
+    "count": 10
+  },
+  "mechanism": {
+    "chenmou": "在<岁兽残识>的<筹谋>节点中，您可以消耗目标生命值来交换通宝，并且可以消耗源石锭为通宝附着品相。\n*每次进入节点后，前4次交换依次消耗1/1/2/2点目标生命值，之后每次均消耗3点目标生命值。\n:在选择【花团锦簇分队】进行游玩时，第3次交换将额外解锁专用选项：只消耗1点目标生命值交换通宝，且后续交换通宝所需的目标生命值不会增加。\n*仅在进入节点后未交换通宝时，将出现为通宝附着品相的选项，选择后可依次消耗3/6/10枚源石锭，每次为一枚通宝附着品相。\n:可在锈色、存护、入幻外的随机三个品相中择一附着。\n:仅有一次机会为通宝附着品相，选择后该选项不再出现。\n*交换通宝不会继承原通宝的品相。\n*部分通宝具有“不参与<筹谋>交换”的特性，无法在筹谋中交换或为其附着品相。\n*在节点内附着品相和交换通宝时均有概率出现特殊选项，可交换全部的通宝以及为全部通宝附着品相，该效果不受通宝“不参与<筹谋>交换”特性的影响。\n===通宝稀有度===\n每种通宝有内置的稀有度属性，一共有三种稀有度：普通、稀有、绝世。\n{| class=\"wikitable coppernav mw-collapsible mw-collapsible-dark mw-collapsible-title-center ro5-fragment-nav prts-table-dark ro5-coin-grid\" style=\"white-space:normal;width:min(730px, 100%);background:#464646;text-align:center;display:table;\"\n!colspan=10|普通通宝\n|-\n|\n|\n|\n|\n|\n|\n|\n|\n|\n|\n|-\n|\n|\n|\n|\n|\n|\n|\n|\n|\n|\n|-\n|\n|\n|\n|\n|\n| || || || ||\n|-\n|colspan=10 style=\"color: #fff;\"|简记：2字通宝+随盒赠钱+志欲遂 慧避灾 驰道长 武人之争 百业俱兴 寒窗志\n|}\n{| class=\"wikitable coppernav mw-collapsible mw-collapsible-dark mw-collapsible-title-center ro5-fragment-nav prts-table-dark ro5-coin-grid\" style=\"white-space:normal;width:min(730px, 100%);background:#464646;text-align:center;display:table;\"\n!colspan=10|稀有通宝\n|-\n|\n|\n|\n|\n|\n|\n|\n|\n|\n|\n|-\n|\n|\n|\n|\n|\n|\n|\n|\n|\n|\n|-\n|\n|\n|\n|\n|\n|\n|\n|\n|\n|\n|-\n|\n|\n|\n| || || || || || ||\n|-\n|colspan=10 style=\"color: #fff;\"|简记：志欲遂/慧避灾之外的三字衡钱+四方厉钱/黑子伏/寒窗志之外的三字厉钱+驰道长/茧成绢之外的三字花钱+生材百相+诡意代币+触锁代币\n|}\n{| class=\"wikitable coppernav mw-collapsible mw-collapsible-dark mw-collapsible-title-center ro5-fragment-nav prts-table-dark ro5-coin-grid\" style=\"white-space:normal;width:min(730px, 100%);background:#464646;text-align:center;display:table;\"\n!colspan=10|绝世通宝\n|-\n|\n|\n|\n|\n|\n|\n|\n|\n|\n|\n|-\n|\n|\n|\n|\n|\n|\n|\n|\n|\n|\n|-\n|\n|\n|\n| || || || || || ||\n|-\n|colspan=10 style=\"color: #fff;\"|简记：鸿蒙开荒+茧成绢+ 岁醒天时/无皎之昧之外的四字厉钱+ 火灼土沃/武人之争/百业俱兴之外的四字花钱\n|}\n基于部分通宝交换时的特殊规则，这些通宝将被分出额外列表，记录如下。\n* 初始通宝\n: 包括初始携带的大炎通宝和四厉煞。\n: 其无法购买或通过交换获得；在交换中只能换出普通通宝，因此也算作普通通宝。\n* 奇遇通宝\n: 只能通过事件获取的通宝，但可以通过交换来确定其稀有度。\n: 其中圣诏封神为绝世通宝，诡意代币 朝闻道为稀有通宝。\n: {| class=\"wikitable coppernav mw-collapsible-dark ro5-fragment-nav prts-table-dark\" style=\"width:100px;background:#464646;text-align:center;display:table;margin: 0;\"\n!colspan=3|事件通宝\n|-\n|\n|\n|\n|}\n* 升级通宝\n: 只能通过升级获取的通宝，稀有度继承其升级前的状态。\n: 特别的，升级后的通宝继承原通宝品相，加入钱盒生效的品相（如存护、入幻和引光）可以再生效一次。\n: 目前的升级通宝均为稀有通宝。包括：\n<dl><dd>\n{| class=\"wikitable coppernav mw-collapsible-dark ro5-fragment-nav prts-table-dark ro5-coin-tight\" style=\"width:100px;background:#464646;text-align:center;display:table;margin:0;--color-base: #fff;\"\n!colspan=5|升级通宝\n|-\n|\n|\n|\n|colspan=2|\n|-\n|\n|\n|\n|colspan=2|\n|-\n|\n|\n|\n|\n|\n|}\n</dd></dl>\n* 特殊通宝·壹\n: 无稀有度，不参与通宝交换，也不能购买获得。\n: 在【内容拓展·壹】前仅限战斗掉落，在【内容扩展·贰】后，以下三种方式有概率获取这些通宝：使用代理人分队，在岁兽代理人的援助近在眼前选项中选择通宝选项，消耗5目标生命，失去所有通宝，获得相同数量的随机厉钱；触发易厉品相效果；触发诸灾有迹效果。\n: {| class=\"wikitable coppernav mw-collapsible-dark ro5-fragment-nav prts-table-dark\" style=\"width:100px;background:#464646;text-align:center;display:table;margin:0;--color-base: #fff;\"\n!colspan=2|特殊通宝·壹\n|-\n|\n|\n|}\n* 特殊通宝·贰\n: 有对应稀有度，可以在战斗中掉落、被购买获得以及在<筹谋>中被换出，但不能作为<筹谋>中的被交换通宝（交换全部通宝的特殊情况除外）。\n: 其中勾吴盛景 钱盒底板为绝世通宝，烽火台为稀有通宝，捕风为普通通宝。\n: {| class=\"wikitable coppernav mw-collapsible-dark ro5-fragment-nav prts-table-dark\" style=\"width:100px;background:#464646;text-align:center;display:table;margin: 0;\"\n!colspan=4|特殊通宝·贰\n|-\n|\n|\n|\n|\n|}\n===通宝交换规则===\n通宝具有唯一性。\n除大炎通宝、四厉煞、五行生和圣诏封神外，钱盒内无法拥有相同通宝。\n* 当有通宝已掉落未拾取时，进行投钱，触发诸灾有迹、得见繁花、易花、易厉效果，若因此法获取已掉落未拾取的通宝，则该已掉落未拾取的通宝仍可正常拾取，使钱盒中出现重复通宝，打破唯一性。若重复通宝被同时投出，其效果可叠加。\n* 当次交换“扔出”的通宝也视为不在钱盒内，故有可能遇到扔出后交换回“同一”通宝的情况。\n* 特别的，同一升级组的升级通宝，至多只能有一枚存在于钱盒。\n* 对于已生成的<岁兽残识>中所有已被探明的<易与>，无论是否被购买，其售卖的通宝将被锁定，无法在交换时被换出。\n* 在【内容拓展·贰】后，为已升级通宝附着品相后，可以再次以正常方式获取其对应的其他品相或无品相的未升级通宝，并可再次升级，因此会出现保留一个以上的已升级通宝的情况发生。\n通宝交换遵守下述规则：\n* 绝世通宝 + 圣诏封神\n绝世通宝 + 黑子伏 触锁代币 延识镇木 武人之争 百业俱兴\n* 稀有通宝 + 诡意代币 / (升级后)移山繁 天下先 载道远 修性情 心无患\n稀有通宝 + 平沙之盾 志欲遂 慧避灾 驰道长 寒窗志 / (升级前)移山难 初有文 勤运体\n** 升级通宝的升级规则参见前述。\n* 普通通宝 + 大炎通宝 四厉煞\n普通通宝 - 志欲遂 慧避灾 驰道长 武人之争 百业俱兴 寒窗志\n以上规则在今昔境的<筹谋>节点中同样有效。\n注：实际的通宝交换规则与上述规则略有出入（比如合乎礼能换出延识镇木），也可参见[https://www.bilibili.com/opus/1132147095747166216 b站up主哲三记录的通宝交换表]<noinclude>{{#widget:style|style=\n/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */\nhtml.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*=\"background:#f06179;\" i] {\nbackground: #923143 !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*=\"background:#0da997;\" i] {\nbackground: #00675b !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*=\"background:#25a08b;\" i] {\nbackground: #036758 !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*=\"background:#1d7d95;\" i] {\nbackground: #136275 !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*=\"background:#986c0f;\" i] {\nbackground: #745000 !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output table[style*=\"background:#7F8082;\" i] {\nbackground: #57585a !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output span[style=\"color:#0098dc;\" i] {\ncolor: #3d9ed7 !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output span[style=\"color:crimson;\" i] {\ncolor: #ee6d71 !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output span[style=\"color:#941f33;\" i] {\ncolor: #e0787f !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output span[style=\"color:#f06179;\" i] {\ncolor: #e86f81 !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output span[style=\"color:#8e2f2f;\" i] {\ncolor: #d67e79 !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output span[style=\"color:#bd4559;\" i] {\ncolor: #e07783 !important;\n}\n/* theme:end page-dark */\n/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */\n@media (prefers-color-scheme: dark) {\nhtml.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*=\"background:#f06179;\" i] {\nbackground: #923143 !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*=\"background:#0da997;\" i] {\nbackground: #00675b !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*=\"background:#25a08b;\" i] {\nbackground: #036758 !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*=\"background:#1d7d95;\" i] {\nbackground: #136275 !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*=\"background:#986c0f;\" i] {\nbackground: #745000 !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output table[style*=\"background:#7F8082;\" i] {\nbackground: #57585a !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output span[style=\"color:#0098dc;\" i] {\ncolor: #3d9ed7 !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output span[style=\"color:crimson;\" i] {\ncolor: #ee6d71 !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output span[style=\"color:#941f33;\" i] {\ncolor: #e0787f !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output span[style=\"color:#f06179;\" i] {\ncolor: #e86f81 !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output span[style=\"color:#8e2f2f;\" i] {\ncolor: #d67e79 !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output span[style=\"color:#bd4559;\" i] {\ncolor: #e07783 !important;\n}\n}\n/* theme-os:end */\n}}</noinclude>",
+    "exchange_rules": "通宝具有唯一性。\n除大炎通宝、四厉煞、五行生和圣诏封神外，钱盒内无法拥有相同通宝。\n* 当有通宝已掉落未拾取时，进行投钱，触发诸灾有迹、得见繁花、易花、易厉效果，若因此法获取已掉落未拾取的通宝，则该已掉落未拾取的通宝仍可正常拾取，使钱盒中出现重复通宝，打破唯一性。若重复通宝被同时投出，其效果可叠加。\n* 当次交换“扔出”的通宝也视为不在钱盒内，故有可能遇到扔出后交换回“同一”通宝的情况。\n* 特别的，同一升级组的升级通宝，至多只能有一枚存在于钱盒。\n* 对于已生成的<岁兽残识>中所有已被探明的<易与>，无论是否被购买，其售卖的通宝将被锁定，无法在交换时被换出。\n* 在【内容拓展·贰】后，为已升级通宝附着品相后，可以再次以正常方式获取其对应的其他品相或无品相的未升级通宝，并可再次升级，因此会出现保留一个以上的已升级通宝的情况发生。\n通宝交换遵守下述规则：\n* 绝世通宝 + 圣诏封神\n绝世通宝 + 黑子伏 触锁代币 延识镇木 武人之争 百业俱兴\n* 稀有通宝 + 诡意代币 / (升级后)移山繁 天下先 载道远 修性情 心无患\n稀有通宝 + 平沙之盾 志欲遂 慧避灾 驰道长 寒窗志 / (升级前)移山难 初有文 勤运体\n** 升级通宝的升级规则参见前述。\n* 普通通宝 + 大炎通宝 四厉煞\n普通通宝 - 志欲遂 慧避灾 驰道长 武人之争 百业俱兴 寒窗志\n以上规则在今昔境的<筹谋>节点中同样有效。\n注：实际的通宝交换规则与上述规则略有出入（比如合乎礼能换出延识镇木），也可参见[https://www.bilibili.com/opus/1132147095747166216 b站up主哲三记录的通宝交换表]<noinclude>{{#widget:style|style=\n/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */\nhtml.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*=\"background:#f06179;\" i] {\nbackground: #923143 !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*=\"background:#0da997;\" i] {\nbackground: #00675b !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*=\"background:#25a08b;\" i] {\nbackground: #036758 !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*=\"background:#1d7d95;\" i] {\nbackground: #136275 !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style*=\"background:#986c0f;\" i] {\nbackground: #745000 !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output table[style*=\"background:#7F8082;\" i] {\nbackground: #57585a !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output span[style=\"color:#0098dc;\" i] {\ncolor: #3d9ed7 !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output span[style=\"color:crimson;\" i] {\ncolor: #ee6d71 !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output span[style=\"color:#941f33;\" i] {\ncolor: #e0787f !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output span[style=\"color:#f06179;\" i] {\ncolor: #e86f81 !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output span[style=\"color:#8e2f2f;\" i] {\ncolor: #d67e79 !important;\n}\nhtml.skin-theme-clientpref-night .mw-parser-output span[style=\"color:#bd4559;\" i] {\ncolor: #e07783 !important;\n}\n/* theme:end page-dark */\n/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */\n@media (prefers-color-scheme: dark) {\nhtml.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*=\"background:#f06179;\" i] {\nbackground: #923143 !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*=\"background:#0da997;\" i] {\nbackground: #00675b !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*=\"background:#25a08b;\" i] {\nbackground: #036758 !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*=\"background:#1d7d95;\" i] {\nbackground: #136275 !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style*=\"background:#986c0f;\" i] {\nbackground: #745000 !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output table[style*=\"background:#7F8082;\" i] {\nbackground: #57585a !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output span[style=\"color:#0098dc;\" i] {\ncolor: #3d9ed7 !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output span[style=\"color:crimson;\" i] {\ncolor: #ee6d71 !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output span[style=\"color:#941f33;\" i] {\ncolor: #e0787f !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output span[style=\"color:#f06179;\" i] {\ncolor: #e86f81 !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output span[style=\"color:#8e2f2f;\" i] {\ncolor: #d67e79 !important;\n}\nhtml.skin-theme-clientpref-os .mw-parser-output span[style=\"color:#bd4559;\" i] {\ncolor: #e07783 !important;\n}\n}\n/* theme-os:end */\n}}</noinclude>",
+    "rarity_pricing": {
+      "普通": {
+        "silver": "4",
+        "life": "2"
+      },
+      "稀有": {
+        "silver": "8",
+        "life": "3"
+      },
+      "绝世": {
+        "silver": "12",
+        "life": "4"
+      }
+    }
+  },
+  "variable_labels": {
+    "notrade": "不可在【筹谋】节点用于交换",
+    "noexchangeget": "不可在【筹谋】节点交换得到",
+    "nosell": "不在诡意行商和易与中出售",
+    "dlc1": "【内容拓展·Ⅰ】加入的通宝",
+    "dlc2": "【内容拓展·Ⅱ】加入的通宝",
+    "lucky_tile": "与化境地块存在特殊关联"
+  }
+}
