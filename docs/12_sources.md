@@ -26,3 +26,5 @@ Rebuild command:
 ```bash
 python3 _tools/build_database.py
 ```
+
+Corrections or newer data: please open an issue or submit a pull request.

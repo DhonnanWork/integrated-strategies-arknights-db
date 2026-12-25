@@ -61,7 +61,11 @@ python3 _tools/build_database.py
 
 ## Notes / caveats
 
-- Data reflects PRTS Wiki snapshot around 2026-12-25. IS7 is still receiving Content Expansion updates; rerun/fetch fresh sources if the wiki changes.
+- Data reflects the PRTS Wiki snapshot from around 2026-12-25. IS7 is still receiving Content Expansion updates — please open an issue or submit a pull request if you have newer data.
 - Event scene-to-option mapping is approximate where PRTS templates reuse labels (e.g. multiple "结束" scenes); option results and all narrative branches are preserved.
 - Some item/event names are Chinese-only because PRTS is the most complete source. English titles are included for the theme and key events/items.
-- Global release/release dates from web sources; verify in-game if needed.
+- Global release/release dates are from community sources.
+
+## Contributing
+
+Corrections, additional data, translations, and fixes are welcome. Please open an issue or submit a pull request.
