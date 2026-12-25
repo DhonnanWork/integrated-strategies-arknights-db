@@ -1,6 +1,6 @@
-# Arknights IS7 — Community Database
+# Integrated Strategies Arknights DB
 
-Offline database / reference for **Integrated Strategies #7: 沉沦者的黑流树海 / The Black Flow of the Drowning Seekers** (CN 2026-07-17; Global 2026-12-23).
+Offline database / reference for **Arknights Integrated Strategies** (currently IS7 complete; IS2–IS6 being added). Fan-made reference; Arknights assets and text belong to Hypergryph / Yostar.
 
 Everything here is offline-queryable. Primary source: PRTS Wiki (Chinese), archived in `sources/`. Fan-made reference; Arknights assets and text belong to Hypergryph / Yostar.
 
