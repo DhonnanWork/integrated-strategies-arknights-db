@@ -1,0 +1,29 @@
+{
+  "theme_cn": "沉沦者的黑流树海",
+  "theme_en": "The Black Flow of the Drowning Seekers",
+  "abbrev": "IS7 / IS#7",
+  "cn_release": "2026-07-17",
+  "global_release": "2026-12-23 (per Gamermir; verify in-game)",
+  "cn_end": "2027-03-10 16:00:00",
+  "unlock": "通关主题曲 3-8",
+  "developer_sources": [
+    "PRTS Wiki (中文, primary)",
+    "Arknights Terra Wiki",
+    "Bilibili Wiki 调查记录",
+    "moegirl",
+    "yituliu endings guide"
+  ],
+  "counts": {
+    "events": 41,
+    "collectibles": 251,
+    "parts": 44,
+    "stages": 77,
+    "unique_enemies": 358,
+    "endings": 4,
+    "images": 376
+  },
+  "gallery": "docs/gallery.html",
+  "image_manifest": "assets/images/manifest.json",
+  "prts_url": "https://prts.wiki/w/沉沦者的黑流树海",
+  "notes": "事件文本/数值以 PRTS 2026-12 抓取版本为准；DLC 内容可能继续更新。"
+}

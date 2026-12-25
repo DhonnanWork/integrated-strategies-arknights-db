@@ -1,0 +1,4231 @@
+[
+  {
+    "name": "Dor-γ号改造体",
+    "stages": [
+      "ISW-DF 失恒常量"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "R-11a突击动力装甲",
+    "stages": [
+      "ISW-NO 灵魂归宿",
+      "ISW-DF 混沌源阶理论",
+      "ISW-DF 失恒常量"
+    ],
+    "max_count": 7,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "R-11突击动力装甲",
+    "stages": [
+      "ISW-NO 哀悼铁腕"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "R-31a重型动力装甲",
+    "stages": [
+      "ISW-DF 混沌源阶理论",
+      "ISW-DF 失恒常量"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "“与我无关”",
+    "stages": [
+      "ISW-NO 无效验尸"
+    ],
+    "max_count": 5,
+    "min_occurs": []
+  },
+  {
+    "name": "“中点”",
+    "stages": [
+      "ISW-NO 一步之遥",
+      "ISW-NO 活木"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "“十字路口”试做型",
+    "stages": [
+      "ISW-DF 混沌源阶理论"
+    ],
+    "max_count": 8,
+    "min_occurs": []
+  },
+  {
+    "name": "“喷爆罐”",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "“大总统”汉科",
+    "stages": [
+      "ISW-NO 哀悼铁腕",
+      "ISW-NO 合伙人会议"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "“大披风”",
+    "stages": [
+      "ISW-NO 圆石技艺"
+    ],
+    "max_count": 34,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 圆石技艺",
+        "min": "29"
+      }
+    ]
+  },
+  {
+    "name": "“好朋友”",
+    "stages": [
+      "ISW-NO “闹乐”"
+    ],
+    "max_count": 14,
+    "min_occurs": []
+  },
+  {
+    "name": "“小惊喜”",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "“庞贝”",
+    "stages": [
+      "ISW-NO 易燃隐患"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "“异端”埃尔伯特",
+    "stages": [
+      "ISW-NO 冰冷流亡"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "“弹跳独轮车”",
+    "stages": [
+      "ISW-DF 熄日"
+    ],
+    "max_count": 8,
+    "min_occurs": []
+  },
+  {
+    "name": "“征服者”德莱昂",
+    "stages": [
+      "ISW-NO 赤金厄运"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "“愿板与你同在”",
+    "stages": [
+      "ISW-DF 熄日",
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 8,
+    "min_occurs": []
+  },
+  {
+    "name": "“慰朽灵幛”",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "“榴弹炮”",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "“火种”",
+    "stages": [
+      "ISW-NO 狂热敬虔",
+      "ISW-NO 冰冷流亡"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "“灰礼帽”",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "“物欲拮抗者”",
+    "stages": [
+      "ISW-NO 物欲遮天"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "“终点”",
+    "stages": [
+      "ISW-NO 侵占家园"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "“美食的奴隶”",
+    "stages": [
+      "ISW-NO 圆石技艺",
+      "ISW-NO 灵魂归宿"
+    ],
+    "max_count": 10,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "“肇事者”试做型",
+    "stages": [
+      "ISW-DF 混沌源阶理论"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "“肇事者”量产型",
+    "stages": [
+      "ISW-NO 暴力押运"
+    ],
+    "max_count": 6,
+    "min_occurs": []
+  },
+  {
+    "name": "“萨科塔之爪”",
+    "stages": [
+      "ISW-NO 物欲遮天"
+    ],
+    "max_count": 3,
+    "min_occurs": []
+  },
+  {
+    "name": "“萨科塔之眼”",
+    "stages": [
+      "ISW-NO 物欲遮天",
+      "ISW-DF 永无安宁"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "“萨科塔之翼”",
+    "stages": [
+      "ISW-NO 物欲遮天"
+    ],
+    "max_count": 21,
+    "min_occurs": []
+  },
+  {
+    "name": "“萨科塔之鳍”",
+    "stages": [
+      "ISW-NO 物欲遮天"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "“萨科塔匍匐”",
+    "stages": [
+      "ISW-DF 畸症",
+      "ISW-NO 搏杀",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 9,
+    "min_occurs": []
+  },
+  {
+    "name": "“萨科塔昂首”",
+    "stages": [
+      "ISW-NO 灵魂归宿",
+      "ISW-DF 痛苦将息",
+      "ISW-NO 合伙人会议",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 4,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "“萨科塔见证”",
+    "stages": [
+      "ISW-DF 畸症"
+    ],
+    "max_count": 30,
+    "min_occurs": []
+  },
+  {
+    "name": "“襁褓”",
+    "stages": [
+      "ISW-NO 枝头陷阱"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "“越长尘”",
+    "stages": [
+      "ISW-NO 长刀寒夜"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "“逐日的树”",
+    "stages": [
+      "ISW-NO 灵魂归宿",
+      "ISW-DF 失恒常量"
+    ],
+    "max_count": 10,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "“雪牝”",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "“霜牡”",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "不祥幻影",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "主角阵营角色",
+    "stages": [
+      "ISW-NO 取景胜地"
+    ],
+    "max_count": 3,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 取景胜地",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "乌萨斯平民",
+    "stages": [
+      "ISW-NO 猎犬病原",
+      "ISW-NO “灭身”"
+    ],
+    "max_count": 25,
+    "min_occurs": []
+  },
+  {
+    "name": "乌萨斯战争术师",
+    "stages": [
+      "ISW-NO 丛林法则",
+      "ISW-NO 灵魂归宿"
+    ],
+    "max_count": 6,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "乌萨斯突击者",
+    "stages": [
+      "ISW-NO 辟路行进"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "乌萨斯裂兽",
+    "stages": [
+      "ISW-NO 远北猎场",
+      "ISW-NO 辟路行进"
+    ],
+    "max_count": 11,
+    "min_occurs": []
+  },
+  {
+    "name": "乌顶巨角卢鲁",
+    "stages": [
+      "ISW-NO 灵魂归宿",
+      "ISW-NO 冰冷流亡",
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 7,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "亢角兽",
+    "stages": [
+      "ISW-NO 生存习性"
+    ],
+    "max_count": 7,
+    "min_occurs": []
+  },
+  {
+    "name": "仁慈之触",
+    "stages": [
+      "ISW-NO 焦土之家"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "伊利昂的木驮兽",
+    "stages": [
+      "ISW-NO 进退趋同"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "伊利昂的铁驮兽",
+    "stages": [
+      "ISW-NO 贫瘠行军"
+    ],
+    "max_count": 13,
+    "min_occurs": []
+  },
+  {
+    "name": "传奇重犯",
+    "stages": [
+      "ISW-NO 灵魂归宿"
+    ],
+    "max_count": 7,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "伦蒂尼姆城防自行炮",
+    "stages": [
+      "ISW-DF 痛苦将息",
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "便符",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "入戏太深的孩童",
+    "stages": [
+      "ISW-NO 圆石技艺"
+    ],
+    "max_count": 11,
+    "min_occurs": []
+  },
+  {
+    "name": "全封闭沙滩车",
+    "stages": [
+      "ISW-NO 预算否决",
+      "ISW-NO 长刀寒夜",
+      "ISW-NO 安保措施"
+    ],
+    "max_count": 3,
+    "min_occurs": []
+  },
+  {
+    "name": "内测版自助出餐终端",
+    "stages": [
+      "ISW-NO 急不可耐",
+      "ISW-NO 强买强卖"
+    ],
+    "max_count": 3,
+    "min_occurs": []
+  },
+  {
+    "name": "军用猎狗",
+    "stages": [
+      "ISW-NO 哀悼铁腕"
+    ],
+    "max_count": 17,
+    "min_occurs": []
+  },
+  {
+    "name": "冬灵血巫大师",
+    "stages": [
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "冰原卫法者",
+    "stages": [
+      "ISW-NO 冰冷流亡"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "冰原御法者",
+    "stages": [
+      "ISW-NO 长刀寒夜",
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 15,
+    "min_occurs": []
+  },
+  {
+    "name": "冰原狂战士",
+    "stages": [
+      "ISW-NO 冰冷流亡"
+    ],
+    "max_count": 5,
+    "min_occurs": []
+  },
+  {
+    "name": "冰爆源石虫",
+    "stages": [
+      "ISW-NO 虫虫游戏厅",
+      "ISW-NO 冰冷流亡"
+    ],
+    "max_count": 7,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 虫虫游戏厅",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "冰爆源石虫·α",
+    "stages": [
+      "ISW-NO 虫虫游戏厅"
+    ],
+    "max_count": 7,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 虫虫游戏厅",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "净浊之焰",
+    "stages": [
+      "ISW-DF 痛苦将息"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "凋零骑士",
+    "stages": [
+      "ISW-NO 恶意讨薪"
+    ],
+    "max_count": 1,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 恶意讨薪",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "凶豕兽",
+    "stages": [
+      "ISW-NO 丛林法则"
+    ],
+    "max_count": 11,
+    "min_occurs": []
+  },
+  {
+    "name": "刚甲爪兽",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "匪帮射手",
+    "stages": [
+      "ISW-NO 趁火打劫"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "匪帮射手头目",
+    "stages": [
+      "ISW-NO 搏杀",
+      "ISW-NO 共斗",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "匪帮斧手",
+    "stages": [
+      "ISW-NO 趁火打劫"
+    ],
+    "max_count": 5,
+    "min_occurs": []
+  },
+  {
+    "name": "匪帮斧手头目",
+    "stages": [
+      "ISW-NO 趁火打劫"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "匪帮混混",
+    "stages": [
+      "ISW-NO 趁火打劫"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "匪帮轰击者头目",
+    "stages": [
+      "ISW-NO 灵魂归宿",
+      "ISW-NO 搏杀",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 7,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "卡德霍，黑流之源",
+    "stages": [
+      "ISW-DF 永无安宁",
+      "ISW-DF 痛苦将息"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "危险术师囚犯",
+    "stages": [
+      "ISW-NO 灵魂归宿"
+    ],
+    "max_count": 5,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "卷心籽",
+    "stages": [
+      "ISW-NO 枝头陷阱",
+      "ISW-NO 侵占家园"
+    ],
+    "max_count": 21,
+    "min_occurs": []
+  },
+  {
+    "name": "卷心草",
+    "stages": [
+      "ISW-NO 种植园惊魂",
+      "ISW-NO 一步之遥",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 29,
+    "min_occurs": []
+  },
+  {
+    "name": "历险水手",
+    "stages": [
+      "ISW-NO 彼处水如酒",
+      "ISW-NO 灰坑"
+    ],
+    "max_count": 47,
+    "min_occurs": []
+  },
+  {
+    "name": "压力舒缓帮手",
+    "stages": [
+      "ISW-NO 虫虫游戏厅"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "反派阵营角色",
+    "stages": [
+      "ISW-NO 取景胜地"
+    ],
+    "max_count": 6,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 取景胜地",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "反装甲步兵",
+    "stages": [
+      "ISW-NO 过度繁殖",
+      "ISW-NO 铁腕迷思"
+    ],
+    "max_count": 9,
+    "min_occurs": []
+  },
+  {
+    "name": "受符",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "变异岩蛛",
+    "stages": [
+      "ISW-NO 过度繁殖"
+    ],
+    "max_count": 9,
+    "min_occurs": []
+  },
+  {
+    "name": "变异巨岩蛛",
+    "stages": [
+      "ISW-NO 过度繁殖"
+    ],
+    "max_count": 3,
+    "min_occurs": []
+  },
+  {
+    "name": "变异巨岩蛛α",
+    "stages": [
+      "ISW-NO 过度繁殖"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "变异沙地兽",
+    "stages": [
+      "ISW-NO 过度繁殖"
+    ],
+    "max_count": 7,
+    "min_occurs": []
+  },
+  {
+    "name": "呼啸骑士团精锐",
+    "stages": [
+      "ISW-NO 恶意讨薪"
+    ],
+    "max_count": 9,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 恶意讨薪",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "命定的主角",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "命定的反派",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "咸鳞汁推荐者",
+    "stages": [
+      "ISW-NO 光荣远征"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "啮齿兽",
+    "stages": [
+      "ISW-NO 狂热敬虔"
+    ],
+    "max_count": 8,
+    "min_occurs": []
+  },
+  {
+    "name": "喷气人",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "噩兆飞鳞",
+    "stages": [
+      "ISW-NO 彼处水如酒"
+    ],
+    "max_count": 8,
+    "min_occurs": []
+  },
+  {
+    "name": "囊海爬行者",
+    "stages": [
+      "ISW-NO 强买强卖"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "圆仔",
+    "stages": [
+      "ISW-NO 猎犬病原",
+      "ISW-NO 遗忘时间",
+      "ISW-NO 急不可耐",
+      "ISW-NO 灌水贤者",
+      "ISW-NO 虫虫游戏厅",
+      "ISW-NO 无主地",
+      "ISW-NO 本性难移",
+      "ISW-NO 远北猎场",
+      "ISW-NO 枝头陷阱",
+      "ISW-NO 木本玉米",
+      "ISW-NO 预算否决",
+      "ISW-NO 生存习性",
+      "ISW-NO 辟路行进",
+      "ISW-NO 趁火打劫",
+      "ISW-NO 焦土之家",
+      "ISW-NO 黑色逆流",
+      "ISW-NO 圆石技艺",
+      "ISW-NO 未来见闻",
+      "ISW-NO 种植园惊魂",
+      "ISW-NO 选边站",
+      "ISW-NO 诞生礼",
+      "ISW-NO 暴力押运",
+      "ISW-NO 长刀寒夜",
+      "ISW-NO 侵占家园",
+      "ISW-NO 取景胜地",
+      "ISW-NO 安魂节起义",
+      "ISW-NO 一步之遥",
+      "ISW-NO 物欲遮天",
+      "ISW-NO 恶意讨薪",
+      "ISW-NO 送别仪式",
+      "ISW-NO 彼处水如酒",
+      "ISW-NO 丛林法则",
+      "ISW-NO 过度繁殖",
+      "ISW-NO 灵魂归宿",
+      "ISW-NO 刺生灾害",
+      "ISW-NO 命运共享",
+      "ISW-NO 同域共存",
+      "ISW-NO 贫瘠行军",
+      "ISW-NO 不解之缘",
+      "ISW-NO 安保措施",
+      "ISW-NO 合伙人会议"
+    ],
+    "max_count": 1,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 猎犬病原",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 遗忘时间",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 急不可耐",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 灌水贤者",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 虫虫游戏厅",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 无主地",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 本性难移",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 远北猎场",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 枝头陷阱",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 木本玉米",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 预算否决",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 生存习性",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 辟路行进",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 趁火打劫",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 焦土之家",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 黑色逆流",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 圆石技艺",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 未来见闻",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 种植园惊魂",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 选边站",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 诞生礼",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 暴力押运",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 长刀寒夜",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 侵占家园",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 取景胜地",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 安魂节起义",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 一步之遥",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 物欲遮天",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 恶意讨薪",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 送别仪式",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 彼处水如酒",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 丛林法则",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 过度繁殖",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 刺生灾害",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 命运共享",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 同域共存",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 贫瘠行军",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 不解之缘",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "圣堂保育员",
+    "stages": [
+      "ISW-NO 诞生礼",
+      "ISW-NO 进退趋同"
+    ],
+    "max_count": 6,
+    "min_occurs": []
+  },
+  {
+    "name": "圣堂射手",
+    "stages": [
+      "ISW-NO 诞生礼"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "圣徒像",
+    "stages": [
+      "ISW-NO 物欲遮天"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "坎诺特(黑流树海)",
+    "stages": [
+      "ISW-NO 死箱",
+      "ISW-NO 活木"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "坚岩冠兽",
+    "stages": [
+      "ISW-NO 生存习性",
+      "ISW-NO 丛林法则"
+    ],
+    "max_count": 8,
+    "min_occurs": []
+  },
+  {
+    "name": "埃尔伯特",
+    "stages": [
+      "ISW-NO 狂热敬虔"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "城市“风行者”",
+    "stages": [
+      "ISW-NO 毛绒游戏"
+    ],
+    "max_count": 3,
+    "min_occurs": []
+  },
+  {
+    "name": "塑路者",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "塑路者分形",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "壳海狂奔者",
+    "stages": [
+      "ISW-NO 强买强卖"
+    ],
+    "max_count": 11,
+    "min_occurs": []
+  },
+  {
+    "name": "多利，“羊之主”",
+    "stages": [
+      "ISW-NO “闹乐”"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "大亚当",
+    "stages": [
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "失控的修理小助手",
+    "stages": [
+      "ISW-DF 痛苦将息",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "始海穿刺者",
+    "stages": [
+      "ISW-NO 强买强卖"
+    ],
+    "max_count": 3,
+    "min_occurs": []
+  },
+  {
+    "name": "威龙",
+    "stages": [
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "家族专用轿车",
+    "stages": [
+      "ISW-NO 血夜回魂"
+    ],
+    "max_count": 5,
+    "min_occurs": []
+  },
+  {
+    "name": "家族士兵",
+    "stages": [
+      "ISW-NO 血夜回魂"
+    ],
+    "max_count": 10,
+    "min_occurs": []
+  },
+  {
+    "name": "家族暗影灭迹人",
+    "stages": [
+      "ISW-NO 搏杀",
+      "ISW-NO 无效验尸",
+      "ISW-NO “纵怒”"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "家族术师",
+    "stages": [
+      "ISW-NO 外显尖牙"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "家族灭迹人",
+    "stages": [
+      "ISW-NO 血夜回魂",
+      "ISW-NO 外显尖牙"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "家族精英士兵",
+    "stages": [
+      "ISW-NO 无效验尸",
+      "ISW-NO “纵怒”"
+    ],
+    "max_count": 12,
+    "min_occurs": []
+  },
+  {
+    "name": "家族精英弩手",
+    "stages": [
+      "ISW-NO “纵怒”"
+    ],
+    "max_count": 6,
+    "min_occurs": []
+  },
+  {
+    "name": "家族精英术师",
+    "stages": [
+      "ISW-NO 无效验尸",
+      "ISW-NO 外显尖牙"
+    ],
+    "max_count": 6,
+    "min_occurs": []
+  },
+  {
+    "name": "宿主重装组长",
+    "stages": [
+      "ISW-NO 命运共享"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "富营养的收割者",
+    "stages": [
+      "ISW-NO 活木"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "富营养的爬行者",
+    "stages": [
+      "ISW-NO 灵魂归宿",
+      "ISW-NO 刺生灾害",
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 7,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "富营养的狂奔者",
+    "stages": [
+      "ISW-NO 刺生灾害"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "富营养的裂礁者",
+    "stages": [
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "寒霜",
+    "stages": [
+      "ISW-NO 安魂节起义"
+    ],
+    "max_count": 6,
+    "min_occurs": []
+  },
+  {
+    "name": "寻路者战士",
+    "stages": [
+      "ISW-NO 诞生礼"
+    ],
+    "max_count": 14,
+    "min_occurs": []
+  },
+  {
+    "name": "寻路者精锐术师",
+    "stages": [
+      "ISW-NO 进退趋同"
+    ],
+    "max_count": 8,
+    "min_occurs": []
+  },
+  {
+    "name": "寻路者阵地破坏者",
+    "stages": [
+      "ISW-NO 诞生礼"
+    ],
+    "max_count": 5,
+    "min_occurs": []
+  },
+  {
+    "name": "寻险水手",
+    "stages": [
+      "ISW-NO 光荣远征"
+    ],
+    "max_count": 12,
+    "min_occurs": []
+  },
+  {
+    "name": "屠夫",
+    "stages": [
+      "ISW-NO 猎犬病原"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "山雪鬼",
+    "stages": [
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "巡游枯木",
+    "stages": [
+      "ISW-NO 种植园惊魂",
+      "ISW-NO 一步之遥"
+    ],
+    "max_count": 7,
+    "min_occurs": []
+  },
+  {
+    "name": "巡游爵士乐手",
+    "stages": [
+      "ISW-NO 共斗",
+      "ISW-NO “纵怒”"
+    ],
+    "max_count": 8,
+    "min_occurs": []
+  },
+  {
+    "name": "巡游草叶",
+    "stages": [
+      "ISW-NO 枝头陷阱"
+    ],
+    "max_count": 6,
+    "min_occurs": []
+  },
+  {
+    "name": "布景大师",
+    "stages": [
+      "ISW-NO 灵魂归宿",
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 7,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "帝国前锋精锐",
+    "stages": [
+      "ISW-NO 辟路行进"
+    ],
+    "max_count": 5,
+    "min_occurs": []
+  },
+  {
+    "name": "帝国炮火中枢先兆者",
+    "stages": [
+      "ISW-NO 选边站"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "幽灵",
+    "stages": [
+      "ISW-NO 木本玉米"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "庆典校车",
+    "stages": [
+      "ISW-NO 不解之缘"
+    ],
+    "max_count": 9,
+    "min_occurs": []
+  },
+  {
+    "name": "底海滑动者",
+    "stages": [
+      "ISW-NO 强买强卖"
+    ],
+    "max_count": 8,
+    "min_occurs": []
+  },
+  {
+    "name": "延命塑路者",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "开天汽水瓶·酸辣味",
+    "stages": [
+      "ISW-NO 未来见闻",
+      "ISW-DF 失恒常量",
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 13,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 未来见闻",
+        "min": "12"
+      }
+    ]
+  },
+  {
+    "name": "异光体孽生者",
+    "stages": [
+      "ISW-NO 进退趋同"
+    ],
+    "max_count": 6,
+    "min_occurs": []
+  },
+  {
+    "name": "异光体掠食者",
+    "stages": [
+      "ISW-NO 进退趋同"
+    ],
+    "max_count": 20,
+    "min_occurs": []
+  },
+  {
+    "name": "异光体洋流使者",
+    "stages": [
+      "ISW-NO 刺生灾害"
+    ],
+    "max_count": 5,
+    "min_occurs": []
+  },
+  {
+    "name": "异光体集养者",
+    "stages": [
+      "ISW-NO 进退趋同"
+    ],
+    "max_count": 12,
+    "min_occurs": []
+  },
+  {
+    "name": "异质源石虫",
+    "stages": [
+      "ISW-NO 远北猎场"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "异质源石虫·α",
+    "stages": [
+      "ISW-NO 搏杀",
+      "ISW-NO 进退趋同",
+      "ISW-NO “灭身”"
+    ],
+    "max_count": 22,
+    "min_occurs": []
+  },
+  {
+    "name": "异质裂兽",
+    "stages": [
+      "ISW-NO 在劫难逃"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "弧光锋卫",
+    "stages": [
+      "ISW-NO 暴力押运"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "弧光锋卫长",
+    "stages": [
+      "ISW-NO 灵魂归宿"
+    ],
+    "max_count": 7,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "弧光镜卫",
+    "stages": [
+      "ISW-NO 暴力押运"
+    ],
+    "max_count": 3,
+    "min_occurs": []
+  },
+  {
+    "name": "彩瓷花瓶",
+    "stages": [
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "微核沉积者",
+    "stages": [
+      "ISW-NO 刺生灾害"
+    ],
+    "max_count": 7,
+    "min_occurs": []
+  },
+  {
+    "name": "德莱昂",
+    "stages": [
+      "ISW-NO 光荣远征"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "恐怖厨子",
+    "stages": [
+      "ISW-NO 彼处水如酒",
+      "ISW-NO 贫瘠行军",
+      "ISW-NO 灰坑"
+    ],
+    "max_count": 7,
+    "min_occurs": []
+  },
+  {
+    "name": "恶狡兽",
+    "stages": [
+      "ISW-NO 选边站",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 12,
+    "min_occurs": []
+  },
+  {
+    "name": "恶笼草",
+    "stages": [
+      "ISW-NO 猎犬病原",
+      "ISW-NO 遗忘时间",
+      "ISW-NO 急不可耐",
+      "ISW-NO 灌水贤者",
+      "ISW-NO 虫虫游戏厅",
+      "ISW-NO 无主地",
+      "ISW-NO 本性难移",
+      "ISW-NO 远北猎场",
+      "ISW-NO 枝头陷阱",
+      "ISW-NO 木本玉米",
+      "ISW-NO 预算否决",
+      "ISW-NO 生存习性",
+      "ISW-NO 辟路行进",
+      "ISW-NO 趁火打劫",
+      "ISW-NO 焦土之家",
+      "ISW-NO 黑色逆流",
+      "ISW-NO 圆石技艺",
+      "ISW-NO 未来见闻",
+      "ISW-NO 种植园惊魂",
+      "ISW-NO 选边站",
+      "ISW-NO 诞生礼",
+      "ISW-NO 暴力押运",
+      "ISW-NO 长刀寒夜",
+      "ISW-NO 侵占家园",
+      "ISW-NO 取景胜地",
+      "ISW-NO 安魂节起义",
+      "ISW-NO 一步之遥",
+      "ISW-NO 物欲遮天",
+      "ISW-NO 恶意讨薪",
+      "ISW-NO 送别仪式",
+      "ISW-NO 彼处水如酒",
+      "ISW-NO 丛林法则",
+      "ISW-NO 过度繁殖",
+      "ISW-NO 灵魂归宿",
+      "ISW-NO 刺生灾害",
+      "ISW-NO 命运共享",
+      "ISW-NO 同域共存",
+      "ISW-NO 贫瘠行军",
+      "ISW-NO 不解之缘"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "悲观的大哥",
+    "stages": [
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "意识自由的假人",
+    "stages": [
+      "ISW-NO 取景胜地"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "慷慨之赐",
+    "stages": [
+      "ISW-NO 焦土之家",
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "战争幽灵",
+    "stages": [
+      "ISW-NO 过度繁殖",
+      "ISW-NO 铁腕迷思"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "战场深视炮手",
+    "stages": [
+      "ISW-NO 不解之缘"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "战术弩手",
+    "stages": [
+      "ISW-NO 过度繁殖",
+      "ISW-NO 铁腕迷思"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "战术猎犬",
+    "stages": [
+      "ISW-NO 铁腕迷思"
+    ],
+    "max_count": 16,
+    "min_occurs": []
+  },
+  {
+    "name": "战术防御者",
+    "stages": [
+      "ISW-NO 过度繁殖"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "扎罗，“狼之主”",
+    "stages": [
+      "ISW-NO “纵怒”"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "打手",
+    "stages": [
+      "ISW-NO 外显尖牙"
+    ],
+    "max_count": 15,
+    "min_occurs": []
+  },
+  {
+    "name": "托斯卡特尔，末日敕令",
+    "stages": [
+      "ISW-DF 熄日"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "执拗的收音师",
+    "stages": [
+      "ISW-NO 取景胜地"
+    ],
+    "max_count": 20,
+    "min_occurs": []
+  },
+  {
+    "name": "投嗣育母",
+    "stages": [
+      "ISW-NO 搏杀",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "挽弓·鸣",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "掠海漂移体",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "接潮斥亡体",
+    "stages": [
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "提亚卡乌冠军",
+    "stages": [
+      "ISW-NO 灵魂归宿",
+      "ISW-NO 狂热敬虔"
+    ],
+    "max_count": 7,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "提亚卡乌勇士",
+    "stages": [
+      "ISW-NO 狂热敬虔"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "提亚卡乌好战者",
+    "stages": [
+      "ISW-NO 遗忘时间"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "提亚卡乌战士",
+    "stages": [
+      "ISW-NO 遗忘时间",
+      "ISW-NO 无主地"
+    ],
+    "max_count": 11,
+    "min_occurs": []
+  },
+  {
+    "name": "提亚卡乌投矛手",
+    "stages": [
+      "ISW-NO 无主地"
+    ],
+    "max_count": 7,
+    "min_occurs": []
+  },
+  {
+    "name": "提亚卡乌破坏者",
+    "stages": [
+      "ISW-NO 无主地"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "搏命养家者",
+    "stages": [
+      "ISW-NO 死箱"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "撼地遗众",
+    "stages": [
+      "ISW-NO 长刀寒夜",
+      "ISW-NO 送别仪式",
+      "ISW-NO 灵魂归宿",
+      "ISW-NO 同域共存",
+      "ISW-NO 贫瘠行军",
+      "ISW-NO 不解之缘",
+      "ISW-DF 永无安宁",
+      "ISW-DF 畸症",
+      "ISW-NO 合伙人会议",
+      "ISW-NO 共斗",
+      "ISW-NO 强买强卖",
+      "ISW-NO 一视同仁"
+    ],
+    "max_count": 20,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "操戈",
+    "stages": [
+      "ISW-NO 开业剪彩"
+    ],
+    "max_count": 8,
+    "min_occurs": []
+  },
+  {
+    "name": "操戈·凌",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "无名精锐骑士",
+    "stages": [
+      "ISW-NO 恶意讨薪"
+    ],
+    "max_count": 19,
+    "min_occurs": []
+  },
+  {
+    "name": "无忧货运帮手",
+    "stages": [
+      "ISW-NO 强买强卖"
+    ],
+    "max_count": 7,
+    "min_occurs": []
+  },
+  {
+    "name": "晶玲兽",
+    "stages": [
+      "ISW-NO 晶矿惊蝗"
+    ],
+    "max_count": 13,
+    "min_occurs": []
+  },
+  {
+    "name": "晶珑兽",
+    "stages": [
+      "ISW-NO 晶矿惊蝗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "暴走食虫花",
+    "stages": [
+      "ISW-NO 无主地"
+    ],
+    "max_count": 3,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 无主地",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "木裂战士",
+    "stages": [
+      "ISW-NO 灵魂归宿"
+    ],
+    "max_count": 5,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "未名的荒原",
+    "stages": [
+      "ISW-NO 无效验尸"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "树墙",
+    "stages": [
+      "ISW-NO 一步之遥",
+      "ISW-NO 活木"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "树盾",
+    "stages": [
+      "ISW-NO 木本玉米",
+      "ISW-NO 侵占家园"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "梅菲斯特",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "梅菲斯特，“歌者”",
+    "stages": [
+      "ISW-NO 命运共享"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "梦游大总管",
+    "stages": [
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "殉亡魂灵圣杯",
+    "stages": [
+      "ISW-NO 贫瘠行军",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "殿堂右侧雕像",
+    "stages": [
+      "ISW-DF 熄日"
+    ],
+    "max_count": 8,
+    "min_occurs": []
+  },
+  {
+    "name": "水遁宗师",
+    "stages": [
+      "ISW-NO 灵魂归宿",
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 7,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "汉科",
+    "stages": [
+      "ISW-NO 铁腕迷思"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "沉沦之人",
+    "stages": [
+      "ISW-DF 熄日"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "沉眠伴随兽",
+    "stages": [
+      "ISW-NO 黑色逆流"
+    ],
+    "max_count": 6,
+    "min_occurs": []
+  },
+  {
+    "name": "沸血骑士团精锐",
+    "stages": [
+      "ISW-NO 恶意讨薪",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 7,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 恶意讨薪",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "沼泽探照车",
+    "stages": [
+      "ISW-NO 物欲遮天"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "法术大师A1",
+    "stages": [
+      "ISW-NO 不解之缘"
+    ],
+    "max_count": 23,
+    "min_occurs": []
+  },
+  {
+    "name": "法术大师A2",
+    "stages": [
+      "ISW-NO 不解之缘"
+    ],
+    "max_count": 5,
+    "min_occurs": []
+  },
+  {
+    "name": "泥岩(敌方)",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "泥岩巨像",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "注亡拟嗣",
+    "stages": [
+      "ISW-NO 搏杀",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "洛伦茨，扰动之谬",
+    "stages": [
+      "ISW-DF 混沌源阶理论",
+      "ISW-DF 失恒常量"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "流泪小子",
+    "stages": [
+      "ISW-NO 猎犬病原",
+      "ISW-NO 遗忘时间",
+      "ISW-NO 急不可耐",
+      "ISW-NO 灌水贤者",
+      "ISW-NO 虫虫游戏厅",
+      "ISW-NO 无主地",
+      "ISW-NO 本性难移",
+      "ISW-NO 远北猎场",
+      "ISW-NO 枝头陷阱",
+      "ISW-NO 木本玉米",
+      "ISW-NO 预算否决",
+      "ISW-NO 生存习性",
+      "ISW-NO 辟路行进",
+      "ISW-NO 趁火打劫",
+      "ISW-NO 焦土之家",
+      "ISW-NO 黑色逆流",
+      "ISW-NO 圆石技艺",
+      "ISW-NO 未来见闻",
+      "ISW-NO 种植园惊魂",
+      "ISW-NO 选边站",
+      "ISW-NO 诞生礼",
+      "ISW-NO 暴力押运",
+      "ISW-NO 长刀寒夜",
+      "ISW-NO 侵占家园",
+      "ISW-NO 取景胜地",
+      "ISW-NO 安魂节起义",
+      "ISW-NO 一步之遥",
+      "ISW-NO 物欲遮天",
+      "ISW-NO 恶意讨薪",
+      "ISW-NO 送别仪式",
+      "ISW-NO 彼处水如酒",
+      "ISW-NO 丛林法则",
+      "ISW-NO 过度繁殖",
+      "ISW-NO 灵魂归宿",
+      "ISW-NO 刺生灾害",
+      "ISW-NO 命运共享",
+      "ISW-NO 同域共存",
+      "ISW-NO 贫瘠行军",
+      "ISW-NO 不解之缘",
+      "ISW-NO 陌生旅伴",
+      "ISW-NO 合伙人会议",
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 1,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 猎犬病原",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 遗忘时间",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 急不可耐",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 灌水贤者",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 虫虫游戏厅",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 无主地",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 本性难移",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 远北猎场",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 枝头陷阱",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 木本玉米",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 预算否决",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 生存习性",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 辟路行进",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 趁火打劫",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 焦土之家",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 黑色逆流",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 圆石技艺",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 未来见闻",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 种植园惊魂",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 选边站",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 诞生礼",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 暴力押运",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 长刀寒夜",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 侵占家园",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 取景胜地",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 安魂节起义",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 一步之遥",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 物欲遮天",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 恶意讨薪",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 送别仪式",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 彼处水如酒",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 丛林法则",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 过度繁殖",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 刺生灾害",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 命运共享",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 同域共存",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 贫瘠行军",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 不解之缘",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "测试用动力装甲",
+    "stages": [
+      "ISW-DF 混沌源阶理论",
+      "ISW-DF 失恒常量"
+    ],
+    "max_count": 6,
+    "min_occurs": []
+  },
+  {
+    "name": "深池伙友卫队精英",
+    "stages": [
+      "ISW-NO 安魂节起义"
+    ],
+    "max_count": 3,
+    "min_occurs": []
+  },
+  {
+    "name": "深池伙友影刃精英",
+    "stages": [
+      "ISW-NO 安魂节起义"
+    ],
+    "max_count": 5,
+    "min_occurs": []
+  },
+  {
+    "name": "深池塑能术师队长",
+    "stages": [
+      "ISW-DF 痛苦将息"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "深池逐火精锐护卫",
+    "stages": [
+      "ISW-DF 痛苦将息"
+    ],
+    "max_count": 5,
+    "min_occurs": []
+  },
+  {
+    "name": "温泉“流浪汉”",
+    "stages": [
+      "ISW-NO “闹乐”"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "温泉“淘气包”",
+    "stages": [
+      "ISW-NO 毛绒游戏",
+      "ISW-NO 咩的朋友",
+      "ISW-NO “闹乐”"
+    ],
+    "max_count": 10,
+    "min_occurs": []
+  },
+  {
+    "name": "温顺的武装驮兽",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "游击队传令兵组长",
+    "stages": [
+      "ISW-NO 圆石技艺"
+    ],
+    "max_count": 8,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 圆石技艺",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "游击队战士",
+    "stages": [
+      "ISW-NO 在劫难逃"
+    ],
+    "max_count": 10,
+    "min_occurs": []
+  },
+  {
+    "name": "游击队战士组长",
+    "stages": [
+      "ISW-NO 在劫难逃"
+    ],
+    "max_count": 3,
+    "min_occurs": []
+  },
+  {
+    "name": "游击队迫击炮兵",
+    "stages": [
+      "ISW-NO 在劫难逃"
+    ],
+    "max_count": 3,
+    "min_occurs": []
+  },
+  {
+    "name": "源石畸变体α",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "源阶方",
+    "stages": [
+      "ISW-DF 混沌源阶理论",
+      "ISW-DF 失恒常量"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "源阶粒素",
+    "stages": [
+      "ISW-DF 混沌源阶理论",
+      "ISW-DF 失恒常量"
+    ],
+    "max_count": 60,
+    "min_occurs": []
+  },
+  {
+    "name": "澪",
+    "stages": [
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "灰烬艺术品",
+    "stages": [
+      "ISW-NO 一步之遥"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "灰烬造物",
+    "stages": [
+      "ISW-NO 种植园惊魂"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "灼目神使",
+    "stages": [
+      "ISW-DF 熄日",
+      "ISW-NO 灰坑"
+    ],
+    "max_count": 6,
+    "min_occurs": []
+  },
+  {
+    "name": "灼芯",
+    "stages": [
+      "ISW-NO 种植园惊魂"
+    ],
+    "max_count": 5,
+    "min_occurs": []
+  },
+  {
+    "name": "灼藤",
+    "stages": [
+      "ISW-NO 枝头陷阱",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "炙烤螺旋桨",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "炫目刀技厨师",
+    "stages": [
+      "ISW-NO 圆石技艺"
+    ],
+    "max_count": 8,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 圆石技艺",
+        "min": "2"
+      }
+    ]
+  },
+  {
+    "name": "炮击组长",
+    "stages": [
+      "ISW-NO 灌水贤者",
+      "ISW-NO 哀悼铁腕"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "炮手",
+    "stages": [
+      "ISW-NO 灌水贤者",
+      "ISW-NO 哀悼铁腕"
+    ],
+    "max_count": 5,
+    "min_occurs": []
+  },
+  {
+    "name": "炽焰源石虫",
+    "stages": [
+      "ISW-NO 易燃隐患"
+    ],
+    "max_count": 21,
+    "min_occurs": []
+  },
+  {
+    "name": "烈酒级醒酒助手",
+    "stages": [
+      "ISW-NO 安魂节起义"
+    ],
+    "max_count": 3,
+    "min_occurs": []
+  },
+  {
+    "name": "烟雾弹",
+    "stages": [
+      "ISW-NO 铁腕迷思",
+      "ISW-NO 哀悼铁腕",
+      "ISW-NO 合伙人会议"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "热心肠老板",
+    "stages": [
+      "ISW-NO 不解之缘"
+    ],
+    "max_count": 3,
+    "min_occurs": []
+  },
+  {
+    "name": "热烈舞团领舞者",
+    "stages": [
+      "ISW-NO 共斗",
+      "ISW-NO “纵怒”"
+    ],
+    "max_count": 9,
+    "min_occurs": []
+  },
+  {
+    "name": "焦香螺旋桨",
+    "stages": [
+      "ISW-NO 未来见闻",
+      "ISW-DF 失恒常量"
+    ],
+    "max_count": 6,
+    "min_occurs": []
+  },
+  {
+    "name": "爆炸信奉者",
+    "stages": [
+      "ISW-NO 彼处水如酒",
+      "ISW-NO 灰坑"
+    ],
+    "max_count": 7,
+    "min_occurs": []
+  },
+  {
+    "name": "爆炸追寻者",
+    "stages": [
+      "ISW-NO 光荣远征"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "爆破攻坚手",
+    "stages": [
+      "ISW-NO 辟路行进"
+    ],
+    "max_count": 3,
+    "min_occurs": []
+  },
+  {
+    "name": "特工",
+    "stages": [
+      "ISW-NO 黑色逆流"
+    ],
+    "max_count": 8,
+    "min_occurs": []
+  },
+  {
+    "name": "特里蒙城防军",
+    "stages": [
+      "ISW-NO 暴力押运"
+    ],
+    "max_count": 5,
+    "min_occurs": []
+  },
+  {
+    "name": "狂暴凶豕兽",
+    "stages": [
+      "ISW-NO 生存习性",
+      "ISW-NO 丛林法则",
+      "ISW-DF 畸症",
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 6,
+    "min_occurs": []
+  },
+  {
+    "name": "狂暴宿主投掷手",
+    "stages": [
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "狂暴宿主组长",
+    "stages": [
+      "ISW-NO 灵魂归宿",
+      "ISW-NO 命运共享"
+    ],
+    "max_count": 25,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "狂暴的猎狗pro",
+    "stages": [
+      "ISW-DF 永无安宁",
+      "ISW-NO 无效验尸"
+    ],
+    "max_count": 32,
+    "min_occurs": []
+  },
+  {
+    "name": "狂躁异质裂兽",
+    "stages": [
+      "ISW-NO 一视同仁",
+      "ISW-NO “灭身”"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "狙击步兵",
+    "stages": [
+      "ISW-NO 陌生旅伴"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "猎犬proto",
+    "stages": [
+      "ISW-NO 猎犬病原",
+      "ISW-NO 遗忘时间",
+      "ISW-NO 急不可耐",
+      "ISW-NO 灌水贤者",
+      "ISW-NO 虫虫游戏厅",
+      "ISW-NO 无主地",
+      "ISW-NO 本性难移",
+      "ISW-NO 远北猎场",
+      "ISW-NO 枝头陷阱",
+      "ISW-NO 木本玉米",
+      "ISW-NO 预算否决",
+      "ISW-NO 生存习性",
+      "ISW-NO 辟路行进",
+      "ISW-NO 趁火打劫",
+      "ISW-NO 焦土之家",
+      "ISW-NO 黑色逆流",
+      "ISW-NO 圆石技艺",
+      "ISW-NO 未来见闻",
+      "ISW-NO 种植园惊魂",
+      "ISW-NO 选边站",
+      "ISW-NO 诞生礼",
+      "ISW-NO 暴力押运",
+      "ISW-NO 长刀寒夜",
+      "ISW-NO 侵占家园",
+      "ISW-NO 取景胜地",
+      "ISW-NO 安魂节起义",
+      "ISW-NO 一步之遥",
+      "ISW-NO 物欲遮天",
+      "ISW-NO 恶意讨薪",
+      "ISW-NO 送别仪式",
+      "ISW-NO 彼处水如酒",
+      "ISW-NO 丛林法则",
+      "ISW-NO 过度繁殖",
+      "ISW-NO 灵魂归宿",
+      "ISW-NO 刺生灾害",
+      "ISW-NO 命运共享",
+      "ISW-NO 同域共存",
+      "ISW-NO 贫瘠行军",
+      "ISW-NO 不解之缘",
+      "ISW-DF 永无安宁",
+      "ISW-DF 痛苦将息",
+      "ISW-DF 熄日",
+      "ISW-NO 共斗",
+      "ISW-NO 无效验尸",
+      "ISW-NO 血夜回魂",
+      "ISW-NO “灭身”"
+    ],
+    "max_count": 15,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 同域共存",
+        "min": "8"
+      }
+    ]
+  },
+  {
+    "name": "猎狗pro",
+    "stages": [
+      "ISW-NO 开业剪彩"
+    ],
+    "max_count": 18,
+    "min_occurs": []
+  },
+  {
+    "name": "玻利瓦尔，症结之核",
+    "stages": [
+      "ISW-DF 畸症"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "田鼷",
+    "stages": [
+      "ISW-NO 丛林法则"
+    ],
+    "max_count": 19,
+    "min_occurs": []
+  },
+  {
+    "name": "田鼷猛士",
+    "stages": [
+      "ISW-NO 丛林法则"
+    ],
+    "max_count": 7,
+    "min_occurs": []
+  },
+  {
+    "name": "畸变体傀儡",
+    "stages": [
+      "ISW-NO 木本玉米"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "畸变恶性瘤",
+    "stages": [
+      "ISW-NO 过度繁殖"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "畸变赘生物",
+    "stages": [
+      "ISW-NO 木本玉米",
+      "ISW-NO 过度繁殖"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "疯狂的逐腐兽",
+    "stages": [
+      "ISW-DF 痛苦将息"
+    ],
+    "max_count": 9,
+    "min_occurs": []
+  },
+  {
+    "name": "痛楚化身",
+    "stages": [
+      "ISW-DF 永无安宁",
+      "ISW-DF 痛苦将息",
+      "ISW-DF 痛苦将息",
+      "ISW-DF 痛苦将息"
+    ],
+    "max_count": 3,
+    "min_occurs": []
+  },
+  {
+    "name": "矿工游击队",
+    "stages": [
+      "ISW-NO 进退趋同"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "破城者·Ⅱ型",
+    "stages": [
+      "ISW-NO 搏杀",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "破烂发明家",
+    "stages": [
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "破片",
+    "stages": [
+      "ISW-NO 过度繁殖",
+      "ISW-NO 铁腕迷思"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "磐蟹",
+    "stages": [
+      "ISW-NO 易燃隐患"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "神勇的帕拉杜利斯",
+    "stages": [
+      "ISW-NO 灵魂归宿",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 7,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "秽",
+    "stages": [
+      "ISW-NO 强买强卖"
+    ],
+    "max_count": 8,
+    "min_occurs": []
+  },
+  {
+    "name": "稳定态萨卡兹术师结晶",
+    "stages": [
+      "ISW-NO 本性难移",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "空值体",
+    "stages": [
+      "ISW-NO 猎犬病原",
+      "ISW-NO 无主地",
+      "ISW-NO 本性难移",
+      "ISW-NO 本性难移",
+      "ISW-NO 本性难移",
+      "ISW-NO 本性难移",
+      "ISW-NO 本性难移",
+      "ISW-NO 木本玉米",
+      "ISW-NO 木本玉米",
+      "ISW-NO 预算否决",
+      "ISW-NO 生存习性",
+      "ISW-NO 趁火打劫",
+      "ISW-NO 黑色逆流",
+      "ISW-NO 圆石技艺",
+      "ISW-NO 安魂节起义",
+      "ISW-NO 恶意讨薪",
+      "ISW-NO 恶意讨薪",
+      "ISW-NO 恶意讨薪",
+      "ISW-NO 恶意讨薪",
+      "ISW-NO 同域共存",
+      "ISW-NO 贫瘠行军",
+      "ISW-NO 光荣远征",
+      "ISW-NO 光荣远征",
+      "ISW-NO 哀悼铁腕",
+      "ISW-NO 哀悼铁腕",
+      "ISW-DF 痛苦将息",
+      "ISW-DF 痛苦将息",
+      "ISW-DF 失恒常量",
+      "ISW-DF 畸症",
+      "ISW-DF 畸症",
+      "ISW-NO 安保措施",
+      "ISW-NO 合伙人会议",
+      "ISW-NO 合伙人会议",
+      "ISW-NO 合伙人会议",
+      "ISW-NO 合伙人会议",
+      "ISW-NO 合伙人会议",
+      "ISW-NO 无效验尸",
+      "ISW-NO 无效验尸",
+      "ISW-NO 强买强卖",
+      "ISW-NO 死箱",
+      "ISW-NO 外显尖牙",
+      "ISW-NO 一视同仁",
+      "ISW-NO “灭身”"
+    ],
+    "max_count": 30,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 无主地",
+        "min": "8"
+      },
+      {
+        "stage": "ISW-NO 本性难移",
+        "min": "2"
+      },
+      {
+        "stage": "ISW-NO 本性难移",
+        "min": "6"
+      },
+      {
+        "stage": "ISW-NO 木本玉米",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 木本玉米",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 圆石技艺",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 恶意讨薪",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 恶意讨薪",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 恶意讨薪",
+        "min": "2"
+      },
+      {
+        "stage": "ISW-NO 同域共存",
+        "min": "7"
+      },
+      {
+        "stage": "ISW-DF 畸症",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "空洞雪祀",
+    "stages": [
+      "ISW-NO 共斗",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "竞赛级沙滩车",
+    "stages": [
+      "ISW-NO 预算否决"
+    ],
+    "max_count": 13,
+    "min_occurs": []
+  },
+  {
+    "name": "简饲源石虫",
+    "stages": [
+      "ISW-NO 陌生旅伴"
+    ],
+    "max_count": 13,
+    "min_occurs": []
+  },
+  {
+    "name": "精干打手",
+    "stages": [
+      "ISW-NO 外显尖牙"
+    ],
+    "max_count": 8,
+    "min_occurs": []
+  },
+  {
+    "name": "精锐圣堂剑士",
+    "stages": [
+      "ISW-NO 送别仪式",
+      "ISW-NO 命运共享",
+      "ISW-NO 合伙人会议"
+    ],
+    "max_count": 19,
+    "min_occurs": []
+  },
+  {
+    "name": "精锐圣堂射手",
+    "stages": [
+      "ISW-NO 刺生灾害"
+    ],
+    "max_count": 4,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 刺生灾害",
+        "min": "2"
+      }
+    ]
+  },
+  {
+    "name": "绯红歌伶",
+    "stages": [
+      "ISW-NO 搏杀",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "美声水手长",
+    "stages": [
+      "ISW-NO 彼处水如酒",
+      "ISW-NO 灰坑"
+    ],
+    "max_count": 5,
+    "min_occurs": []
+  },
+  {
+    "name": "翻新投石机",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "聆风猎手",
+    "stages": [
+      "ISW-NO 枝头陷阱",
+      "ISW-NO 预算否决",
+      "ISW-NO 趁火打劫",
+      "ISW-NO 圆石技艺",
+      "ISW-NO 未来见闻",
+      "ISW-NO 侵占家园",
+      "ISW-NO 刺生灾害",
+      "ISW-NO 同域共存",
+      "ISW-DF 永无安宁",
+      "ISW-DF 畸症",
+      "ISW-NO 开业剪彩",
+      "ISW-NO 合伙人会议",
+      "ISW-NO 共斗",
+      "ISW-NO 灰坑"
+    ],
+    "max_count": 21,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 枝头陷阱",
+        "min": "2"
+      }
+    ]
+  },
+  {
+    "name": "肮",
+    "stages": [
+      "ISW-NO 强买强卖"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "腐败骑士",
+    "stages": [
+      "ISW-NO 恶意讨薪"
+    ],
+    "max_count": 1,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 恶意讨薪",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "自制投石机",
+    "stages": [
+      "ISW-NO 合伙人会议"
+    ],
+    "max_count": 5,
+    "min_occurs": []
+  },
+  {
+    "name": "自助出餐终端原型机",
+    "stages": [
+      "ISW-DF 痛苦将息",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "艾穆拉伊，祝日降临",
+    "stages": [
+      "ISW-DF 熄日"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "莱茵生命防卫科成员",
+    "stages": [
+      "ISW-NO 暴力押运"
+    ],
+    "max_count": 11,
+    "min_occurs": []
+  },
+  {
+    "name": "莱茵生命高级工程科成员",
+    "stages": [
+      "ISW-DF 失恒常量"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "萨卡兹哨兵",
+    "stages": [
+      "ISW-NO 本性难移"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "萨卡兹哨兵组长",
+    "stages": [
+      "ISW-NO 赤金厄运",
+      "ISW-NO 共斗",
+      "ISW-NO 晶矿惊蝗"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "萨卡兹子裔惩戒者",
+    "stages": [
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "萨卡兹子裔战士组长",
+    "stages": [
+      "ISW-NO 焦土之家"
+    ],
+    "max_count": 21,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 焦土之家",
+        "min": "20"
+      }
+    ]
+  },
+  {
+    "name": "萨卡兹子裔改装补给车",
+    "stages": [
+      "ISW-NO 焦土之家"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "萨卡兹子裔集怒者",
+    "stages": [
+      "ISW-NO 焦土之家"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "萨卡兹宿主卫巢百夫长",
+    "stages": [
+      "ISW-NO 命运共享",
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 10,
+    "min_occurs": []
+  },
+  {
+    "name": "萨卡兹恶咒者",
+    "stages": [
+      "ISW-NO 赤金厄运",
+      "ISW-NO 败叶"
+    ],
+    "max_count": 6,
+    "min_occurs": []
+  },
+  {
+    "name": "萨卡兹悖谬暴虐兵长",
+    "stages": [
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "萨卡兹悖谬谍报官",
+    "stages": [
+      "ISW-NO 诞生礼"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "萨卡兹术师",
+    "stages": [
+      "ISW-NO 本性难移",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "萨卡兹枯朽吞噬者",
+    "stages": [
+      "ISW-NO 焦土之家"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "萨卡兹枯朽吸纳者",
+    "stages": [
+      "ISW-NO 焦土之家"
+    ],
+    "max_count": 2,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 焦土之家",
+        "min": "1"
+      }
+    ]
+  },
+  {
+    "name": "萨卡兹枯朽术师组长",
+    "stages": [
+      "ISW-NO 焦土之家"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "萨卡兹渴血术师",
+    "stages": [
+      "ISW-NO 灵魂归宿"
+    ],
+    "max_count": 6,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "萨卡兹百夫长",
+    "stages": [
+      "ISW-NO 本性难移"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "萨卡兹积怨者",
+    "stages": [
+      "ISW-NO 枯枝"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "萨卡兹穿刺手",
+    "stages": [
+      "ISW-NO 本性难移",
+      "ISW-NO 侵占家园",
+      "ISW-NO 安魂节起义",
+      "ISW-NO 赤金厄运"
+    ],
+    "max_count": 6,
+    "min_occurs": []
+  },
+  {
+    "name": "萨卡兹穿刺手组长",
+    "stages": [
+      "ISW-NO 侵占家园",
+      "ISW-NO 安魂节起义"
+    ],
+    "max_count": 8,
+    "min_occurs": []
+  },
+  {
+    "name": "萨卡兹魔剑士",
+    "stages": [
+      "ISW-NO 本性难移"
+    ],
+    "max_count": 2,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 本性难移",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "萨卡兹魔剑士组长",
+    "stages": [
+      "ISW-NO 赤金厄运"
+    ],
+    "max_count": 8,
+    "min_occurs": []
+  },
+  {
+    "name": "血腥厨子",
+    "stages": [
+      "ISW-NO 光荣远征"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "行天卫生间",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "行天救护车",
+    "stages": [
+      "ISW-NO 未来见闻"
+    ],
+    "max_count": 3,
+    "min_occurs": []
+  },
+  {
+    "name": "街头火舞明星",
+    "stages": [
+      "ISW-NO 湖中魇"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "街头火舞艺人",
+    "stages": [
+      "ISW-NO 湖中魇"
+    ],
+    "max_count": 8,
+    "min_occurs": []
+  },
+  {
+    "name": "裂地盐鳞",
+    "stages": [
+      "ISW-NO 彼处水如酒"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "裹骸死士",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "角兽",
+    "stages": [
+      "ISW-NO 咩的朋友"
+    ],
+    "max_count": 19,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 咩的朋友",
+        "min": "18"
+      }
+    ]
+  },
+  {
+    "name": "资深圣堂保育员",
+    "stages": [
+      "ISW-NO 送别仪式",
+      "ISW-NO 刺生灾害",
+      "ISW-NO 命运共享",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 17,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 刺生灾害",
+        "min": "6"
+      }
+    ]
+  },
+  {
+    "name": "赤金条",
+    "stages": [
+      "ISW-NO 光荣远征"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "转译基底·α",
+    "stages": [
+      "ISW-NO 急不可耐",
+      "ISW-NO 进退趋同"
+    ],
+    "max_count": 14,
+    "min_occurs": []
+  },
+  {
+    "name": "辐能源石虫",
+    "stages": [
+      "ISW-NO 虫虫游戏厅"
+    ],
+    "max_count": 13,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 虫虫游戏厅",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "迷茫的修理小助手",
+    "stages": [
+      "ISW-NO 急不可耐",
+      "ISW-NO 强买强卖"
+    ],
+    "max_count": 21,
+    "min_occurs": []
+  },
+  {
+    "name": "逐腐兽",
+    "stages": [
+      "ISW-NO 狂热敬虔",
+      "ISW-NO 进退趋同"
+    ],
+    "max_count": 16,
+    "min_occurs": []
+  },
+  {
+    "name": "遮天面包机·果酱款",
+    "stages": [
+      "ISW-NO 未来见闻"
+    ],
+    "max_count": 6,
+    "min_occurs": []
+  },
+  {
+    "name": "重弩猎杀者",
+    "stages": [
+      "ISW-NO 黑色逆流",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 4,
+    "min_occurs": []
+  },
+  {
+    "name": "重弩突袭者",
+    "stages": [
+      "ISW-NO 死箱"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "重装侦察兵",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "铁砧",
+    "stages": [
+      "ISW-NO 过度繁殖",
+      "ISW-NO 铁腕迷思"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "锈锤战士",
+    "stages": [
+      "ISW-NO 贫瘠行军"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "锋盔骑士团精锐",
+    "stages": [
+      "ISW-NO 恶意讨薪"
+    ],
+    "max_count": 4,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 恶意讨薪",
+        "min": "1"
+      }
+    ]
+  },
+  {
+    "name": "阿格尼尔神父",
+    "stages": [
+      "ISW-NO 外显尖牙"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "集团军核心指挥官",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "雇佣军萨卡兹术师",
+    "stages": [
+      "ISW-NO 猎犬病原"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "雪怪小队",
+    "stages": [
+      "ISW-NO 冰冷流亡"
+    ],
+    "max_count": 10,
+    "min_occurs": []
+  },
+  {
+    "name": "雪怪小队破冰者",
+    "stages": [
+      "ISW-NO 长刀寒夜"
+    ],
+    "max_count": 2,
+    "min_occurs": []
+  },
+  {
+    "name": "雪怪术师",
+    "stages": [
+      "ISW-NO 冰冷流亡"
+    ],
+    "max_count": 7,
+    "min_occurs": []
+  },
+  {
+    "name": "雷遁忍者",
+    "stages": [
+      "ISW-NO 遗忘时间"
+    ],
+    "max_count": 6,
+    "min_occurs": []
+  },
+  {
+    "name": "霜锐",
+    "stages": [
+      "ISW-NO 长刀寒夜"
+    ],
+    "max_count": 9,
+    "min_occurs": []
+  },
+  {
+    "name": "靳天师",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "顺从内心的设计师",
+    "stages": [
+      "ISW-NO 取景胜地"
+    ],
+    "max_count": 10,
+    "min_occurs": []
+  },
+  {
+    "name": "颂水贤者",
+    "stages": [
+      "ISW-NO 灌水贤者",
+      "ISW-NO 远北猎场",
+      "ISW-NO 木本玉米",
+      "ISW-NO 侵占家园",
+      "ISW-NO 一步之遥",
+      "ISW-NO 同域共存",
+      "ISW-NO 哀悼铁腕",
+      "ISW-DF 永无安宁",
+      "ISW-NO 合伙人会议",
+      "ISW-NO 搏杀",
+      "ISW-NO 共斗",
+      "ISW-NO 灰坑",
+      "ISW-NO 死箱",
+      "ISW-NO 一视同仁"
+    ],
+    "max_count": 27,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灌水贤者",
+        "min": "11"
+      }
+    ]
+  },
+  {
+    "name": "风情街“健美操盘手”",
+    "stages": [
+      "ISW-NO 预算否决"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "风情街“操盘手”",
+    "stages": [
+      "ISW-NO 毛绒游戏"
+    ],
+    "max_count": 7,
+    "min_occurs": []
+  },
+  {
+    "name": "风情街“星术师”",
+    "stages": [
+      "ISW-NO “闹乐”"
+    ],
+    "max_count": 6,
+    "min_occurs": []
+  },
+  {
+    "name": "风情街“满天飞空员”",
+    "stages": [
+      "ISW-NO 预算否决",
+      "ISW-NO 预算否决",
+      "ISW-NO 选边站"
+    ],
+    "max_count": 12,
+    "min_occurs": []
+  },
+  {
+    "name": "风情街“超新星术师”",
+    "stages": [
+      "ISW-DF 畸症",
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 14,
+    "min_occurs": []
+  },
+  {
+    "name": "风情街“飞空员”",
+    "stages": [
+      "ISW-NO “闹乐”"
+    ],
+    "max_count": 6,
+    "min_occurs": []
+  },
+  {
+    "name": "食腐使徒",
+    "stages": [
+      "ISW-NO 焦土之家",
+      "ISW-NO 枯枝",
+      "ISW-NO 败叶"
+    ],
+    "max_count": 0,
+    "min_occurs": []
+  },
+  {
+    "name": "马特奥上尉",
+    "stages": [
+      "ISW-NO 不解之缘"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "马特奥的近卫",
+    "stages": [
+      "ISW-NO 灵魂归宿",
+      "ISW-NO 不解之缘"
+    ],
+    "max_count": 9,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "骇笑看客",
+    "stages": [
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  },
+  {
+    "name": "高普尼克",
+    "stages": [
+      "ISW-NO 猎犬病原",
+      "ISW-NO 遗忘时间",
+      "ISW-NO 急不可耐",
+      "ISW-NO 灌水贤者",
+      "ISW-NO 虫虫游戏厅",
+      "ISW-NO 无主地",
+      "ISW-NO 本性难移",
+      "ISW-NO 远北猎场",
+      "ISW-NO 枝头陷阱",
+      "ISW-NO 木本玉米",
+      "ISW-NO 预算否决",
+      "ISW-NO 生存习性",
+      "ISW-NO 辟路行进",
+      "ISW-NO 趁火打劫",
+      "ISW-NO 焦土之家",
+      "ISW-NO 黑色逆流",
+      "ISW-NO 圆石技艺",
+      "ISW-NO 未来见闻",
+      "ISW-NO 种植园惊魂",
+      "ISW-NO 选边站",
+      "ISW-NO 诞生礼",
+      "ISW-NO 暴力押运",
+      "ISW-NO 长刀寒夜",
+      "ISW-NO 侵占家园",
+      "ISW-NO 取景胜地",
+      "ISW-NO 安魂节起义",
+      "ISW-NO 一步之遥",
+      "ISW-NO 物欲遮天",
+      "ISW-NO 恶意讨薪",
+      "ISW-NO 送别仪式",
+      "ISW-NO 彼处水如酒",
+      "ISW-NO 丛林法则",
+      "ISW-NO 过度繁殖",
+      "ISW-NO 灵魂归宿",
+      "ISW-NO 刺生灾害",
+      "ISW-NO 命运共享",
+      "ISW-NO 同域共存",
+      "ISW-NO 贫瘠行军",
+      "ISW-NO 不解之缘",
+      "ISW-NO 开业剪彩",
+      "ISW-NO 合伙人会议",
+      "ISW-NO 搏杀",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 猎犬病原",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 遗忘时间",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 急不可耐",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 灌水贤者",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 虫虫游戏厅",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 无主地",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 本性难移",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 远北猎场",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 枝头陷阱",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 木本玉米",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 预算否决",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 生存习性",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 辟路行进",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 趁火打劫",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 焦土之家",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 黑色逆流",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 圆石技艺",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 未来见闻",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 种植园惊魂",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 选边站",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 诞生礼",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 暴力押运",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 长刀寒夜",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 侵占家园",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 取景胜地",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 安魂节起义",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 一步之遥",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 物欲遮天",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 恶意讨薪",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 送别仪式",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 彼处水如酒",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 丛林法则",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 过度繁殖",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 刺生灾害",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 命运共享",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 同域共存",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 贫瘠行军",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 不解之缘",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "高能源石虫",
+    "stages": [
+      "ISW-NO 虫虫游戏厅",
+      "ISW-NO 易燃隐患"
+    ],
+    "max_count": 14,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 虫虫游戏厅",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "高能源石虫·α",
+    "stages": [
+      "ISW-NO 易燃隐患"
+    ],
+    "max_count": 14,
+    "min_occurs": []
+  },
+  {
+    "name": "鸭爵",
+    "stages": [
+      "ISW-NO 猎犬病原",
+      "ISW-NO 遗忘时间",
+      "ISW-NO 急不可耐",
+      "ISW-NO 灌水贤者",
+      "ISW-NO 虫虫游戏厅",
+      "ISW-NO 无主地",
+      "ISW-NO 本性难移",
+      "ISW-NO 远北猎场",
+      "ISW-NO 枝头陷阱",
+      "ISW-NO 木本玉米",
+      "ISW-NO 预算否决",
+      "ISW-NO 生存习性",
+      "ISW-NO 辟路行进",
+      "ISW-NO 趁火打劫",
+      "ISW-NO 焦土之家",
+      "ISW-NO 黑色逆流",
+      "ISW-NO 圆石技艺",
+      "ISW-NO 未来见闻",
+      "ISW-NO 种植园惊魂",
+      "ISW-NO 选边站",
+      "ISW-NO 诞生礼",
+      "ISW-NO 暴力押运",
+      "ISW-NO 长刀寒夜",
+      "ISW-NO 侵占家园",
+      "ISW-NO 取景胜地",
+      "ISW-NO 安魂节起义",
+      "ISW-NO 一步之遥",
+      "ISW-NO 物欲遮天",
+      "ISW-NO 恶意讨薪",
+      "ISW-NO 送别仪式",
+      "ISW-NO 彼处水如酒",
+      "ISW-NO 丛林法则",
+      "ISW-NO 过度繁殖",
+      "ISW-NO 灵魂归宿",
+      "ISW-NO 刺生灾害",
+      "ISW-NO 命运共享",
+      "ISW-NO 同域共存",
+      "ISW-NO 贫瘠行军",
+      "ISW-NO 不解之缘",
+      "ISW-NO 开业剪彩",
+      "ISW-NO 合伙人会议",
+      "ISW-NO 搏杀",
+      "ISW-NO 共斗"
+    ],
+    "max_count": 1,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 猎犬病原",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 遗忘时间",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 急不可耐",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 灌水贤者",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 虫虫游戏厅",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 无主地",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 本性难移",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 远北猎场",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 枝头陷阱",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 木本玉米",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 预算否决",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 生存习性",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 辟路行进",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 趁火打劫",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 焦土之家",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 黑色逆流",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 圆石技艺",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 未来见闻",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 种植园惊魂",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 选边站",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 诞生礼",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 暴力押运",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 长刀寒夜",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 侵占家园",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 取景胜地",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 安魂节起义",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 一步之遥",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 物欲遮天",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 恶意讨薪",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 送别仪式",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 彼处水如酒",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 丛林法则",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 过度繁殖",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 灵魂归宿",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 刺生灾害",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 命运共享",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 同域共存",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 贫瘠行军",
+        "min": "0"
+      },
+      {
+        "stage": "ISW-NO 不解之缘",
+        "min": "0"
+      }
+    ]
+  },
+  {
+    "name": "黑水源石虫",
+    "stages": [
+      "ISW-NO 虫虫游戏厅"
+    ],
+    "max_count": 32,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 虫虫游戏厅",
+        "min": "13"
+      }
+    ]
+  },
+  {
+    "name": "黑水源石虫·α",
+    "stages": [
+      "ISW-NO 虫虫游戏厅",
+      "ISW-NO 死箱"
+    ],
+    "max_count": 51,
+    "min_occurs": [
+      {
+        "stage": "ISW-NO 虫虫游戏厅",
+        "min": "25"
+      }
+    ]
+  },
+  {
+    "name": "黯锋助祭",
+    "stages": [
+      "ISW-DF 熄日",
+      "ISW-NO 灰坑"
+    ],
+    "max_count": 8,
+    "min_occurs": []
+  },
+  {
+    "name": "鼎沸",
+    "stages": [
+      "ISW-NO 搏杀"
+    ],
+    "max_count": 1,
+    "min_occurs": []
+  }
+]

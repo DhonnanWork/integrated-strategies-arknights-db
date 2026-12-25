@@ -1,0 +1,486 @@
+{{Cbox2|lv=1|mdi=true|icon=information-variant-circle|title=实践者列表的所有理想践行者均为满属性。|text=若该干员拥有模组，还会自动装备模组。<br>※但所有干员依旧受到进阶限制。}}
+{{Cbox2|lv=1|mdi=true|icon=information-variant-circle|text=以下所有的初始状态值均为在没有“生命游戏”的影响下的数值<br>即使未能在常规行动中解锁下方列出的分队，也能在本模式中选择使用。}}<noinclude>{{#widget:style|style=
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output :is(td, th)[style^="background: lightgrey;" i] {
+  background: #383838 !important;
+}
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:#ac7a55;" i] {
+  color: #ba8e6f !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output :is(td, th)[style^="background: lightgrey;" i] {
+    background: #383838 !important;
+  }
+
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:#ac7a55;" i] {
+    color: #ba8e6f !important;
+  }
+}
+/* theme-os:end */
+}}</noinclude>
+
+==2026年7月 无畏==
+'''Fearless'''<br>''是因为被爱过，并由此学会了如何去爱。''
+===理想践行者===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 米格鲁.png|100px|link=米格鲁]]
+|style="text-align:left;"|[[文件:图标_职业_重装_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 2.png|link=]]<br><big>'''[[米格鲁]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:white;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|ticket-account|color=violet}} 招募券留存
+| 上限{{color|violet|3}}
+! style="background: #000;" | {{mdi|shoe-print|color=#73e5c2}} 行动力
+| {{color|#73e5c2|6}}
+|-
+! style="background: #000;" colspan=4| {{mdi|tools|color=#73e5c2}} 零件箱容量
+|-
+| colspan=4 | 10
+|}
+====初始收藏品====
+{{收藏品
+|主题=沉沦者的黑流树海
+|ID=189
+|名称=罗德岛战术电台
+|iconId=rogue_6_relic_legacy_21
+|稀有度=1
+|效果=战斗后掉落招募券时，增加一个可选项
+|描述=保持联络，支援马上抵达。
+}}
+====分队限制====
+仅可选择以下分队，分队效果不受“生命游戏”中相应节点点亮与否影响：
+{{月度小队分队限制|1,指挥分队;2,特勤分队;3,后勤分队·Ⅰ;4,矛头分队;5,突击战术分队;26,高台突破分队;27,地面突破分队;38,文明开化分队·Ⅰ;39,开拓者分队}}
+
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===实践随行录===
+{{#lsth:沉沦者的黑流树海/黑流数据库|2026年7月 无畏}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计部署10次米格鲁
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|源流样本|1000|50px}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|先锋芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2026年8月 向前走？==
+'''Moving Forward?'''<br>''别犯傻了，路上有雨很正常。''
+===理想践行者===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 杜宾.png|100px|link=杜宾]]
+|style="text-align:left;"|[[文件:图标_职业_近卫_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 3.png|link=]]<br><big>'''[[杜宾]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:white;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|ticket-account|color=violet}} 招募券留存
+| 上限{{color|violet|3}}
+! style="background: #000;" | {{mdi|shoe-print|color=#73e5c2}} 行动力
+| {{color|#73e5c2|6}}
+|-
+! style="background: #000;" colspan=4| {{mdi|tools|color=#73e5c2}} 零件箱容量
+|-
+| colspan=4 | 10
+|}
+====初始收藏品====
+{{收藏品
+|主题=沉沦者的黑流树海
+|ID=137
+|名称=猎犬咖啡
+|iconId=rogue_6_relic_fight_25
+|稀有度=1
+|售价=
+|效果=我方单位的生命和攻击力+30%，敌人出现时有3%概率生命+100%
+|描述=猎犬出没之地的野生咖啡豆总是更加美味，虽然不知道原因，但并不妨碍这些咖啡豆在哥伦比亚被炒出一波又一波高价，至于是否真的是从猎犬的领地摘取的，也并不重要了。
+|备注=※目标敌人将出现红色Buff特效
+}}
+
+====分队限制====
+仅可选择以下分队，分队效果不受“生命游戏”中相应节点点亮与否影响：
+{{月度小队分队限制|1,指挥分队;2,特勤分队;3,后勤分队·Ⅰ;4,矛头分队;5,突击战术分队;26,高台突破分队;27,地面突破分队;38,文明开化分队·Ⅰ;39,开拓者分队}}
+
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===实践随行录===
+{{#lsth:沉沦者的黑流树海/黑流数据库|2026年8月 向前走？}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计部署10次杜宾
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|源流样本|1000|50px}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|近卫芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2026年9月 未冷的==
+'''Still Warm'''<br>''这类事早就不是第一次，也不会是最后一次。''
+===理想践行者===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 佩德洛.png|100px|link=佩德洛]]
+|style="text-align:left;"|[[文件:图标_职业_辅助_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 4.png|link=]]<br><big>'''[[佩德洛]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:white;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|ticket-account|color=violet}} 招募券留存
+| 上限{{color|violet|3}}
+! style="background: #000;" | {{mdi|shoe-print|color=#73e5c2}} 行动力
+| {{color|#73e5c2|6}}
+|-
+! style="background: #000;" colspan=4| {{mdi|tools|color=#73e5c2}} 零件箱容量
+|-
+| colspan=4 | 10
+|}
+====初始收藏品====
+{{收藏品
+|主题=沉沦者的黑流树海
+|ID=158
+|名称=支柱-援护
+|iconId=rogue_6_relic_legacy_79
+|稀有度=1
+|效果=所有【辅助】干员使攻击范围内的我方单位攻击力+30%
+|描述=递上饭食、指明路线、甚至是促膝谈心，胜败的关键就在这点滴之间。
+}}
+
+====分队限制====
+仅可选择以下分队，分队效果不受“生命游戏”中相应节点点亮与否影响：
+{{月度小队分队限制|1,指挥分队;2,特勤分队;3,后勤分队·Ⅰ;4,矛头分队;5,突击战术分队;26,高台突破分队;27,地面突破分队;38,文明开化分队·Ⅰ;39,开拓者分队}}
+
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===实践随行录===
+{{#lsth:沉沦者的黑流树海/黑流数据库|2026年9月 未冷的}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计开启10次佩德洛的“交替撤离”
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|源流样本|1000|50px}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|重装芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2026年10月 南方往事==
+'''What Remains of Tecoma'''<br>''我向你描述的，一定不是真实的特科马。''
+===理想践行者===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 谬因.png|100px|link=谬因]]
+|style="text-align:left;"|[[文件:图标_职业_术师_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 5.png|link=]]<br><big>'''[[谬因]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:white;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|ticket-account|color=violet}} 招募券留存
+| 上限{{color|violet|3}}
+! style="background: #000;" | {{mdi|shoe-print|color=#73e5c2}} 行动力
+| {{color|#73e5c2|6}}
+|-
+! style="background: #000;" colspan=4| {{mdi|tools|color=#73e5c2}} 零件箱容量
+|-
+| colspan=4 | 10
+|}
+====初始收藏品====
+{{收藏品
+|主题=沉沦者的黑流树海
+|ID=171
+|名称=波纹之手
+|iconId=rogue_6_relic_hand_5
+|稀有度=2
+|效果=轰击术师、链术师、驭械术师每对一个单位造成伤害就回复2点技力值，拥有断杖-同调时，造成伤害后3秒内攻击力+20%（最高+100%）
+|描述=一扫而过，震耳欲聋。
+}}
+
+====分队限制====
+仅可选择以下分队，分队效果不受“生命游戏”中相应节点点亮与否影响：
+{{月度小队分队限制|1,指挥分队;2,特勤分队;3,后勤分队·Ⅰ;4,矛头分队;5,突击战术分队;26,高台突破分队;27,地面突破分队;38,文明开化分队·Ⅰ;39,开拓者分队}}
+
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===实践随行录===
+{{#lsth:沉沦者的黑流树海/黑流数据库|2026年10月 南方往事}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计开启10次谬因的“混沌的本质”
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|源流样本|1000|50px}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|狙击芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2026年11月 循光==
+'''Chasing Light'''<br>''他循着光的方向，脚印闪闪发亮。''
+===理想践行者===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 承曦格雷伊.png|100px|link=承曦格雷伊]]
+|style="text-align:left;"|[[文件:图标_职业_狙击_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 4.png|link=]]<br><big>'''[[承曦格雷伊]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:white;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|ticket-account|color=violet}} 招募券留存
+| 上限{{color|violet|3}}
+! style="background: #000;" | {{mdi|shoe-print|color=#73e5c2}} 行动力
+| {{color|#73e5c2|6}}
+|-
+! style="background: #000;" colspan=4| {{mdi|tools|color=#73e5c2}} 零件箱容量
+|-
+| colspan=4 | 10
+|}
+====初始收藏品====
+{{收藏品
+|主题=沉沦者的黑流树海
+|ID=113
+|名称=红日冠冕
+|iconId=rogue_6_relic_fight_1
+|稀有度=2
+|效果=高台干员对每个敌人首次造成的伤害提升至300%
+|描述=祂将自己所喜爱的冠冕赠与祂的黎博利孩子。黎博利接受了冠冕，也接受了白昼。于是黎博利翱翔于山巅之上，从此大地没有了黑夜。
+}}
+
+====分队限制====
+仅可选择以下分队，分队效果不受“生命游戏”中相应节点点亮与否影响：
+{{月度小队分队限制|1,指挥分队;2,特勤分队;3,后勤分队·Ⅰ;4,矛头分队;5,突击战术分队;26,高台突破分队;27,地面突破分队;38,文明开化分队·Ⅰ;39,开拓者分队·Ⅰ}}
+
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===实践随行录===
+{{#lsth:沉沦者的黑流树海/黑流数据库|2026年11月 循光}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计部署10次承曦格雷伊
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|源流样本|1000|50px}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|术师芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}
+
+==2026年12月 异乡人==
+'''The Displaced'''<br>''她从没有真正离开过那个早上。''
+===理想践行者===
+{| class="wikitable" style="display:table; white-space:normal; text-align:center;"
+|-
+|[[文件:头像 杏仁.png|100px|link=杏仁]]
+|style="text-align:left;"|[[文件:图标_职业_特种_带文字.png|x32px|link=]]<br>[[文件:稀有度 黑 4.png|link=]]<br><big>'''[[杏仁]]'''</big>
+|}
+===初始附加条件===
+{| class="wikitable prts-table-dark" style="display:table; width:min(500px, 100%); table-layout: fixed; text-align: center; background:#2f2f2f; --color-base:white;"
+! style="background: #000;" colspan=4 | {{color|white|初始状态值}}
+|-
+! style="background: #000;" | [[文件:任务_印章.png|x12px|link=]] 目标生命值
+| {{color|dodgerblue|8}}
+! style="background: #000;" | [[文件:图标 希望.png|x12px|link=]] 希望
+| {{color|gold|6}}
+|-
+! style="background: #000;" | [[文件:图标 源石锭.png|x12px|link=]] 源石锭
+| {{color|mediumspringgreen|8}}
+! style="background: #000;" | [[文件:集成战略 招募标签图标 红临时.png|x12px|link=]] 可携带干员数
+| {{color|white|6}}
+|-
+! style="background: #000;" | {{mdi|ticket-account|color=violet}} 招募券留存
+| 上限{{color|violet|3}}
+! style="background: #000;" | {{mdi|shoe-print|color=#73e5c2}} 行动力
+| {{color|#73e5c2|6}}
+|-
+! style="background: #000;" colspan=4| {{mdi|tools|color=#73e5c2}} 零件箱容量
+|-
+| colspan=4 | 10
+|}
+====初始收藏品====
+{{收藏品
+|主题=沉沦者的黑流树海
+|ID=065
+|名称=重力蔑视机关
+|iconId=rogue_6_relic_legacy_56
+|稀有度=2
+|效果=所有敌人重量-2
+|描述=娜斯提·鲁诺瑞伊的杰作将萨卡兹托离了残害他们千万年的大地，此后，萨卡兹虽缥缈于云端，却将自己的根系，牢牢扎在了天空之上。
+}}
+
+====分队限制====
+仅可选择以下分队，分队效果不受“生命游戏”中相应节点点亮与否影响：
+{{月度小队分队限制|1,指挥分队;2,特勤分队;3,后勤分队·Ⅰ;4,矛头分队;5,突击战术分队;26,高台突破分队;27,地面突破分队;38,文明开化分队·Ⅰ;39,开拓者分队·Ⅰ}}
+
+====初始干员招募券====
+在以下两组招募券中各随机抽取一张：
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#464646;color:white;white-space:normal"
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_1.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|狙击}}
+|{{:集成战略/快速招募券|术师}}
+|{{:集成战略/快速招募券|辅助}}
+|{{:集成战略/快速招募券|医疗}}
+|-
+|style="background: #375364;"|[[文件:集成战略_3_层级_2.png|25px|link=]] {{mdi|menu-right}}
+|{{:集成战略/快速招募券|先锋}}
+|{{:集成战略/快速招募券|近卫}}
+|{{:集成战略/快速招募券|重装}}
+|{{:集成战略/快速招募券|特种}}
+|}
+
+===实践随行录===
+{{#lsth:沉沦者的黑流树海/黑流数据库|2026年12月 异乡人}}
+===委托报酬===
+{| class="wikitable prts-table-dark" style="text-align:center;background-color:#212121;color:white;white-space:normal; width:min(500px, 100%)"
+|-
+|style="color:#FFB425; font-size:12pt"|'''任务'''
+|累计开启10次杏仁的“强力牵引”
+|-
+|colspan = 2 style="color:#FFB425; font-size:12pt"|'''奖励内容'''
+|-
+|style="position:relative;"|{{道具图标|源流样本|1000|50px}}
+|{{道具图标|模组数据块|1|50px}}{{道具图标|芯片助剂|1|50px}}{{道具图标|医疗芯片组|4|50px}}{{道具图标|高级作战记录|15|50px}}{{道具图标|龙门币|3万|50px}}
+|}

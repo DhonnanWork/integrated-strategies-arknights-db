@@ -1,0 +1,82 @@
+数字表示不遭遇鸭爵/高普尼克/流泪小子/圆仔时作战的基础敌人数量。普通与紧急作战基础敌人数量不同时用黑色/{{color|darkred|红色}}表示。<br>
+在险路恶敌，鸭爵与雇员和特殊挑战类关卡中，不会随机刷新鸭爵/高普尼克/流泪小子/圆仔。
+
+{| class="wikitable" style="text-align:center;width:100%;display:table;margin:0;table-layout:fixed;white-space:normal;overflow-wrap:anywhere;word-break:break-word;"
+!colspan=13 |ISW-NO<br>一般作战 & 紧急作战
+|-
+|rowspan=2 style="background: #343434; color:white; border-top:2px solid #7a7a7a;" width=10%|Ⅰ
+|colspan=6 width="45.0%" style="border-top:2px solid #7a7a7a;"|[[ISW-NO 猎犬病原|猎犬病原]]：15/{{color|darkred|14}}
+|colspan=6 width="45.0%" style="border-top:2px solid #7a7a7a;"|[[ISW-NO 遗忘时间|遗忘时间]]：18/{{color|darkred|22}}
+|-
+|colspan=6 width="45.0%"|[[ISW-NO 急不可耐|急不可耐]]：15/{{color|darkred|16}}
+|colspan=6 width="45.0%"|[[ISW-NO 灌水贤者|灌水贤者]]：16-18
+|-
+|rowspan=2 style="background: #343434; color:white; border-top:2px solid #7a7a7a;" width=10%|Ⅱ
+|colspan=4 width="30.0%" style="border-top:2px solid #7a7a7a;"|[[ISW-NO 虫虫游戏厅|虫虫游戏厅]]：65或71或77或83
+|colspan=4 width="30.0%" style="border-top:2px solid #7a7a7a;"|[[ISW-NO 无主地|无主地]]：30或32或33/{{color|darkred|28或30或31}}
+|colspan=4 width="30.0%" style="border-top:2px solid #7a7a7a;"|[[ISW-NO 本性难移|本性难移]]：27或28
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 远北猎场|远北猎场]]：21
+|colspan=4 width="30.0%"|[[ISW-NO 枝头陷阱|枝头陷阱]]：24-26/{{color|darkred|26-28}}
+|colspan=4 width="30.0%"|[[ISW-NO 木本玉米|木本玉米]]：21
+|-
+|rowspan=3 style="background: #343434; color:white; border-top:2px solid #7a7a7a;" width=10%|Ⅲ
+|colspan=4 width="30.0%" style="border-top:2px solid #7a7a7a;"|[[ISW-NO 预算否决|预算否决]]：38
+|colspan=4 width="30.0%" style="border-top:2px solid #7a7a7a;"|[[ISW-NO 生存习性|生存习性]]：22/{{color|darkred|24}}
+|colspan=4 width="30.0%" style="border-top:2px solid #7a7a7a;"|[[ISW-NO 辟路行进|辟路行进]]：23/{{color|darkred|24}}
+|-
+|colspan=6 width="45.0%"|[[ISW-NO 趁火打劫|趁火打劫]]：20
+|colspan=6 width="45.0%"|[[ISW-NO 焦土之家|焦土之家]]：32-34
+|-
+|colspan=6 width="45.0%"|[[ISW-NO 黑色逆流|黑色逆流]]：26
+|colspan=6 width="45.0%"|[[ISW-NO 圆石技艺|圆石技艺]]：75-80/{{color|darkred|85-90}}
+|-
+|rowspan=3 style="background: #343434; color:white; border-top:2px solid #7a7a7a;" width=10%|Ⅳ
+|colspan=4 width="30.0%" style="border-top:2px solid #7a7a7a;"|[[ISW-NO 未来见闻|未来见闻]]：36-37/{{color|darkred|41-42}}
+|colspan=4 width="30.0%" style="border-top:2px solid #7a7a7a;"|[[ISW-NO 种植园惊魂|种植园惊魂]]：40/{{color|darkred|42}}
+|colspan=4 width="30.0%" style="border-top:2px solid #7a7a7a;"|[[ISW-NO 选边站|选边站]]：24/{{color|darkred|25}}
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 诞生礼|诞生礼]]：27/{{color|darkred|31}}
+|colspan=4 width="30.0%"|[[ISW-NO 暴力押运|暴力押运]]：27
+|colspan=4 width="30.0%"|[[ISW-NO 长刀寒夜|长刀寒夜]]：30/{{color|darkred|31}}
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 侵占家园|侵占家园]]：36
+|colspan=4 width="30.0%"|[[ISW-NO 取景胜地|取景胜地]]：35或38
+|colspan=4 width="30.0%"|[[ISW-NO 安魂节起义|安魂节起义]]：37
+|-
+|rowspan=3 style="background: #343434; color:white; border-top:2px solid #7a7a7a;" width=10%|Ⅴ
+|colspan=4 width="30.0%" style="border-top:2px solid #7a7a7a;"|[[ISW-NO 一步之遥|一步之遥]]：30
+|colspan=4 width="30.0%" style="border-top:2px solid #7a7a7a;"|[[ISW-NO 物欲遮天|物欲遮天]]：33
+|colspan=4 width="30.0%" style="border-top:2px solid #7a7a7a;"|[[ISW-NO 恶意讨薪|恶意讨薪]]：37或39/{{color|darkred|38或40}}
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 送别仪式|送别仪式]]：24/{{color|darkred|27}}
+|colspan=4 width="30.0%"|[[ISW-NO 彼处水如酒|彼处水如酒]]：40
+|colspan=4 width="30.0%"|[[ISW-NO 丛林法则|丛林法则]]：51/{{color|darkred|57}}
+|-
+|colspan=4 width="30.0%"|[[ISW-NO 过度繁殖|过度繁殖]]：33
+|colspan=4 width="30.0%"|[[ISW-NO 灵魂归宿|灵魂归宿]]：29-33
+|colspan=4 width="30.0%"|[[ISW-NO 刺生灾害|刺生灾害]]：38或42/{{color|darkred|42或46}}
+|-
+|rowspan=2 style="background: #343434; color:white; border-top:2px solid #7a7a7a;" width=10%|Ⅵ
+|colspan=6 width="45.0%" style="border-top:2px solid #7a7a7a;"|[[ISW-NO 命运共享|命运共享]]：76
+|colspan=6 width="45.0%" style="border-top:2px solid #7a7a7a;"|[[ISW-NO 同域共存|同域共存]]：63
+|-
+|colspan=6 width="45.0%"|[[ISW-NO 贫瘠行军|贫瘠行军]]：49/{{color|darkred|67}}
+|colspan=6 width="45.0%"|[[ISW-NO 不解之缘|不解之缘]]：77/{{color|darkred|83}}
+|}
+
+[[分类:集成战略速查表]]<noinclude>{{#widget:style|style=
+/* theme:begin page-dark 主题适配：页内写死的浅色底 / 深色字的暗色值，由源码推导，见 prts-skin-migration/docs/主题适配盘点.md */
+html.skin-theme-clientpref-night .mw-parser-output span[style="color:darkred;" i] {
+  color: #e57667 !important;
+}
+/* theme:end page-dark */
+
+/* theme-os:begin 自动偏好（跟随系统暗色）。由上方 night 规则机械生成，勿手改 */
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os .mw-parser-output span[style="color:darkred;" i] {
+    color: #e57667 !important;
+  }
+}
+/* theme-os:end */
+}}</noinclude>
