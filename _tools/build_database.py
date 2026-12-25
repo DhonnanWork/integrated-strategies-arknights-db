@@ -193,7 +193,7 @@ meta = {
     "theme_en": "The Black Flow of the Drowning Seekers",
     "abbrev": "IS7 / IS#7",
     "cn_release": "2026-07-17",
-    "global_release": "2026-12-23 (community sources)",
+    "global_release": "2026-12-23 (Gamermir)",
     "cn_end": "2027-03-10 16:00:00",
     "unlock": "通关主题曲 3-8",
     "developer_sources": ["PRTS Wiki (中文, primary)", "Arknights Terra Wiki", "Bilibili Wiki 调查记录", "moegirl", "yituliu endings guide"],
@@ -365,8 +365,8 @@ This folder is a local database and reference for Arknights Integrated Strategie
 |---|---|
 | Chinese title | 沉沦者的黑流树海 |
 | English title | The Black Flow of the Drowning Seekers |
-| CN release | 2026-07-17 |
-| Global release | 2026-12-23 (community sources) |
+| CN release | 2026-07-17 (PRTS Wiki) |
+| Global release | 2026-12-23 (Gamermir) |
 | CN end date | 2027-03-10 16:00 |
 | Unlock | Clear Main Story 3-8 |
 | Endings | 4 (Ending 4 added in Content Expansion I) |
@@ -627,6 +627,7 @@ Fetched pages (raw wikitext archived in `sources/prts_wikitext/`):
 Supplementary English/Chinese references used for spot checks:
 
 - Arknights Terra Wiki: https://arknights.wiki.gg/wiki/The_Black_Flow_of_the_Drowning_Seekers
+- Gamermir (global release date): https://www.gamermir.com/arknights/articles/arknights-black-flow-drowning-seekers-leaks
 - Bilibili Wiki 调查记录 (event narratives)
 - moegirl 沉沦者的黑流树海
 - yituliu endings guide

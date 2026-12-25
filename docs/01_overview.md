@@ -8,8 +8,8 @@ This folder is a local database and reference for Arknights Integrated Strategie
 |---|---|
 | Chinese title | 沉沦者的黑流树海 |
 | English title | The Black Flow of the Drowning Seekers |
-| CN release | 2026-07-17 |
-| Global release | 2026-12-23 (community sources) |
+| CN release | 2026-07-17 (PRTS Wiki) |
+| Global release | 2026-12-23 (Gamermir) |
 | CN end date | 2027-03-10 16:00 |
 | Unlock | Clear Main Story 3-8 |
 | Endings | 4 (Ending 4 added in Content Expansion I) |

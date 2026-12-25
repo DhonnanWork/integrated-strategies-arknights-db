@@ -17,6 +17,7 @@ Fetched pages (raw wikitext archived in `sources/prts_wikitext/`):
 Supplementary English/Chinese references used for spot checks:
 
 - Arknights Terra Wiki: https://arknights.wiki.gg/wiki/The_Black_Flow_of_the_Drowning_Seekers
+- Gamermir (global release date): https://www.gamermir.com/arknights/articles/arknights-black-flow-drowning-seekers-leaks
 - Bilibili Wiki 调查记录 (event narratives)
 - moegirl 沉沦者的黑流树海
 - yituliu endings guide
